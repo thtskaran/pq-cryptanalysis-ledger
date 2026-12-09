@@ -1,0 +1,61 @@
+row_index,scheme_id,technique,level,attacker_group,reason
+1,addsig-aimer,algebraic-groebner-xl,assumption,Liu2023,exhaustive search on algebraic equivalent representation of AIM
+7,addsig-aimer,algebraic-groebner-xl,assumption,Biryukov2026,extended linearisation root-finding
+20,addsig-cross,proof-soundness-forgery,design,Battagliola2025,forgery on parallel-repetition 5-round proofs
+38,addsig-fuleeca,signature-leakage-learning,design,Hormann2024,learning attack on biased concentration step
+85,addsig-sdith,isd-decoding,assumption,Carrier2023,Peters-ISD on d-split SD
+88,addsig-snova,uov-oil-space,assumption,Li2024,"SNOVA attack; mechanism not in note, guess oil-space (low)"
+102,addsig-uov,algebraic-groebner-xl,assumption,Furue2026,XL on truncated rings; intersection is secondary
+103,addsig-vox,minrank,assumption,Furue2023,rectangular MinRank
+109,addsig-xifrat1-sign.i,trivial-trapdoor,design,Panny2023,affine-linear mixing -> linear algebra
+111,kpqc-ipcc,structural-key-recovery,design,Bernstein2023,keys partitioned from public key
+115,kpqc-ntru-plus,cca-transform-flaw,design,Lee2023,gap in CCA proof/spec; FO transform fixed
+122,kpqc-redog,rank-decoding,assumption,Pellegrini2024,low-rank ciphertext part
+125,kpqc-tiger,meet-in-the-middle,assumption,Lee2023,Meet-LWE
+129,kpqc-aimer,algebraic-groebner-xl,assumption,Liu2023,algebraic attack on AIM
+139,kpqc-mq-sign,structural-key-recovery,design,Aulbach2023,sparse central map key recovery
+178,ngcc-aigis-sig-plus,generic-bound-cap,design,Sun2026,short message representatives cap
+329,ngcc-darts,signature-leakage-learning,design,Shi2026,restart leaks signing key
+400,ngcc-greatwall,generic-bound-cap,design,Feussner2026,SHAKE capacity bound
+406,ngcc-hare,isd-decoding,assumption,Xiong2026,same-key multi-instance decoding
+426,ngcc-loom,signature-leakage-learning,design,Sun2026,"signing-key leakage; mechanism terse, could be protocol-binding (low)"
+446,ngcc-lynxer,multi-target-attack,design,Xiong2026,fixed tweaks multi-target
+476,ngcc-mofang,symmetric-primitive-structure,assumption,TsinghuaHashLab2026,round-key cancellation
+533,ngcc-nss-hqc,generic-bound-cap,design,Xiong2026,256-bit sub-seed cap
+536,ngcc-nss-hqc,isd-decoding,assumption,WangY2026,static-key decoding multi-instance
+572,ngcc-polar-kem,structural-key-recovery,design,Xiao2026,aligned basis exposes secret isometry
+575,ngcc-polar-kem,trivial-trapdoor,design,Xiong2026,keyless decapsulation from public data
+593,ngcc-qing-luan,drbg-randomness,design,Feussner2026,random-generation state
+635,ngcc-shuttle,structural-key-recovery,design,Xiong2026,key recovery from public data
+660,ngcc-sqisigntriangle,other,design,Fouotsa2026,signature transfer to new message; mechanism unclear (low)
+695,ngcc-trike,isd-decoding,assumption,WangY2026,multi-instance decoding
+706,ngcc-triq-kem,isd-decoding,assumption,WangY2026,multi-instance decoding
+721,ngcc-uhash,hash-construction-flaw,design,Saarinen2026,narrow pipe
+736,ngcc-uvw-kem,structural-key-recovery,design,WangY2026,hidden-curve structure of masked codes
+801,ngcc-zc-edmc,symmetric-primitive-structure,assumption,Niu2026,sparse trail
+836,nist1-ntru-prime,subfield-subring-structure,assumption,Li2018,claimed ring-property attack (low)
+856,nist1-lac,subfield-subring-structure,assumption,Alperin-Sheriff2018,x^n+1 splits mod 251
+924,nist1-rqc,rank-decoding,assumption,Bardet2020,DERIV: RQC update forced by algebraic rank attacks
+926,nist1-rqc,rank-decoding,assumption,Bardet2020,DERIV: NIST restating algebraic attacks
+930,nist1-big-quake,cca-transform-flaw,design,Bellare2020,oracle cloning / domain separation
+935,nist1-edon-k,structural-key-recovery,design,Lequesne2018,super-code of LRPC; linear algebra reconstruction
+944,nist1-rlce-kem,structural-key-recovery,design,Couvreur2018,square-code distinguisher key recovery
+954,nist1-sike,torsion-point-isogeny,assumption,Maino2022,Castryck-Decru generalisation
+960,nist1-guess-again,statistical-distinguisher,assumption,Panny2017,ciphertext statistics only
+961,nist1-hk17,trivial-trapdoor,design,Bernstein2017,"2-dim commutative subalgebra, linear"
+963,nist1-hk17,trivial-trapdoor,design,Li2017,quadratic relation -> linear system
+967,nist1-compact-lwe,lattice-reduction,assumption,Li2018,BKZ on 128-dim lattice
+987,nist1-giophantus,parameter-estimate-refinement,assumption,Nguyen2018,"recentring lowers estimate, no new algorithm"
+988,nist1-giophantus,lattice-reduction,assumption,Ding2019,LLL on low-dim lattice distinguisher
+998,nist1-dme,cca-transform-flaw,design,Beullens2018,padding/unhashed ss IND-CCA
+1022,nist1-classic-mceliece,statistical-distinguisher,assumption,Ghoshal2026,quasipoly distinguisher for Goppa; ambiguous
+1027,nist1-hqc,decryption-failure-reaction,assumption,Guo2020,HQC decryption failure
+1059,nist1-drs,signature-leakage-learning,design,Yu2018,learn from signatures
+1063,nist1-rainbow,minrank,assumption,Baena2021,support-minors
+1066,nist1-luov,subfield-subring-structure,assumption,Ding2020,nested subset differential (LUOV subfield)
+1069,nist1-gemss,minrank,assumption,Baena2021,support-minors
+1070,nist1-mqdss,proof-soundness-forgery,design,Kales2019,FS soundness forgery
+1085,nist1-picnic,multi-target-attack,design,Dinur2018,multi-target ZKB++
+1095,nist1-walnutdsa,generic-bound-cap,design,Blackburn2018,small key space sqrt attack (could be braid code)
+1096,nist1-walnutdsa,braid-conjugacy-cloaking,assumption,Beullens2018,14-dim span of WalnutDSA matrix part (low)
+1100,nist1-racoss,generic-bound-cap,design,Huelsing2017,challenge space 2^31

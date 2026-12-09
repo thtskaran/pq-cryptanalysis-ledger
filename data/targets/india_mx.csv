@@ -1,0 +1,639 @@
+host,category,entity,country,source,host_role
+abbl-com.mail.protection.outlook.com,banks/foreign,AB Bank PLC,IN,dig MX abbl.com (2026-12-07),mail
+alt1.us.email.fireeyecloud.com,banks/foreign,ANZ Banking Group,IN,dig MX anz.com (2026-12-07),mail
+alt2.us.email.fireeyecloud.com,banks/foreign,ANZ Banking Group,IN,dig MX anz.com (2026-12-07),mail
+alt3.us.email.fireeyecloud.com,banks/foreign,ANZ Banking Group,IN,dig MX anz.com (2026-12-07),mail
+primary.us.email.fireeyecloud.com,banks/foreign,ANZ Banking Group,IN,dig MX anz.com (2026-12-07),mail
+mx0a-0023b801.pphosted.com,banks/foreign,American Express Banking Corp,IN,dig MX americanexpress.com (2026-12-07),mail
+mx0b-0023b801.pphosted.com,banks/foreign,American Express Banking Corp,IN,dig MX americanexpress.com (2026-12-07),mail
+mxa-0000ec05.gslb.pphosted.com,banks/foreign,Bank of America NA,IN,dig MX bankofamerica.com (2026-12-07),mail
+mxb-0000ec05.gslb.pphosted.com,banks/foreign,Bank of America NA,IN,dig MX bankofamerica.com (2026-12-07),mail
+mx1.hc520-26.ap.iphmx.com,banks/foreign,Bank of Bahrain and Kuwait,IN,dig MX bbkindia.com (2026-12-07),mail
+mx2.hc520-26.ap.iphmx.com,banks/foreign,Bank of Bahrain and Kuwait,IN,dig MX bbkindia.com (2026-12-07),mail
+mx1.bankofchina.com,banks/foreign,Bank of China,IN,dig MX bankofchina.com (2026-12-07),mail
+mx2.bankofchina.com,banks/foreign,Bank of China,IN,dig MX bankofchina.com (2026-12-07),mail
+mx3.bankofchina.com,banks/foreign,Bank of China,IN,dig MX bankofchina.com (2026-12-07),mail
+mx4.bankofchina.com,banks/foreign,Bank of China,IN,dig MX bankofchina.com (2026-12-07),mail
+mx5.bankofchina.com,banks/foreign,Bank of China,IN,dig MX bankofchina.com (2026-12-07),mail
+mx6.bankofchina.com,banks/foreign,Bank of China,IN,dig MX bankofchina.com (2026-12-07),mail
+mxa-001a3205.gslb.pphosted.com,banks/foreign,Bank of Nova Scotia,IN,dig MX scotiabank.com (2026-12-07),mail
+mxb-001a3205.gslb.pphosted.com,banks/foreign,Bank of Nova Scotia,IN,dig MX scotiabank.com (2026-12-07),mail
+mx1.hc1542-95.ap.iphmx.com,banks/foreign,CTBC Bank,IN,dig MX ctbcbank.com (2026-12-07),mail
+mx2.hc1542-95.ap.iphmx.com,banks/foreign,CTBC Bank,IN,dig MX ctbcbank.com (2026-12-07),mail
+rabobank-com.mail.protection.outlook.com,banks/foreign,Cooperatieve Rabobank UA,IN,dig MX rabobank.com (2026-12-07),mail
+smtpas1.ca-cib.com,banks/foreign,Credit Agricole CIB,IN,dig MX ca-cib.com (2026-12-07),mail
+smtpas2.ca-cib.com,banks/foreign,Credit Agricole CIB,IN,dig MX ca-cib.com (2026-12-07),mail
+mail4.dbs.com,banks/foreign,DBS Bank India,IN,dig MX dbs.com (2026-12-07),mail
+mail4a.dbs.com,banks/foreign,DBS Bank India,IN,dig MX dbs.com (2026-12-07),mail
+mail5p.dbs.com,banks/foreign,DBS Bank India,IN,dig MX dbs.com (2026-12-07),mail
+mail6.dbs.com,banks/foreign,DBS Bank India,IN,dig MX dbs.com (2026-12-07),mail
+mail6a.dbs.com,banks/foreign,DBS Bank India,IN,dig MX dbs.com (2026-12-07),mail
+dohabank-co-in.mail.protection.outlook.com,banks/foreign,Doha Bank,IN,dig MX dohabank.co.in (2026-12-07),mail
+dohabank-com.mail.protection.outlook.com,banks/foreign,Doha Bank,IN,dig MX dohabank.com (2026-12-07),mail
+mxa-004b2804.gslb.pphosted.com,banks/foreign,Emirates NBD,IN,dig MX emiratesnbd.com (2026-12-07),mail
+mxb-004b2804.gslb.pphosted.com,banks/foreign,Emirates NBD,IN,dig MX emiratesnbd.com (2026-12-07),mail
+bankfab-mail1.bankfab.com,banks/foreign,First Abu Dhabi Bank,IN,dig MX bankfab.com (2026-12-07),mail
+bankfab-mail10.bankfab.com,banks/foreign,First Abu Dhabi Bank,IN,dig MX bankfab.com (2026-12-07),mail
+bankfab-mail11.bankfab.com,banks/foreign,First Abu Dhabi Bank,IN,dig MX bankfab.com (2026-12-07),mail
+bankfab-mail2.bankfab.com,banks/foreign,First Abu Dhabi Bank,IN,dig MX bankfab.com (2026-12-07),mail
+bankfab-mail3.bankfab.com,banks/foreign,First Abu Dhabi Bank,IN,dig MX bankfab.com (2026-12-07),mail
+bankfab-mail5.bankfab.com,banks/foreign,First Abu Dhabi Bank,IN,dig MX bankfab.com (2026-12-07),mail
+bankfab-mail6.bankfab.com,banks/foreign,First Abu Dhabi Bank,IN,dig MX bankfab.com (2026-12-07),mail
+bankfab-mail9.bankfab.com,banks/foreign,First Abu Dhabi Bank,IN,dig MX bankfab.com (2026-12-07),mail
+mx1.hc858-6.c3s2.iphmx.com,banks/foreign,FirstRand Bank,IN,dig MX firstrand.co.in (2026-12-07),mail
+mx2.hc858-6.c3s2.iphmx.com,banks/foreign,FirstRand Bank,IN,dig MX firstrand.co.in (2026-12-07),mail
+mxa-00299f02.gslb.pphosted.com,banks/foreign,HSBC,IN,dig MX hsbc.co.in (2026-12-07),mail
+mxb-00299f02.gslb.pphosted.com,banks/foreign,HSBC,IN,dig MX hsbc.co.in (2026-12-07),mail
+webmail.ibk.co.kr,banks/foreign,Industrial Bank of Korea,IN,dig MX ibk.co.kr (2026-12-07),mail
+mx1.icbc.com.cn,banks/foreign,Industrial and Commercial Bank of China,IN,dig MX icbcindia.com (2026-12-07),mail
+mx2.icbc.com.cn,banks/foreign,Industrial and Commercial Bank of China,IN,dig MX icbcindia.com (2026-12-07),mail
+cluster14.us.messagelabs.com,banks/foreign,JP Morgan Chase Bank NA,IN,dig MX jpmorgan.com (2026-12-07),mail
+cluster14a.us.messagelabs.com,banks/foreign,JP Morgan Chase Bank NA,IN,dig MX jpmorgan.com (2026-12-07),mail
+mail.vtbindia.com,banks/foreign,JSC VTB Bank,IN,dig MX vtbindia.com (2026-12-07),mail
+mx2003.vtb.ru,banks/foreign,JSC VTB Bank,IN,dig MX vtb.com (2026-12-07),mail
+mx2004.vtb.ru,banks/foreign,JSC VTB Bank,IN,dig MX vtb.com (2026-12-07),mail
+mx2005.vtb.ru,banks/foreign,JSC VTB Bank,IN,dig MX vtb.com (2026-12-07),mail
+mx2006.vtb.ru,banks/foreign,JSC VTB Bank,IN,dig MX vtb.com (2026-12-07),mail
+mx5003.vtb.ru,banks/foreign,JSC VTB Bank,IN,dig MX vtb.com (2026-12-07),mail
+mx5004.vtb.ru,banks/foreign,JSC VTB Bank,IN,dig MX vtb.com (2026-12-07),mail
+mx5005.vtb.ru,banks/foreign,JSC VTB Bank,IN,dig MX vtb.com (2026-12-07),mail
+mx5006.vtb.ru,banks/foreign,JSC VTB Bank,IN,dig MX vtb.com (2026-12-07),mail
+us2.mx1.mailhostbox.com,banks/foreign,JSC VTB Bank,IN,dig MX vtbindia.com (2026-12-07),mail
+us2.mx2.mailhostbox.com,banks/foreign,JSC VTB Bank,IN,dig MX vtbindia.com (2026-12-07),mail
+us2.mx3.mailhostbox.com,banks/foreign,JSC VTB Bank,IN,dig MX vtbindia.com (2026-12-07),mail
+returnmail.kbstar.com,banks/foreign,Kookmin Bank,IN,dig MX kbstar.com (2026-12-07),mail
+mail01.acom.co.jp,banks/foreign,MUFG Bank,IN,dig MX bk.mufg.jp (2026-12-07),mail
+mail02.acom.co.jp,banks/foreign,MUFG Bank,IN,dig MX bk.mufg.jp (2026-12-07),mail
+msgwe.bk.mufg.jp,banks/foreign,MUFG Bank,IN,dig MX mufg.jp (2026-12-07),mail
+msgww.bk.mufg.jp,banks/foreign,MUFG Bank,IN,dig MX mufg.jp (2026-12-07),mail
+mx1.hc1388-42.ap.iphmx.com,banks/foreign,MUFG Bank,IN,dig MX mufg.jp (2026-12-07),mail
+mx2.hc1388-42.ap.iphmx.com,banks/foreign,MUFG Bank,IN,dig MX mufg.jp (2026-12-07),mail
+mashreqbank-com.mail.protection.outlook.com,banks/foreign,Mashreqbank,IN,dig MX mashreqbank.com (2026-12-07),mail
+mxa-009c2c01.gslb.pphosted.com,banks/foreign,Mizuho Bank,IN,dig MX mizuhogroup.com (2026-12-07),mail
+mxb-009c2c01.gslb.pphosted.com,banks/foreign,Mizuho Bank,IN,dig MX mizuhogroup.com (2026-12-07),mail
+mail05.rbs.com,banks/foreign,NatWest Markets,IN,dig MX natwestmarkets.com (2026-12-07),mail
+mail06.rbs.com,banks/foreign,NatWest Markets,IN,dig MX natwestmarkets.com (2026-12-07),mail
+mail07.rbs.com,banks/foreign,NatWest Markets,IN,dig MX natwestmarkets.com (2026-12-07),mail
+mail08.rbs.com,banks/foreign,NatWest Markets,IN,dig MX natwestmarkets.com (2026-12-07),mail
+mail17.rbs.com,banks/foreign,NatWest Markets,IN,dig MX natwestmarkets.com (2026-12-07),mail
+mail18.rbs.com,banks/foreign,NatWest Markets,IN,dig MX natwestmarkets.com (2026-12-07),mail
+mail19.rbs.com,banks/foreign,NatWest Markets,IN,dig MX natwestmarkets.com (2026-12-07),mail
+mail20.rbs.com,banks/foreign,NatWest Markets,IN,dig MX natwestmarkets.com (2026-12-07),mail
+spam.nonghyup.com,banks/foreign,NongHyup Bank,IN,dig MX nonghyup.com (2026-12-07),mail
+maingw.maybank.co.id,banks/foreign,PT Bank Maybank Indonesia,IN,dig MX maybank.co.id (2026-12-07),mail
+maingw2.maybank.co.id,banks/foreign,PT Bank Maybank Indonesia,IN,dig MX maybank.co.id (2026-12-07),mail
+maingw3.maybank.co.id,banks/foreign,PT Bank Maybank Indonesia,IN,dig MX maybank.co.id (2026-12-07),mail
+mail.qnb.com,banks/foreign,Qatar National Bank,IN,dig MX qnb.com (2026-12-07),mail
+mail2.qnb.com,banks/foreign,Qatar National Bank,IN,dig MX qnb.com (2026-12-07),mail
+sbm-bank-in.mail.protection.outlook.com,banks/foreign,SBM Bank India,IN,dig MX sbm.bank.in (2026-12-07),mail
+sbmbank-co-in.mail.protection.outlook.com,banks/foreign,SBM Bank India,IN,dig MX sbmbank.co.in (2026-12-07),mail
+mx01.nicmail.ru,banks/foreign,Sberbank,IN,dig MX sberbank.co.in (2026-12-07),mail
+mx02.nicmail.ru,banks/foreign,Sberbank,IN,dig MX sberbank.co.in (2026-12-07),mail
+mx03.nicmail.ru,banks/foreign,Sberbank,IN,dig MX sberbank.co.in (2026-12-07),mail
+mail.shinhan.com,banks/foreign,Shinhan Bank,IN,dig MX shinhan.com (2026-12-07),mail
+mail.iap.socgen.com,banks/foreign,Societe Generale,IN,dig MX societegenerale.com (2026-12-07),mail
+secmail.iap.socgen.com,banks/foreign,Societe Generale,IN,dig MX societegenerale.com (2026-12-07),mail
+sonalibank-com-bd.mail.protection.outlook.com,banks/foreign,Sonali Bank PLC,IN,dig MX sonalibank.com.bd (2026-12-07),mail
+mxa-001ac208.gslb.pphosted.com,banks/foreign,Standard Chartered Bank,IN,dig MX sc.com (2026-12-07),mail
+mxb-001ac208.gslb.pphosted.com,banks/foreign,Standard Chartered Bank,IN,dig MX sc.com (2026-12-07),mail
+mx.securemx.jp,banks/foreign,Sumitomo Mitsui Banking Corp,IN,dig MX smbc.co.jp (2026-12-07),mail
+mx6.securemx.jp,banks/foreign,Sumitomo Mitsui Banking Corp,IN,dig MX smbc.co.jp (2026-12-07),mail
+mx11.ubs.open.ch,banks/foreign,UBS AG,IN,dig MX ubs.com (2026-12-07),mail
+mx12.ubs.open.ch,banks/foreign,UBS AG,IN,dig MX ubs.com (2026-12-07),mail
+mx13.ubs.open.ch,banks/foreign,UBS AG,IN,dig MX ubs.com (2026-12-07),mail
+mx14.ubs.open.ch,banks/foreign,UBS AG,IN,dig MX ubs.com (2026-12-07),mail
+emm02.edm.uob.com.sg,banks/foreign,United Overseas Bank,IN,dig MX uob.com.sg (2026-12-07),mail
+emm03.edm.uob.com.sg,banks/foreign,United Overseas Bank,IN,dig MX uob.com.sg (2026-12-07),mail
+emm98.u-edm.uob.com.sg,banks/foreign,United Overseas Bank,IN,dig MX uob.com.sg (2026-12-07),mail
+uobgroup-com.mail.protection.outlook.com,banks/foreign,United Overseas Bank,IN,dig MX uobgroup.com (2026-12-07),mail
+mail2.wooribank.com,banks/foreign,Woori Bank,IN,dig MX wooribank.com (2026-12-07),mail
+coastal-bank-in.mail.protection.outlook.com,banks/local_area,Coastal Local Area Bank,IN,dig MX coastal.bank.in (2026-12-07),mail
+coastalareabank.com,banks/local_area,Coastal Local Area Bank,IN,dig MX coastalareabank.com (2026-12-07),mail
+airtel-in.mail.protection.outlook.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+airtelbank-com.mail.protection.outlook.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtelbank.com (2026-12-07),mail
+mx-mail1.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail2.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail3.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail34.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail35.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail36.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail37.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail38.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail39.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail4.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail40.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail41.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail5.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx-mail6.airtel.com,banks/payments_bank,Airtel Payments Bank,IN,dig MX airtel.in (2026-12-07),mail
+mx01-finobank.logix.in,banks/payments_bank,Fino Payments Bank,IN,dig MX fino.bank.in (2026-12-07),mail
+mx01-ippbonline.logix.in,banks/payments_bank,India Post Payments Bank,IN,dig MX ippbonline.in (2026-12-07),mail
+mx02-ippbonline.logix.in,banks/payments_bank,India Post Payments Bank,IN,dig MX ippbonline.in (2026-12-07),mail
+mx1.jiopaymentsbank.com,banks/payments_bank,Jio Payments Bank,IN,dig MX jiopaymentsbank.com (2026-12-07),mail
+mx2.jiopaymentsbank.com,banks/payments_bank,Jio Payments Bank,IN,dig MX jiopaymentsbank.com (2026-12-07),mail
+nsdlbank-co-in.mail.protection.outlook.com,banks/payments_bank,NSDL Payments Bank,IN,dig MX nsdlbank.co.in (2026-12-07),mail
+nsdlbank.in.tmes-in.trendmicro.com,banks/payments_bank,NSDL Payments Bank,IN,dig MX nsdlbank.co.in (2026-12-07),mail
+axis-bank-in.mail.protection.outlook.com,banks/private_sector,Axis Bank,IN,dig MX axis.bank.in (2026-12-07),mail
+axisbank-com.mail.protection.outlook.com,banks/private_sector,Axis Bank,IN,dig MX axisbank.com (2026-12-07),mail
+bandhanbank.in.tmes-in.trendmicro.com,banks/private_sector,Bandhan Bank,IN,dig MX bandhan.bank.in (2026-12-07),mail
+csb-bank-in.mail.protection.outlook.com,banks/private_sector,CSB Bank,IN,dig MX csb.bank.in (2026-12-07),mail
+csb-co-in.mail.protection.outlook.com,banks/private_sector,CSB Bank,IN,dig MX csb.co.in (2026-12-07),mail
+smail.cityunionbank.com,banks/private_sector,City Union Bank,IN,dig MX cityunionbank.com (2026-12-07),mail
+smaildr.cityunionbank.com,banks/private_sector,City Union Bank,IN,dig MX cityunionbank.com (2026-12-07),mail
+esa.dcb.bank.in,banks/private_sector,DCB Bank,IN,dig MX dcb.bank.in (2026-12-07),mail
+esa.dcbbank.com,banks/private_sector,DCB Bank,IN,dig MX dcbbank.com (2026-12-07),mail
+cluster2.netcore.co.in,banks/private_sector,Dhanlaxmi Bank,IN,dig MX dhanbank.com (2026-12-07),mail
+cluster3.netcore.co.in,banks/private_sector,Dhanlaxmi Bank,IN,dig MX dhanbank.com (2026-12-07),mail
+cluster6.netcore.co.in,banks/private_sector,Dhanlaxmi Bank,IN,dig MX dhanbank.com (2026-12-07),mail
+cluster8.netcore.co.in,banks/private_sector,Dhanlaxmi Bank,IN,dig MX dhanbank.com (2026-12-07),mail
+federal-bank-in.mail.protection.outlook.com,banks/private_sector,Federal Bank,IN,dig MX federal.bank.in (2026-12-07),mail
+federalbank-co-in.mail.protection.outlook.com,banks/private_sector,Federal Bank,IN,dig MX federalbank.co.in (2026-12-07),mail
+hdfc-bank-in.mail.protection.outlook.com,banks/private_sector,HDFC Bank,IN,dig MX hdfc.bank.in (2026-12-07),mail
+hdfcbank-com.mail.protection.outlook.com,banks/private_sector,HDFC Bank,IN,dig MX hdfcbank.com (2026-12-07),mail
+icici-bank-in.mail.protection.outlook.com,banks/private_sector,ICICI Bank,IN,dig MX icici.bank.in (2026-12-07),mail
+icicibank-com.mail.protection.outlook.com,banks/private_sector,ICICI Bank,IN,dig MX icicibank.com (2026-12-07),mail
+idbi-bank-in.mail.protection.outlook.com,banks/private_sector,IDBI Bank,IN,dig MX idbi.bank.in (2026-12-07),mail
+mailgw1.idbibank.co.in,banks/private_sector,IDBI Bank,IN,dig MX idbibank.co.in (2026-12-07),mail
+mailgw2.idbibank.co.in,banks/private_sector,IDBI Bank,IN,dig MX idbibank.co.in (2026-12-07),mail
+mailgw3.idbibank.co.in,banks/private_sector,IDBI Bank,IN,dig MX idbibank.co.in (2026-12-07),mail
+idfcfirst-bank-in.mail.protection.outlook.com,banks/private_sector,IDFC FIRST Bank,IN,dig MX idfcfirst.bank.in (2026-12-07),mail
+idfcfirstbank-com.mail.protection.outlook.com,banks/private_sector,IDFC FIRST Bank,IN,dig MX idfcfirstbank.com (2026-12-07),mail
+mx01.idfcbank.com,banks/private_sector,IDFC FIRST Bank,IN,dig MX idfcfirst.bank.in (2026-12-07),mail
+mx02.idfcbank.com,banks/private_sector,IDFC FIRST Bank,IN,dig MX idfcfirst.bank.in (2026-12-07),mail
+mx03.idfcbank.com,banks/private_sector,IDFC FIRST Bank,IN,dig MX idfcfirst.bank.in (2026-12-07),mail
+mx04.idfcbank.com,banks/private_sector,IDFC FIRST Bank,IN,dig MX idfcfirst.bank.in (2026-12-07),mail
+mx05.idfcbank.com,banks/private_sector,IDFC FIRST Bank,IN,dig MX idfcfirst.bank.in (2026-12-07),mail
+mx06.idfcbank.com,banks/private_sector,IDFC FIRST Bank,IN,dig MX idfcfirst.bank.in (2026-12-07),mail
+mx01.indusind.bank.in,banks/private_sector,IndusInd Bank,IN,dig MX indusind.bank.in (2026-12-07),mail
+mx01.indusind.com,banks/private_sector,IndusInd Bank,IN,dig MX indusind.com (2026-12-07),mail
+mx02.indusind.bank.in,banks/private_sector,IndusInd Bank,IN,dig MX indusind.bank.in (2026-12-07),mail
+mx02.indusind.com,banks/private_sector,IndusInd Bank,IN,dig MX indusind.com (2026-12-07),mail
+mx03.indusind.bank.in,banks/private_sector,IndusInd Bank,IN,dig MX indusind.bank.in (2026-12-07),mail
+mx03.indusind.com,banks/private_sector,IndusInd Bank,IN,dig MX indusind.com (2026-12-07),mail
+mx04.indusind.bank.in,banks/private_sector,IndusInd Bank,IN,dig MX indusind.bank.in (2026-12-07),mail
+mx04.indusind.com,banks/private_sector,IndusInd Bank,IN,dig MX indusind.com (2026-12-07),mail
+mx05.indusind.bank.in,banks/private_sector,IndusInd Bank,IN,dig MX indusind.bank.in (2026-12-07),mail
+mx05.indusind.com,banks/private_sector,IndusInd Bank,IN,dig MX indusind.com (2026-12-07),mail
+mx06.indusind.bank.in,banks/private_sector,IndusInd Bank,IN,dig MX indusind.bank.in (2026-12-07),mail
+mx06.indusind.com,banks/private_sector,IndusInd Bank,IN,dig MX indusind.com (2026-12-07),mail
+kvbmail.in.tmes-in.trendmicro.com,banks/private_sector,Karur Vysya Bank,IN,dig MX kvb.bank.in (2026-12-07),mail
+kotak.in.tmes-in.trendmicro.com,banks/private_sector,Kotak Mahindra Bank,IN,dig MX kotak.bank.in (2026-12-07),mail
+rbl-bank-in.mail.protection.outlook.com,banks/private_sector,RBL Bank,IN,dig MX rbl.bank.in (2026-12-07),mail
+rblbank-com.mail.eo.outlook.com,banks/private_sector,RBL Bank,IN,dig MX rblbank.com (2026-12-07),mail
+mx-sib.logix.in,banks/private_sector,South Indian Bank,IN,dig MX sib.bank.in (2026-12-07),mail
+mxdr-sib.logix.in,banks/private_sector,South Indian Bank,IN,dig MX sib.bank.in (2026-12-07),mail
+smtp.sify.net,banks/private_sector,South Indian Bank,IN,dig MX southindianbank.com (2026-12-07),mail
+tmb.in.tmes-in.trendmicro.com,banks/private_sector,Tamilnad Mercantile Bank,IN,dig MX tmb.bank.in (2026-12-07),mail
+yes-bank-in.mail.protection.outlook.com,banks/private_sector,YES Bank,IN,dig MX yes.bank.in (2026-12-07),mail
+yesbank-in.mail.protection.outlook.com,banks/private_sector,YES Bank,IN,dig MX yesbank.in (2026-12-07),mail
+bankofbaroda-bank-in.mail.protection.outlook.com,banks/public_sector,Bank of Baroda,IN,dig MX bankofbaroda.bank.in (2026-12-07),mail
+bankofbaroda-co-in.mail.protection.outlook.com,banks/public_sector,Bank of Baroda,IN,dig MX bankofbaroda.co.in (2026-12-07),mail
+bankofindia-bank-in.mail.protection.outlook.com,banks/public_sector,Bank of India,IN,dig MX bankofindia.bank.in (2026-12-07),mail
+bankofindia-co-in.mail.protection.outlook.com,banks/public_sector,Bank of India,IN,dig MX bankofindia.co.in (2026-12-07),mail
+bankofmaharashtra-bank-in.mail.protection.outlook.com,banks/public_sector,Bank of Maharashtra,IN,dig MX bankofmaharashtra.bank.in (2026-12-07),mail
+mail.mahaconnect.in,banks/public_sector,Bank of Maharashtra,IN,dig MX mahaconnect.in (2026-12-07),mail
+pottytqfadlmy7gj7cl2zbk4j4zbr7hd6jkxcjmjnpjeipdtbdcq.mx-verification.google.com,banks/public_sector,Bank of Maharashtra,IN,dig MX bankofmaharashtra.in (2026-12-07),mail
+smtp.google.com,banks/public_sector,Bank of Maharashtra,IN,dig MX bankofmaharashtra.in (2026-12-07),mail
+canarabank-com.mail.protection.outlook.com,banks/public_sector,Canara Bank,IN,dig MX canarabank.com (2026-12-07),mail
+av1.centralbank.co.in,banks/public_sector,Central Bank of India,IN,dig MX centralbank.bank.in (2026-12-07),mail
+dcav1.centralbank.co.in,banks/public_sector,Central Bank of India,IN,dig MX centralbank.bank.in (2026-12-07),mail
+drcav.centralbank.co.in,banks/public_sector,Central Bank of India,IN,dig MX centralbank.bank.in (2026-12-07),mail
+drsmtp2.centralbank.co.in,banks/public_sector,Central Bank of India,IN,dig MX centralbank.bank.in (2026-12-07),mail
+indianbank-bank-in.mail.protection.outlook.com,banks/public_sector,Indian Bank,IN,dig MX indianbank.bank.in (2026-12-07),mail
+iob-bank-in.mail.protection.outlook.com,banks/public_sector,Indian Overseas Bank,IN,dig MX iob.bank.in (2026-12-07),mail
+iob-in.mail.protection.outlook.com,banks/public_sector,Indian Overseas Bank,IN,dig MX iob.in (2026-12-07),mail
+psbdcemgwsmtppri02.psb.bank.in,banks/public_sector,Punjab & Sind Bank,IN,dig MX psb.bank.in (2026-12-07),mail
+psbdcemgwsmtppri03.psb.bank.in,banks/public_sector,Punjab & Sind Bank,IN,dig MX psb.bank.in (2026-12-07),mail
+netpnb.com,banks/public_sector,Punjab National Bank,IN,dig MX netpnb.com (2026-12-07),mail
+pnb.bank.in,banks/public_sector,Punjab National Bank,IN,dig MX pnb.bank.in (2026-12-07),mail
+sbi-bank-in.mail.protection.outlook.com,banks/public_sector,State Bank of India,IN,dig MX sbi.bank.in (2026-12-07),mail
+sbi-co-in.mail.protection.outlook.com,banks/public_sector,State Bank of India,IN,dig MX sbi.co.in (2026-12-07),mail
+mail.unionbankofindia.co.in,banks/public_sector,Union Bank of India,IN,dig MX unionbankofindia.co.in (2026-12-07),mail
+mail1.unionbankofindia.co.in,banks/public_sector,Union Bank of India,IN,dig MX unionbankofindia.co.in (2026-12-07),mail
+apgb-bank-in.mail.protection.outlook.com,banks/regional_rural,Andhra Pradesh Grameena Bank,IN,dig MX apgb.bank.in (2026-12-07),mail
+apgb-in.mail.protection.outlook.com,banks/regional_rural,Andhra Pradesh Grameena Bank,IN,dig MX apgb.in (2026-12-07),mail
+mx-apgbank.logix.in,banks/regional_rural,Andhra Pradesh Grameena Bank,IN,dig MX apgb.in (2026-12-07),mail
+mx-biz.mail.am0.yahoodns.net,banks/regional_rural,Andhra Pradesh Grameena Bank,IN,dig MX apgvbank.in (2026-12-07),mail
+mx01-apgbank.logix.in,banks/regional_rural,Andhra Pradesh Grameena Bank,IN,dig MX apgb.in (2026-12-07),mail
+aprb-bank-in.mail.protection.outlook.com,banks/regional_rural,Arunachal Pradesh Rural Bank,IN,dig MX aprb.bank.in (2026-12-07),mail
+agvb.bank.in,banks/regional_rural,Assam Gramin Bank,IN,dig MX agvb.bank.in (2026-12-07),mail
+cluster1.us.messagelabs.com,banks/regional_rural,Assam Gramin Bank,IN,dig MX agvb.bank.in (2026-12-07),mail
+cluster1a.us.messagelabs.com,banks/regional_rural,Assam Gramin Bank,IN,dig MX agvb.bank.in (2026-12-07),mail
+bgb.bank.in,banks/regional_rural,Bihar Gramin Bank,IN,dig MX bgb.bank.in (2026-12-07),mail
+cgb-bank-in.mail.protection.outlook.com,banks/regional_rural,Chhattisgarh Gramin Bank,IN,dig MX cgb.bank.in (2026-12-07),mail
+cgbank-in.mail.protection.outlook.com,banks/regional_rural,Chhattisgarh Gramin Bank,IN,dig MX cgbank.in (2026-12-07),mail
+ggb-bank-in.mail.protection.outlook.com,banks/regional_rural,Gujarat Gramin Bank,IN,dig MX ggb.bank.in (2026-12-07),mail
+hgb.bank.in,banks/regional_rural,Haryana Gramin Bank,IN,dig MX hgb.bank.in (2026-12-07),mail
+mx-indiabiz.mail.gm0.yahoodns.net,banks/regional_rural,Haryana Gramin Bank,IN,dig MX shgb.co.in (2026-12-07),mail
+hpgb.bank.in,banks/regional_rural,Himachal Pradesh Gramin Bank,IN,dig MX hpgb.bank.in (2026-12-07),mail
+hpgbank.in,banks/regional_rural,Himachal Pradesh Gramin Bank,IN,dig MX hpgbank.in (2026-12-07),mail
+mx1.jkgb.in,banks/regional_rural,Jammu and Kashmir Grameen Bank,IN,dig MX jkgb.in (2026-12-07),mail
+mx2.jkgb.in,banks/regional_rural,Jammu and Kashmir Grameen Bank,IN,dig MX jkgb.in (2026-12-07),mail
+jrgb-in.mail.protection.outlook.com,banks/regional_rural,Jharkhand Gramin Bank,IN,dig MX jrgb.in (2026-12-07),mail
+jrgbank-bank-in.mail.protection.outlook.com,banks/regional_rural,Jharkhand Gramin Bank,IN,dig MX jrgbank.bank.in (2026-12-07),mail
+karnatakagb-bank-in.mail.protection.outlook.com,banks/regional_rural,Karnataka Grameena Bank,IN,dig MX karnatakagb.bank.in (2026-12-07),mail
+kgb-bank-in.mail.protection.outlook.com,banks/regional_rural,Karnataka Grameena Bank,IN,dig MX kgb.bank.in (2026-12-07),mail
+keralagbank-com.mail.protection.outlook.com,banks/regional_rural,Kerala Grameena Bank,IN,dig MX keralagbank.com (2026-12-07),mail
+mpgb.co.in,banks/regional_rural,Madhya Pradesh Gramin Bank,IN,dig MX mpgb.co.in (2026-12-07),mail
+vkgb-co-in.mail.protection.outlook.com,banks/regional_rural,Maharashtra Gramin Bank,IN,dig MX vkgb.co.in (2026-12-07),mail
+manipurrural.bank.in,banks/regional_rural,Manipur Rural Bank,IN,dig MX manipurrural.bank.in (2026-12-07),mail
+megrb-bank-in.mail.protection.outlook.com,banks/regional_rural,Meghalaya Rural Bank,IN,dig MX megrb.bank.in (2026-12-07),mail
+mrb-bank-in.mail.protection.outlook.com,banks/regional_rural,Mizoram Rural Bank,IN,dig MX mrb.bank.in (2026-12-07),mail
+mail.nagalandruralbank.com,banks/regional_rural,Nagaland Rural Bank,IN,dig MX nagalandruralbank.com (2026-12-07),mail
+nagalandruralbank-com.mail.protection.outlook.com,banks/regional_rural,Nagaland Rural Bank,IN,dig MX nagalandruralbank.com (2026-12-07),mail
+nrb-bank-in.mail.protection.outlook.com,banks/regional_rural,Nagaland Rural Bank,IN,dig MX nrb.bank.in (2026-12-07),mail
+pygb-bank-in.mail.protection.outlook.com,banks/regional_rural,Puducherry Grama Bank,IN,dig MX pygb.bank.in (2026-12-07),mail
+pgb.bank.in,banks/regional_rural,Punjab Gramin Bank,IN,dig MX pgb.bank.in (2026-12-07),mail
+pgb.org.in,banks/regional_rural,Punjab Gramin Bank,IN,dig MX pgb.org.in (2026-12-07),mail
+rgb-bank-in.mail.protection.outlook.com,banks/regional_rural,Rajasthan Gramin Bank,IN,dig MX rgb.bank.in (2026-12-07),mail
+rmgb-in.mail.protection.outlook.com,banks/regional_rural,Rajasthan Gramin Bank,IN,dig MX rmgb.in (2026-12-07),mail
+tngb-bank-in.mail.protection.outlook.com,banks/regional_rural,Tamil Nadu Grama Bank,IN,dig MX tngb.bank.in (2026-12-07),mail
+tgb-bank-in.mail.protection.outlook.com,banks/regional_rural,Telangana Grameena Bank,IN,dig MX tgb.bank.in (2026-12-07),mail
+tgbhyd-in.mail.protection.outlook.com,banks/regional_rural,Telangana Grameena Bank,IN,dig MX tgbhyd.in (2026-12-07),mail
+tripuragramin.bank.in,banks/regional_rural,Tripura Gramin Bank,IN,dig MX tripuragramin.bank.in (2026-12-07),mail
+tripuragraminbank.org,banks/regional_rural,Tripura Gramin Bank,IN,dig MX tripuragraminbank.org (2026-12-07),mail
+upgb-bank-in.mail.protection.outlook.com,banks/regional_rural,Uttar Pradesh Gramin Bank,IN,dig MX upgb.bank.in (2026-12-07),mail
+mail.uttarakhandgraminbank.com,banks/regional_rural,Uttarakhand Gramin Bank,IN,dig MX uttarakhandgraminbank.com (2026-12-07),mail
+ukgb-bank-in.mail.protection.outlook.com,banks/regional_rural,Uttarakhand Gramin Bank,IN,dig MX ukgb.bank.in (2026-12-07),mail
+wbgb.bank.in,banks/regional_rural,West Bengal Gramin Bank,IN,dig MX wbgb.bank.in (2026-12-07),mail
+aubank.in.tmes-in.trendmicro.com,banks/small_finance,AU Small Finance Bank,IN,dig MX au.bank.in (2026-12-07),mail
+mx.zoho.in,banks/small_finance,Capital Small Finance Bank,IN,dig MX capital.bank.in (2026-12-07),mail
+mx1.mithi.com,banks/small_finance,Capital Small Finance Bank,IN,dig MX capitalbank.co.in (2026-12-07),mail
+mx2.mithi.com,banks/small_finance,Capital Small Finance Bank,IN,dig MX capitalbank.co.in (2026-12-07),mail
+mx2.zoho.in,banks/small_finance,Capital Small Finance Bank,IN,dig MX capital.bank.in (2026-12-07),mail
+mx3.zoho.in,banks/small_finance,Capital Small Finance Bank,IN,dig MX capital.bank.in (2026-12-07),mail
+esaf-bank-in.mail.protection.outlook.com,banks/small_finance,ESAF Small Finance Bank,IN,dig MX esaf.bank.in (2026-12-07),mail
+esafbank-com.mail.protection.outlook.com,banks/small_finance,ESAF Small Finance Bank,IN,dig MX esafbank.com (2026-12-07),mail
+equitas-bank-in.mail.protection.outlook.com,banks/small_finance,Equitas Small Finance Bank,IN,dig MX equitas.bank.in (2026-12-07),mail
+equitasbank-com.mail.protection.outlook.com,banks/small_finance,Equitas Small Finance Bank,IN,dig MX equitasbank.com (2026-12-07),mail
+jfs-mx.logix.in,banks/small_finance,Jana Small Finance Bank,IN,dig MX jana.bank.in (2026-12-07),mail
+jfs-mxdr.logix.in,banks/small_finance,Jana Small Finance Bank,IN,dig MX jana.bank.in (2026-12-07),mail
+shivalik-bank-in.mail.protection.outlook.com,banks/small_finance,Shivalik Small Finance Bank,IN,dig MX shivalik.bank.in (2026-12-07),mail
+shivalikbank-com.mail.protection.outlook.com,banks/small_finance,Shivalik Small Finance Bank,IN,dig MX shivalikbank.com (2026-12-07),mail
+shivalikbank.in.tmes-in.trendmicro.com,banks/small_finance,Shivalik Small Finance Bank,IN,dig MX shivalik.bank.in (2026-12-07),mail
+suryoday-bank-in.mail.protection.outlook.com,banks/small_finance,Suryoday Small Finance Bank,IN,dig MX suryoday.bank.in (2026-12-07),mail
+suryodaybank-com.mail.protection.outlook.com,banks/small_finance,Suryoday Small Finance Bank,IN,dig MX suryodaybank.com (2026-12-07),mail
+ujjivan-bank-in.mail.protection.outlook.com,banks/small_finance,Ujjivan Small Finance Bank,IN,dig MX ujjivan.bank.in (2026-12-07),mail
+ujjivansfb-in.mail.protection.outlook.com,banks/small_finance,Ujjivan Small Finance Bank,IN,dig MX ujjivansfb.in (2026-12-07),mail
+mgmt.unity.bank.in,banks/small_finance,Unity Small Finance Bank,IN,dig MX unity.bank.in (2026-12-07),mail
+mgmtdr.unity.bank.in,banks/small_finance,Unity Small Finance Bank,IN,dig MX unity.bank.in (2026-12-07),mail
+utkarsh-bank-in.mail.protection.outlook.com,banks/small_finance,Utkarsh Small Finance Bank,IN,dig MX utkarsh.bank.in (2026-12-07),mail
+utkarsh-bank.mail.protection.outlook.com,banks/small_finance,Utkarsh Small Finance Bank,IN,dig MX utkarsh.bank (2026-12-07),mail
+nesfb-com.mail.protection.outlook.com,banks/small_finance,slice Small Finance Bank,IN,dig MX nesfb.com (2026-12-07),mail
+slice-bank-in.mail.protection.outlook.com,banks/small_finance,slice Small Finance Bank,IN,dig MX slice.bank.in (2026-12-07),mail
+sliceit-com.mail.protection.outlook.com,banks/small_finance,slice Small Finance Bank,IN,dig MX sliceit.com (2026-12-07),mail
+mx1-us1.ppe-hosted.com,fininfra/ccp,CCIL,IN,dig MX ccilindia.co.in (2026-12-07),mail
+mx2-us1.ppe-hosted.com,fininfra/ccp,CCIL,IN,dig MX ccilindia.co.in (2026-12-07),mail
+icclindia-com.mail.protection.outlook.com,fininfra/ccp,Indian Clearing Corporation (ICCL),IN,dig MX icclindia.com (2026-12-07),mail
+mx1.mcxccl.com,fininfra/ccp,MCX Clearing Corporation,IN,dig MX mcxccl.com (2026-12-07),mail
+mx2.mcxccl.com,fininfra/ccp,MCX Clearing Corporation,IN,dig MX mcxccl.com (2026-12-07),mail
+mx3.mcxccl.com,fininfra/ccp,MCX Clearing Corporation,IN,dig MX mcxccl.com (2026-12-07),mail
+mx4.mcxccl.com,fininfra/ccp,MCX Clearing Corporation,IN,dig MX mcxccl.com (2026-12-07),mail
+crifhighmark-com.mail.protection.outlook.com,fininfra/credit_bureau,CRIF High Mark,IN,dig MX crifhighmark.com (2026-12-07),mail
+mx0a-00030c01.pphosted.com,fininfra/credit_bureau,TransUnion CIBIL,IN,dig MX transunioncibil.com (2026-12-07),mail
+mx0b-00030c01.pphosted.com,fininfra/credit_bureau,TransUnion CIBIL,IN,dig MX transunioncibil.com (2026-12-07),mail
+mxa-00030c01.gslb.pphosted.com,fininfra/credit_bureau,TransUnion CIBIL,IN,dig MX transunioncibil.com (2026-12-07),mail
+mxb-00030c01.gslb.pphosted.com,fininfra/credit_bureau,TransUnion CIBIL,IN,dig MX transunioncibil.com (2026-12-07),mail
+cdslindia-com.mail.protection.outlook.com,fininfra/depository,CDSL,IN,dig MX cdslindia.com (2026-12-07),mail
+nsdl-co-in.mail.protection.outlook.com,fininfra/depository,NSDL,IN,dig MX nsdl.co.in (2026-12-07),mail
+nsdl-com.mail.protection.outlook.com,fininfra/depository,NSDL,IN,dig MX nsdl.com (2026-12-07),mail
+nsdl.in.tmes-in.trendmicro.com,fininfra/depository,NSDL,IN,dig MX nsdl.com (2026-12-07),mail
+pluto.netcore.co.in,fininfra/depository,NSDL,IN,dig MX nsdl.co.in (2026-12-07),mail
+venus.netcore.co.in,fininfra/depository,NSDL,IN,dig MX nsdl.co.in (2026-12-07),mail
+eximbankindia-in.mail.protection.outlook.com,fininfra/dfi,EXIM Bank,IN,dig MX eximbankindia.in (2026-12-07),mail
+nabfid-org.mail.protection.outlook.com,fininfra/dfi,NaBFID,IN,dig MX nabfid.org (2026-12-07),mail
+nhb-org-in.mail.protection.outlook.com,fininfra/dfi,National Housing Bank,IN,dig MX nhb.org.in (2026-12-07),mail
+bseindia-com.mail.protection.outlook.com,fininfra/exchange,BSE,IN,dig MX bseindia.com (2026-12-07),mail
+bsesme-com.mail.protection.outlook.com,fininfra/exchange,BSE,IN,dig MX bsesme.com (2026-12-07),mail
+bsestarmf-in.mail.protection.outlook.com,fininfra/exchange,BSE,IN,dig MX bsestarmf.in (2026-12-07),mail
+indiainx-com.mail.protection.outlook.com,fininfra/exchange,India INX (GIFT),IN,dig MX indiainx.com (2026-12-07),mail
+mx1.mcxindia.com,fininfra/exchange,MCX,IN,dig MX mcxindia.com (2026-12-07),mail
+mx2.mcxindia.com,fininfra/exchange,MCX,IN,dig MX mcxindia.com (2026-12-07),mail
+mx3.mcxindia.com,fininfra/exchange,MCX,IN,dig MX mcxindia.com (2026-12-07),mail
+mx4.mcxindia.com,fininfra/exchange,MCX,IN,dig MX mcxindia.com (2026-12-07),mail
+msei-in.mail.protection.outlook.com,fininfra/exchange,MSEI,IN,dig MX msei.in (2026-12-07),mail
+ncdex-com.mail.protection.outlook.com,fininfra/exchange,NCDEX,IN,dig MX ncdex.com (2026-12-07),mail
+nseix-com.mail.protection.outlook.com,fininfra/exchange,NSE,IN,dig MX nseix.com (2026-12-07),mail
+mx.yandex.net,fininfra/fmi,SWIFT India,IN,dig MX swiftindia.in (2026-12-07),mail
+amfiindia-com.mail.protection.outlook.com,fininfra/industry_body,AMFI,IN,dig MX amfiindia.com (2026-12-07),mail
+aicofindia-com.mail.protection.outlook.com,fininfra/insurer_general,Agriculture Insurance Company,IN,dig MX aicofindia.com (2026-12-07),mail
+ecgcmail.ecgc.in,fininfra/insurer_general,ECGC,IN,dig MX ecgc.in (2026-12-07),mail
+hdfcergo-com.mail.protection.outlook.com,fininfra/insurer_general,HDFC ERGO,IN,dig MX hdfcergo.com (2026-12-07),mail
+icicilombard-com.mail.protection.outlook.com,fininfra/insurer_general,ICICI Lombard,IN,dig MX icicilombard.com (2026-12-07),mail
+mx1.orientalinsurance.co.in,fininfra/insurer_general,Oriental Insurance,IN,dig MX orientalinsurance.co.in (2026-12-07),mail
+mx2.orientalinsurance.co.in,fininfra/insurer_general,Oriental Insurance,IN,dig MX orientalinsurance.co.in (2026-12-07),mail
+mxdr1.orientalinsurance.co.in,fininfra/insurer_general,Oriental Insurance,IN,dig MX orientalinsurance.co.in (2026-12-07),mail
+mxdr2.orientalinsurance.co.in,fininfra/insurer_general,Oriental Insurance,IN,dig MX orientalinsurance.co.in (2026-12-07),mail
+tataaig-com.mail.protection.outlook.com,fininfra/insurer_general,Tata AIG,IN,dig MX tataaig.com (2026-12-07),mail
+dcsmtp1.uiic.co.in,fininfra/insurer_general,United India Insurance,IN,dig MX uiic.co.in (2026-12-07),mail
+cust16609-1.in.mailcontrol.com,fininfra/insurer_health,Niva Bupa,IN,dig MX nivabupa.com (2026-12-07),mail
+cust16609-2.in.mailcontrol.com,fininfra/insurer_health,Niva Bupa,IN,dig MX nivabupa.com (2026-12-07),mail
+ciscoemgw1.starhealth.in,fininfra/insurer_health,Star Health,IN,dig MX starhealth.in (2026-12-07),mail
+ciscoemgw2.starhealth.in,fininfra/insurer_health,Star Health,IN,dig MX starhealth.in (2026-12-07),mail
+ciscoemgw3.starhealth.in,fininfra/insurer_health,Star Health,IN,dig MX starhealth.in (2026-12-07),mail
+axismaxlife-com.mail.protection.outlook.com,fininfra/insurer_life,Axis Max Life,IN,dig MX axismaxlife.com (2026-12-07),mail
+maxlifeinsurance-com.mail.protection.outlook.com,fininfra/insurer_life,Axis Max Life,IN,dig MX maxlifeinsurance.com (2026-12-07),mail
+as1.securemta.in,fininfra/insurer_life,HDFC Life,IN,dig MX hdfclife.com (2026-12-07),mail
+as3.securemta.in,fininfra/insurer_life,HDFC Life,IN,dig MX hdfclife.com (2026-12-07),mail
+mx1-iciciprulife.logix.in,fininfra/insurer_life,ICICI Prudential Life,IN,dig MX iciciprulife.com (2026-12-07),mail
+mx2-iciciprulife.logix.in,fininfra/insurer_life,ICICI Prudential Life,IN,dig MX iciciprulife.com (2026-12-07),mail
+mx3-iciciprulife.logix.in,fininfra/insurer_life,ICICI Prudential Life,IN,dig MX iciciprulife.com (2026-12-07),mail
+mx4-iciciprulife.logix.in,fininfra/insurer_life,ICICI Prudential Life,IN,dig MX iciciprulife.com (2026-12-07),mail
+mail5.unicaondemand.com,fininfra/insurer_life,Kotak Life,IN,dig MX kotaklife.com (2026-12-07),mail
+mxbackup01.emessage.unica.net,fininfra/insurer_life,Kotak Life,IN,dig MX kotaklife.com (2026-12-07),mail
+ews-ddei-dc1.licindia.com,fininfra/insurer_life,LIC of India,IN,dig MX licindia.com (2026-12-07),mail
+ews-ddei-dc2.licindia.com,fininfra/insurer_life,LIC of India,IN,dig MX licindia.com (2026-12-07),mail
+ews-ddei-dr1.licindia.com,fininfra/insurer_life,LIC of India,IN,dig MX licindia.com (2026-12-07),mail
+ews-ddei-dr2.licindia.com,fininfra/insurer_life,LIC of India,IN,dig MX licindia.com (2026-12-07),mail
+mx1.hc1983-11.iphmx.com,fininfra/insurer_life,PNB MetLife,IN,dig MX pnbmetlife.com (2026-12-07),mail
+mx1.metlife.com,fininfra/insurer_life,PNB MetLife,IN,dig MX pnbmetlife.com (2026-12-07),mail
+mx2.hc1983-11.iphmx.com,fininfra/insurer_life,PNB MetLife,IN,dig MX pnbmetlife.com (2026-12-07),mail
+mx2.metlife.com,fininfra/insurer_life,PNB MetLife,IN,dig MX pnbmetlife.com (2026-12-07),mail
+sbilife-co-in.mail.protection.outlook.com,fininfra/insurer_life,SBI Life,IN,dig MX sbilife.co.in (2026-12-07),mail
+tataaia-com.mail.protection.outlook.com,fininfra/insurer_life,Tata AIA Life,IN,dig MX tataaia.com (2026-12-07),mail
+tataaia.in.tmes-in.trendmicro.com,fininfra/insurer_life,Tata AIA Life,IN,dig MX tataaia.com (2026-12-07),mail
+ckycindia-in.mail.protection.outlook.com,fininfra/registry,CERSAI / CKYC,IN,dig MX ckycindia.in (2026-12-07),mail
+smtpmx.cersai.org.in,fininfra/registry,CERSAI / CKYC,IN,dig MX cersai.org.in (2026-12-07),mail
+tmddeip.ckycindia.in,fininfra/registry,CERSAI / CKYC,IN,dig MX ckycindia.in (2026-12-07),mail
+nesl-co-in.mail.protection.outlook.com,fininfra/registry,NeSL (National e-Governance Services),IN,dig MX nesl.co.in (2026-12-07),mail
+esgh1.idrbt.ac.in,fininfra/regulator,IDRBT,IN,dig MX idrbt.ac.in (2026-12-07),mail
+esgh2.idrbt.ac.in,fininfra/regulator,IDRBT,IN,dig MX idrbt.ac.in (2026-12-07),mail
+emailgw4.iftas.in,fininfra/regulator,"IFTAS (RBI subsidiary, INFINET)",IN,dig MX iftas.in (2026-12-07),mail
+mghyd1.iftas.in,fininfra/regulator,"IFTAS (RBI subsidiary, INFINET)",IN,dig MX iftas.in (2026-12-07),mail
+mghyd2.iftas.in,fininfra/regulator,"IFTAS (RBI subsidiary, INFINET)",IN,dig MX iftas.in (2026-12-07),mail
+mghyd3.iftas.in,fininfra/regulator,"IFTAS (RBI subsidiary, INFINET)",IN,dig MX iftas.in (2026-12-07),mail
+mgmum1.iftas.in,fininfra/regulator,"IFTAS (RBI subsidiary, INFINET)",IN,dig MX iftas.in (2026-12-07),mail
+rbtgw.rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,dig MX rebit.org.in (2026-12-07),mail
+rbtgw1.rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,dig MX rebit.org.in (2026-12-07),mail
+mms1.rbi.org.in,fininfra/regulator,Reserve Bank of India,IN,dig MX rbi.org.in (2026-12-07),mail
+mms3.rbi.org.in,fininfra/regulator,Reserve Bank of India,IN,dig MX rbi.org.in (2026-12-07),mail
+gicre-in.mail.protection.outlook.com,fininfra/reinsurer,GIC Re,IN,dig MX gicre.in (2026-12-07),mail
+mail.net4india.com,fininfra/rta,MF Utilities,IN,dig MX mfuonline.com (2026-12-07),mail
+mfuindia-com.mail.protection.outlook.com,fininfra/rta,MF Utilities,IN,dig MX mfuindia.com (2026-12-07),mail
+camsonline.in.tmes-in.trendmicro.com,fintech_aa/account_aggregator,CAMSFinServ AA,IN,dig MX camsfinserv.com (2026-12-07),mail
+mx1.hc1972-48.eu.iphmx.com,fintech_aa/account_aggregator,CRIF Connect AA,IN,dig MX crifconnect.com (2026-12-07),mail
+mx2.hc1972-48.eu.iphmx.com,fintech_aa/account_aggregator,CRIF Connect AA,IN,dig MX crifconnect.com (2026-12-07),mail
+cygnetaa-com01e.mail.protection.outlook.com,fintech_aa/account_aggregator,Cygnet AA,IN,dig MX cygnet-aa.com (2026-12-07),mail
+i7mxpvqnscgghn3twbnfivfddpthdjyadqyo2cuxl2m4z7v2fnwq.mx-verification.google.com,fintech_aa/account_aggregator,Digio AA,IN,dig MX digio.link (2026-12-07),mail
+nadl-co-in.mail.protection.outlook.com,fintech_aa/account_aggregator,NADL AA (NESL Asset Data),IN,dig MX nadl.co.in (2026-12-07),mail
+onemoney-in.mail.protection.outlook.com,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,dig MX onemoney.in (2026-12-07),mail
+aaemail.in.tmes-in.trendmicro.com,fintech_aa/account_aggregator,PB Financial AA,IN,dig MX pbfintechaa.com (2026-12-07),mail
+saafe-in.mail.protection.outlook.com,fintech_aa/account_aggregator,Saafe AA (Dashboard Account Aggregation),IN,dig MX saafe.in (2026-12-07),mail
+tallyedge-com.mail.protection.outlook.com,fintech_aa/account_aggregator,Tally AA (Tally Account Aggregator Services),IN,dig MX tallyedge.com (2026-12-07),mail
+upmintaa-com.mail.protection.outlook.com,fintech_aa/account_aggregator,Upmint AA,IN,dig MX upmintaa.com (2026-12-07),mail
+mx0a-001b4103.pphosted.com,fintech_aa/card_network,Diners Club International,IN,dig MX dinersclub.com (2026-12-07),mail
+mx0b-001b4103.pphosted.com,fintech_aa/card_network,Diners Club International,IN,dig MX dinersclub.com (2026-12-07),mail
+mxa-00078002.gslb.pphosted.com,fintech_aa/card_network,Mastercard Asia/Pacific,IN,dig MX mastercard.co.in (2026-12-07),mail
+mxb-00078002.gslb.pphosted.com,fintech_aa/card_network,Mastercard Asia/Pacific,IN,dig MX mastercard.co.in (2026-12-07),mail
+121finance-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,121 Finance,IN,dig MX 121finance.com (2026-12-07),mail
+d366665a.ess.barracudanetworks.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,dig MX khatabook.com (2026-12-07),mail
+d366665b.ess.barracudanetworks.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,dig MX khatabook.com (2026-12-07),mail
+abakkusinvest-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Abakkus Asset Manager,IN,dig MX abakkusinvest.com (2026-12-07),mail
+adityabirlacapital-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,dig MX adityabirlacapital.com (2026-12-07),mail
+angelone-in.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Angel One,IN,dig MX angelone.in (2026-12-07),mail
+36.255.31.17,fintech_aa/fip_fiu_member,Axis Finance,IN,dig MX axisfinance.in (2026-12-07),mail
+axisfinance-in.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Axis Finance,IN,dig MX axisfinance.in (2026-12-07),mail
+axismf-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,dig MX axismf.com (2026-12-07),mail
+axisdirect-in.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Axis Securities,IN,dig MX axisdirect.in (2026-12-07),mail
+custommail.hyperoffice.com,fintech_aa/fip_fiu_member,Axis Securities,IN,dig MX axisdirect.in (2026-12-07),mail
+bajajfinserv-in.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Bajaj Finance,IN,dig MX bajajfinserv.in (2026-12-07),mail
+bajajamc-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,dig MX bajajamc.com (2026-12-07),mail
+bajajfinservmarkets-in.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Bajaj Finserv Direct,IN,dig MX bajajfinservmarkets.in (2026-12-07),mail
+mail.bajajallianzlife.com,fintech_aa/fip_fiu_member,Bajaj Life Insurance,IN,dig MX bajajallianzlife.com (2026-12-07),mail
+mail.rediffmailpro.com,fintech_aa/fip_fiu_member,Bajaj Life Insurance,IN,dig MX bajajlifeinsurance.com (2026-12-07),mail
+bandhanlife-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Bandhan Life Insurance,IN,dig MX bandhanlife.com (2026-12-07),mail
+camsnps-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,CAMS (NPS CRA),IN,dig MX camsnps.com (2026-12-07),mail
+aspmx2.googlemail.com,fintech_aa/fip_fiu_member,Capitalmind AMC,IN,dig MX capitalmind.in (2026-12-07),mail
+aspmx3.googlemail.com,fintech_aa/fip_fiu_member,Capitalmind AMC,IN,dig MX capitalmind.in (2026-12-07),mail
+mx.zoho.com,fintech_aa/fip_fiu_member,CredRight Finance,IN,dig MX credrightfinance.com (2026-12-07),mail
+mx2.zoho.com,fintech_aa/fip_fiu_member,CredRight Finance,IN,dig MX credrightfinance.com (2026-12-07),mail
+mx3.zoho.com,fintech_aa/fip_fiu_member,CredRight Finance,IN,dig MX credrightfinance.com (2026-12-07),mail
+creditaccesslife-in.mail.protection.outlook.com,fintech_aa/fip_fiu_member,CreditAccess Life Insurance,IN,dig MX creditaccesslife.in (2026-12-07),mail
+aspmx4.googlemail.com,fintech_aa/fip_fiu_member,DMI Finance,IN,dig MX dmifinance.in (2026-12-07),mail
+aspmx5.googlemail.com,fintech_aa/fip_fiu_member,DMI Finance,IN,dig MX dmifinance.in (2026-12-07),mail
+akuxi4hpl5zs3tc5j76hwlc52sz4zvblfvwrihcfpy5w5hjptfvq.mx-verification.google.com,fintech_aa/fip_fiu_member,Dezerv Investments,IN,dig MX dezerv.in (2026-12-07),mail
+eclf-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,ECL Finance,IN,dig MX eclf.com (2026-12-07),mail
+fibe-in.mail.protection.outlook.com,fintech_aa/fip_fiu_member,EarlySalary / Fibe,IN,dig MX fibe.in (2026-12-07),mail
+feeonlyinvestmentadvisers.com,fintech_aa/fip_fiu_member,Fee Only Investment Advisers,IN,dig MX feeonlyinvestmentadvisers.com (2026-12-07),mail
+mx1-cluster19.immenzaces.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,dig MX hdbfs.com (2026-12-07),mail
+mx2-cluster19.immenzaces.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,dig MX hdbfs.com (2026-12-07),mail
+mx3-cluster19.immenzaces.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,dig MX hdbfs.com (2026-12-07),mail
+mx4-cluster19.immenzaces.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,dig MX hdbfs.com (2026-12-07),mail
+mx5-cluster19.immenzaces.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,dig MX hdbfs.com (2026-12-07),mail
+mx6-cluster19.immenzaces.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,dig MX hdbfs.com (2026-12-07),mail
+mx7-cluster19.immenzaces.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,dig MX hdbfs.com (2026-12-07),mail
+mx8-cluster19.immenzaces.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,dig MX hdbfs.com (2026-12-07),mail
+hdfcfund-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,HDFC AMC,IN,dig MX hdfcfund.com (2026-12-07),mail
+hdfcsky-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,dig MX hdfcsky.com (2026-12-07),mail
+mail.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,dig MX hdfcsec.com (2026-12-07),mail
+mail.hdfcsky.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,dig MX hdfcsky.com (2026-12-07),mail
+mxa-00b14401.gslb.pphosted.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,dig MX hdfcsec.com (2026-12-07),mail
+mxb-00b14401.gslb.pphosted.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,dig MX hdfcsec.com (2026-12-07),mail
+inbound-smtp.us-west-2.amazonaws.com,fintech_aa/fip_fiu_member,InCred Wealth,IN,dig MX incredwealth.com (2026-12-07),mail
+jioblackrock-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Jio BlackRock Investment Advisers,IN,dig MX jioblackrock.com (2026-12-07),mail
+kfintech-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,KFin Technologies,IN,dig MX kfintech.com (2026-12-07),mail
+eforward1.registrar-servers.com,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,dig MX kbnbfc.in (2026-12-07),mail
+eforward2.registrar-servers.com,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,dig MX kbnbfc.in (2026-12-07),mail
+eforward3.registrar-servers.com,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,dig MX kbnbfc.in (2026-12-07),mail
+eforward4.registrar-servers.com,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,dig MX kbnbfc.in (2026-12-07),mail
+eforward5.registrar-servers.com,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,dig MX kbnbfc.in (2026-12-07),mail
+inbound-smtp.us-east-1.amazonaws.com,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,dig MX kbnbfc.in (2026-12-07),mail
+nabard-org.mail.protection.outlook.com,fintech_aa/fip_fiu_member,NABARD,IN,dig MX nabard.org (2026-12-07),mail
+mxa-00adad01.gslb.pphosted.com,fintech_aa/fip_fiu_member,Navi Finserv,IN,dig MX navi.com (2026-12-07),mail
+mxb-00adad01.gslb.pphosted.com,fintech_aa/fip_fiu_member,Navi Finserv,IN,dig MX navi.com (2026-12-07),mail
+pbemail.in.tmes-in.trendmicro.com,fintech_aa/fip_fiu_member,Paisabazaar,IN,dig MX paisabazaar.com (2026-12-07),mail
+proteanegov.in.tmes-in.trendmicro.com,fintech_aa/fip_fiu_member,Protean eGov Technologies,IN,dig MX proteantech.in (2026-12-07),mail
+sbimf-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,SBI Mutual Fund,IN,dig MX sbimf.com (2026-12-07),mail
+sidbi-in.mail.protection.outlook.com,fintech_aa/fip_fiu_member,SIDBI,IN,dig MX sidbi.in (2026-12-07),mail
+ugrocapital-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,dig MX ugrocapital.com (2026-12-07),mail
+vivifin-com.mail.protection.outlook.com,fintech_aa/fip_fiu_member,Vivifi India Finance,IN,dig MX vivifin.com (2026-12-07),mail
+alt1.aspmx.l.google.com,fintech_aa/payment_aggregator,1Pay Mobileware,IN,dig MX 1pay.in (2026-12-07),mail
+alt2.aspmx.l.google.com,fintech_aa/payment_aggregator,1Pay Mobileware,IN,dig MX 1pay.in (2026-12-07),mail
+alt3.aspmx.l.google.com,fintech_aa/payment_aggregator,1Pay Mobileware,IN,dig MX 1pay.in (2026-12-07),mail
+alt4.aspmx.l.google.com,fintech_aa/payment_aggregator,1Pay Mobileware,IN,dig MX 1pay.in (2026-12-07),mail
+aspmx.l.google.com,fintech_aa/payment_aggregator,1Pay Mobileware,IN,dig MX 1pay.in (2026-12-07),mail
+airpay-co-in.mail.protection.outlook.com,fintech_aa/payment_aggregator,Airpay Payment Services,IN,dig MX airpay.co.in (2026-12-07),mail
+airpay-ninja.mail.protection.outlook.com,fintech_aa/payment_aggregator,Airpay Payment Services,IN,dig MX airpay.ninja (2026-12-07),mail
+amazon-smtp.amazon.com,fintech_aa/payment_aggregator,Amazon Pay (India),IN,dig MX amazon.in (2026-12-07),mail
+aurionpro-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,Aurionpro Payment Solutions,IN,dig MX aurionpro.com (2026-12-07),mail
+mail.avenues.info,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,dig MX avenues.info (2026-12-07),mail
+mail.ccavenue.com,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,dig MX ccavenue.com (2026-12-07),mail
+mailsec.ccavenue.com,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,dig MX ccavenue.com (2026-12-07),mail
+boku-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,Boku Network Services IN,IN,dig MX boku.com (2026-12-07),mail
+camspay-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,CAMS Payment Services (CAMSPay),IN,dig MX camspay.com (2026-12-07),mail
+hylg6vxycimc66nqa3ketkgr2t5ffs5n7gw2kr4k3l24n3qvoycq.mx-verification.google.com,fintech_aa/payment_aggregator,Decfin Tech (Decentro),IN,dig MX decentro.tech (2026-12-07),mail
+mx-01-us-east-2.prod.hydra.sophos.com,fintech_aa/payment_aggregator,Finacus Solutions,IN,dig MX finacus.co.in (2026-12-07),mail
+mx-02-us-east-2.prod.hydra.sophos.com,fintech_aa/payment_aggregator,Finacus Solutions,IN,dig MX finacus.co.in (2026-12-07),mail
+mxa-00265f01.gslb.pphosted.com,fintech_aa/payment_aggregator,First Data India (Fiserv),IN,dig MX firstdata.com (2026-12-07),mail
+mxb-00265f01.gslb.pphosted.com,fintech_aa/payment_aggregator,First Data India (Fiserv),IN,dig MX firstdata.com (2026-12-07),mail
+mx1.mailhostbox.com,fintech_aa/payment_aggregator,Futuretek Commerce,IN,dig MX futuretek.in (2026-12-07),mail
+mx2.mailhostbox.com,fintech_aa/payment_aggregator,Futuretek Commerce,IN,dig MX futuretek.in (2026-12-07),mail
+mx3.mailhostbox.com,fintech_aa/payment_aggregator,Futuretek Commerce,IN,dig MX futuretek.in (2026-12-07),mail
+udaan-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,dig MX udaan.com (2026-12-07),mail
+sg.insolutionsglobal.com,fintech_aa/payment_aggregator,In-Solutions Global,IN,dig MX insolutionsglobal.com (2026-12-07),mail
+mx1.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,dig MX billdesk.com (2026-12-07),mail
+mx2.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,dig MX billdesk.com (2026-12-07),mail
+mailstore1.secureserver.net,fintech_aa/payment_aggregator,Instanow Info Systems,IN,dig MX instanow.in (2026-12-07),mail
+smtp.secureserver.net,fintech_aa/payment_aggregator,Instanow Info Systems,IN,dig MX instanow.in (2026-12-07),mail
+mx1.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,dig MX jiomoney.com (2026-12-07),mail
+mx1.jiopay.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,dig MX jiopay.com (2026-12-07),mail
+mx2.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,dig MX jiomoney.com (2026-12-07),mail
+mx2.jiopay.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,dig MX jiopay.com (2026-12-07),mail
+lyra-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,Lyra Network India,IN,dig MX lyra.com (2026-12-07),mail
+lyranetwork-com01b.mail.protection.outlook.com,fintech_aa/payment_aggregator,Lyra Network India,IN,dig MX lyra-network.com (2026-12-07),mail
+ndml-in.mail.protection.outlook.com,fintech_aa/payment_aggregator,NSDL Database Management (NDML),IN,dig MX ndml.in (2026-12-07),mail
+ndmlltd.in.tmes-in.trendmicro.com,fintech_aa/payment_aggregator,NSDL Database Management (NDML),IN,dig MX ndml.in (2026-12-07),mail
+nttdatapay-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,NTT Data Payment Services India,IN,dig MX nttdatapay.com (2026-12-07),mail
+mx.backup.mailprotect.be,fintech_aa/payment_aggregator,Omniware Technologies,IN,dig MX omniware.net (2026-12-07),mail
+mx.mailprotect.be,fintech_aa/payment_aggregator,Omniware Technologies,IN,dig MX omniware.net (2026-12-07),mail
+mail.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,dig MX open.money (2026-12-07),mail
+pay10-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,Pay10 Services,IN,dig MX pay10.com (2026-12-07),mail
+payglocal-in.mail.protection.outlook.com,fintech_aa/payment_aggregator,PayGlocal Technologies,IN,dig MX payglocal.in (2026-12-07),mail
+payu-in.mail.protection.outlook.com,fintech_aa/payment_aggregator,PayU Payments,IN,dig MX payu.in (2026-12-07),mail
+payumoney-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,PayU Payments,IN,dig MX payumoney.com (2026-12-07),mail
+mail.pgsindia.in,fintech_aa/payment_aggregator,Payment Gateway Solutions,IN,dig MX pgsindia.in (2026-12-07),mail
+paysharp-in.mail.protection.outlook.com,fintech_aa/payment_aggregator,Paysharp,IN,dig MX paysharp.in (2026-12-07),mail
+pinelabs-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,Pine Labs,IN,dig MX pinelabs.com (2026-12-07),mail
+pinelabs.in.tmes-in.trendmicro.com,fintech_aa/payment_aggregator,Pine Labs,IN,dig MX pinelabs.com (2026-12-07),mail
+custmx.cscdns.net,fintech_aa/payment_aggregator,Pluxee India,IN,dig MX pluxee.in (2026-12-07),mail
+sbipayments-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,SBI Payment Services (SBIePay),IN,dig MX sbipayments.com (2026-12-07),mail
+srslive-in.mail.protection.outlook.com,fintech_aa/payment_aggregator,SRS Live Technologies,IN,dig MX srslive.in (2026-12-07),mail
+transactionanalysts-com.mail.eo.outlook.com,fintech_aa/payment_aggregator,Transaction Analysts India,IN,dig MX transactionanalysts.com (2026-12-07),mail
+~,fintech_aa/payment_aggregator,Vay Network Services,IN,dig MX vay.in (2026-12-07),mail
+nmx1.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,dig MX worldline.com (2026-12-07),mail
+nmx2.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,dig MX worldline.com (2026-12-07),mail
+nmx3.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,dig MX worldline.com (2026-12-07),mail
+nmx4.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,dig MX worldline.com (2026-12-07),mail
+worldlineindia-com.mail.protection.outlook.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,dig MX worldlineindia.com (2026-12-07),mail
+smtpin.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,dig MX zoho.in (2026-12-07),mail
+smtpin2.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,dig MX zoho.in (2026-12-07),mail
+smtpin3.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,dig MX zoho.in (2026-12-07),mail
+adanione-com.mail.protection.outlook.com,fintech_aa/ppi_issuer,Adani Digital Services (Adani One),IN,dig MX adanione.com (2026-12-07),mail
+eroute-in.mail.protection.outlook.com,fintech_aa/ppi_issuer,Eroute Technologies,IN,dig MX eroute.in (2026-12-07),mail
+mxa-00280f02.gslb.pphosted.com,fintech_aa/ppi_issuer,Euronet Services India,IN,dig MX euronet.com (2026-12-07),mail
+mxb-00280f02.gslb.pphosted.com,fintech_aa/ppi_issuer,Euronet Services India,IN,dig MX euronet.com (2026-12-07),mail
+itsl-co-in.mail.protection.outlook.com,fintech_aa/ppi_issuer,India Transact Services (ITSL),IN,dig MX itsl.co.in (2026-12-07),mail
+livquik-com.mail.protection.outlook.com,fintech_aa/ppi_issuer,LivQuik Technology,IN,dig MX livquik.com (2026-12-07),mail
+manappuram-com.mail.protection.outlook.com,fintech_aa/ppi_issuer,Manappuram Finance,IN,dig MX manappuram.com (2026-12-07),mail
+manappuram1.securemta.in,fintech_aa/ppi_issuer,Manappuram Finance,IN,dig MX manappuram.com (2026-12-07),mail
+manappuram2.securemta.in,fintech_aa/ppi_issuer,Manappuram Finance,IN,dig MX manappuram.com (2026-12-07),mail
+localhost,fintech_aa/ppi_issuer,TZF Logistic Solutions,IN,dig MX tzf.in (2026-12-07),mail
+triotech-in.mail.protection.outlook.com,fintech_aa/ppi_issuer,Tri O Tech Solutions,IN,dig MX triotech.in (2026-12-07),mail
+zikzuk-com.mail.protection.outlook.com,fintech_aa/ppi_issuer,ZikZuk Technologies,IN,dig MX zikzuk.com (2026-12-07),mail
+invoicemart-com.mail.protection.outlook.com,fintech_aa/treds,A.TREDS (Invoicemart),IN,dig MX invoicemart.com (2026-12-07),mail
+m1xchange-com.mail.protection.outlook.com,fintech_aa/treds,Mynd Solutions (M1xchange),IN,dig MX m1xchange.com (2026-12-07),mail
+rxil-in.mail.protection.outlook.com,fintech_aa/treds,Receivables Exchange of India (RXIL),IN,dig MX rxil.in (2026-12-07),mail
+mh1.npci.org.in,fintech_aa/upi_tpap,BHIM (NPCI BHIM Services),IN,dig MX npci.org.in (2026-12-07),mail
+mh2.npci.org.in,fintech_aa/upi_tpap,BHIM (NPCI BHIM Services),IN,dig MX npci.org.in (2026-12-07),mail
+mh3.npci.org.in,fintech_aa/upi_tpap,BHIM (NPCI BHIM Services),IN,dig MX npci.org.in (2026-12-07),mail
+mh4.npci.org.in,fintech_aa/upi_tpap,BHIM (NPCI BHIM Services),IN,dig MX npci.org.in (2026-12-07),mail
+eu-smtp-inbound-1.mimecast.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,dig MX flipkart.com (2026-12-07),mail
+eu-smtp-inbound-2.mimecast.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,dig MX flipkart.com (2026-12-07),mail
+mx1.hc802-25.ap.iphmx.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,dig MX goibibo.com (2026-12-07),mail
+mx2.hc802-25.ap.iphmx.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,dig MX goibibo.com (2026-12-07),mail
+mailstream-bom.mxrecord.mx,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,dig MX groww.in (2026-12-07),mail
+mailstream-central.mxrecord.mx,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,dig MX groww.in (2026-12-07),mail
+mailstream-east.mxrecord.io,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,dig MX groww.in (2026-12-07),mail
+mailstream-eu1.mxrecord.io,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,dig MX groww.in (2026-12-07),mail
+mailstream-west.mxrecord.io,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,dig MX groww.in (2026-12-07),mail
+herofincorp-com.mail.protection.outlook.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,dig MX herofincorp.com (2026-12-07),mail
+jupitermoney.in.tmes-in.trendmicro.com,fintech_aa/upi_tpap,Jupiter / Amica (TPAP),IN,dig MX jupiter.money (2026-12-07),mail
+moneyview.in.tmes-in.trendmicro.com,fintech_aa/upi_tpap,Money View (TPAP),IN,dig MX moneyview.in (2026-12-07),mail
+mx1.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,dig MX jio.com (2026-12-07),mail
+mx2.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,dig MX jio.com (2026-12-07),mail
+omnicard-in.mail.protection.outlook.com,fintech_aa/upi_tpap,Omni Card (TPAP),IN,dig MX omnicard.in (2026-12-07),mail
+payzapp-in.mail.protection.outlook.com,fintech_aa/upi_tpap,PayZapp / HDFC (bank app),IN,dig MX payzapp.in (2026-12-07),mail
+mailin.samsung.com,fintech_aa/upi_tpap,Samsung Pay (TPAP),IN,dig MX samsung.com (2026-12-07),mail
+shriramfinance-in.mail.protection.outlook.com,fintech_aa/upi_tpap,Shriram One (TPAP),IN,dig MX shriramfinance.in (2026-12-07),mail
+shriramone-in.mail.protection.outlook.com,fintech_aa/upi_tpap,Shriram One (TPAP),IN,dig MX shriramone.in (2026-12-07),mail
+tatadigital-com.mail.protection.outlook.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,dig MX tatadigital.com (2026-12-07),mail
+tataneu-com.mail.protection.outlook.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,dig MX tataneu.com (2026-12-07),mail
+mx0a-00082601.pphosted.com,fintech_aa/upi_tpap,WhatsApp Pay (TPAP),IN,dig MX whatsapp.com (2026-12-07),mail
+mx0b-00082601.pphosted.com,fintech_aa/upi_tpap,WhatsApp Pay (TPAP),IN,dig MX whatsapp.com (2026-12-07),mail
+mxa-00082601.gslb.pphosted.com,fintech_aa/upi_tpap,WhatsApp Pay (TPAP),IN,dig MX whatsapp.com (2026-12-07),mail
+mxb-00082601.gslb.pphosted.com,fintech_aa/upi_tpap,WhatsApp Pay (TPAP),IN,dig MX whatsapp.com (2026-12-07),mail
+electronicpay-in.mail.protection.outlook.com,fintech_aa/white_label_atm,Electronic Payment and Services (EPS),IN,dig MX electronicpay.in (2026-12-07),mail
+findi-co.mail.protection.outlook.com,fintech_aa/white_label_atm,Findi India,IN,dig MX findi.co (2026-12-07),mail
+mx-cluster27.immenzaces.com,fintech_aa/white_label_atm,Hitachi Payment Services,IN,dig MX hitachi-payments.com (2026-12-07),mail
+mx73.immenzaces.com,fintech_aa/white_label_atm,Hitachi Payment Services,IN,dig MX hitachi-payments.com (2026-12-07),mail
+smtp-mx73.immenzaces.com,fintech_aa/white_label_atm,Hitachi Payment Services,IN,dig MX hitachi-payments.com (2026-12-07),mail
+mx.mgovcloud.in,gov/central,Airports Authority of India,IN,dig MX aai.aero (2026-12-07),mail
+mx2.mgovcloud.in,gov/central,Airports Authority of India,IN,dig MX aai.aero (2026-12-07),mail
+mx3.mgovcloud.in,gov/central,Airports Authority of India,IN,dig MX aai.aero (2026-12-07),mail
+mx1.bsnl.in,gov/central,BSNL,IN,dig MX bsnl.in (2026-12-07),mail
+mx2.bsnl.in,gov/central,BSNL,IN,dig MX bsnl.in (2026-12-07),mail
+mg01.dcservices.in,gov/central,Bureau of Indian Standards,IN,dig MX manakonline.in (2026-12-07),mail
+mx.dcservices.in,gov/central,Bureau of Indian Standards,IN,dig MX manakonline.in (2026-12-07),mail
+mx02.dcservices.in,gov/central,Bureau of Indian Standards,IN,dig MX manakonline.in (2026-12-07),mail
+mail.cert-in.org.in,gov/central,CERT-In,IN,dig MX cert-in.org.in (2026-12-07),mail
+sandesh.cdot.in,gov/central,Department of Telecommunications / Sanchar Saathi,IN,dig MX sancharsaathi.gov.in (2026-12-07),mail
+gstn-org-in.mail.protection.outlook.com,gov/central,GST Network,IN,dig MX gstn.org.in (2026-12-07),mail
+cbic-gov-in.mail.protection.outlook.com,gov/central,ICEGATE / CBIC,IN,dig MX cbic.gov.in (2026-12-07),mail
+mx01.icegate.gov.in,gov/central,ICEGATE / CBIC,IN,dig MX icegate.gov.in (2026-12-07),mail
+mx02.icegate.gov.in,gov/central,ICEGATE / CBIC,IN,dig MX icegate.gov.in (2026-12-07),mail
+mx03.icegate.gov.in,gov/central,ICEGATE / CBIC,IN,dig MX icegate.gov.in (2026-12-07),mail
+mx04.icegate.gov.in,gov/central,ICEGATE / CBIC,IN,dig MX icegate.gov.in (2026-12-07),mail
+mx05.icegate.gov.in,gov/central,ICEGATE / CBIC,IN,dig MX icegate.gov.in (2026-12-07),mail
+mx06.icegate.gov.in,gov/central,ICEGATE / CBIC,IN,dig MX icegate.gov.in (2026-12-07),mail
+mail.irctc.co.in,gov/central,IRCTC,IN,dig MX irctc.co.in (2026-12-07),mail
+mail.nget.irctc.co.in,gov/central,IRCTC,IN,dig MX irctc.co.in (2026-12-07),mail
+mail1.irctc.co.in,gov/central,IRCTC,IN,dig MX irctc.co.in (2026-12-07),mail
+mx1.irctc.com,gov/central,IRCTC,IN,dig MX irctc.com (2026-12-07),mail
+mail.isro.gov.in,gov/central,ISRO,IN,dig MX isro.gov.in (2026-12-07),mail
+smtp.isro.gov.in,gov/central,ISRO,IN,dig MX isro.gov.in (2026-12-07),mail
+bcpsmtp01.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+bcpsmtp02.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+bcpsmtp03.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+bcpsmtp04.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+bcpsmtp05.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+bcpsmtp06.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc1smtp01.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc1smtp02.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc1smtp03.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc1smtp04.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc1smtp05.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc1smtp06.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc2smtp01.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc2smtp02.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc2smtp03.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc2smtp04.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc2smtp05.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+dc2smtp06.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+pdcsmtp12.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+pdcsmtp13.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+pdcsmtp14.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+pdcsmtp15.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+pdcsmtp16.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+pdcsmtp17.incometax.gov.in,gov/central,Income Tax Department,IN,dig MX incometax.gov.in (2026-12-07),mail
+mail.indianrailways.gov.in,gov/central,Indian Railways,IN,dig MX indianrailways.gov.in (2026-12-07),mail
+ns2.indianrail.gov.in,gov/central,Indian Railways,IN,dig MX indianrail.gov.in (2026-12-07),mail
+drmail115.mca.gov.in,gov/central,Ministry of Corporate Affairs,IN,dig MX mca.gov.in (2026-12-07),mail
+drmail182.mca.gov.in,gov/central,Ministry of Corporate Affairs,IN,dig MX mca.gov.in (2026-12-07),mail
+_dc-mx.3a732cde2a2f.ihmcl.co.in,gov/central,NHAI / FASTag (IHMCL),IN,dig MX ihmcl.co.in (2026-12-07),mail
+mailgwgov.nic.in,gov/central,NREGA / DBT Bharat,IN,dig MX dbtbharat.gov.in (2026-12-07),mail
+nsdcindia-org.mail.protection.outlook.com,gov/central,NSDC / Skill India,IN,dig MX nsdcindia.org (2026-12-07),mail
+nta-ac-in.mail.protection.outlook.com,gov/central,National Testing Agency,IN,dig MX nta.ac.in (2026-12-07),mail
+dc1pzsmtp.passportindia.gov.in,gov/central,Passport Seva,IN,dig MX passportindia.gov.in (2026-12-07),mail
+dc2pzsmtp.passportindia.gov.in,gov/central,Passport Seva,IN,dig MX passportindia.gov.in (2026-12-07),mail
+dc3pzsmtp.passportindia.gov.in,gov/central,Passport Seva,IN,dig MX passportindia.gov.in (2026-12-07),mail
+bharatpetroleum-in.mail.protection.outlook.com,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,dig MX bharatpetroleum.in (2026-12-07),mail
+zimbra112-ind.megavelocity.net,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,dig MX iocl.com (2026-12-07),mail
+ntpc-co-in.mail.protection.outlook.com,gov/central,Power / UJALA / NTPC,IN,dig MX ntpc.co.in (2026-12-07),mail
+powergrid-in.mail.protection.outlook.com,gov/central,Power / UJALA / NTPC,IN,dig MX powergrid.in (2026-12-07),mail
+vastu.nic.in,gov/central,President of India,IN,dig MX presidentofindia.gov.in (2026-12-07),mail
+vastu3.nic.in,gov/central,President of India,IN,dig MX presidentofindia.gov.in (2026-12-07),mail
+mailgw.nic.in,gov/state_ut,Arunachal Pradesh,IN,dig MX arunachal.gov.in (2026-12-07),mail
+email.jharkhand.gov.in,gov/state_ut,Jharkhand,IN,dig MX jharkhand.gov.in (2026-12-07),mail
+mx1.karnataka.gov.in,gov/state_ut,Karnataka,IN,dig MX karnataka.gov.in (2026-12-07),mail
+mx2.karnataka.gov.in,gov/state_ut,Karnataka,IN,dig MX karnataka.gov.in (2026-12-07),mail
+mponline-gov-in.mail.protection.outlook.com,gov/state_ut,Madhya Pradesh,IN,dig MX mponline.gov.in (2026-12-07),mail
+inbound-smtp.ap-south-1.amazonaws.com,gov/state_ut,Maharashtra,IN,dig MX mahaonline.gov.in (2026-12-07),mail
+mahaonline-gov-in.mail.protection.outlook.com,gov/state_ut,Maharashtra,IN,dig MX mahaonline.gov.in (2026-12-07),mail
+apps.odishaone.gov.in,gov/state_ut,Odisha,IN,dig MX odishaone.gov.in (2026-12-07),mail
+mail.odisha.gov.in,gov/state_ut,Odisha,IN,dig MX odisha.gov.in (2026-12-07),mail
+ex-cipp.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,dig MX rajasthan.gov.in (2026-12-07),mail
+ex-cipp2.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,dig MX rajasthan.gov.in (2026-12-07),mail
+ex-cipp3.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,dig MX rajasthan.gov.in (2026-12-07),mail
+ex-cipp4.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,dig MX rajasthan.gov.in (2026-12-07),mail
+mail.tn.gov.in,gov/state_ut,Tamil Nadu,IN,dig MX tn.gov.in (2026-12-07),mail
+mail.wb.gov.in,gov/state_ut,West Bengal,IN,dig MX wb.gov.in (2026-12-07),mail
+wb-gov-in.mail.protection.outlook.com,gov/state_ut,West Bengal,IN,dig MX wb.gov.in (2026-12-07),mail

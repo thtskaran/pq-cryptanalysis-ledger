@@ -1,0 +1,48 @@
+{
+ "zq_p10": 0.35,
+ "zq_p20": 0.75,
+ "scenarios": {
+  "expert_GRI2025_mid": {
+   "zq_p10": 0.35,
+   "zq_p20": 0.75
+  },
+  "expert_optimistic": {
+   "zq_p10": 0.15,
+   "zq_p20": 0.5
+  },
+  "expert_pessimistic": {
+   "zq_p10": 0.5,
+   "zq_p20": 0.9
+  },
+  "trend_cap_double_2y_req_trend": {
+   "zq_p10": 0.720165536401238,
+   "zq_p20": 0.9999551091235074,
+   "crossing_year": 2035.2499999999916
+  },
+  "trend_cap_double_2y_req_frozen": {
+   "zq_p10": 9.920763885875473e-06,
+   "zq_p20": 0.17532394485409158,
+   "crossing_year": 2049.7999999999784
+  },
+  "trend_cap_double_1y_req_trend": {
+   "zq_p10": 0.9192433407665377,
+   "zq_p20": 0.9999988956883555,
+   "crossing_year": 2032.7999999999938
+  },
+  "trend_cap_double_1y_req_frozen": {
+   "zq_p10": 0.3820885778124233,
+   "zq_p20": 0.9987906586333501,
+   "crossing_year": 2037.8999999999892
+  },
+  "trend_cap_double_3y_req_trend": {
+   "zq_p10": 0.2524925375481819,
+   "zq_p20": 0.9961696194324552,
+   "crossing_year": 2038.9999999999882
+  },
+  "trend_cap_double_3y_req_frozen": {
+   "zq_p10": 9.103731870452389e-17,
+   "zq_p20": 4.791832766167157e-07,
+   "crossing_year": 2061.6999999999675
+  }
+ }
+}

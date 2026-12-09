@@ -1,0 +1,428 @@
+host,category,entity,country,source,host_role
+amfiindia.com,fininfra/industry_body,AMFI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.amfiindia.com,fininfra/industry_body,AMFI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+portal.amfiindia.com,fininfra/industry_body,AMFI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+www.portal.amfiindia.com,fininfra/industry_body,AMFI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+adityabirlasunlifeinsurance.com,fininfra/insurer_life,Aditya Birla Sun Life Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+lifeinsurance.adityabirlacapital.com,fininfra/insurer_life,Aditya Birla Sun Life Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.adityabirlasunlifeinsurance.com,fininfra/insurer_life,Aditya Birla Sun Life Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.adityabirlasunlifeinsurance.com,fininfra/insurer_life,Aditya Birla Sun Life Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+auth.adityabirlasunlifeinsurance.com,fininfra/insurer_life,Aditya Birla Sun Life Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+ekyc.adityabirlasunlifeinsurance.com,fininfra/insurer_life,Aditya Birla Sun Life Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+gateway.adityabirlasunlifeinsurance.com,fininfra/insurer_life,Aditya Birla Sun Life Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+aicofindia.com,fininfra/insurer_general,Agriculture Insurance Company,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.aicofindia.com,fininfra/insurer_general,Agriculture Insurance Company,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.aicofindia.com,fininfra/insurer_general,Agriculture Insurance Company,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+autodiscover.aicofindia.com,fininfra/insurer_general,Agriculture Insurance Company,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mail.aicofindia.com,fininfra/insurer_general,Agriculture Insurance Company,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mob.aicofindia.com,fininfra/insurer_general,Agriculture Insurance Company,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+sso.aicofindia.com,fininfra/insurer_general,Agriculture Insurance Company,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+axismaxlife.com,fininfra/insurer_life,Axis Max Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+maxlifeinsurance.com,fininfra/insurer_life,Axis Max Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.axismaxlife.com,fininfra/insurer_life,Axis Max Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.maxlifeinsurance.com,fininfra/insurer_life,Axis Max Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+payments.axismaxlife.com,fininfra/insurer_life,Axis Max Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+payments.maxlifeinsurance.com,fininfra/insurer_life,Axis Max Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+sso.axismaxlife.com,fininfra/insurer_life,Axis Max Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+sso.maxlifeinsurance.com,fininfra/insurer_life,Axis Max Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+bseindia.com,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+bsesme.com,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+bsestarmf.in,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.bseindia.com,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.bsesme.com,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.bsestarmf.in,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.bseindia.com,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api.bsestarmf.in,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api.marketdata.bseindia.com,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+auth.marketdata.bseindia.com,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+m.bseindia.com,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+member.bseindia.com,fininfra/exchange,BSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+bajajallianz.com,fininfra/insurer_general,Bajaj Allianz General,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.bajajallianz.com,fininfra/insurer_general,Bajaj Allianz General,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+auth.bagicprod.bajajallianz.com,fininfra/insurer_general,Bajaj Allianz General,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+corporate.bajajallianz.com,fininfra/insurer_general,Bajaj Allianz General,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+email.bajajallianz.com,fininfra/insurer_general,Bajaj Allianz General,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mail.bajajallianz.com,fininfra/insurer_general,Bajaj Allianz General,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+owa.bajajallianz.com,fininfra/insurer_general,Bajaj Allianz General,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+partner.bajajallianz.com,fininfra/insurer_general,Bajaj Allianz General,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+webmail.bajajallianz.com,fininfra/insurer_general,Bajaj Allianz General,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+bajajallianzlife.com,fininfra/insurer_life,Bajaj Allianz Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+bajajlifeinsurance.com,fininfra/insurer_life,Bajaj Allianz Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.bajajallianzlife.com,fininfra/insurer_life,Bajaj Allianz Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.bajajlifeinsurance.com,fininfra/insurer_life,Bajaj Allianz Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+apps.bajajallianzlife.com,fininfra/insurer_life,Bajaj Allianz Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+camsonline.com,fininfra/rta,CAMS,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.camsonline.com,fininfra/rta,CAMS,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+ekyc.camsonline.com,fininfra/rta,CAMS,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+smtp.camsonline.com,fininfra/rta,CAMS,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+upi.camsonline.com,fininfra/rta,CAMS,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+ccilindia.co.in,fininfra/ccp,CCIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+ccilindia.com,fininfra/ccp,CCIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.ccilindia.co.in,fininfra/ccp,CCIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.ccilindia.com,fininfra/ccp,CCIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+apps.ccilindia.com,fininfra/ccp,CCIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+webmail.ccilindia.com,fininfra/ccp,CCIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+www.cdslindia.com,fininfra/depository,CDSL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.cdslindia.com,fininfra/depository,CDSL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+app.cdslindia.com,fininfra/depository,CDSL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+autodiscover.cdslindia.com,fininfra/depository,CDSL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+cersai.org.in,fininfra/registry,CERSAI / CKYC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+ckycindia.in,fininfra/registry,CERSAI / CKYC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.cersai.org.in,fininfra/registry,CERSAI / CKYC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.ckycindia.in,fininfra/registry,CERSAI / CKYC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+tracking.mail.ckycindia.in,fininfra/registry,CERSAI / CKYC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+crifhighmark.com,fininfra/credit_bureau,CRIF High Mark,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.crifhighmark.com,fininfra/credit_bureau,CRIF High Mark,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+portal.crifhighmark.com,fininfra/credit_bureau,CRIF High Mark,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+careinsurance.com,fininfra/insurer_health,Care Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.careinsurance.com,fininfra/insurer_health,Care Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api-inicio.careinsurance.com,fininfra/insurer_health,Care Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api.careinsurance.com,fininfra/insurer_health,Care Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+cms.careinsurance.com,fininfra/insurer_health,Care Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+corporate.careinsurance.com,fininfra/insurer_health,Care Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+partners.careinsurance.com,fininfra/insurer_health,Care Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+secure.careinsurance.com,fininfra/insurer_health,Care Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+dicgc.org.in,fininfra/regulator,DICGC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.dicgc.org.in,fininfra/regulator,DICGC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+portal.dicgc.org.in,fininfra/regulator,DICGC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+ecgc.in,fininfra/insurer_general,ECGC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.ecgc.in,fininfra/insurer_general,ECGC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.ecgc.in,fininfra/insurer_general,ECGC,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+eximbankindia.in,fininfra/dfi,EXIM Bank,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.eximbankindia.in,fininfra/dfi,EXIM Bank,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.eximbankindia.in,fininfra/dfi,EXIM Bank,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+portal.eximbankindia.in,fininfra/dfi,EXIM Bank,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+equifax.co.in,fininfra/credit_bureau,Equifax India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.equifax.co.in,fininfra/credit_bureau,Equifax India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.equifax.co.in,fininfra/credit_bureau,Equifax India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+developer.equifax.co.in,fininfra/credit_bureau,Equifax India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+aidrian-api.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api-ccir-mtls.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api-ccir.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api-mfi.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+apigw.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+argocd-api-npd.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+argocd-api.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+auth-nab.secure.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+cms-authoring-npd.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+cms-authoring.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+cms-delivery-npd.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+cms-delivery.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+cms-npd.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+cms.amplify.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+connect-mtls.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+connect.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+gateway.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+gateway.secure.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+member.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+prd-gw-api.experian.in,fininfra/credit_bureau,Experian India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+fiuindia.gov.in,fininfra/regulator,FIU-IND,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.fiuindia.gov.in,fininfra/regulator,FIU-IND,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+connect.fiuindia.gov.in,fininfra/regulator,FIU-IND,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+www.connect.fiuindia.gov.in,fininfra/regulator,FIU-IND,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+gicre.in,fininfra/reinsurer,GIC Re,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.gicre.in,fininfra/reinsurer,GIC Re,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.gicre.in,fininfra/reinsurer,GIC Re,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+mail.gicre.in,fininfra/reinsurer,GIC Re,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+webmail.gicre.in,fininfra/reinsurer,GIC Re,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+1up-cms.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+1upnow-api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+app-cdn.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+chase-im-api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+chase-vendor-api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+customer-portal-assets-pre.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+customer-portal-assets.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+customer-portal.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+ekyc-prod.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+fusion-api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+health-api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+health-cms-cdn.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+health-cms.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+health-portal.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+jenkins-webhook.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lmsnew-api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+m.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+oneupsales-api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+otp-service.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+pehchaan-kyc.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+ril-api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+tlc-api.hdfcergo.com,fininfra/insurer_general,HDFC ERGO,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+apps.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+auth.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+auth.vo.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+cms.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+connect.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+corporate.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+developer.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+infinity.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+insta-api.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+integration.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+m.reminders.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+m4.online.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+m5.apps.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+myaccount.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+myspace-api.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+partner.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+pay.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+res4.online.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+res5.apps.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+selfservice.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+services-eli.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+t4.online.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+t5.apps.hdfclife.com,fininfra/insurer_life,HDFC Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+ibbi.gov.in,fininfra/regulator,IBBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.ibbi.gov.in,fininfra/regulator,IBBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+anpb-api.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api-digital.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+app.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+cms.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+corporate.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+eps-api.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+gateway.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+m.custcomm.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+m.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+m.notify.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+m.renew.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+motor-bbps.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+nysa-kyc.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+nysa-services.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+online.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+orion-secure-connect.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+otp.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+partner.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+payments.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+service.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+services.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+spice.customer.icicilombard.com,fininfra/insurer_general,ICICI Lombard,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+iciciprulife.com,fininfra/insurer_life,ICICI Prudential Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.iciciprulife.com,fininfra/insurer_life,ICICI Prudential Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api-pp.iciciprulife.com,fininfra/insurer_life,ICICI Prudential Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+api.iciciprulife.com,fininfra/insurer_life,ICICI Prudential Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+clickpss-api.iciciprulife.com,fininfra/insurer_life,ICICI Prudential Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+cms.iciciprulife.com,fininfra/insurer_life,ICICI Prudential Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+customer.iciciprulife.com,fininfra/insurer_life,ICICI Prudential Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+wap.iciciprulife.com,fininfra/insurer_life,ICICI Prudential Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+www.wap.iciciprulife.com,fininfra/insurer_life,ICICI Prudential Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+www.idrbt.ac.in,fininfra/regulator,IDRBT,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.idrbt.ac.in,fininfra/regulator,IDRBT,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+ifsca.gov.in,fininfra/regulator,IFSCA,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.ifsca.gov.in,fininfra/regulator,IFSCA,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+iftas.in,fininfra/regulator,"IFTAS (RBI subsidiary, INFINET)",IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.iftas.in,fininfra/regulator,"IFTAS (RBI subsidiary, INFINET)",IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.iftas.in,fininfra/regulator,"IFTAS (RBI subsidiary, INFINET)",IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mail.iftas.in,fininfra/regulator,"IFTAS (RBI subsidiary, INFINET)",IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+bimabharosa.irdai.gov.in,fininfra/regulator,IRDAI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+irdai.gov.in,fininfra/regulator,IRDAI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.irda.gov.in,fininfra/regulator,IRDAI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.irdai.gov.in,fininfra/regulator,IRDAI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+indiainx.com,fininfra/exchange,India INX (GIFT),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.indiainx.com,fininfra/exchange,India INX (GIFT),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+icclindia.com,fininfra/ccp,Indian Clearing Corporation (ICCL),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.icclindia.com,fininfra/ccp,Indian Clearing Corporation (ICCL),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+kfintech.com,fininfra/rta,KFin Technologies,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+mfs.kfintech.com,fininfra/rta,KFin Technologies,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.kfintech.com,fininfra/rta,KFin Technologies,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+kotaklife.com,fininfra/insurer_life,Kotak Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.kotaklife.com,fininfra/insurer_life,Kotak Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+licindia.co.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+licindia.com,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.licindia.co.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.licindia.com,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+lic-100.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-101.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-14.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-15.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-16.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-17.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-79.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-90.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-91.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-95.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-97.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-98.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic-99.gw.access.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+lic00-ind-cms-e-01.vc.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+lic00-ind-cms-e-02.vc.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+mail.licindia.com,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+portal.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+portal.nextgen.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+webmail.licindia.in,fininfra/insurer_life,LIC of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mcxindia.com,fininfra/exchange,MCX,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.mcxindia.com,fininfra/exchange,MCX,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+member.mcxindia.com,fininfra/exchange,MCX,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+mobile.mcxindia.com,fininfra/exchange,MCX,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+secure.mcxindia.com,fininfra/exchange,MCX,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+www.mcxccl.com,fininfra/ccp,MCX Clearing Corporation,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+mfuindia.com,fininfra/rta,MF Utilities,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+mfuonline.com,fininfra/rta,MF Utilities,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.mfuindia.com,fininfra/rta,MF Utilities,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.mfuonline.com,fininfra/rta,MF Utilities,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+msei.in,fininfra/exchange,MSEI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.msei.in,fininfra/exchange,MSEI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.msei.in,fininfra/exchange,MSEI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mail.msei.in,fininfra/exchange,MSEI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+nabard.org,fininfra/dfi,NABARD,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.nabard.org,fininfra/dfi,NABARD,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+ncdex.com,fininfra/exchange,NCDEX,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.ncdex.com,fininfra/exchange,NCDEX,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.ncdex.com,fininfra/exchange,NCDEX,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+bhimupi.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+rupay.co.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.bhimupi.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.rupay.co.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.nocs.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+assets.upi.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+bch.upi.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+bchpp.upi.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+bhd.upi.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+bhdpp.upi.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+netc.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+partner.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+primarysite.upi.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+secondarysite.upi.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+upi-edge.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+upi.npci.org.in,fininfra/fmi,NPCI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",upi
+nsdl.co.in,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+nsdl.com,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.nsdl.co.in,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.nsdl.com,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.nsdl.com,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+apigateway.nsdl.co.in,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+eservices.nsdl.com,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+investor.nsdl.com,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+lei-register.nsdl.co.in,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+www.epass.nsdl.com,fininfra/depository,NSDL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+nseindia.com,fininfra/exchange,NSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+nseix.com,fininfra/exchange,NSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.nseindia.com,fininfra/exchange,NSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.nseix.com,fininfra/exchange,NSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www1.nseindia.com,fininfra/exchange,NSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www1.nseix.com,fininfra/exchange,NSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.nseindia.com,fininfra/exchange,NSE,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+nabfid.org,fininfra/dfi,NaBFID,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.nabfid.org,fininfra/dfi,NaBFID,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+nhb.org.in,fininfra/dfi,National Housing Bank,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.nhb.org.in,fininfra/dfi,National Housing Bank,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.nhb.org.in,fininfra/dfi,National Housing Bank,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mail.nhb.org.in,fininfra/dfi,National Housing Bank,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+nationalinsurance.nic.co.in,fininfra/insurer_general,National Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+nesl.co.in,fininfra/registry,NeSL (National e-Governance Services),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.nesl.co.in,fininfra/registry,NeSL (National e-Governance Services),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.nesl.co.in,fininfra/registry,NeSL (National e-Governance Services),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+services.nesl.co.in,fininfra/registry,NeSL (National e-Governance Services),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+webmail.nesl.co.in,fininfra/registry,NeSL (National e-Governance Services),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+newindia.co.in,fininfra/insurer_general,New India Assurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.newindia.co.in,fininfra/insurer_general,New India Assurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.newindia.co.in,fininfra/insurer_general,New India Assurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+login.newindia.co.in,fininfra/insurer_general,New India Assurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+mail.newindia.co.in,fininfra/insurer_general,New India Assurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mobile.newindia.co.in,fininfra/insurer_general,New India Assurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+online.newindia.co.in,fininfra/insurer_general,New India Assurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+www.online.newindia.co.in,fininfra/insurer_general,New India Assurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+nivabupa.com,fininfra/insurer_health,Niva Bupa,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.nivabupa.com,fininfra/insurer_health,Niva Bupa,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+mail.nivabupa.com,fininfra/insurer_health,Niva Bupa,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+pay.nivabupa.com,fininfra/insurer_health,Niva Bupa,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+services.nivabupa.com,fininfra/insurer_health,Niva Bupa,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+orientalinsurance.co.in,fininfra/insurer_general,Oriental Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.orientalinsurance.co.in,fininfra/insurer_general,Oriental Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.orientalinsurance.co.in,fininfra/insurer_general,Oriental Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+npstrust.org.in,fininfra/regulator,PFRDA,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+pfrda.org.in,fininfra/regulator,PFRDA,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.npstrust.org.in,fininfra/regulator,PFRDA,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.pfrda.org.in,fininfra/regulator,PFRDA,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+pnbmetlife.com,fininfra/insurer_life,PNB MetLife,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.pnbmetlife.com,fininfra/insurer_life,PNB MetLife,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+auth.pnbmetlife.com,fininfra/insurer_life,PNB MetLife,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+connect.pnbmetlife.com,fininfra/insurer_life,PNB MetLife,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+customerportal.pnbmetlife.com,fininfra/insurer_life,PNB MetLife,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+mobileapp.portal.pnbmetlife.com,fininfra/insurer_life,PNB MetLife,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+online.pnbmetlife.com,fininfra/insurer_life,PNB MetLife,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+autodiscover.rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+chatbot-api-prod.rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+connect.rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+mail.rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+sso.rebit.org.in,fininfra/regulator,ReBIT (RBI IT subsidiary),IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+cms.rbi.org.in,fininfra/regulator,Reserve Bank of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+rbi.org.in,fininfra/regulator,Reserve Bank of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.rbi.org.in,fininfra/regulator,Reserve Bank of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.rbi.org.in,fininfra/regulator,Reserve Bank of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+m.rbi.org.in,fininfra/regulator,Reserve Bank of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+mail.rbi.org.in,fininfra/regulator,Reserve Bank of India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+sbilife.co.in,fininfra/insurer_life,SBI Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.sbilife.co.in,fininfra/insurer_life,SBI Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.notes.sbilife.co.in,fininfra/insurer_life,SBI Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+epay.sbilife.co.in,fininfra/insurer_life,SBI Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+owa.sbilife.co.in,fininfra/insurer_life,SBI Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+pay.sbilife.co.in,fininfra/insurer_life,SBI Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+payment.sbilife.co.in,fininfra/insurer_life,SBI Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+prod-api.sbilife.co.in,fininfra/insurer_life,SBI Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+service.sbilife.co.in,fininfra/insurer_life,SBI Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+scores.sebi.gov.in,fininfra/regulator,SEBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+sebi.gov.in,fininfra/regulator,SEBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+siportal.sebi.gov.in,fininfra/regulator,SEBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.sebi.gov.in,fininfra/regulator,SEBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+sidbi.in,fininfra/dfi,SIDBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.sidbi.in,fininfra/dfi,SIDBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+colendingnbfc-api.sidbi.in,fininfra/dfi,SIDBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+colendingnbfc-auth.sidbi.in,fininfra/dfi,SIDBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+crm-customer.sidbi.in,fininfra/dfi,SIDBI,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+swiftindia.in,fininfra/fmi,SWIFT India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.swiftindia.in,fininfra/fmi,SWIFT India,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+corporate-customer.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+corporate-intermediary.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+corporate.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+customer.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+portal.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+secure.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+vo-api.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+vo-partners.starhealth.in,fininfra/insurer_health,Star Health,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+tataaia.com,fininfra/insurer_life,Tata AIA Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.tataaia.com,fininfra/insurer_life,Tata AIA Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+autodiscover.tataaia.com,fininfra/insurer_life,Tata AIA Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+connect.tataaia.com,fininfra/insurer_life,Tata AIA Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+m1.connect.tataaia.com,fininfra/insurer_life,Tata AIA Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+res1.connect.tataaia.com,fininfra/insurer_life,Tata AIA Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+t1.connect.tataaia.com,fininfra/insurer_life,Tata AIA Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+webmail.tataaia.com,fininfra/insurer_life,Tata AIA Life,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+tataaig.com,fininfra/insurer_general,Tata AIG,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.tataaig.com,fininfra/insurer_general,Tata AIG,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.bolt.tataaig.com,fininfra/insurer_general,Tata AIG,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+appapi.tataaig.com,fininfra/insurer_general,Tata AIG,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend
+autodiscover.tataaig.com,fininfra/insurer_general,Tata AIG,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+ekyc.tataaig.com,fininfra/insurer_general,Tata AIG,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+ncb-api.tataaig.com,fininfra/insurer_general,Tata AIG,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+pay.tataaig.com,fininfra/insurer_general,Tata AIG,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",other
+selfservice.tataaig.com,fininfra/insurer_general,Tata AIG,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+cibil.com,fininfra/credit_bureau,TransUnion CIBIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+transunioncibil.com,fininfra/credit_bureau,TransUnion CIBIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.cibil.com,fininfra/credit_bureau,TransUnion CIBIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.transunioncibil.com,fininfra/credit_bureau,TransUnion CIBIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+api.transunioncibil.com,fininfra/credit_bureau,TransUnion CIBIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",api
+portal.transunioncibil.com,fininfra/credit_bureau,TransUnion CIBIL,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",netbanking
+uiic.co.in,fininfra/insurer_general,United India Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+www.uiic.co.in,fininfra/insurer_general,United India Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",homepage
+email.uiic.co.in,fininfra/insurer_general,United India Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mail.uiic.co.in,fininfra/insurer_general,United India Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mail
+mobile.uiic.co.in,fininfra/insurer_general,United India Insurance,IN,"SECONDARY: curated list of regulators/FMIs/insurers (IRDAI top-10 by premium, 2026-12-07)",mobile-backend

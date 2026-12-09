@@ -1,0 +1,47 @@
+{
+ "Y_sector": {
+  "cdn_fronted_web": [
+   0.71,
+   1.21
+  ],
+  "india_fintech_pa": [
+   1.7,
+   1.08
+  ],
+  "india_private_bank": [
+   1.95,
+   1.02
+  ],
+  "global_bank": [
+   1.65,
+   1.09
+  ],
+  "india_gov_central": [
+   4.46,
+   0.81
+  ],
+  "india_psu_bank": [
+   5.37,
+   0.72
+  ],
+  "india_self_hosted": [
+   7.1,
+   0.58
+  ],
+  "india_gov_state": [
+   7.48,
+   0.56
+  ]
+ },
+ "logistic_fits": {
+  "cloudflare_clients": [
+   1.1555635286359918,
+   -1.2504812785892743
+  ],
+  "domcop_top1m_panel": [
+   1.1033786380881132,
+   -0.8571655443747278
+  ]
+ },
+ "k_web": 1.1294710833620525
+}

@@ -1,0 +1,247 @@
+scheme_id,name,cohort,submission_date,n_authors,n_institutions,has_industry_author,has_prior_pq_designer,country_lead,assumption_ref_year,assumption_age_years,assumption_novel,n_parameter_sets,lowest_claimed_category,has_security_proof,proof_model,spec_pages,has_reference_code,has_constant_time_impl_claim,pk_bytes,sig_or_ct_bytes,design_type,design_pattern,feature_confidence
+addsig-cross,CROSS,NIST-ADDSIG,2023-06-01,14,8,no,yes,IT,2020,3,no,18,1,yes,ROM,59,yes,yes,77,unknown,SIG,"Fiat-Shamir of 5-round ZK proof for restricted syndrome decoding (R-SDP, R-SDP(G))",medium
+addsig-enhanced-pqsigrm,Enhanced pqsigRM,NIST-ADDSIG,2023-06-01,5,4,yes,yes,KR,2001,22,no,3,1,no,none,28,yes,yes,unknown,unknown,SIG,"CFS-like hash-and-sign on (U/U+V) modified Reed-Muller codes, small-weight syndromes",medium
+addsig-fuleeca,FuLeeca,NIST-ADDSIG,2023-06-01,9,1,no,no,DE,2022,1,yes,3,1,partial,ROM,29,yes,yes,unknown,unknown,SIG,Hash-and-sign on quasi-cyclic Lee-metric codes with concentration step,high
+addsig-less,LESS,NIST-ADDSIG,2023-06-01,13,6,no,yes,US,1997,26,no,9,1,yes,ROM,37,yes,yes,unknown,unknown,SIG,Fiat-Shamir on GMW sigma protocol for linear code equivalence,medium
+addsig-meds,MEDS,NIST-ADDSIG,2023-06-01,8,7,no,yes,US,2022,1,yes,3,1,yes,ROM,29,yes,yes,9923,9896,SIG,Fiat-Shamir on matrix code equivalence (MCE) group-action identification,medium
+addsig-wave,Wave,NIST-ADDSIG,2023-06-01,6,6,yes,yes,FR,2018,5,no,3,1,yes,ROM,51,yes,yes,unknown,822,SIG,GPV-style hash-and-sign with (U/U+V) ternary codes and large-weight decoding,medium
+addsig-sqisign,SQIsign,NIST-ADDSIG,2023-06-01,15,12,yes,yes,FR,2006,17,no,3,1,partial,ROM,67,yes,yes,64,177,SIG,"Isogeny identification protocol via endomorphism-ring knowledge, Fiat-Shamir",high
+addsig-eaglesign,EagleSign,NIST-ADDSIG,2023-06-01,6,2,no,no,SN,2012,11,yes,3,2,partial,ROM,40,yes,yes,unknown,unknown,SIG,Fiat-Shamir without aborts over Module-LWE + Module-NTRU,low
+addsig-eht,EHTv3 and EHTv4,NIST-ADDSIG,2023-06-01,2,1,no,no,NO,1996,27,yes,2,1,no,none,27,yes,no,unknown,unknown,SIG,Hash-and-sign trapdoor on q-ary lattices with tiny modulus q=47,low
+addsig-haetae,HAETAE,NIST-ADDSIG,2023-06-01,10,5,yes,yes,KR,2012,11,no,3,2,yes,ROM,35,yes,yes,992,1474,SIG,"Fiat-Shamir with aborts, bimodal hyperball rejection, Module-LWE/SIS",high
+addsig-hawk,HAWK,NIST-ADDSIG,2023-06-01,10,7,yes,yes,NL,2021,2,yes,3,1,yes,ROM,68,yes,yes,1024,555,SIG,"Lattice isomorphism (module LIP, rank 2) hash-and-sign with Gaussian-free sampling",high
+addsig-hufu,HuFu,NIST-ADDSIG,2023-06-01,8,5,no,yes,CN,2005,18,no,3,1,yes,ROM,18,yes,no,unknown,unknown,SIG,GPV hash-and-sign on unstructured LWE/SIS with gadget trapdoor (HuFu),high
+addsig-raccoon,Raccoon,NIST-ADDSIG,2023-06-01,8,5,yes,yes,FR,2012,11,no,3,1,yes,ROM,85,yes,yes,2256,11524,SIG,"Masking-friendly Fiat-Shamir without aborts, Module-LWE/SIS",high
+addsig-squirrels,SQUIRRELS,NIST-ADDSIG,2023-06-01,4,3,yes,yes,FR,1996,27,yes,2,1,partial,ROM,59,yes,no,unknown,1019,SIG,GPV hash-and-sign over unstructured co-cyclic lattices,high
+addsig-biscuit,Biscuit,NIST-ADDSIG,2023-06-01,4,4,yes,yes,FR,2023,0,yes,6,1,yes,ROM,42,yes,yes,unknown,unknown,SIG,MPCitH with PowAff2 structured quadratic system (one multiplication per equation),high
+addsig-mira,MIRA,NIST-ADDSIG,2023-06-01,11,7,yes,yes,FR,1999,24,no,6,1,yes,ROM,32,yes,yes,unknown,unknown,SIG,MPCitH (hypercube / additive sharing) for MinRank,high
+addsig-mirith,MiRitH,NIST-ADDSIG,2023-06-01,8,2,no,no,AE,1999,24,no,6,1,yes,ROM,51,yes,yes,unknown,unknown,SIG,MPCitH (hypercube) for MinRank (MiRitH),high
+addsig-mirath,Mirath (MIRA + MiRitH merger),NIST-ADDSIG,2023-06-01,18,8,yes,yes,FR,1999,24,no,unknown,1,yes,ROM,unknown,yes,unknown,unknown,unknown,SIG,"Merger of MIRA and MiRitH, MinRank TCitH (round-2 design)",low
+addsig-mqom,MQOM,NIST-ADDSIG,2023-06-01,2,2,yes,yes,FR,1988,35,no,unknown,1,yes,ROM,45,yes,no,unknown,unknown,SIG,MPCitH for random MQ systems with n=m,high
+addsig-perk,PERK,NIST-ADDSIG,2023-06-01,12,3,no,yes,AE,1989,34,no,12,1,yes,ROM,47,yes,yes,unknown,unknown,SIG,MPCitH for permuted kernel problem (PKP),high
+addsig-ryde,RYDE,NIST-ADDSIG,2023-06-01,11,7,yes,yes,FR,1991,32,no,6,1,yes,ROM,32,yes,yes,86,unknown,SIG,MPCitH for rank syndrome decoding (RSD/RSDS),high
+addsig-sdith,SDitH,NIST-ADDSIG,2023-06-01,12,9,yes,yes,FR,1978,45,no,12,1,yes,ROM,58,yes,no,unknown,unknown,SIG,MPCitH for syndrome decoding with threshold/split variants,high
+addsig-3wise,3WISE,NIST-ADDSIG,2023-06-01,unknown,unknown,unknown,unknown,unknown,2023,0,yes,unknown,2,no,none,20,yes,no,unknown,unknown,SIG,Inverting cubic element-wise map hidden by linear layers,low
+addsig-dme-sign,DME-Sign,NIST-ADDSIG,2023-06-01,2,1,no,yes,ES,2017,6,no,3,1,no,none,33,yes,no,unknown,unknown,SIG,DME (double exponentiation) trapdoor with PSS padding signature,high
+addsig-hppc,HPPC,NIST-ADDSIG,2023-06-01,unknown,unknown,unknown,unknown,unknown,2023,0,yes,unknown,2,no,none,30,yes,no,unknown,unknown,SIG,"HFE-type Dembowski-Ostrom central map, signature (HPPC)",low
+addsig-mayo,MAYO,NIST-ADDSIG,2023-06-01,5,5,yes,yes,CH,1999,24,yes,4,1,partial,ROM,35,yes,yes,1168,321,SIG,"Whipped (small-key) UOV with mini-UOV public map, hash-and-sign",high
+addsig-prov,PROV,NIST-ADDSIG,2023-06-01,3,2,no,no,FR,1999,24,yes,unknown,1,yes,ROM,23,yes,no,unknown,unknown,SIG,Provable UOV variant with BUFF-style proof,low
+addsig-qr-uov,QR-UOV,NIST-ADDSIG,2023-06-01,7,4,yes,yes,JP,1999,24,yes,unknown,1,partial,ROM,49,yes,yes,unknown,unknown,SIG,UOV over quotient rings (QR-UOV) with block structure,high
+addsig-snova,SNOVA,NIST-ADDSIG,2023-06-01,9,3,no,yes,TW,1999,24,yes,12,1,partial,ROM,47,yes,no,1016,248,SIG,"UOV over non-commutative matrix ring F_q[S], block structure",high
+addsig-tuov,TUOV,NIST-ADDSIG,2023-06-01,10,4,no,yes,CN,1999,24,yes,unknown,1,partial,ROM,33,yes,yes,unknown,unknown,SIG,Triangular UOV central map,high
+addsig-uov,UOV,NIST-ADDSIG,2023-06-01,11,8,no,yes,TW,1999,24,no,12,1,yes,ROM,42,yes,yes,278432,96,SIG,"Unbalanced Oil-Vinegar with salt, UOV classic/pkc/pkc+skc",high
+addsig-vox,VOX,NIST-ADDSIG,2023-06-01,6,4,yes,yes,FR,1999,24,yes,unknown,1,no,none,26,yes,no,unknown,unknown,SIG,UOV with hat-plus random quadratics and quotient-ring compression (VOX),low
+addsig-aimer,AIMer,NIST-ADDSIG,2023-06-01,10,3,yes,yes,KR,2022,1,yes,12,1,yes,ROM,57,yes,yes,32,unknown,SIG,MPCitH (BN++) with AIM one-way function (Mersenne power maps),high
+addsig-ascon-sign,Ascon-Sign,NIST-ADDSIG,2023-06-01,8,4,yes,no,IN,1979,44,no,unknown,1,yes,standard,21,yes,no,32,7856,SIG,SPHINCS+ v3.1 framework instantiated with Ascon-Hash/XOF,medium
+addsig-faest,FAEST,NIST-ADDSIG,2023-06-01,11,8,no,yes,DK,2007,16,no,24,1,yes,ROM,92,yes,no,32,5006,SIG,VOLE-in-the-head signature from AES one-wayness (FAEST),high
+addsig-sphincs-alpha,SPHINCS-alpha,NIST-ADDSIG,2023-06-01,3,1,no,no,CN,1979,44,no,12,1,yes,standard,43,yes,yes,32,unknown,SIG,SPHINCS+ framework with constant-sum WOTS+/FORS (SPHINCS-alpha),medium
+addsig-alteq,ALTEQ,NIST-ADDSIG,2023-06-01,7,6,yes,yes,AU,2022,1,yes,6,1,yes,ROM,34,yes,no,unknown,unknown,SIG,Fiat-Shamir on GMW sigma protocol for alternating trilinear form equivalence,high
+addsig-emle-sig-2.0,eMLE-Sig 2.0,NIST-ADDSIG,2023-06-01,2,1,no,yes,AU,2023,0,yes,3,1,no,none,22,yes,yes,unknown,unknown,SIG,Embedded multilayer equations over Z[x]/(x^n-1) signature,high
+addsig-kaz-sign,KAZ-SIGN,NIST-ADDSIG,2023-06-01,7,4,yes,yes,MY,2022,1,yes,3,1,no,none,27,yes,no,unknown,unknown,SIG,Second-order discrete logarithm g^(Q^x) mod N based signature,medium
+addsig-preon,Preon,NIST-ADDSIG,2023-06-01,14,5,yes,yes,TW,2019,4,no,6,1,yes,ROM,50,yes,no,32,unknown,SIG,"AES one-wayness proven with Aurora (FRI-based IOP), Fiat-Shamir",medium
+addsig-xifrat1-sign.i,Xifrat1-Sign.I,NIST-ADDSIG,2023-06-01,1,1,yes,no,CN,2023,0,yes,1,3,no,none,12,yes,yes,unknown,unknown,SIG,Random restricted commutative quasigroup with mixing layers (Xifrat1),low
+kpqc-ipcc,IPCC,KpqC,2022-10-31,3,1,no,no,KR,2022,0,yes,3,unknown,no,none,unknown,yes,unknown,unknown,unknown,KEM,Graph-based multivariate PKE using perfect dominating sets of 3-regular graphs,low
+kpqc-layered-rollo-i,Layered ROLLO-I,KpqC,2022-10-31,3,2,no,yes,KR,2013,9,no,3,1,partial,ROM,12,yes,no,unknown,unknown,KEM,ROLLO-I variant with blockwise interleaved ideal LRPC codes,high
+kpqc-ntru-plus,NTRU+,KpqC,2022-10-31,2,1,no,yes,KR,1996,26,no,4,1,yes,QROM,37,yes,unknown,864,864,KEM,"NTRU+ KEM with simple encoding, FO-type transform (NTRU/Ring-LWE)",medium
+kpqc-paloma,PALOMA,KpqC,2022-10-31,6,1,no,no,KR,1978,44,no,3,1,partial,ROM,53,yes,yes,unknown,unknown,KEM,Niederreiter KEM with binary separable Goppa codes (PALOMA),low
+kpqc-redog,REDOG,KpqC,2022-10-31,7,5,yes,yes,KR,1991,31,no,3,1,partial,ROM,12,yes,no,unknown,unknown,KEM,Two-layer rank-metric (Gabidulin/LRPC) PKE (REDOG),high
+kpqc-smaug,SMAUG,KpqC,2022-10-31,7,3,yes,yes,KR,2012,10,no,3,1,yes,QROM,24,yes,yes,672,672,KEM,"Module-LWE+Module-LWR KEM with sparse ternary secrets, FO",high
+kpqc-tiger,TiGER,KpqC,2022-10-31,5,2,no,no,KR,2010,12,no,3,1,yes,ROM,19,yes,yes,unknown,unknown,KEM,"Ring-LWE+Ring-LWR KEM with sparse ternary secrets, D2 encoding",medium
+kpqc-smaug-t,SMAUG-T,KpqC,2023-12-07,13,3,yes,yes,KR,2012,11,no,3,1,yes,QROM,35,yes,yes,672,672,KEM,SMAUG+TiGER merger: Module-LWE/LWR KEM with sparse ternary secrets,medium
+kpqc-aimer,AIMer,KpqC,2022-10-31,11,3,yes,yes,KR,2022,0,yes,12,1,yes,ROM,37,yes,no,32,unknown,SIG,MPCitH (BN++) with AIM one-way function (v1),high
+kpqc-enhanced-pqsigrm,Enhanced pqsigRM,KpqC,2022-10-31,5,3,yes,yes,KR,2001,21,no,3,1,no,none,22,yes,no,unknown,unknown,SIG,CFS-like hash-and-sign on (U/U+V) modified Reed-Muller codes,high
+kpqc-fibs,FIBS,KpqC,2022-10-31,3,2,yes,yes,KR,2006,16,no,3,1,partial,ROM,24,yes,no,unknown,unknown,SIG,Isogeny-based (CGL) hash functions inside SPHINCS+-like WOTS+/FORS,high
+kpqc-gcksign,GCKSign,KpqC,2022-10-31,5,5,no,yes,KR,2002,20,no,unknown,unknown,partial,ROM,26,yes,no,unknown,unknown,SIG,Fiat-Shamir signature from generalized compact knapsack problem (GCK),high
+kpqc-haetae,HAETAE,KpqC,2022-10-31,10,5,yes,yes,KR,2012,10,no,3,2,yes,ROM,35,yes,yes,992,1474,SIG,"Fiat-Shamir with aborts, bimodal hyperball rejection, Module-LWE/SIS",high
+kpqc-mq-sign,MQ-Sign,KpqC,2022-10-31,3,1,no,yes,KR,1999,23,yes,12,1,no,none,19,yes,yes,unknown,unknown,SIG,UOV with sparse/row-shifted central map (MQ-Sign variants),high
+kpqc-ncc-sign,NCC-Sign,KpqC,2022-10-31,3,1,no,yes,KR,2010,12,yes,3,1,partial,ROM,25,yes,yes,unknown,unknown,SIG,Fiat-Shamir with aborts over non-cyclotomic trinomial rings,high
+kpqc-peregrine,Peregrine,KpqC,2022-10-31,4,3,no,yes,KR,1996,26,no,2,1,partial,ROM,21,yes,no,unknown,unknown,SIG,Falcon variant with centered-binomial sampler (NTRU hash-and-sign),high
+kpqc-solmae,SOLMAE,KpqC,2022-10-31,7,6,yes,yes,KR,1996,26,no,2,1,partial,ROM,23,yes,yes,unknown,unknown,SIG,"NTRU hash-and-sign (Mitaka/Falcon hybrid sampler, new key generation)",high
+ngcc-aigis-sig-plus,Aigis-Sig+,NGCC,2026-06-30,15,7,yes,yes,CN,2012,14,no,3,1,yes,QROM,91,yes,yes,928,2015,SIG,"Fiat-Shamir with aborts over asymmetric MLWE/MSIS (AMLWE/AMSIS), uniform sampling, n=512 q=4171777",medium
+ngcc-bit,BIT,NGCC,2026-06-30,13,3,no,yes,CN,2012,14,no,3,1,yes,ROM,39,yes,no,1264,1440,SIG,"Fiat-Shamir with aborts, bimodal parabolic distribution, MLWE/MSIS, hint compression",medium
+ngcc-cedrus-plus-c,CEDRUS+C,NGCC,2026-06-30,4,unknown,no,no,CN,1979,47,no,8,1,partial,standard,53,yes,no,40,9460,SIG,"Stateless hash-based, SPHINCS+-like hypertree with FORS+C and WOTS+C counter-grinding, SM3",low
+ngcc-cedrus-alpha,CEDRUSα,NGCC,2026-06-30,4,unknown,no,no,CN,1979,47,no,8,1,partial,standard,53,yes,no,40,10300,SIG,"Stateless hash-based, SPHINCS+-like hypertree with FORS+/WOTS variants, SM3",low
+ngcc-chinith,Chinith,NGCC,2026-06-30,5,1,yes,no,CN,2007,19,no,14,1,yes,QROM,126,yes,no,32,5056,SIG,"VOLE-in-the-Head over symmetric block-cipher OWF (SM4, uBlock, Vistrutah), QuickSilver, FAEST-like",low
+ngcc-compass-sig,COMPASS-SIG,NGCC,2026-06-30,9,2,yes,no,CN,2012,14,no,4,1,yes,ROM,31,yes,yes,1664,2080,SIG,"Fiat-Shamir with aborts over Module-LWE/SelfTargetMSIS, uniform-error LWE, deterministic rejection",medium
+ngcc-cs,CS,NGCC,2026-06-30,7,3,no,no,CN,2012,14,no,3,1,yes,ROM,40,yes,yes,976,1548,SIG,"Bimodal Fiat-Shamir with aborts, integer-only sampling, module lattices",low
+ngcc-darts,DARTS,NGCC,2026-06-30,7,unknown,no,no,CN,2012,14,no,3,1,yes,ROM,31,yes,no,1120,1449,SIG,"Fiat-Shamir with aborts, bimodal self-target MSIS, MNLWE (noise-flooded MLWE) instead of Gaussians",low
+ngcc-dove,DOVE,NGCC,2026-06-30,3,unknown,no,yes,CN,1999,27,yes,6,1,yes,ROM,27,yes,no,191646,136,SIG,"Multivariate Oil-and-Vinegar variant (double OV), hash-and-sign with salt, MQ",low
+ngcc-facto-dsa,Facto-DSA,NGCC,2026-06-30,1,1,no,no,ES,2025,1,yes,3,1,yes,ROM,58,yes,no,40040,40,SIG,"Multivariate hash-and-sign, cubic public map hidden by polynomial multiplication over Fq[t], factorisation trapdoor",low
+ngcc-flextree,FlexTree,NGCC,2026-06-30,4,3,no,no,CN,1979,47,no,4,1,partial,standard,66,yes,no,40,9580,SIG,"Stateless hash-based, SPHINCS+-like FlexTree hypertree with WOTS+C/FORS variants, SM3",low
+ngcc-galas,Galas Signature Scheme,NGCC,2026-06-30,8,2,no,no,CN,2025,1,yes,8,1,partial,QROM,51,yes,no,40,4812,SIG,"VOLE-in-the-Head with new Galas degree-3 OWF over GF(2^lambda), FAEST-style",medium
+ngcc-greatwall,GreatWall Signature Algorithm,NGCC,2026-06-30,5,2,no,no,CN,2025,1,yes,4,1,yes,QROM,63,yes,no,unknown,unknown,SIG,"VOLE-in-the-Head proof of knowledge of preimage under new Pylon OWF, Fiat-Shamir",medium
+ngcc-lynxer,Lynxer,NGCC,2026-06-30,12,8,no,yes,CN,2025,1,yes,8,1,yes,QROM,134,yes,yes,40,4607,SIG,"VOLE-in-the-Head signature from Lynx (new multivariate-quadratic-like symmetric primitive), s/f variants",medium
+ngcc-morning-atlas,MORNING-ATLAS,NGCC,2026-06-30,13,unknown,no,yes,IN,2012,14,no,4,1,yes,ROM,61,yes,yes,1328,2081,SIG,"Fiat-Shamir with aborts over Module-LWR/MSIS, power-of-two moduli",low
+ngcc-octarine,Octarine,NGCC,2026-06-30,10,7,yes,yes,BE,2012,14,no,3,1,yes,ROM,53,yes,no,1344,2564,SIG,"Fiat-Shamir with aborts over module lattices, small-secret uniform sampling; shared KEM+DSA ARCANE-Octarine",medium
+ngcc-ops,OPS Digital Signature Algorithm,NGCC,2026-06-30,9,unknown,yes,yes,CN,2012,14,no,3,1,yes,QROM,28,yes,no,2560,4349,SIG,"Fiat-Shamir with aborts over Module-LWE/SIS, n=512 q=67104769",low
+ngcc-origami,Origami,NGCC,2026-06-30,10,1,no,no,CN,1999,27,yes,4,1,yes,ROM,56,yes,no,2996,116,SIG,"Multivariate Oil-and-Vinegar derivative over F16 with hidden partitions, compact seed+residual public key",low
+ngcc-phoenix,Phoenix,NGCC,2026-06-30,12,unknown,no,no,CN,1979,47,no,6,1,yes,standard,51,yes,no,32,6252,SIG,"Stateless hash-based, SPHINCS+-like with generalized WOTS+C checksum and FORS; SHAKE and SM3 instantiations",low
+ngcc-qing-luan,Qing Luan,NGCC,2026-06-30,5,1,no,no,CN,2020,6,no,4,1,yes,ROM,25,yes,yes,77,18720,SIG,"MPC-in-the-Head Fiat-Shamir over restricted syndrome decoding (CROSS-RSDP), SM3",low
+ngcc-resolved-alpha,ReSolveD-α,NGCC,2026-06-30,9,5,no,yes,CN,2003,23,no,8,1,yes,QROM,132,yes,yes,121,5307,SIG,"VOLE-in-the-Head over regular syndrome decoding (RSD), s/f variants",medium
+ngcc-rhyme,Rhyme,NGCC,2026-06-30,12,unknown,no,no,CN,2012,14,no,unknown,1,unknown,unknown,unknown,yes,unknown,unknown,unknown,SIG,Module lattice (Fiat-Shamir / hash-and-sign hybrid; secret basis),low
+ngcc-shuttle,Shuttle,NGCC,2026-06-30,12,6,no,no,CN,2012,14,no,3,1,yes,QROM,109,yes,yes,1264,1183,SIG,"Bimodal Fiat-Shamir with aborts over MLWE/MSIS, rejection-free iterative sampling, stretch-and-compress",medium
+ngcc-sigurd,Sigurd,NGCC,2026-06-30,6,2,no,no,CN,2003,23,no,3,1,yes,ROM,57,yes,no,112,25108,SIG,"MPC-in-the-Head/IOP-style Fiat-Shamir over regular syndrome decoding, SM3",low
+ngcc-sqisign2d2,SQIsign2D2,NGCC,2026-06-30,8,4,no,no,CN,2006,20,no,8,1,yes,ROM,117,yes,no,65,168,SIG,"Isogeny-based SQIsign2D variant, Fiat-Shamir via quaternion/2D isogeny with hints",low
+ngcc-sqisign2d-push-half,SQIsign2D-push1/2,NGCC,2026-06-30,12,7,no,no,CN,2006,20,no,4,1,yes,ROM,59,yes,no,64,150,SIG,"Isogeny-based SQIsign2D-push, Fiat-Shamir with hints, Sigma protocol",low
+ngcc-sqisigntriangle,SQIsignTriangle,NGCC,2026-06-30,8,2,no,no,CN,2006,20,no,4,1,yes,ROM,63,yes,yes,65,204,SIG,"Isogeny-based, Fiat-Shamir with hints, triangle-shaped framework, endomorphism ring assumption",low
+ngcc-sydo,SYDO,NGCC,2026-06-30,11,1,no,no,CN,2003,23,no,6,1,yes,QROM,65,yes,no,80,5428,SIG,"VOLE-in-the-Head over regular syndrome decoding with unified modeling framework, s/f variants",low
+ngcc-tins,Tins,NGCC,2026-06-30,4,unknown,no,no,CN,1988,38,no,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,SIG,MQ (MPC-in-the-head),low
+ngcc-trine,TRINE,NGCC,2026-06-30,10,7,no,yes,CN,2022,4,no,6,1,partial,none,23,yes,no,16004,3124,SIG,"Fiat-Shamir over GMW-style group-action identification (tensor/matrix group action), corank-one projective responses",medium
+ngcc-tsuov,TSUOV,NGCC,2026-06-30,5,unknown,no,yes,CN,1999,27,yes,3,1,yes,ROM,41,yes,no,778,896,SIG,"Multivariate Unbalanced Oil-and-Vinegar with tensor structure, hash-and-sign with salt",low
+ngcc-uvw-sig,UVW signature,NGCC,2026-06-30,6,3,no,no,CN,2018,8,yes,3,1,yes,ROM,38,yes,yes,5897612,1244,SIG,"Code-based hash-and-sign/Fiat-Shamir variant with large pseudorandom-matrix public key, SM3",medium
+ngcc-vdoo,VDOO: Vinegar-Diagonal-Oil-Oil,NGCC,2026-06-30,9,unknown,yes,yes,IN,1999,27,yes,unknown,1,unknown,unknown,unknown,yes,unknown,unknown,unknown,SIG,UOV family (Vinegar-Diagonal-Oil-Oil),low
+ngcc-yuanyang-dsa,YuanYang.DSA,NGCC,2026-06-30,9,unknown,yes,yes,FR,1996,30,no,3,1,yes,ROM,40,yes,no,738,561,SIG,"GPV-style NTRU hash-and-sign with Gaussian sampling (Mitaka/Antrag-like trapdoor), R-ISIS",low
+ngcc-aigis-enc-plus,Aigis-Enc+,NGCC,2026-06-30,15,7,yes,yes,CN,2012,14,no,3,1,yes,QROM,61,yes,yes,656,896,KEM,"Module/plain-LWE LPR-style KEM with compression, FO transform (ROM and QROM proofs)",medium
+ngcc-amoeba,Amoeba,NGCC,2026-06-30,5,unknown,no,no,CN,2010,16,no,5,1,yes,QROM,32,yes,no,784,1047,KEM,Flexible RLWE (cyclotomic subring) LPR-style KEM with FO transform and error correction,low
+ngcc-bag-loong,BAG-Loong,NGCC,2026-06-30,5,unknown,no,no,CN,1991,35,yes,4,1,yes,QROM,26,yes,no,2500,3055,KEM,"Rank-metric (blended-block errors, augmented Gabidulin codes) PKE with salted FO transform",low
+ngcc-bag-piglet,BAG-Piglet,NGCC,2026-06-30,4,unknown,no,no,CN,1991,35,yes,4,1,yes,QROM,25,yes,no,522,1011,KEM,"Rank-metric (block errors, augmented Gabidulin codes) PKE with salted FO transform",low
+ngcc-bike-mlthre,BIKE-MLThre,NGCC,2026-06-30,6,1,no,no,CN,2013,13,no,3,1,partial,ROM,37,yes,yes,1541,unknown,KEM,"BIKE-style QC-MDPC KEM with ML-assisted bit-flipping threshold decoder, FO implicit rejection",low
+ngcc-bra,BRA,NGCC,2026-06-30,11,unknown,no,yes,CN,1991,35,no,3,1,yes,ROM,35,yes,yes,1078,2092,KEM,"Rank-metric ideal-code KEM with AG codes, salted FO transform",low
+ngcc-brqc,BRQC,NGCC,2026-06-30,11,unknown,no,yes,CN,1991,35,no,3,1,yes,ROM,34,yes,yes,1954,3844,KEM,"Rank-metric ideal-code KEM (quasi-cyclic variant), salted FO transform",low
+ngcc-bw-kem,BW-KEM,NGCC,2026-06-30,13,unknown,no,yes,CN,2012,14,no,4,1,yes,QROM,35,yes,yes,784,768,KEM,"Module-LWE LPR-style KEM with Barnes-Wall nested lattice coding, FO transform",low
+ngcc-cheetahkem,CheetahKEM,NGCC,2026-06-30,1,1,no,yes,CN,2012,14,no,4,1,yes,QROM,28,yes,no,832,864,KEM,"Module-LWE KEM over Z_7681[X]/(X^640+1) with NTT, FO transform (tight ROM, non-tight QROM)",low
+ngcc-c-multi-ur-ag,C-Multi-UR-AG,NGCC,2026-06-30,11,unknown,no,yes,CN,1991,35,no,3,1,yes,ROM,33,yes,yes,3866,7332,KEM,"Rank-metric multi-UR-AG code KEM, salted FO transform with implicit rejection",low
+ngcc-compass-kem,COMPASS-KEM,NGCC,2026-06-30,9,2,yes,no,CN,2012,14,no,4,1,yes,QROM,31,yes,no,672,768,KEM,"Module-LWE/biased-MLWE LPR-style KEM with ring modulus switching, FO transform",medium
+ngcc-ctl,CTL Algorithm,NGCC,2026-06-30,11,unknown,no,no,CN,1996,30,no,3,1,yes,ROM,58,yes,no,521,473,KEM,"NTRU-lattice + Ring-LWR compact KEM with deterministic rounding, FO transform",low
+ngcc-dkem,DKEM (Ding Key Encapsulation),NGCC,2026-06-30,12,unknown,no,no,CN,2012,14,no,3,1,yes,ROM,64,yes,yes,800,800,KEM,"Module-LWE KEM built on Ding key exchange (DKE) reconciliation, FO transform",low
+ngcc-dtru,DTRU,NGCC,2026-06-30,10,unknown,yes,yes,CN,1996,30,yes,7,1,yes,QROM,23,yes,yes,972,729,KEM,"NTRU+Ring-LWE dual-assumption KEM on tricyclotomic rings (plus prime-ring DTRU-Prime), FO transform",low
+ngcc-flit,FLIT,NGCC,2026-06-30,6,3,no,no,CN,1996,30,no,3,1,yes,QROM,24,yes,no,615,512,KEM,"NTRU/RLWE-style lattice KEM with compact encoding, modified FO transform",low
+ngcc-hare,HARE,NGCC,2026-06-30,10,5,no,no,CN,2005,21,no,6,1,partial,QROM,22,yes,no,2025,3608,KEM,"HQC-style code-based KEM with shortened RS + RM concatenated codes and covering-code compression, salted FO",medium
+ngcc-hep-qc,Hybrid Equivalent Punctured and Quasi-Cyclic,NGCC,2026-06-30,6,1,no,no,CN,2005,21,no,4,1,partial,QROM,34,yes,no,285889,4433,KEM,"Quasi-cyclic code KEM with punctured hybrid codes (HQC-like), salted FO",low
+ngcc-loongkem,LoongKEM,NGCC,2026-06-30,1,1,no,yes,CN,2010,16,yes,4,1,yes,QROM,33,yes,no,1472,1512,KEM,"Structured-LWE KEM over Mersenne prime q=8191, FO transform (tight ROM, non-tight QROM)",low
+ngcc-lore,Lore,NGCC,2026-06-30,12,unknown,no,yes,CN,2012,14,yes,4,1,yes,QROM,36,yes,no,545,641,KEM,"LWE/LWR-style KEM with rounding sets and ECC, FO transform (Q)ROM",low
+ngcc-mamba-frost,MAMBA-Frost,NGCC,2026-06-30,5,3,no,no,CN,2025,1,yes,5,1,yes,QROM,33,yes,yes,5152,5192,KEM,"Plain-LWQ (learning with quantization, lattice-quantizer message coding) KEM with FO transform",medium
+ngcc-mamba-viper,MAMBA-Viper,NGCC,2026-06-30,6,3,no,no,CN,2025,1,yes,5,1,yes,QROM,38,yes,yes,608,736,KEM,Module-LWQ (module learning with quantization) KEM with FO transform,medium
+ngcc-mithril,Mithril,NGCC,2026-06-30,10,7,yes,yes,BE,2012,14,yes,3,1,yes,QROM,49,yes,yes,944,928,KEM,"Radical-extension ring/module LWR KEM (no NTT, deterministic rounding), FO transform",medium
+ngcc-mito,Mito,NGCC,2026-06-30,8,3,no,no,CN,2009,17,no,9,1,yes,QROM,56,yes,no,unknown,unknown,KEM,"Quasi-dyadic code-based KEM (QDSD) with FHT/RS decoding, salted FO",low
+ngcc-morning-scabbard,MORNING-Scabbard,NGCC,2026-06-30,14,unknown,no,yes,IN,2012,14,no,3,1,yes,QROM,31,yes,yes,736,760,KEM,"Module-LWR KEM with power-of-two moduli and 2D-lattice (Minal) message encoding, FO transform",low
+ngcc-nev,NEV,NGCC,2026-06-30,15,7,yes,yes,CN,1996,30,no,9,1,yes,QROM,98,yes,no,672,672,KEM,"NTRU-style/ sspRLWE KEM with fixed NTT modulus, CCA in QROM without implicit rejection",low
+ngcc-nss-hqc,NSS-HQC,NGCC,2026-06-30,12,1,no,no,CN,2005,21,no,4,1,yes,QROM,53,yes,yes,3713,5153,KEM,"HQC-style code-based KEM (RM/RS concatenated) with ciphertext quantization, salted FO",medium
+ngcc-ntre,NTRE Key Encapsulation Mechanism,NGCC,2026-06-30,10,unknown,no,no,CN,1996,30,no,3,1,yes,QROM,43,yes,no,972,972,KEM,"NTRU-encrypt-style KEM, plaintext-aware double-message transform, ROM/QROM proofs",low
+ngcc-oaep-ntru,OAEP-NTRU,NGCC,2026-06-30,4,1,no,no,CN,1996,30,no,3,1,yes,QROM,48,yes,no,1053,1085,KEM,NTRU-based KEM using OAEP-style transform (no re-encryption) with ATIF/NTT trinary ring,medium
+ngcc-polar-kem,Polar-KEM,NGCC,2026-06-30,3,unknown,no,no,CN,unknown,unknown,yes,unknown,1,unknown,unknown,unknown,yes,unknown,unknown,unknown,KEM,polar-code-defined lattice,low
+ngcc-polarlac,PolarLAC,NGCC,2026-06-30,12,4,no,yes,CN,2012,14,no,4,1,partial,ROM,44,yes,yes,530,640,KEM,"Module-LWE KEM with polar-code error correction (PolarLAC), FO variant",medium
+ngcc-qimen-pike,QIMEN-PIKE,NGCC,2026-06-30,15,6,no,yes,CN,2022,4,no,3,1,yes,QROM,120,yes,yes,405,602,KEM,"Isogeny-based PKE/KEM (PIKE) using higher-dimensional isogenies, FO transform",low
+ngcc-qctm,Quasi-Cyclic Twisted McEliece Key Encapsulation Mechanism,NGCC,2026-06-30,7,unknown,no,no,CN,1978,48,yes,3,1,no,none,25,yes,no,167919,640,KEM,Niederreiter-type KEM from quasi-cyclic twisted Goppa codes (McEliece family),low
+ngcc-qube,QUBE,NGCC,2026-06-30,4,unknown,no,no,CN,2005,21,no,5,1,yes,QROM,27,yes,no,3294,3287,KEM,"HQC-style quasi-cyclic code KEM with unbalanced multi-block errors and RM/RS concatenated codes, FO",low
+ngcc-rudraksh2,Rudraksh2,NGCC,2026-06-30,15,unknown,no,yes,IN,2012,14,no,6,1,yes,QROM,33,yes,yes,880,912,KEM,"Module-LWE KEM, Kyber-like with larger/alternative primes and 2D-lattice encoding, tweaked FO",low
+ngcc-scloud-plus,Scloud+,NGCC,2026-06-30,6,6,no,yes,CN,2005,21,no,3,1,yes,ROM,33,yes,no,6096,6160,KEM,"Unstructured plain-LWE KEM (FrodoKEM-like) with lattice-code compression, FO with implicit rejection",medium
+ngcc-trike,TRIKE,NGCC,2026-06-30,6,5,no,no,CN,2013,13,no,6,1,partial,ROM,35,yes,yes,unknown,unknown,KEM,BIKE-style QC-MDPC bit-flipping KEM with implicit-rejection FO,medium
+ngcc-triq-kem,TriQ-KEM,NGCC,2026-06-30,6,unknown,no,yes,CN,2005,21,no,4,1,partial,ROM,42,yes,yes,2054,4086,KEM,"HQC-style quasi-cyclic KEM with RS-RM concatenated code and bounded-density rejection sampling, FO implicit rejection",low
+ngcc-uvw-kem,UVW Key Encapsulation Mechanism,NGCC,2026-06-30,6,3,no,no,CN,2018,8,yes,3,1,yes,ROM,34,yes,no,208013,1032,KEM,"Code-based (general decoding/code distinguishing) PKE with FO, very large pk",medium
+ngcc-weaver,Weaver,NGCC,2026-06-30,9,3,no,no,CN,2012,14,no,3,1,partial,ROM,56,yes,yes,752,816,KEM,"Module-LWR-style lattice KEM with concatenated ECC and layered DFR analysis, FO variant",medium
+ngcc-yuanyang-kem,YuanYang.KEM,NGCC,2026-06-30,9,unknown,yes,yes,FR,1996,30,no,3,1,yes,QROM,23,yes,yes,unknown,unknown,KEM,"NTRU/Ring-LWE-style KEM with Gaussian secrets, randomized lifting, FO with implicit rejection (ROM and QROM)",low
+ngcc-zen,ZEN,NGCC,2026-06-30,16,7,no,yes,CN,1996,30,yes,6,1,yes,QROM,37,yes,yes,615,512,KEM,"NTRU encryption with zero-divisor message encoding and ciphertext compression, FO transform",medium
+ngcc-adkex,ADKEX (Authenticated Ding Key Exchange),NGCC,2026-06-30,12,unknown,no,no,CN,2010,16,no,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,KEM,Ring-LWE Ding key exchange (unilateral auth),low
+ngcc-afs-kex,AFS-KEX,NGCC,2026-06-30,15,unknown,no,yes,CN,2012,14,no,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,KEM,Module-LWE AKE,low
+ngcc-cretake,CreTAKE,NGCC,2026-06-30,6,unknown,no,yes,CN,2012,14,no,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,KEM,composite lattice AKE (KEM + signature),low
+ngcc-dkex,DKEX (Ding Key Exchange),NGCC,2026-06-30,12,unknown,no,no,CN,2010,16,no,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,KEM,Ring-LWE Ding key exchange (mutual auth),low
+ngcc-loom,Loom,NGCC,2026-06-30,18,unknown,no,no,CN,2012,14,no,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,KEM,hybrid KEM/signature AKE (Weaver + Shuttle),low
+ngcc-mamba-nike,MAMBA-NIKE,NGCC,2026-06-30,11,6,no,no,CN,2025,1,yes,5,1,yes,standard,34,yes,yes,1184,1568,KEM,"Non-interactive key exchange from Ring-LWQ (learning with quantization), passive security only",medium
+ngcc-nev-ake,NEV-AKE,NGCC,2026-06-30,15,unknown,yes,yes,CN,1996,30,no,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,KEM,NTRU/Ring-LWE AKE (NEV-based),low
+ngcc-niike,NIIKE,NGCC,2026-06-30,9,3,yes,yes,CN,2018,8,no,3,1,yes,standard,63,yes,yes,649,unknown,KEM,"Isogeny-based non-interactive key exchange (oriented elliptic curves, dummy-free CSIDH-like)",low
+ngcc-triq-kex,TriQ-KEX,NGCC,2026-06-30,6,unknown,no,yes,CN,2005,21,no,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,KEM,code-based authenticated key exchange,low
+ngcc-afs-tredm,AFS-TrEDM,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge / block-cipher-based),low
+ngcc-axis,AXIS,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (iterated hash),low
+ngcc-c-hash,C Hash,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (compression-function-based),low
+ngcc-champ,CHAMP,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,Algebraic (matrix semigroup),low
+ngcc-uhash,uHash,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (block-cipher-based),low
+ngcc-cuishen,Cuishen,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (block-cipher-based),low
+ngcc-dragon,Dragon Hash Family,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (permutation-based),low
+ngcc-duet,Duet,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-eijen,Eijen,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-feilian,FEILIAN,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (compression-function-based),low
+ngcc-garnet,Garnet,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-iphe,Iphe,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-juzihash,JuziHash,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-laurus,Laurus,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (permutation-based),low
+ngcc-litchi,Litchi,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-llh,LLH,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-mastercube,MasterCube,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-megascon,MEGASCON,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-mofang,MoFang Hash Function,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (block-cipher-based),low
+ngcc-mozi,MOZI,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-neulaser,Neulaser,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (PRNG-based),low
+ngcc-pavelor,Pavelor,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-qilin,QILIN,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-qsh,QuantaSylva Hash (QSH),NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (tree / compression-function-based),low
+ngcc-taichi,TaiChi,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-chime,The Hash Function CHIME,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-vedak,Vedak,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-xrh-1,The XRH-1 Hash Function,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-xrh-2,The XRH-2 Hash Function,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-zc-dm,ZC-DM,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-zc-dmc,ZC-DMC,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-zc-edmc,ZC-EDMC,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+ngcc-thunder,Thunder Hash Family,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (permutation-based),low
+ngcc-wchain,WChain Hash Function,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (wide-pipe iterated hash),low
+ngcc-wish,Wish,NGCC,2026-06-30,unknown,unknown,unknown,unknown,unknown,na,na,na,unknown,unknown,na,na,unknown,unknown,unknown,unknown,unknown,HASH,hash function: (sponge),low
+nist1-kyber,CRYSTALS-KYBER,NIST-PQC,2017-11-30,10,9,yes,yes,NL,2012,5,no,3,1,yes,QROM,32,yes,yes,800,736,KEM,"LPR-style Module-LWE KEM, NTT ring, compression, FO transform",high
+nist1-saber,SABER,NIST-PQC,2017-11-30,4,1,no,no,BE,2012,5,yes,3,1,yes,QROM,31,yes,yes,672,736,KEM,"Module-LWR KEM with power-of-2 moduli (no NTT), FO transform",high
+nist1-ntru-hrss-kem,NTRU-HRSS-KEM,NIST-PQC,2017-11-30,4,3,yes,yes,NL,1996,21,no,1,1,yes,QROM,26,yes,yes,1138,1138,KEM,"NTRU-HRSS deterministic NTRU KEM over x^n-1 / Phi, SXY-style FO",high
+nist1-ntruencrypt,NTRUEncrypt,NIST-PQC,2017-11-30,4,2,yes,yes,US,1996,21,no,4,1,yes,ROM,66,yes,yes,unknown,unknown,KEM,"NTRUEncrypt (NAEP/SVES-style transform) over Z[x]/(x^N-1), ternary keys, decryption failures",medium
+nist1-ntru-prime,NTRU Prime,NIST-PQC,2017-11-30,4,2,no,yes,NL,2016,1,yes,2,5,partial,ROM,40,yes,yes,1218,1047,KEM,"Streamlined NTRU Prime (Quotient NTRU over x^p-x-1, prime-degree field) + NTRU LPRime, FO",high
+nist1-frodokem,FrodoKEM,NIST-PQC,2017-11-30,10,8,yes,yes,US,2005,12,no,2,1,yes,QROM,46,yes,yes,9616,9720,KEM,Unstructured LWE Lindner-Peikert-style KEM with FO transform,high
+nist1-newhope,NewHope,NIST-PQC,2017-11-30,8,6,yes,yes,NL,2010,7,no,2,1,yes,ROM,44,yes,yes,928,1120,KEM,"Ring-LWE LPR-style KEM, n=512/1024, q=12289, NTT, FO transform",high
+nist1-lac,LAC,NIST-PQC,2017-11-30,10,3,yes,no,CN,2010,7,no,3,1,yes,ROM,23,yes,no,544,712,KEM,"Ring-LWE (q=251) PKE/KEM with BCH error correction, FO",high
+nist1-round2,Round2,NIST-PQC,2017-11-30,6,2,yes,no,NL,2012,5,no,unknown,1,yes,ROM,81,yes,yes,unknown,unknown,KEM,"General LWR/Ring-LWR KEM and PKE with sparse ternary secrets, FO",medium
+nist1-hila5,HILA5,NIST-PQC,2017-11-30,1,1,yes,no,GB,2010,7,no,1,5,partial,ROM,33,yes,yes,1824,2012,KEM,Ring-LWE (NewHope-like) with reconciliation and XE5 error correction,high
+nist1-three-bears,Three Bears,NIST-PQC,2017-11-30,1,1,yes,no,US,2017,0,yes,3,2,partial,ROM,45,yes,yes,804,917,KEM,"Integer Module-LWE over Mersenne-like prime 2^3120-2^1560-1, FO",high
+nist1-ledakem,LEDAkem,NIST-PQC,2017-11-30,5,2,no,yes,IT,2007,10,no,unknown,1,partial,ROM,51,yes,yes,unknown,unknown,KEM,"QC-LDPC Niederreiter KEM with bit-flipping decoder (Q-decoder), ephemeral keys",high
+nist1-ledapkc,LEDApkc,NIST-PQC,2017-11-30,5,2,no,yes,IT,2007,10,no,unknown,1,partial,ROM,58,yes,yes,unknown,unknown,KEM,QC-LDPC McEliece PKC with Kobara-Imai gamma conversion,high
+nist1-lake,LAKE,NIST-PQC,2017-11-30,10,6,yes,yes,FR,2013,4,no,3,1,yes,ROM,44,yes,yes,unknown,unknown,KEM,"Ideal rank-syndrome (LRPC) KEM, LAKE-style key exchange",medium
+nist1-locker,LOCKER,NIST-PQC,2017-11-30,10,6,yes,yes,FR,2013,4,no,3,1,yes,ROM,46,yes,yes,unknown,unknown,KEM,Ideal rank-metric LRPC PKE/KEM (LOCKER),medium
+nist1-ouroboros-r,Ouroboros-R,NIST-PQC,2017-11-30,9,6,yes,yes,FR,2013,4,no,3,1,yes,ROM,48,yes,yes,unknown,unknown,KEM,"Ouroboros key exchange instantiated with ideal rank metric codes, RLWE-like",medium
+nist1-rqc,RQC,NIST-PQC,2017-11-30,9,6,yes,yes,FR,2013,4,no,3,1,yes,ROM,55,yes,yes,unknown,unknown,KEM,Rank Quasi-Cyclic: Gabidulin-masked rank-metric encryption (HQC-style in rank metric),medium
+nist1-big-quake,BIG QUAKE,NIST-PQC,2017-11-30,10,4,no,yes,FR,2009,8,no,6,1,partial,ROM,32,yes,yes,unknown,unknown,KEM,Niederreiter-type with quasi-cyclic binary Goppa codes (QC-Goppa),medium
+nist1-dags,DAGS,NIST-PQC,2017-11-30,13,6,no,yes,SN,2009,8,no,3,1,partial,ROM,23,yes,yes,unknown,unknown,KEM,Niederreiter KEM with quasi-dyadic generalized Srivastava codes,medium
+nist1-edon-k,Edon-K,NIST-PQC,2017-11-30,5,2,no,yes,NO,1991,26,yes,3,1,no,none,42,yes,no,unknown,unknown,KEM,McEliece-like encryption with rank-metric-flavoured Edon-K codes over F_2^128,low
+nist1-mcnie,McNie,NIST-PQC,2017-11-30,5,4,no,yes,KR,2013,4,yes,3,1,partial,ROM,33,yes,no,unknown,unknown,KEM,McEliece-Niederreiter hybrid with 3/4-quasi-cyclic LRPC rank codes,medium
+nist1-qc-mdpc-kem,QC-MDPC KEM,NIST-PQC,2017-11-30,4,1,yes,no,CA,2013,4,no,3,unknown,partial,ROM,51,yes,yes,unknown,unknown,KEM,"McEliece with QC-MDPC codes, bit-flipping decoder, ephemeral keys",low
+nist1-rlce-kem,RLCE-KEM,NIST-PQC,2017-11-30,1,1,no,yes,US,2016,1,yes,unknown,1,partial,ROM,64,yes,no,unknown,unknown,KEM,Random Linear Code Encryption: GRS code with randomly mixed-in random columns,medium
+nist1-lepton,Lepton,NIST-PQC,2017-11-30,2,2,no,no,CN,2012,5,no,unknown,1,partial,ROM,32,yes,no,unknown,unknown,KEM,Ring-LPN (exact weight Ring-CLPN) PKE/KEM with FO,medium
+nist1-sike,SIKE,NIST-PQC,2017-11-30,15,12,yes,yes,CA,2011,6,no,4,1,yes,ROM,75,yes,yes,330,346,KEM,"SIDH-based KEM (Hofheinz-Hovelmanns-Kiltz FO transform), p434/503/610/751",high
+nist1-pqrsa-enc,Post-quantum RSA-Encryption,NIST-PQC,2017-11-30,4,3,no,yes,US,1977,40,no,1,unknown,yes,ROM,28,yes,yes,unknown,unknown,KEM,RSA-KEM with terabyte-size moduli (cost of Shor made impractical),medium
+nist1-mersenne-756839,Mersenne-756839,NIST-PQC,2017-11-30,4,3,no,no,SG,2017,0,yes,1,unknown,partial,ROM,20,yes,no,94605,unknown,KEM,"AJPS Mersenne low-Hamming-weight PKE/KEM, n=756839 (prime 2^n-1)",medium
+nist1-ramstake,Ramstake,NIST-PQC,2017-11-30,1,1,no,yes,BE,2017,0,yes,3,unknown,no,none,20,yes,no,unknown,unknown,KEM,AJPS-style Mersenne-prime noisy key agreement with ECC (Ramstake),medium
+nist1-guess-again,Guess Again,NIST-PQC,2017-11-30,4,2,no,no,US,unknown,unknown,yes,1,unknown,partial,none,unknown,yes,unknown,unknown,unknown,KEM,Random-walk interval-labelling probabilistic public-key encryption,low
+nist1-hk17,HK17,NIST-PQC,2017-11-30,2,1,no,no,AR,2017,0,yes,3,unknown,no,none,27,yes,no,unknown,unknown,KEM,Non-commutative key agreement with polynomial powers over quaternions/octonions,medium
+nist1-rvb,RVB,NIST-PQC,2017-11-30,1,1,yes,no,unknown,unknown,unknown,yes,unknown,unknown,no,none,30,yes,no,unknown,unknown,KEM,Real-number / chaotic-map based construction (non-standard),low
+nist1-srtpi,SRTPI,NIST-PQC,2017-11-30,2,1,no,no,IL,1988,29,yes,unknown,unknown,no,none,56,yes,yes,unknown,unknown,KEM,Multivariate-quadratic trapdoor with affine decryption (SRTPI),low
+nist1-compact-lwe,Compact LWE,NIST-PQC,2017-11-30,4,1,no,no,AU,2017,0,yes,1,unknown,no,none,12,yes,no,unknown,unknown,KEM,"Compact-LWE (non-standard LWE variant, tiny dimension) PKE",medium
+nist1-ding-key-exchange,Ding Key Exchange,NIST-PQC,2017-11-30,5,4,yes,yes,US,2010,7,no,2,1,partial,ROM,39,yes,no,unknown,unknown,KEM,Ring-LWE ephemeral key exchange with signal/reconciliation function,high
+nist1-emblem,EMBLEM and R.EMBLEM,NIST-PQC,2017-11-30,5,1,no,no,KR,2005,12,no,3,1,yes,ROM,33,yes,no,unknown,unknown,KEM,Small-secret LWE (EMBLEM) / Ring-LWE (R.EMBLEM) with multi-bit encapsulation,high
+nist1-kcl,KCL (pka OKCN/AKCN/CNKE),NIST-PQC,2017-11-30,4,2,no,no,CN,2012,5,no,unknown,4,yes,ROM,84,yes,yes,unknown,unknown,KEM,OKCN/AKCN key consensus over Module/Ring-LWE/LWR + FO (KCL),medium
+nist1-kindi,KINDI,NIST-PQC,2017-11-30,1,1,no,yes,DE,2012,5,no,unknown,2,yes,ROM,24,yes,yes,unknown,unknown,KEM,"Module-LWE trapdoor-based PKE, message embedded in error term",medium
+nist1-lima,LIMA,NIST-PQC,2017-11-30,7,5,yes,no,GB,2010,7,no,unknown,1,yes,ROM,59,yes,yes,unknown,unknown,KEM,Ring-LWE (power-of-two and safe-prime rings) with FO/Dent transform,high
+nist1-lizard,Lizard,NIST-PQC,2017-11-30,14,3,no,no,KR,2005,12,no,8,1,yes,ROM,43,yes,no,unknown,unknown,KEM,LWE+LWR sparse-secret PKE/KEM (Lizard) and Ring variant (RLizard),high
+nist1-lotus,LOTUS,NIST-PQC,2017-11-30,4,2,no,no,JP,2005,12,no,3,1,yes,ROM,43,yes,no,unknown,unknown,KEM,Plain LWE PKE/KEM (Regev-style) with FO in ROM,high
+nist1-odd-manhattan,Odd Manhattan,NIST-PQC,2017-11-30,4,1,no,yes,AU,2008,9,yes,unknown,1,no,none,13,yes,yes,unknown,unknown,KEM,alpha-bounded distance parity check on lattices under infinity norm (diagonal-dominant related),medium
+nist1-titanium,Titanium,NIST-PQC,2017-11-30,3,1,no,no,AU,2017,0,yes,unknown,1,yes,ROM,96,yes,yes,unknown,unknown,KEM,Middle-Product LWE PKE/KEM (Titanium-CPA/CCA),high
+nist1-giophantus,Giophantus,NIST-PQC,2017-11-30,8,5,yes,yes,JP,2006,11,no,unknown,1,partial,ROM,64,yes,no,unknown,unknown,KEM,Diophantine-equation based PKE (smallest solution of non-linear indeterminate equation),medium
+nist1-cfpkm,CFPKM,NIST-PQC,2017-11-30,3,2,no,yes,FR,2017,0,yes,3,1,partial,ROM,25,yes,no,unknown,unknown,KEM,PoSSo-with-noise multivariate PKE/KEM,high
+nist1-dme,DME,NIST-PQC,2017-11-30,3,1,no,no,ES,2017,0,yes,4,5,no,none,11,yes,no,unknown,unknown,KEM,Double Exponentiation multivariate trapdoor (composition of linear and exponential maps),high
+nist1-bike,BIKE,NIST-PQC,2017-11-30,15,11,yes,yes,FR,2013,4,no,9,1,partial,ROM,52,yes,yes,2541,2609,KEM,QC-MDPC Niederreiter/McEliece KEM (BIKE-1/2/3) with bit-flipping decoder,medium
+nist1-classic-mceliece,Classic McEliece,NIST-PQC,2017-11-29,12,9,yes,yes,NL,1978,39,no,2,5,yes,ROM,38,yes,yes,1047319,226,KEM,"Niederreiter KEM with binary Goppa codes, IND-CCA2 transform (cat 5 sets only)",medium
+nist1-hqc,HQC,NIST-PQC,2017-11-30,9,6,yes,yes,FR,2005,12,no,3,1,yes,ROM,62,yes,yes,3125,6234,KEM,"HQC: quasi-cyclic random-code PKE with tensor-product BCH/repetition codes, FO",medium
+nist1-nts-kem,NTS-KEM,NIST-PQC,2017-11-30,5,2,no,yes,GB,1978,39,no,3,1,yes,ROM,74,yes,yes,319488,128,KEM,Niederreiter KEM with binary Goppa codes and systematic form (NTS-KEM),high
+nist1-dilithium,CRYSTALS-DILITHIUM,NIST-PQC,2017-11-30,7,7,yes,yes,CH,2012,5,no,4,1,yes,QROM,30,yes,yes,1184,2044,SIG,"Fiat-Shamir with aborts over Module-LWE/SIS, uniform sampling, hint compression",high
+nist1-falcon,FALCON,NIST-PQC,2017-11-30,10,7,yes,yes,FR,1996,21,no,2,1,yes,QROM,75,yes,yes,897,666,SIG,GPV hash-and-sign over NTRU lattices with fast Fourier sampling,high
+nist1-qtesla,qTESLA,NIST-PQC,2017-11-30,12,8,yes,yes,DE,2010,7,no,unknown,1,yes,ROM,31,yes,no,unknown,unknown,SIG,Bai-Galbraith Fiat-Shamir with aborts over Ring-LWE (provably-secure parameter sets),medium
+nist1-pqntrusign,pqNTRUSign,NIST-PQC,2017-11-30,6,3,yes,yes,US,1996,21,no,2,unknown,partial,ROM,66,yes,yes,unknown,unknown,SIG,NTRU lattice modular signature with rejection sampling (pqNTRUSign),high
+nist1-drs,DRS,NIST-PQC,2017-11-30,4,1,no,yes,AU,2008,9,no,3,1,no,none,17,yes,no,unknown,unknown,SIG,GGH/PSW-style diagonal-dominant lattice reduction signature,high
+nist1-rainbow,Rainbow,NIST-PQC,2017-11-30,5,2,no,yes,US,2005,12,no,3,1,no,none,35,yes,yes,148480,66,SIG,"Layered Unbalanced Oil-Vinegar (Rainbow) hash-and-sign, F_16/F_256",high
+nist1-luov,LUOV,NIST-PQC,2017-11-30,4,1,no,yes,BE,1999,18,yes,unknown,2,partial,ROM,33,yes,no,unknown,unknown,SIG,UOV with lifted (subfield) public key (LUOV),high
+nist1-gemss,GeMSS,NIST-PQC,2017-11-30,6,4,yes,yes,FR,1996,21,no,9,1,no,none,38,yes,no,352188,33,SIG,HFEv- (minus + vinegar) hash-and-sign with Feistel-Patarin iterations,high
+nist1-mqdss,MQDSS,NIST-PQC,2017-11-30,8,5,yes,yes,NL,1988,29,no,2,1,yes,ROM,88,yes,yes,46,20854,SIG,5-pass MQ identification scheme (Sakumoto-Shirai-Hiwatari) + Fiat-Shamir,high
+nist1-himq3,HiMQ-3,NIST-PQC,2017-11-30,4,1,no,no,KR,1988,29,yes,2,1,no,none,29,yes,no,unknown,unknown,SIG,HiMQ-3: layered UOV/Rainbow-like central map with 3 oil layers,high
+nist1-dualmodems,DualModeMS,NIST-PQC,2017-11-30,3,2,no,yes,FR,1996,21,no,3,1,partial,ROM,39,yes,no,unknown,unknown,SIG,HFEv- inner signature plus Merkle-style dual mode outer layer,high
+nist1-gui,Gui,NIST-PQC,2017-11-30,5,3,no,yes,US,1996,21,no,3,1,no,none,32,yes,yes,unknown,unknown,SIG,HFEv- (Gui) hash-and-sign with Feistel-Patarin,high
+nist1-sphincsplus,SPHINCS+,NIST-PQC,2017-11-30,15,13,yes,yes,NL,1979,38,no,unknown,1,yes,standard,55,yes,yes,32,8080,SIG,Stateless hash-based hypertree of WOTS+/FORS (SPHINCS framework with tweakable hashes),high
+nist1-gravity-sphincs,Gravity-SPHINCS,NIST-PQC,2017-11-30,2,2,yes,no,CH,1979,38,no,3,1,yes,standard,26,yes,no,unknown,unknown,SIG,SPHINCS variant with PORS and aggregated Merkle trees (Gravity),high
+nist1-picnic,Picnic,NIST-PQC,2017-11-30,11,6,yes,yes,US,2007,10,no,6,1,yes,ROM,78,yes,yes,32,34036,SIG,"MPC-in-the-head (ZKB++/KKW) with LowMC block-cipher OWF, Fiat-Shamir",medium
+nist1-pqsigrm,pqsigRM,NIST-PQC,2017-11-30,4,2,no,no,KR,2001,16,yes,3,1,no,none,31,yes,no,unknown,unknown,SIG,CFS-style hash-and-sign on punctured Reed-Muller (U/U+V) codes,high
+nist1-ranksign,RankSign,NIST-PQC,2017-11-30,6,3,no,yes,FR,2013,4,no,3,1,partial,ROM,37,yes,no,unknown,unknown,SIG,Rank-metric GPV-like hash-and-sign with augmented LRPC codes,medium
+nist1-walnutdsa,WalnutDSA,NIST-PQC,2017-11-30,4,3,yes,yes,US,2005,12,no,unknown,1,partial,ROM,26,yes,no,unknown,unknown,SIG,Braid-group E-Multiplication cloaked-conjugacy signature (WalnutDSA),high
+nist1-racoss,RaCoSS,NIST-PQC,2017-11-30,6,3,yes,no,JP,1978,39,no,1,unknown,no,none,26,yes,no,unknown,unknown,SIG,Fiat-Shamir-like code-based signature from random linear codes,high
+nist1-pqrsa-sig,Post-quantum RSA-Signature,NIST-PQC,2017-11-30,4,3,no,yes,US,1977,40,no,1,unknown,partial,ROM,28,yes,yes,unknown,unknown,SIG,RSA signature with terabyte-size moduli,medium

@@ -1,0 +1,30 @@
+date,population,metric,value_pct,source,notes
+2024-01-15,cloudflare_clients,share of human HTTPS requests with PQ key agreement,2.0,https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa/,"'under 3% early 2024' per novelty report; verify on Radar"
+2025-06-30,cloudflare_clients,share of human HTTPS requests with PQ key agreement,52.0,cloudflare 2025 statements,"secondary; verify"
+2026-02-15,cloudflare_clients,share of human HTTPS requests with PQ key agreement,60.0,https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa/,"'over 60% Feb 2026'"
+2026-12-01,cloudflare_clients,share of human HTTPS requests with PQ key agreement,73.0,https://blog.cloudflare.com/pq-is-still-safe/,primary
+2026-02-15,cloudflare_origins,share of customer origins supporting PQ,10.0,https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa/,"approx"
+2026-11-15,cloudflare_origins,share of scanned origins supporting PQ,30.0,cryptonext wide-angle Nov 2026,"secondary; verify on Radar"
+2025-03-15,tranco_top100k,share of domains negotiating PQ by default,28.0,https://www.netmeister.org/blog/pqc-use-2025-09.html,netmeister
+2025-09-15,tranco_top100k,share of domains negotiating PQ by default,39.0,https://www.netmeister.org/blog/pqc-use-2025-09.html,netmeister
+2025-07-15,domcop_top1m_panel,default X25519MLKEM768 on stable 684494-domain panel,31.26,arxiv:2607.29005,Mind the Gap round 1
+2025-11-15,domcop_top1m_panel,default X25519MLKEM768 on stable 684494-domain panel,47.37,arxiv:2607.29005,Mind the Gap round 2
+2026-03-15,domcop_top1m_panel,default X25519MLKEM768 on stable 684494-domain panel,49.22,arxiv:2607.29005,Mind the Gap round 3
+2025-06-15,majestic_top1m,hybrid PQ key exchange,8.6,https://www.f5.com/labs/articles/the-state-of-pqc-on-the-web,F5 Labs 2025
+2026-06-15,majestic_top1m,hybrid PQ key exchange,54.0,F5 2026 report,"secondary; verify"
+2026-03-15,india_domains_domcop,default PQ for IN domains,40.0,arxiv:2607.29005,"approx from Mind the Gap"
+2026-03-15,india_gov_domains,default PQ for IN government domains,7.0,arxiv:2607.29005,"'under 7%'"
+2026-12-03,india_tls_services_censys,PQ-capable share of 2.36M IN TLS services,31.2,https://censys.com/blog/how-ready-is-the-internet-for-the-post-quantum-transition/,Censys
+2026-12-03,global_tls_services_censys,PQ-capable share of 133.9M TLS services,20.1,https://censys.com/blog/how-ready-is-the-internet-for-the-post-quantum-transition/,Censys
+2026-10-15,top100_banks_hosts_cdn,PQ on bank hosts behind CDNs,91.8,https://www.postquantumsecurity.org/publications/top100banks-pqc-report.html,101/110
+2026-10-15,top100_banks_hosts_own,PQ on bank hosts on own networks,5.9,https://www.postquantumsecurity.org/publications/top100banks-pqc-report.html,4/68
+2026-06-15,uk_https_orgs,PQ on UK org HTTPS services,44.0,arxiv:2608.02147,UK sectors
+2026-06-15,uk_smtp_orgs,PQ on UK org SMTP STARTTLS,6.4,arxiv:2608.02147,UK sectors
+2024-06-15,ssh_internet,PQ-capable SSH servers,6.2,https://www.forescout.com/blog/pqc-adoption-gaps-90-percent-of-systems-are-still-not-quantum-safe/,Forescout
+2026-05-15,ssh_internet,PQ-capable SSH servers,11.8,https://www.forescout.com/blog/pqc-adoption-gaps-90-percent-of-systems-are-still-not-quantum-safe/,Forescout
+2026-11-15,ssh_bitsight,PQ-capable SSH hosts (port 22),45.2,arxiv:2611.09703,Bitsight
+2026-11-15,https_origin_bitsight,PQ on HTTPS origin servers (non-CDN sample),9.1,arxiv:2611.09707,Bitsight
+2026-11-15,private_keys_gitguardian,share of observed private keys that are PQ,0.5,https://blog.gitguardian.com/post-quantum-cryptography-anthropic-nsa/,"'<1%'"
+2026-12-05,india_psu_bank_homepages,PQ on PSU bank homepages (our pilot),22.2,data/scans/2026-12-05-pilot,n=9
+2026-12-05,india_private_bank_homepages,PQ on private bank homepages (our pilot),78.6,data/scans/2026-12-05-pilot,n=14
+2026-12-05,india_gov_portals,PQ on central gov portals (our pilot),47.4,data/scans/2026-12-05-pilot,n=19

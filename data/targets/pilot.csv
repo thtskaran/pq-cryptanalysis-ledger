@@ -1,0 +1,95 @@
+host,category,entity,country
+www.onlinesbi.sbi,bank_psu,SBI,IN
+sbi.co.in,bank_psu,SBI,IN
+www.pnbindia.in,bank_psu,PNB,IN
+www.bankofbaroda.in,bank_psu,Bank of Baroda,IN
+www.canarabank.com,bank_psu,Canara Bank,IN
+www.unionbankofindia.co.in,bank_psu,Union Bank,IN
+www.bankofindia.co.in,bank_psu,Bank of India,IN
+www.iob.in,bank_psu,Indian Overseas Bank,IN
+www.centralbankofindia.co.in,bank_psu,Central Bank,IN
+www.indianbank.in,bank_psu,Indian Bank,IN
+www.ucobank.com,bank_psu,UCO Bank,IN
+www.idbibank.in,bank_psu,IDBI,IN
+www.hdfcbank.com,bank_private,HDFC Bank,IN
+netbanking.hdfcbank.com,bank_private,HDFC Bank,IN
+www.icicibank.com,bank_private,ICICI Bank,IN
+infinity.icicibank.com,bank_private,ICICI Bank,IN
+www.axisbank.com,bank_private,Axis Bank,IN
+omni.axisbank.co.in,bank_private,Axis Bank,IN
+www.kotak.com,bank_private,Kotak,IN
+netbanking.kotak.com,bank_private,Kotak,IN
+www.yesbank.in,bank_private,Yes Bank,IN
+www.indusind.com,bank_private,IndusInd,IN
+www.idfcfirstbank.com,bank_private,IDFC First,IN
+www.federalbank.co.in,bank_private,Federal Bank,IN
+www.bandhanbank.com,bank_private,Bandhan,IN
+www.aubank.in,bank_private,AU SFB,IN
+www.rblbank.com,bank_private,RBL,IN
+www.rbi.org.in,fin_infra,RBI,IN
+www.npci.org.in,fin_infra,NPCI,IN
+www.bhimupi.org.in,fin_infra,NPCI BHIM,IN
+www.sebi.gov.in,fin_infra,SEBI,IN
+www.nseindia.com,fin_infra,NSE,IN
+www.bseindia.com,fin_infra,BSE,IN
+www.irdai.gov.in,fin_infra,IRDAI,IN
+www.cdslindia.com,fin_infra,CDSL,IN
+nsdl.co.in,fin_infra,NSDL,IN
+www.india.gov.in,gov,National Portal,IN
+www.incometax.gov.in,gov,Income Tax,IN
+eportal.incometax.gov.in,gov,Income Tax,IN
+uidai.gov.in,gov,UIDAI,IN
+myaadhaar.uidai.gov.in,gov,UIDAI,IN
+www.digilocker.gov.in,gov,DigiLocker,IN
+www.gst.gov.in,gov,GSTN,IN
+services.gst.gov.in,gov,GSTN,IN
+www.passportindia.gov.in,gov,Passport Seva,IN
+www.epfindia.gov.in,gov,EPFO,IN
+unifiedportal-mem.epfindia.gov.in,gov,EPFO,IN
+parivahan.gov.in,gov,Parivahan,IN
+www.irctc.co.in,gov,IRCTC,IN
+www.mygov.in,gov,MyGov,IN
+www.umang.gov.in,gov,UMANG,IN
+www.cert-in.org.in,gov,CERT-In,IN
+www.mca.gov.in,gov,MCA,IN
+www.nic.in,gov,NIC,IN
+www.eci.gov.in,gov,ECI,IN
+www.phonepe.com,fintech,PhonePe,IN
+paytm.com,fintech,Paytm,IN
+razorpay.com,fintech,Razorpay,IN
+api.razorpay.com,fintech,Razorpay,IN
+www.cashfree.com,fintech,Cashfree,IN
+www.billdesk.com,fintech,BillDesk,IN
+www.payu.in,fintech,PayU,IN
+cred.club,fintech,CRED,IN
+zerodha.com,fintech,Zerodha,IN
+kite.zerodha.com,fintech,Zerodha,IN
+groww.in,fintech,Groww,IN
+www.policybazaar.com,fintech,Policybazaar,IN
+www.mobikwik.com,fintech,MobiKwik,IN
+www.flipkart.com,consumer,Flipkart,IN
+www.amazon.in,consumer,Amazon India,IN
+www.zomato.com,consumer,Zomato,IN
+www.swiggy.com,consumer,Swiggy,IN
+www.jio.com,consumer,Jio,IN
+www.airtel.in,consumer,Airtel,IN
+www.myntra.com,consumer,Myntra,IN
+www.makemytrip.com,consumer,MakeMyTrip,IN
+www.nykaa.com,consumer,Nykaa,IN
+www.chase.com,bank_private,JPMorgan Chase,US
+www.bankofamerica.com,bank_private,Bank of America,US
+www.citi.com,bank_private,Citi,US
+www.hsbc.co.uk,bank_private,HSBC,GB
+www.barclays.co.uk,bank_private,Barclays,GB
+www.dbs.com.sg,bank_private,DBS,SG
+www.gov.uk,gov,GOV.UK,GB
+www.usa.gov,gov,USA.gov,US
+www.irs.gov,gov,IRS,US
+www.login.gov,gov,Login.gov,US
+www.google.com,consumer,Google,US
+www.cloudflare.com,consumer,Cloudflare,US
+github.com,consumer,GitHub,US
+www.wikipedia.org,consumer,Wikipedia,US
+www.apple.com,consumer,Apple,US
+www.microsoft.com,consumer,Microsoft,US
+www.amazon.com,consumer,Amazon,US

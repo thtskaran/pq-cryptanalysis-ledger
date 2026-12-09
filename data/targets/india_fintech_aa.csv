@@ -1,0 +1,1217 @@
+host,category,entity,country,source,host_role
+121finance.com,fintech_aa/fip_fiu_member,121 Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.121finance.com,fintech_aa/fip_fiu_member,121 Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api-prod.121finance.com,fintech_aa/fip_fiu_member,121 Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+customer.121finance.com,fintech_aa/fip_fiu_member,121 Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+pay.121finance.com,fintech_aa/fip_fiu_member,121 Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+portal.121finance.com,fintech_aa/fip_fiu_member,121 Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+webhook.121finance.com,fintech_aa/fip_fiu_member,121 Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+1pay.in,fintech_aa/payment_aggregator,1Pay Mobileware,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.1pay.in,fintech_aa/payment_aggregator,1Pay Mobileware,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+payments.1pay.in,fintech_aa/payment_aggregator,1Pay Mobileware,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+invoicemart.com,fintech_aa/treds,A.TREDS (Invoicemart),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.invoicemart.com,fintech_aa/treds,A.TREDS (Invoicemart),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+khatabook.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.khatabook.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.khatabook.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api.secure-loans.khatabook.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+app.khatabook.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+login.khatabook.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+secure-loans.khatabook.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+web-app.khatabook.com,fintech_aa/fip_fiu_member,ADJ Utility Apps (Khatabook),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+abakkusinvest.com,fintech_aa/fip_fiu_member,Abakkus Asset Manager,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.abakkusinvest.com,fintech_aa/fip_fiu_member,Abakkus Asset Manager,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+cms.abakkusinvest.com,fintech_aa/fip_fiu_member,Abakkus Asset Manager,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+investor.abakkusinvest.com,fintech_aa/fip_fiu_member,Abakkus Asset Manager,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+adanione.com,fintech_aa/ppi_issuer,Adani Digital Services (Adani One),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.adanione.com,fintech_aa/ppi_issuer,Adani Digital Services (Adani One),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+absligl.smartapp.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+api.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api.insuretracker.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+apigw.wealth.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+auth.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+autodiscover.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+cms.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+connect.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+edu.investor.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+login.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+partner.wealth.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+paylounge.portal.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+paymentportal.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+payments.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+portal.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+rm.wealth.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+upi.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),upi
+wealth.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+webmail.adityabirlacapital.com,fintech_aa/fip_fiu_member,Aditya Birla Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+abcd.adityabirlacapital.com,fintech_aa/ppi_issuer,Aditya Birla Capital Digital (ABCD),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+adyen.com,fintech_aa/payment_aggregator,Adyen India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.adyen.com,fintech_aa/payment_aggregator,Adyen India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+airpay.co.in,fintech_aa/payment_aggregator,Airpay Payment Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.airpay.co.in,fintech_aa/payment_aggregator,Airpay Payment Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.airpay.ninja,fintech_aa/payment_aggregator,Airpay Payment Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+secure.airpay.ninja,fintech_aa/payment_aggregator,Airpay Payment Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+amazonpay.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.amazonpay.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+a9g-api.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+account-p2k.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+account-status.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+account.kep.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+alexa-comms-mobile-service-gamma.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+alexa-comms-mobile-service.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+api.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+care-api.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+catalog-retail.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+customer-service.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+dp-gw-na.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+m.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+partner.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+pay.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+payment.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+payments.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+sadobe.services.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+services.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+udaan-associate-service.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+www.services.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+your-account.amazon.in,fintech_aa/payment_aggregator,Amazon Pay (India),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+amicapay.com,fintech_aa/ppi_issuer,Amica Payment Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.amicapay.com,fintech_aa/ppi_issuer,Amica Payment Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+angelone.in,fintech_aa/fip_fiu_member,Angel One,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.angelone.in,fintech_aa/fip_fiu_member,Angel One,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+delivery.mail.angelone.in,fintech_aa/fip_fiu_member,Angel One,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+anumati.co.in,fintech_aa/account_aggregator,Anumati AA (Perfios Account Aggregation),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+perfios-aa.in,fintech_aa/account_aggregator,Anumati AA (Perfios Account Aggregation),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.anumati.co.in,fintech_aa/account_aggregator,Anumati AA (Perfios Account Aggregation),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.perfios-aa.in,fintech_aa/account_aggregator,Anumati AA (Perfios Account Aggregation),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.aurionpro.com,fintech_aa/payment_aggregator,Aurionpro Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+autodiscover.aurionpro.com,fintech_aa/payment_aggregator,Aurionpro Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+aurus.io,fintech_aa/payment_aggregator,Aurus Paytech,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+aurusai.com,fintech_aa/payment_aggregator,Aurus Paytech,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.aurus.io,fintech_aa/payment_aggregator,Aurus Paytech,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.aurusai.com,fintech_aa/payment_aggregator,Aurus Paytech,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+avenues.info,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+ccavenue.com,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.avenues.info,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.ccavenue.com,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+auth.ccavenue.com,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+login.ccavenue.com,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+mail.avenues.info,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+secure.avenues.info,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+secure.ccavenue.com,fintech_aa/payment_aggregator,AvenuesAI (CCAvenue),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+axisfinance.in,fintech_aa/fip_fiu_member,Axis Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.axisfinance.in,fintech_aa/fip_fiu_member,Axis Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+portal.axisfinance.in,fintech_aa/fip_fiu_member,Axis Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+apigateway.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+app-cug.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+corporate.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+elink.partner.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+elink.services.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+m-customeronboarding.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+ncdelivery.partner.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+services.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+tracking.ib57632.partner.axismf.com,fintech_aa/fip_fiu_member,Axis Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+atom-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+comtrack-callback.apigw.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+funds-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+invest-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+login.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+marvel.apigw.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+mutualfund.apigw.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+orbit.apigw.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+rapid-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+rapidpvt-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+reports-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+securities-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+sender-delay-feed-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+sender-feed-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+services-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+simplehai-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+symphony.apigw.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+trade.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+tradeable.apigw.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+trading.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+welcome-api.axisdirect.in,fintech_aa/fip_fiu_member,Axis Securities,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+apigw-ci.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+apigw-sea.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+apigw.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+apply-for-business-loan.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+apply-for-home-loan.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+bpay-api.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+business-login.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+cms-assets.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+comm-portal.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+customer-cdn.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+customer-pos.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+fastag.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+kyc.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+online-personal-loan.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+online.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+partners.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+pay-api.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+pay-pwa.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+pay-upi.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),upi
+payment.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+sso-pod.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+wifi-services-at-ruby-hall-clinic.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+www.online.bajajfinserv.in,fintech_aa/fip_fiu_member,Bajaj Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+bajajamc.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.bajajamc.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+auth.bajajamc.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+corporate.bajajamc.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+fame-gateway.bajajamc.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+infinity.bajajamc.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+investor.bajajamc.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+partner.bajajamc.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+payments.bajajamc.com,fintech_aa/fip_fiu_member,Bajaj Finserv AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+bajajfinservmarkets.in,fintech_aa/fip_fiu_member,Bajaj Finserv Direct,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.bajajfinservmarkets.in,fintech_aa/fip_fiu_member,Bajaj Finserv Direct,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+app.bajajfinservmarkets.in,fintech_aa/fip_fiu_member,Bajaj Finserv Direct,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+bajajhousingfinance.in,fintech_aa/fip_fiu_member,Bajaj Housing Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.bajajhousingfinance.in,fintech_aa/fip_fiu_member,Bajaj Housing Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+customer-n2p.bajajhousingfinance.in,fintech_aa/fip_fiu_member,Bajaj Housing Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+myaccount.bajajhousingfinance.in,fintech_aa/fip_fiu_member,Bajaj Housing Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+bandhanlife.com,fintech_aa/fip_fiu_member,Bandhan Life Insurance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.bandhanlife.com,fintech_aa/fip_fiu_member,Bandhan Life Insurance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+auth.bandhanlife.com,fintech_aa/fip_fiu_member,Bandhan Life Insurance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+connect.bandhanlife.com,fintech_aa/fip_fiu_member,Bandhan Life Insurance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+developer.bandhanlife.com,fintech_aa/fip_fiu_member,Bandhan Life Insurance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+login-microsoftonline-com.bandhanlife.com,fintech_aa/fip_fiu_member,Bandhan Life Insurance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+services.bandhanlife.com,fintech_aa/fip_fiu_member,Bandhan Life Insurance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+boku.com,fintech_aa/payment_aggregator,Boku Network Services IN,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.boku.com,fintech_aa/payment_aggregator,Boku Network Services IN,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+camsnps.com,fintech_aa/fip_fiu_member,CAMS (NPS CRA),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.camsnps.com,fintech_aa/fip_fiu_member,CAMS (NPS CRA),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+services.camsnps.com,fintech_aa/fip_fiu_member,CAMS (NPS CRA),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+camspay.com,fintech_aa/payment_aggregator,CAMS Payment Services (CAMSPay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.camspay.com,fintech_aa/payment_aggregator,CAMS Payment Services (CAMSPay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+auth.camspay.com,fintech_aa/payment_aggregator,CAMS Payment Services (CAMSPay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+camsfinserv.com,fintech_aa/account_aggregator,CAMSFinServ AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.camsfinserv.com,fintech_aa/account_aggregator,CAMSFinServ AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+crifconnect.com,fintech_aa/account_aggregator,CRIF Connect AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.crifconnect.com,fintech_aa/account_aggregator,CRIF Connect AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+digitalseva.csc.gov.in,fintech_aa/ppi_issuer,CSC e-Governance Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.digitalseva.csc.gov.in,fintech_aa/ppi_issuer,CSC e-Governance Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+capitalmind.in,fintech_aa/fip_fiu_member,Capitalmind AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.capitalmind.in,fintech_aa/fip_fiu_member,Capitalmind AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+auth.capitalmind.in,fintech_aa/fip_fiu_member,Capitalmind AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+wealth.capitalmind.in,fintech_aa/fip_fiu_member,Capitalmind AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+loans24.co.in,fintech_aa/fip_fiu_member,Cars24 Financial Services,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.loans24.co.in,fintech_aa/fip_fiu_member,Cars24 Financial Services,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+cashfree.com,fintech_aa/payment_aggregator,Cashfree Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.cashfree.com,fintech_aa/payment_aggregator,Cashfree Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.remitwise.cashfree.com,fintech_aa/payment_aggregator,Cashfree Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+merchant.cashfree.com,fintech_aa/payment_aggregator,Cashfree Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+payout-api-gamma.cashfree.com,fintech_aa/payment_aggregator,Cashfree Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+cheq.one,fintech_aa/upi_tpap,Cheq (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.cheq.one,fintech_aa/upi_tpap,Cheq (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+api.cheq.one,fintech_aa/upi_tpap,Cheq (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+app.cheq.one,fintech_aa/upi_tpap,Cheq (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+concertosoft.com,fintech_aa/payment_aggregator,Concerto Software and Systems,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.concertosoft.com,fintech_aa/payment_aggregator,Concerto Software and Systems,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+mail.concertosoft.com,fintech_aa/payment_aggregator,Concerto Software and Systems,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+webmail.concertosoft.com,fintech_aa/payment_aggregator,Concerto Software and Systems,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+credrightfinance.com,fintech_aa/fip_fiu_member,CredRight Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.credrightfinance.com,fintech_aa/fip_fiu_member,CredRight Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+app.credrightfinance.com,fintech_aa/fip_fiu_member,CredRight Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+creditsaison.in,fintech_aa/fip_fiu_member,Credit Saison India,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.creditsaison.in,fintech_aa/fip_fiu_member,Credit Saison India,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.creditsaison.in,fintech_aa/fip_fiu_member,Credit Saison India,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+auth.creditsaison.in,fintech_aa/fip_fiu_member,Credit Saison India,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+portal.creditsaison.in,fintech_aa/fip_fiu_member,Credit Saison India,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+portal.int2.creditsaison.in,fintech_aa/fip_fiu_member,Credit Saison India,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+creditaccesslife.in,fintech_aa/fip_fiu_member,CreditAccess Life Insurance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.creditaccesslife.in,fintech_aa/fip_fiu_member,CreditAccess Life Insurance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+crest-capital.com,fintech_aa/fip_fiu_member,Crest Capital Management,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.crest-capital.com,fintech_aa/fip_fiu_member,Crest Capital Management,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+cygnet-aa.com,fintech_aa/account_aggregator,Cygnet AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.cygnet-aa.com,fintech_aa/account_aggregator,Cygnet AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+dmifinance.in,fintech_aa/fip_fiu_member,DMI Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.dmifinance.in,fintech_aa/fip_fiu_member,DMI Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+portal.dmifinance.in,fintech_aa/fip_fiu_member,DMI Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+decentro.tech,fintech_aa/payment_aggregator,Decfin Tech (Decentro),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.decentro.tech,fintech_aa/payment_aggregator,Decfin Tech (Decentro),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+bulk.api.decentro.tech,fintech_aa/payment_aggregator,Decfin Tech (Decentro),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+gateway.decentro.tech,fintech_aa/payment_aggregator,Decfin Tech (Decentro),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+global.gateway.decentro.tech,fintech_aa/payment_aggregator,Decfin Tech (Decentro),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+license.decentro.tech,fintech_aa/payment_aggregator,Decfin Tech (Decentro),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+webhook.decentro.tech,fintech_aa/payment_aggregator,Decfin Tech (Decentro),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+delhimetrorail.com,fintech_aa/ppi_issuer,Delhi Metro Rail Corporation,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.delhimetrorail.com,fintech_aa/ppi_issuer,Delhi Metro Rail Corporation,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+dezerv.in,fintech_aa/fip_fiu_member,Dezerv Investments,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.dezerv.in,fintech_aa/fip_fiu_member,Dezerv Investments,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+mfu-webhook.dezerv.in,fintech_aa/fip_fiu_member,Dezerv Investments,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+digio.in,fintech_aa/account_aggregator,Digio AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+digio.link,fintech_aa/account_aggregator,Digio AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.digio.in,fintech_aa/account_aggregator,Digio AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.digio.link,fintech_aa/account_aggregator,Digio AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+api.digio.in,fintech_aa/account_aggregator,Digio AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+app.digio.in,fintech_aa/account_aggregator,Digio AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mobile-backend
+digiotech.in,fintech_aa/payment_aggregator,Digiotech Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+paymentgateway.in,fintech_aa/payment_aggregator,Digiotech Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+dinersclub.com,fintech_aa/card_network,Diners Club International,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.dinersclub.com,fintech_aa/card_network,Diners Club International,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+cred.money,fintech_aa/fip_fiu_member,Dreamplug Advisory (CRED Money),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.cred.money,fintech_aa/fip_fiu_member,Dreamplug Advisory (CRED Money),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+cred.club,fintech_aa/payment_aggregator,Dreamplug Paytech (CRED),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.cred.club,fintech_aa/payment_aggregator,Dreamplug Paytech (CRED),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+app.cred.club,fintech_aa/payment_aggregator,Dreamplug Paytech (CRED),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+dashboard.partner.cred.club,fintech_aa/payment_aggregator,Dreamplug Paytech (CRED),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+support.partner.cred.club,fintech_aa/payment_aggregator,Dreamplug Paytech (CRED),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+dreampurse.in,fintech_aa/ppi_issuer,Dreampurse Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.dreampurse.in,fintech_aa/ppi_issuer,Dreampurse Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+eclf.com,fintech_aa/fip_fiu_member,ECL Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.eclf.com,fintech_aa/fip_fiu_member,ECL Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+earlysalary.in,fintech_aa/fip_fiu_member,EarlySalary / Fibe,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+fibe.in,fintech_aa/fip_fiu_member,EarlySalary / Fibe,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.earlysalary.in,fintech_aa/fip_fiu_member,EarlySalary / Fibe,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.fibe.in,fintech_aa/fip_fiu_member,EarlySalary / Fibe,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+easebuzz.in,fintech_aa/payment_aggregator,Easebuzz,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.easebuzz.in,fintech_aa/payment_aggregator,Easebuzz,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+ebixcash.com,fintech_aa/ppi_issuer,Ebix Payment Services (EbixCash),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.ebixcash.com,fintech_aa/ppi_issuer,Ebix Payment Services (EbixCash),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+fastag.ebixcash.com,fintech_aa/ppi_issuer,Ebix Payment Services (EbixCash),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+partners.ebixcash.com,fintech_aa/ppi_issuer,Ebix Payment Services (EbixCash),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+electronicpay.in,fintech_aa/white_label_atm,Electronic Payment and Services (EPS),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.electronicpay.in,fintech_aa/white_label_atm,Electronic Payment and Services (EPS),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.electronicpay.in,fintech_aa/white_label_atm,Electronic Payment and Services (EPS),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+sso.electronicpay.in,fintech_aa/white_label_atm,Electronic Payment and Services (EPS),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+upi.electronicpay.in,fintech_aa/white_label_atm,Electronic Payment and Services (EPS),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+fi.money,fintech_aa/fip_fiu_member,Epifi Wealth (Fi),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.fi.money,fintech_aa/fip_fiu_member,Epifi Wealth (Fi),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+app.fi.money,fintech_aa/fip_fiu_member,Epifi Wealth (Fi),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+eroute.in,fintech_aa/ppi_issuer,Eroute Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.eroute.in,fintech_aa/ppi_issuer,Eroute Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+euronet.com,fintech_aa/ppi_issuer,Euronet Services India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.euronet.com,fintech_aa/ppi_issuer,Euronet Services India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+famapp.in,fintech_aa/upi_tpap,Fampay / Trio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+fampay.in,fintech_aa/upi_tpap,Fampay / Trio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.famapp.in,fintech_aa/upi_tpap,Fampay / Trio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.fampay.in,fintech_aa/upi_tpap,Fampay / Trio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+hogwarts-api.famapp.in,fintech_aa/upi_tpap,Fampay / Trio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+viserion-api.famapp.in,fintech_aa/upi_tpap,Fampay / Trio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+westeros-api.famapp.in,fintech_aa/upi_tpap,Fampay / Trio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+feeonlyinvestmentadvisers.com,fintech_aa/fip_fiu_member,Fee Only Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.feeonlyinvestmentadvisers.com,fintech_aa/fip_fiu_member,Fee Only Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+autodiscover.feeonlyinvestmentadvisers.com,fintech_aa/fip_fiu_member,Fee Only Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+mail.feeonlyinvestmentadvisers.com,fintech_aa/fip_fiu_member,Fee Only Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+webmail.feeonlyinvestmentadvisers.com,fintech_aa/fip_fiu_member,Fee Only Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+finacus.co.in,fintech_aa/payment_aggregator,Finacus Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.finacus.co.in,fintech_aa/payment_aggregator,Finacus Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+findi.co,fintech_aa/white_label_atm,Findi India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+findi.in,fintech_aa/white_label_atm,Findi India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.findi.co,fintech_aa/white_label_atm,Findi India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.findi.in,fintech_aa/white_label_atm,Findi India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+finlogic.in,fintech_aa/payment_aggregator,Finlogic Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.finlogic.in,fintech_aa/payment_aggregator,Finlogic Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+finny.club,fintech_aa/fip_fiu_member,Finny,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.finny.club,fintech_aa/fip_fiu_member,Finny,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.finny.club,fintech_aa/fip_fiu_member,Finny,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api.integration.finny.club,fintech_aa/fip_fiu_member,Finny,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+app.finny.club,fintech_aa/fip_fiu_member,Finny,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+finodayacapital.com,fintech_aa/fip_fiu_member,Finodaya Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.finodayacapital.com,fintech_aa/fip_fiu_member,Finodaya Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+goalteller.com,fintech_aa/fip_fiu_member,Finteller Advisors (GoalTeller),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.goalteller.com,fintech_aa/fip_fiu_member,Finteller Advisors (GoalTeller),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.goalteller.com,fintech_aa/fip_fiu_member,Finteller Advisors (GoalTeller),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+folo.one,fintech_aa/fip_fiu_member,Finuture Technologies (Folo),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.folo.one,fintech_aa/fip_fiu_member,Finuture Technologies (Folo),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+finvu.in,fintech_aa/account_aggregator,Finvu AA (Cookiejar Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.finvu.in,fintech_aa/account_aggregator,Finvu AA (Cookiejar Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+finwiser.org,fintech_aa/fip_fiu_member,Finwiser,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.finwiser.org,fintech_aa/fip_fiu_member,Finwiser,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.finwiser.org,fintech_aa/fip_fiu_member,Finwiser,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+firstdata.com,fintech_aa/payment_aggregator,First Data India (Fiserv),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+fiserv.com,fintech_aa/payment_aggregator,First Data India (Fiserv),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.firstdata.com,fintech_aa/payment_aggregator,First Data India (Fiserv),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.fiserv.com,fintech_aa/payment_aggregator,First Data India (Fiserv),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+super.money,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.super.money,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+1.upi-gateway-pg.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+1.upi-pg.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+1.upi.rome.api.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+2.upi-pg.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+2.upi.rome.api.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+3.upi.rome.api.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+4.upi.rome.api.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+api-wealth.super.money,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+card-api-secure.super.money,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+card-web-secure.super.money,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+cms.pv.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+sm-upi-aapi-next.super.money,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+sm-upi-aapi-prod-1.super.money,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+sm-upi-aapi-prod-3.super.money,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+sm-upi-aapi-prod.super.money,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+upi-gateway-pg.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+upi-gateway-prod.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+upi-pg.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+upi.pg.rome.api.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+upi.rome.api.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+yono.store.flipkart.com,fintech_aa/upi_tpap,Flipkart / super.money (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+freecharge.in,fintech_aa/upi_tpap,Freecharge (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.freecharge.in,fintech_aa/upi_tpap,Freecharge (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+futuretek.in,fintech_aa/payment_aggregator,Futuretek Commerce,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.futuretek.in,fintech_aa/payment_aggregator,Futuretek Commerce,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+gvpinfotech.com,fintech_aa/payment_aggregator,GVP Infotech,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.gvpinfotech.com,fintech_aa/payment_aggregator,GVP Infotech,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+goibibo.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.goibibo.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+api.goibibo.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+app.goibibo.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+auth.goibibo.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+m-securepay.goibibo.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+m.goibibo.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+m.holiday.goibibo.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+pay.goibibo.com,fintech_aa/upi_tpap,Goibibo (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),other
+pay.google.com,fintech_aa/payment_aggregator,Google India Digital Services (Google Pay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+gromor.in,fintech_aa/fip_fiu_member,Gromor Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.gromor.in,fintech_aa/fip_fiu_member,Gromor Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.gromor.in,fintech_aa/fip_fiu_member,Gromor Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+portal.gromor.in,fintech_aa/fip_fiu_member,Gromor Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+groww.in,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.groww.in,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+api.groww.in,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+app.915.groww.in,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+app.groww.in,fintech_aa/upi_tpap,Groww / Nextbillion (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+hdbfs.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.hdbfs.com,fintech_aa/fip_fiu_member,HDB Financial Services,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+hdfcfund.com,fintech_aa/fip_fiu_member,HDFC AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.hdfcfund.com,fintech_aa/fip_fiu_member,HDFC AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.hdfcfund.com,fintech_aa/fip_fiu_member,HDFC AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+apis.hdfcfund.com,fintech_aa/fip_fiu_member,HDFC AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+integration.hdfcfund.com,fintech_aa/fip_fiu_member,HDFC AMC,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+hdfcsky.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.hdfcsky.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api.hdfcsky.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+consent-otp.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+developer.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+developer.hdfcsky.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+eipo.trade.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+hsl.api.cfd.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+hsl.api.insurance.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+kyc.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+kyc.hdfcsky.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+kyc.trade.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+login.hdfcsky.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+portal.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+reports.trade.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+trade.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+webhook.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+www.api.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+www.api.hdfcsky.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+www.consent-otp.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+www.hsl.api.cfd.hdfcsec.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+www.login.hdfcsky.com,fintech_aa/fip_fiu_member,HDFC Securities (HDFC Sky),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+aimcp.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+aitwl.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api.ews.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+auth.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+cai.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+cai.apps.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+camgen.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+connect.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+ds.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+elm.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+epay.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),other
+hipl-sdk-service.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+lms.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+los.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+oauth.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+payments.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),other
+services.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+services.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+services.housing.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+sso.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+upi-backendapi-prd.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+upi-backendapi.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+upi-onboarding-prd.api.herofincorp.com,fintech_aa/upi_tpap,Hero FinCorp (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+www.hitachi-payments.com,fintech_aa/white_label_atm,Hitachi Payment Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.integ.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+auth.integ.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+auth.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+corp.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+fs.corp.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+isco.corp.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+pay.prod.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+pay.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+pratinidhi-api.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+supportcentral.corp.udaan.com,fintech_aa/payment_aggregator,Hiveloop Internet (udaan),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+imoneypay.in,fintech_aa/payment_aggregator,I Money Pay,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.imoneypay.in,fintech_aa/payment_aggregator,I Money Pay,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+mail.imoneypay.in,fintech_aa/payment_aggregator,I Money Pay,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+merchant.imoneypay.in,fintech_aa/payment_aggregator,I Money Pay,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+pg.imoneypay.in,fintech_aa/payment_aggregator,I Money Pay,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+wallet.imoneypay.in,fintech_aa/payment_aggregator,I Money Pay,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+indmoney.com,fintech_aa/fip_fiu_member,INDstocks (INDmoney),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.indmoney.com,fintech_aa/fip_fiu_member,INDstocks (INDmoney),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+ink-aa.com,fintech_aa/account_aggregator,INK AA (Unacores AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.ink-aa.com,fintech_aa/account_aggregator,INK AA (Unacores AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+insolutionsglobal.com,fintech_aa/payment_aggregator,In-Solutions Global,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.insolutionsglobal.com,fintech_aa/payment_aggregator,In-Solutions Global,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+cms.insolutionsglobal.com,fintech_aa/payment_aggregator,In-Solutions Global,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+email.insolutionsglobal.com,fintech_aa/payment_aggregator,In-Solutions Global,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+incredwealth.com,fintech_aa/fip_fiu_member,InCred Wealth,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.incredwealth.com,fintech_aa/fip_fiu_member,InCred Wealth,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+app.incredwealth.com,fintech_aa/fip_fiu_member,InCred Wealth,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+assets.partner.incredwealth.com,fintech_aa/fip_fiu_member,InCred Wealth,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+indiatransact.com,fintech_aa/ppi_issuer,India Transact Services (ITSL),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+itsl.co.in,fintech_aa/ppi_issuer,India Transact Services (ITSL),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.indiatransact.com,fintech_aa/ppi_issuer,India Transact Services (ITSL),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.itsl.co.in,fintech_aa/ppi_issuer,India Transact Services (ITSL),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+mail.itsl.co.in,fintech_aa/ppi_issuer,India Transact Services (ITSL),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+india1payments.com,fintech_aa/white_label_atm,India1 Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.india1payments.com,fintech_aa/white_label_atm,India1 Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api2.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+apihexagon.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+apimh.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+bankingconnect.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+billfetch.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+connect.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+hexagon.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+jio.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+jkbankpg.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+m.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+mabillfetch.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+mahexagon.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+maplan2.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+mft.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+online.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+pay.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+payments.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+pgapi.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+pgi.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+pgsecure.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+secure.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+services.billdesk.com,fintech_aa/payment_aggregator,IndiaIdeas.com (BillDesk),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+indificapital.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.indificapital.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+anchor-api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+anchor-hub-api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api-collections-cep.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api-ecollect.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api.indificapital.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+app-crego-v2.indificapital.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+app-crego.indificapital.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+app.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+cep-admin-api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+cep-anchor-hub-api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+cep-api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+cep-payout-api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+dad-anchor-hub-api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+identity-api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+lms-api.indifi.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+lms-api.indificapital.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+payments.indificapital.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+qr-prod.indificapital.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),upi
+scf.app-crego.indificapital.com,fintech_aa/fip_fiu_member,Indifi Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+innofin.in,fintech_aa/fip_fiu_member,Innofin Solutions,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.innofin.in,fintech_aa/fip_fiu_member,Innofin Solutions,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+innoviti.com,fintech_aa/payment_aggregator,Innoviti Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.innoviti.com,fintech_aa/payment_aggregator,Innoviti Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+pg.innoviti.com,fintech_aa/payment_aggregator,Innoviti Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+instanow.in,fintech_aa/payment_aggregator,Instanow Info Systems,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.instanow.in,fintech_aa/payment_aggregator,Instanow Info Systems,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+invsify.com,fintech_aa/fip_fiu_member,Invsify Technologies,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.invsify.com,fintech_aa/fip_fiu_member,Invsify Technologies,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.invsify.com,fintech_aa/fip_fiu_member,Invsify Technologies,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+email.invsify.com,fintech_aa/fip_fiu_member,Invsify Technologies,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+jioblackrock.com,fintech_aa/fip_fiu_member,Jio BlackRock Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.jioblackrock.com,fintech_aa/fip_fiu_member,Jio BlackRock Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.jioblackrock.com,fintech_aa/fip_fiu_member,Jio BlackRock Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api.pp.jioblackrock.com,fintech_aa/fip_fiu_member,Jio BlackRock Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+cms.jioblackrock.com,fintech_aa/fip_fiu_member,Jio BlackRock Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+cms.pp.jioblackrock.com,fintech_aa/fip_fiu_member,Jio BlackRock Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+wealth.jioblackrock.com,fintech_aa/fip_fiu_member,Jio BlackRock Investment Advisers,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+jiofinance.in,fintech_aa/fip_fiu_member,Jio Finance Platform,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.jiofinance.in,fintech_aa/fip_fiu_member,Jio Finance Platform,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+observability.app.jiofinance.in,fintech_aa/fip_fiu_member,Jio Finance Platform,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+prod.app.jiofinance.in,fintech_aa/fip_fiu_member,Jio Finance Platform,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+prod.cms.jiofinance.in,fintech_aa/fip_fiu_member,Jio Finance Platform,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.jiopay.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api-jpm.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+checkout.jiopay.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+cms.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+merchant.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+mx1.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+mx2.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+payment.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+pg.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+psp-mandate-merchant.jiomoney.com,fintech_aa/payment_aggregator,Jio Payment Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+junio.in,fintech_aa/ppi_issuer,Junio Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.junio.in,fintech_aa/ppi_issuer,Junio Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+jupiter.money,fintech_aa/upi_tpap,Jupiter / Amica (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.jupiter.money,fintech_aa/upi_tpap,Jupiter / Amica (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+node-axis.upi.spline.jupiter.money,fintech_aa/upi_tpap,Jupiter / Amica (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+juspay.io,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.juspay.io,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.cert.upi.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+api.fri.upi.in1.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+api.ms.db.upi.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+api.ppi.upi.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+api.yesbank.upi.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+clb.hsbc.upi.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+clb.ppi.upi.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+efrm.ppi.upi.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+euler.secure.pg.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+hosted.portal.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.as1.juspay.io,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.eu1.juspay.io,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.juspay.io,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.me1.juspay.io,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.use2.juspay.io,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+roaming.portal.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+secure.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+secure.pg.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+sftp.ppi.upi.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+urcs.ppi.upi.juspay.in,fintech_aa/payment_aggregator,Juspay Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+karatcapital.com,fintech_aa/fip_fiu_member,Karat Capital Advisors,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.karatcapital.com,fintech_aa/fip_fiu_member,Karat Capital Advisors,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+gokiwi.in,fintech_aa/upi_tpap,Kiwi (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.gokiwi.in,fintech_aa/upi_tpap,Kiwi (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+api-v3.gokiwi.in,fintech_aa/upi_tpap,Kiwi (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+wiki-api.gokiwi.in,fintech_aa/upi_tpap,Kiwi (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+primeloans.kotak.com,fintech_aa/fip_fiu_member,Kotak Mahindra Prime,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.primeloans.kotak.com,fintech_aa/fip_fiu_member,Kotak Mahindra Prime,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+kbnbfc.in,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+kreditbee.in,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.kbnbfc.in,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.kreditbee.in,fintech_aa/fip_fiu_member,Krazybee Services (KreditBee NBFC),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+kredx.com,fintech_aa/treds,KredX Platform,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.kredx.com,fintech_aa/treds,KredX Platform,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+cms.kredx.com,fintech_aa/treds,KredX Platform,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+ltfinance.com,fintech_aa/fip_fiu_member,L&T Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+ltfs.com,fintech_aa/fip_fiu_member,L&T Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.ltfinance.com,fintech_aa/fip_fiu_member,L&T Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.ltfs.com,fintech_aa/fip_fiu_member,L&T Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api-integration-ancora.ltfinance.com,fintech_aa/fip_fiu_member,L&T Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api-powerpay-ancora.ltfinance.com,fintech_aa/fip_fiu_member,L&T Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+livquik.com,fintech_aa/ppi_issuer,LivQuik Technology,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.livquik.com,fintech_aa/ppi_issuer,LivQuik Technology,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+netc.livquik.com,fintech_aa/ppi_issuer,LivQuik Technology,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+loksuvidha.com,fintech_aa/fip_fiu_member,Lok Suvidha Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.loksuvidha.com,fintech_aa/fip_fiu_member,Lok Suvidha Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+webhook.loksuvidha.com,fintech_aa/fip_fiu_member,Lok Suvidha Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+fold.money,fintech_aa/fip_fiu_member,Lunchbrake Classic (Fold Money),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.fold.money,fintech_aa/fip_fiu_member,Lunchbrake Classic (Fold Money),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.fold.money,fintech_aa/fip_fiu_member,Lunchbrake Classic (Fold Money),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+app.fold.money,fintech_aa/fip_fiu_member,Lunchbrake Classic (Fold Money),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+lyra-network.com,fintech_aa/payment_aggregator,Lyra Network India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+lyra.com,fintech_aa/payment_aggregator,Lyra Network India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.lyra-network.com,fintech_aa/payment_aggregator,Lyra Network India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.lyra.com,fintech_aa/payment_aggregator,Lyra Network India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+mmadpay.com,fintech_aa/payment_aggregator,MMAD Communications,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.mmadpay.com,fintech_aa/payment_aggregator,MMAD Communications,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+air-api.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+autodiscover.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mail
+bus-service.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+c-securepay.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),other
+connect.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+m-securepay.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+mail.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mail
+myclaims-app.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+railsinfo-services.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+upi.makemytrip.com,fintech_aa/upi_tpap,MakeMyTrip (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+manappuram.com,fintech_aa/ppi_issuer,Manappuram Finance,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.manappuram.com,fintech_aa/ppi_issuer,Manappuram Finance,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+online.manappuram.com,fintech_aa/ppi_issuer,Manappuram Finance,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www1.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.identity.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.verify.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+asn.api.gateway.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+bac.commercial.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+baml.commercial.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+citi.commercial.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+commercial.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+del.api.gateway.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+del.digital.api.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+del.digital.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+del.mtf.digital.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+digital.api.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+digital.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+hsbc.commercial.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+mtf.api.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+mtf.digital.api.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+mtf.digital.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+mtf.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+pnq.digital.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+pnq.mtf.digital.services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+services.mastercard.co.in,fintech_aa/card_network,Mastercard Asia/Pacific,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+mobikwik.com,fintech_aa/fip_fiu_member,MobiKwik Investment Adviser,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.mobikwik.com,fintech_aa/fip_fiu_member,MobiKwik Investment Adviser,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+appapi.mobikwik.com,fintech_aa/fip_fiu_member,MobiKwik Investment Adviser,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+developers.mobikwik.com,fintech_aa/fip_fiu_member,MobiKwik Investment Adviser,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+e-pay.mobikwik.com,fintech_aa/fip_fiu_member,MobiKwik Investment Adviser,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+mobilepe.co.in,fintech_aa/ppi_issuer,MobilePe Fintech,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.mobilepe.co.in,fintech_aa/ppi_issuer,MobilePe Fintech,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+moneyview.in,fintech_aa/upi_tpap,Money View (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.moneyview.in,fintech_aa/upi_tpap,Money View (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+pwa.gw.moneyview.in,fintech_aa/upi_tpap,Money View (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+mpurse.in,fintech_aa/ppi_issuer,Mpurse Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.mpurse.in,fintech_aa/ppi_issuer,Mpurse Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+mswipe.com,fintech_aa/payment_aggregator,Mswipe Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.mswipe.com,fintech_aa/payment_aggregator,Mswipe Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+api-bs.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api-ds.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api-ent1.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api-ent2.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api-ent3.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api-gt.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api.magnum.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api.store.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api.stores.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+auth.push.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+billpay.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),upi
+developer.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+login.gcprep-ajio.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+login.rep-ajio.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+m.mail.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+pay.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),other
+portal-01.engage.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+portal-02.engage.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+portal-03.engage.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+portal-04.engage.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+pp-api-bs.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+pp-pg.jpb.jio.com,fintech_aa/upi_tpap,MyJio (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),other
+m1xchange.com,fintech_aa/treds,Mynd Solutions (M1xchange),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.m1xchange.com,fintech_aa/treds,Mynd Solutions (M1xchange),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+mail.m1xchange.com,fintech_aa/treds,Mynd Solutions (M1xchange),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+online.m1xchange.com,fintech_aa/treds,Mynd Solutions (M1xchange),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+myntra.com,fintech_aa/upi_tpap,Myntra (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.myntra.com,fintech_aa/upi_tpap,Myntra (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+api.myntra.com,fintech_aa/upi_tpap,Myntra (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+developer.myntra.com,fintech_aa/upi_tpap,Myntra (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+secure.myntra.com,fintech_aa/upi_tpap,Myntra (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+nadl.co.in,fintech_aa/account_aggregator,NADL AA (NESL Asset Data),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.nadl.co.in,fintech_aa/account_aggregator,NADL AA (NESL Asset Data),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+bharatbillpay.com,fintech_aa/bbps,NPCI Bharat BillPay (BBPCU),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.bharatbillpay.com,fintech_aa/bbps,NPCI Bharat BillPay (BBPCU),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+ndml.in,fintech_aa/payment_aggregator,NSDL Database Management (NDML),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.ndml.in,fintech_aa/payment_aggregator,NSDL Database Management (NDML),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+auth.ndml.in,fintech_aa/payment_aggregator,NSDL Database Management (NDML),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+nttdatapay.com,fintech_aa/payment_aggregator,NTT Data Payment Services India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.nttdatapay.com,fintech_aa/payment_aggregator,NTT Data Payment Services India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+nfcpl.in,fintech_aa/fip_fiu_member,Narendra Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.nfcpl.in,fintech_aa/fip_fiu_member,Narendra Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+navi.com,fintech_aa/fip_fiu_member,Navi Finserv,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.navi.com,fintech_aa/fip_fiu_member,Navi Finserv,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.navi.com,fintech_aa/fip_fiu_member,Navi Finserv,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+apps.navi.com,fintech_aa/fip_fiu_member,Navi Finserv,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+m.navi.com,fintech_aa/fip_fiu_member,Navi Finserv,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+secure.navi.com,fintech_aa/fip_fiu_member,Navi Finserv,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+nomisma.in,fintech_aa/payment_aggregator,Nomisma Mobile Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.nomisma.in,fintech_aa/payment_aggregator,Nomisma Mobile Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+omsaa.com,fintech_aa/account_aggregator,OMS Fintech AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.omsaa.com,fintech_aa/account_aggregator,OMS Fintech AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+api.omsaa.com,fintech_aa/account_aggregator,OMS Fintech AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+app.omsaa.com,fintech_aa/account_aggregator,OMS Fintech AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mobile-backend
+fiu-api.omsaa.com,fintech_aa/account_aggregator,OMS Fintech AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+img.mail.omsaa.com,fintech_aa/account_aggregator,OMS Fintech AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mail
+r.mail.omsaa.com,fintech_aa/account_aggregator,OMS Fintech AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mail
+obopay.com,fintech_aa/ppi_issuer,Obopay Mobile Technology India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.obopay.com,fintech_aa/ppi_issuer,Obopay Mobile Technology India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+auth.obopay.com,fintech_aa/ppi_issuer,Obopay Mobile Technology India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+developer.obopay.com,fintech_aa/ppi_issuer,Obopay Mobile Technology India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+olamoney.com,fintech_aa/ppi_issuer,Ola Financial Services (Ola Money),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.olamoney.com,fintech_aa/ppi_issuer,Ola Financial Services (Ola Money),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+omnicard.in,fintech_aa/upi_tpap,Omni Card (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.omnicard.in,fintech_aa/upi_tpap,Omni Card (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+app.omnicard.in,fintech_aa/upi_tpap,Omni Card (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+connect.omnicard.in,fintech_aa/upi_tpap,Omni Card (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+fastag.omnicard.in,fintech_aa/upi_tpap,Omni Card (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),other
+ndps.connect.omnicard.in,fintech_aa/upi_tpap,Omni Card (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+omniware.net,fintech_aa/payment_aggregator,Omniware Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.omniware.net,fintech_aa/payment_aggregator,Omniware Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+aa-app.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mobile-backend
+api.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+app-per.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mobile-backend
+app-prod.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mobile-backend
+app.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mobile-backend
+developer.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+email.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mail
+mail.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mail
+prod-services.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),netbanking
+services.onemoney.in,fintech_aa/account_aggregator,OneMoney AA (FinSec AA Solutions),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),netbanking
+open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+audit-api.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+banking-api.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+docs.enterprise-connected-banking.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+eway-bill-api.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+ft-service.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+id-service.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+inbox-service.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+kyc-service.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+notif-service.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+pt-audit-api.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+pt-banking-api.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+pt-fund-transfer-api.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+pt-id-service-v2.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+pt-notification-api.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+pt-zwitch-banking-api.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+zb-service.open.money,fintech_aa/payment_aggregator,Open Financial Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+www.pbfintechaa.com,fintech_aa/account_aggregator,PB Financial AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.pbpay.in,fintech_aa/payment_aggregator,PB Pay (PolicyBazaar),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+pop.money,fintech_aa/upi_tpap,POP (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.pop.money,fintech_aa/upi_tpap,POP (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+paisabazaar.com,fintech_aa/fip_fiu_member,Paisabazaar,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.paisabazaar.com,fintech_aa/fip_fiu_member,Paisabazaar,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api-external.paisabazaar.com,fintech_aa/fip_fiu_member,Paisabazaar,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api.paisabazaar.com,fintech_aa/fip_fiu_member,Paisabazaar,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+blog-api.paisabazaar.com,fintech_aa/fip_fiu_member,Paisabazaar,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+myaccount.paisabazaar.com,fintech_aa/fip_fiu_member,Paisabazaar,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+pay.paisabazaar.com,fintech_aa/fip_fiu_member,Paisabazaar,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+paulmerchants.net,fintech_aa/ppi_issuer,Paul Merchants Finance,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.paulmerchants.net,fintech_aa/ppi_issuer,Paul Merchants Finance,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+email.paulmerchants.net,fintech_aa/ppi_issuer,Paul Merchants Finance,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+mail.paulmerchants.net,fintech_aa/ppi_issuer,Paul Merchants Finance,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+paypointindia.com,fintech_aa/ppi_issuer,Pay Point India Network,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.paypointindia.com,fintech_aa/ppi_issuer,Pay Point India Network,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+webmail.paypointindia.com,fintech_aa/ppi_issuer,Pay Point India Network,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+pay10.com,fintech_aa/payment_aggregator,Pay10 Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.pay10.com,fintech_aa/payment_aggregator,Pay10 Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+autodiscover.pay10.com,fintech_aa/payment_aggregator,Pay10 Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+pay.pay10.com,fintech_aa/payment_aggregator,Pay10 Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+payglocal.in,fintech_aa/payment_aggregator,PayGlocal Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.payglocal.in,fintech_aa/payment_aggregator,PayGlocal Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+payu.in,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+payumoney.com,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.payu.in,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.payumoney.com,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.payu.in,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+partner.payu.in,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+pay.payumoney.com,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+payments.payu.in,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+secure.payu.in,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+www.pay.payumoney.com,fintech_aa/payment_aggregator,PayU Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+payzapp.in,fintech_aa/upi_tpap,PayZapp / HDFC (bank app),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.payzapp.in,fintech_aa/upi_tpap,PayZapp / HDFC (bank app),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+pgsindia.in,fintech_aa/payment_aggregator,Payment Gateway Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.pgsindia.in,fintech_aa/payment_aggregator,Payment Gateway Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+autodiscover.pgsindia.in,fintech_aa/payment_aggregator,Payment Gateway Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+mail.pgsindia.in,fintech_aa/payment_aggregator,Payment Gateway Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+webmail.pgsindia.in,fintech_aa/payment_aggregator,Payment Gateway Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+paysharp.in,fintech_aa/payment_aggregator,Paysharp,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.paysharp.in,fintech_aa/payment_aggregator,Paysharp,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.paysharp.in,fintech_aa/payment_aggregator,Paysharp,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+one97.com,fintech_aa/upi_tpap,Paytm / One97 (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.one97.com,fintech_aa/upi_tpap,Paytm / One97 (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+paytmpayments.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.paytmpayments.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api-payouts.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+apis-wa.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+email.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+hawkeye-api.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+netc.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+partner-wa.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+partners.lending.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+production.app.pi.paytmpayments.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+secure.paytm.com,fintech_aa/payment_aggregator,Paytm Payments Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+payphi.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+phicommerce.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.payphi.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.phicommerce.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+connect.phicommerce.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+developer.phicommerce.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+secure-ptg.payphi.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+secure-ptg.phicommerce.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+secure.payphi.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+securepay.phicommerce.com,fintech_aa/payment_aggregator,Phi Commerce (PayPhi),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api-cs.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api-flipkart.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api-myntra.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+app.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+apps.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+business-api.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+cms.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+developer.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+insights-api.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+irctc-login.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+pg-transport.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+pg.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+services.phonepe.com,fintech_aa/payment_aggregator,PhonePe,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api-affordability.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api-c.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api-ct.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.tms.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+apigw-sb.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+apigw.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+auth-pki.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+auth.riskrules.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+buildpiper-api.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+connect.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+developer.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+login.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+mail.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+mqtt-rest.tms.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+mta-sts.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+oneapp.api.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+plcorp-apis.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+plcorp-cms.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.hrtools.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.tms.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+sso.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+www.developer.pinelabs.com,fintech_aa/payment_aggregator,Pine Labs,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+pivotmoney.app,fintech_aa/fip_fiu_member,Pivot Money,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.pivotmoney.app,fintech_aa/fip_fiu_member,Pivot Money,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+advisory.pivotmoney.app,fintech_aa/fip_fiu_member,Pivot Money,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+app.pivotmoney.app,fintech_aa/fip_fiu_member,Pivot Money,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+atom.pivotmoney.app,fintech_aa/fip_fiu_member,Pivot Money,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+account.clients.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+account.merchants.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+api.partners.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.partners.tst.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.tst.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+app.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+bo.app.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+citi.partners.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+connect.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+file.partners.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+kyc.consumers.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+merchants.tst.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+payment.consumers.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+transactions.merchants.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+transactions.merchants.tst.pluxee.in,fintech_aa/payment_aggregator,Pluxee India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+pockket.com,fintech_aa/ppi_issuer,Pockket Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.pockket.com,fintech_aa/ppi_issuer,Pockket Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+proteansurakshaa.in,fintech_aa/account_aggregator,Protean SurakshAA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+dhan.co,fintech_aa/fip_fiu_member,Raise Financial Services (Dhan),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.dhan.co,fintech_aa/fip_fiu_member,Raise Financial Services (Dhan),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+mobile.dhan.co,fintech_aa/fip_fiu_member,Raise Financial Services (Dhan),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api-mtls.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+app-metrics.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+app.konnect.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+bill-payments.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+checkout.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+merchant.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+partner-lms.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+payment-pages-ecommerce.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+product-metrics-api.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+secure.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+zscaler-dashboard.secure.razorpay.com,fintech_aa/payment_aggregator,Razorpay Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+rxil.in,fintech_aa/treds,Receivables Exchange of India (RXIL),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.rxil.in,fintech_aa/treds,Receivables Exchange of India (RXIL),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+bharatpe.com,fintech_aa/payment_aggregator,Resilient Payments (BharatPe),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.bharatpe.com,fintech_aa/payment_aggregator,Resilient Payments (BharatPe),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+tracking.mail.bharatpe.com,fintech_aa/payment_aggregator,Resilient Payments (BharatPe),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+revolut.com,fintech_aa/ppi_issuer,Revolut Payments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.revolut.com,fintech_aa/ppi_issuer,Revolut Payments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+sbimf.com,fintech_aa/fip_fiu_member,SBI Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.sbimf.com,fintech_aa/fip_fiu_member,SBI Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+autodiscover.sbimf.com,fintech_aa/fip_fiu_member,SBI Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+services.sbimf.com,fintech_aa/fip_fiu_member,SBI Mutual Fund,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+sbiepay.sbi,fintech_aa/payment_aggregator,SBI Payment Services (SBIePay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+sbipayments.com,fintech_aa/payment_aggregator,SBI Payment Services (SBIePay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.sbiepay.sbi,fintech_aa/payment_aggregator,SBI Payment Services (SBIePay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.sbipayments.com,fintech_aa/payment_aggregator,SBI Payment Services (SBIePay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+srslive.in,fintech_aa/payment_aggregator,SRS Live Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.srslive.in,fintech_aa/payment_aggregator,SRS Live Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+inprime.in,fintech_aa/fip_fiu_member,STK Credit (Inprime Finserv),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.inprime.in,fintech_aa/fip_fiu_member,STK Credit (Inprime Finserv),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+saafe.in,fintech_aa/account_aggregator,Saafe AA (Dashboard Account Aggregation),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.saafe.in,fintech_aa/account_aggregator,Saafe AA (Dashboard Account Aggregation),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+app-redirection.saafe.in,fintech_aa/account_aggregator,Saafe AA (Dashboard Account Aggregation),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mobile-backend
+app.saafe.in,fintech_aa/account_aggregator,Saafe AA (Dashboard Account Aggregation),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mobile-backend
+saltapp.in,fintech_aa/upi_tpap,Salt (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.saltapp.in,fintech_aa/upi_tpap,Salt (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+samsung.com,fintech_aa/upi_tpap,Samsung Pay (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.samsung.com,fintech_aa/upi_tpap,Samsung Pay (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+scoremeaa.com,fintech_aa/account_aggregator,ScoreMe AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.scoremeaa.com,fintech_aa/account_aggregator,ScoreMe AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+agya.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+setu-aa.com,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.agya.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.setu-aa.com,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+api-arena.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+api-proxy.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+api.agya.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+auth.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+axis-portal.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),netbanking
+billpay.redirect.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),upi
+collect-prod-sftp.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),other
+query-service.signoz.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),netbanking
+success.api.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+webhook.flux.prod.setu.co,fintech_aa/account_aggregator,Setu AA (Agya Technologies),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),api
+shriramfinance.in,fintech_aa/upi_tpap,Shriram One (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+shriramone.in,fintech_aa/upi_tpap,Shriram One (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.shriramfinance.in,fintech_aa/upi_tpap,Shriram One (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.shriramone.in,fintech_aa/upi_tpap,Shriram One (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+mail.shriramfinance.in,fintech_aa/upi_tpap,Shriram One (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mail
+sicrevacapital.com,fintech_aa/fip_fiu_member,Si Creva Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.sicrevacapital.com,fintech_aa/fip_fiu_member,Si Creva Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+auth.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+challan-api.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+kyc.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+mercury-api.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+ml-api.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+pay.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+prerelease-api.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+venus-api.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+verify-kyc.skydo.com,fintech_aa/payment_aggregator,Skydo Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+spicemoney.com,fintech_aa/ppi_issuer,Spice Money,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.spicemoney.com,fintech_aa/ppi_issuer,Spice Money,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+aeps.spicemoney.com,fintech_aa/ppi_issuer,Spice Money,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+api.spicemoney.com,fintech_aa/ppi_issuer,Spice Money,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+app.spicemoney.com,fintech_aa/ppi_issuer,Spice Money,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+bbps.spicemoney.com,fintech_aa/ppi_issuer,Spice Money,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+cms.spicemoney.com,fintech_aa/ppi_issuer,Spice Money,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+m.travel.spicemoney.com,fintech_aa/ppi_issuer,Spice Money,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+pp-aeps.spicemoney.com,fintech_aa/ppi_issuer,Spice Money,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+stripe.com,fintech_aa/payment_aggregator,Stripe India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.stripe.com,fintech_aa/payment_aggregator,Stripe India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+swiggy.com,fintech_aa/upi_tpap,Swiggy (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.swiggy.com,fintech_aa/upi_tpap,Swiggy (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+app.swiggy.com,fintech_aa/upi_tpap,Swiggy (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+cbcc-card.swiggy.com,fintech_aa/upi_tpap,Swiggy (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),other
+corporate.swiggy.com,fintech_aa/upi_tpap,Swiggy (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+partner-with-us.swiggy.com,fintech_aa/upi_tpap,Swiggy (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+partner.swiggy.com,fintech_aa/upi_tpap,Swiggy (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+super-app.swiggy.com,fintech_aa/upi_tpap,Swiggy (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+tzf.in,fintech_aa/ppi_issuer,TZF Logistic Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.tzf.in,fintech_aa/ppi_issuer,TZF Logistic Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+m.tzf.in,fintech_aa/ppi_issuer,TZF Logistic Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+tallyedge.com,fintech_aa/account_aggregator,Tally AA (Tally Account Aggregator Services),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.tallyedge.com,fintech_aa/account_aggregator,Tally AA (Tally Account Aggregator Services),IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+tapits.in,fintech_aa/payment_aggregator,Tapits Technologies (Fingpay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.tapits.in,fintech_aa/payment_aggregator,Tapits Technologies (Fingpay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+mail.tapits.in,fintech_aa/payment_aggregator,Tapits Technologies (Fingpay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+webmail.tapits.in,fintech_aa/payment_aggregator,Tapits Technologies (Fingpay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+aibuddy-app.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+apigateway.fsl.payprompt.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+apigateway.hfl.payprompt.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+apps.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+cms-csfd.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+ekyc.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+emi-card.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+gateway.payout.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+helium-apis.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+hfl-ekyc.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+mail-content.alerts.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+myaccount.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+services.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+www.emi-card.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+www.services.tatacapital.com,fintech_aa/fip_fiu_member,Tata Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+tataneu.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.tataneu.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+api-partner.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api-tns.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+api.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+delivery.email.tataneu.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mail
+pfapi-partner.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+ppapi-partner.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+ppdevportal-partner.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+pt-account.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+sapi-partner.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api
+wap-tdprp-pp-ci-cms-11.tatadigital.com,fintech_aa/upi_tpap,Tata Neu (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),netbanking
+timepay.co.in,fintech_aa/upi_tpap,TimePay (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.timepay.co.in,fintech_aa/upi_tpap,TimePay (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+transactionanalysts.com,fintech_aa/payment_aggregator,Transaction Analysts India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.transactionanalysts.com,fintech_aa/payment_aggregator,Transaction Analysts India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+autodiscover.transactionanalysts.com,fintech_aa/payment_aggregator,Transaction Analysts India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+mail.transactionanalysts.com,fintech_aa/payment_aggregator,Transaction Analysts India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+pg.tapay.in,fintech_aa/payment_aggregator,Transaction Analysts India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+upi.transactionanalysts.com,fintech_aa/payment_aggregator,Transaction Analysts India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+transcorpint.com,fintech_aa/ppi_issuer,Transcorp International,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.transcorpint.com,fintech_aa/ppi_issuer,Transcorp International,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.ckyc.transcorpint.com,fintech_aa/ppi_issuer,Transcorp International,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.transcorpint.com,fintech_aa/ppi_issuer,Transcorp International,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+udio.in,fintech_aa/ppi_issuer,Transerv (Udio),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.udio.in,fintech_aa/ppi_issuer,Transerv (Udio),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+transwarranty.com,fintech_aa/fip_fiu_member,Transwarranty Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.transwarranty.com,fintech_aa/fip_fiu_member,Transwarranty Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+triotech.in,fintech_aa/ppi_issuer,Tri O Tech Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.triotech.in,fintech_aa/ppi_issuer,Tri O Tech Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+app.justtawk.triotech.in,fintech_aa/ppi_issuer,Tri O Tech Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+autodiscover.triotech.in,fintech_aa/ppi_issuer,Tri O Tech Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+truebalance.io,fintech_aa/ppi_issuer,True Balance India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.truebalance.io,fintech_aa/ppi_issuer,True Balance India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+inhouse-app.truebalance.io,fintech_aa/ppi_issuer,True Balance India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+stage1-app.truebalance.io,fintech_aa/ppi_issuer,True Balance India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+truecaller.com,fintech_aa/upi_tpap,Truecaller (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.truecaller.com,fintech_aa/upi_tpap,Truecaller (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+api.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+apps.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+card.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),other
+customer.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+grox-app.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+groxstream-api.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+groxstream-prepord-api-ugro.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+partner-admin.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+partner-api.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+partner-api2.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+partner-interface-ag.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+partner.ugrocapital.com,fintech_aa/fip_fiu_member,Ugro Capital,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+ultracash.in,fintech_aa/upi_tpap,Ultracash (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.ultracash.in,fintech_aa/upi_tpap,Ultracash (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+m.ultracash.in,fintech_aa/upi_tpap,Ultracash (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),mobile-backend
+lendingplate.com,fintech_aa/fip_fiu_member,Unifinz Capital (LendingPlate),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.lendingplate.com,fintech_aa/fip_fiu_member,Unifinz Capital (LendingPlate),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+mail.lendingplate.com,fintech_aa/fip_fiu_member,Unifinz Capital (LendingPlate),IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mail
+unlimint.com,fintech_aa/payment_aggregator,Unlimint IN,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.unlimint.com,fintech_aa/payment_aggregator,Unlimint IN,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+upmintaa.com,fintech_aa/account_aggregator,Upmint AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+www.upmintaa.com,fintech_aa/account_aggregator,Upmint AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),homepage
+autodiscover.upmintaa.com,fintech_aa/account_aggregator,Upmint AA,IN,sahamati.org.in/account-aggregators-in-india/ (fetched 2026-12-07),mail
+upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+account-closing.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+account.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+admin-api-prod.quantiply.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api-hft.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api-prod.quantiply.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api-v2-ws.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api-v2.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+api.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+app.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+developer.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+login.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+origin-lite-services-cf.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+partner.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+service.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+tv-api.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+ws-api.upstox.com,fintech_aa/fip_fiu_member,Upstox,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),api
+vakrangee.in,fintech_aa/white_label_atm,Vakrangee,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.vakrangee.in,fintech_aa/white_label_atm,Vakrangee,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+mail.vakrangee.in,fintech_aa/white_label_atm,Vakrangee,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+webmail.vakrangee.in,fintech_aa/white_label_atm,Vakrangee,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+vay.in,fintech_aa/payment_aggregator,Vay Network Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.vay.in,fintech_aa/payment_aggregator,Vay Network Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.vay.in,fintech_aa/payment_aggregator,Vay Network Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+m.vay.in,fintech_aa/payment_aggregator,Vay Network Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+visa.co.in,fintech_aa/card_network,Visa Worldwide,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.visa.co.in,fintech_aa/card_network,Visa Worldwide,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.visa.co.in,fintech_aa/card_network,Visa Worldwide,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+email.clicktopay.visa.co.in,fintech_aa/card_network,Visa Worldwide,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+m.email.clicktopay.visa.co.in,fintech_aa/card_network,Visa Worldwide,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+res.email.clicktopay.visa.co.in,fintech_aa/card_network,Visa Worldwide,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+t.email.clicktopay.visa.co.in,fintech_aa/card_network,Visa Worldwide,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+vivifin.com,fintech_aa/fip_fiu_member,Vivifi India Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+www.vivifin.com,fintech_aa/fip_fiu_member,Vivifi India Finance,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+whatsapp.com,fintech_aa/upi_tpap,WhatsApp Pay (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+www.whatsapp.com,fintech_aa/upi_tpap,WhatsApp Pay (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+wizzmoni.com,fintech_aa/ppi_issuer,Wizzmoni Financial Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.wizzmoni.com,fintech_aa/ppi_issuer,Wizzmoni Financial Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+cms-admin.wizzmoni.com,fintech_aa/ppi_issuer,Wizzmoni Financial Services,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+worldlineindia.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.worldlineindia.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+access-services.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+account.golive.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+apps-citrix.corp.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+archerprod.corp.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+corp.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+customer.rma2020.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+financial-services.developer.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+financial-services.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+global-issuing.service.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+idm-das.corp.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+login.gtm.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+mailapi.service.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.cloud.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+portal.itsm.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+qlf-global-issuing.service.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+qr.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),upi
+selfcare.services.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+service-catalogue-it.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+service-portfolio-it.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+vpn1-global-issuing.service.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+vpn2-global-issuing.service.worldline.com,fintech_aa/payment_aggregator,Worldline ePayments India,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),netbanking
+www.xflowpay.com,fintech_aa/payment_aggregator,Xflow Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+xflowpay.com,fintech_aa/payment_aggregator,Xflow Payments,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.xsilica.com,fintech_aa/payment_aggregator,Xsilica Software Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+xsilica.com,fintech_aa/payment_aggregator,Xsilica Software Solutions,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.zaakpay.com,fintech_aa/payment_aggregator,Zaak ePayment Services (Zaakpay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+zaakpay.com,fintech_aa/payment_aggregator,Zaak ePayment Services (Zaakpay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.zaakpay.com,fintech_aa/payment_aggregator,Zaak ePayment Services (Zaakpay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+developer.zaakpay.com,fintech_aa/payment_aggregator,Zaak ePayment Services (Zaakpay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+pay.zaakpay.com,fintech_aa/payment_aggregator,Zaak ePayment Services (Zaakpay),IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+www.zerodha.com,fintech_aa/fip_fiu_member,Zerodha Broking,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+zerodha.com,fintech_aa/fip_fiu_member,Zerodha Broking,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),homepage
+trade.zerodha.com,fintech_aa/fip_fiu_member,Zerodha Broking,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),netbanking
+ws-mobile.zerodha.com,fintech_aa/fip_fiu_member,Zerodha Broking,IN,sahamati.org.in/current-re-members/ (fetched 2026-12-07),mobile-backend
+www.zikzuk.com,fintech_aa/ppi_issuer,ZikZuk Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+zikzuk.com,fintech_aa/ppi_issuer,ZikZuk Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+www.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),homepage
+api.marketplace-ro.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+api.marketplace.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+app.apptics.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mobile-backend
+auth.apptics.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+connect.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),api
+nic-imap.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+nic-mx.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+nic-mx2.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+nic-mx3.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+nic-pop.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+nic-smtp.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),mail
+payments.zoho.in,fintech_aa/payment_aggregator,Zoho Payment Technologies,IN,rbi.org.in/Scripts/PublicationsView.aspx?id=12043 (fetched 2026-12-07),other
+www.zomato.com,fintech_aa/upi_tpap,Zomato (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+zomato.com,fintech_aa/upi_tpap,Zomato (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),homepage
+api.zomato.com,fintech_aa/upi_tpap,Zomato (TPAP),IN,SECONDARY: NPCI TPAP page bot-blocked; compiled from NPCI press releases/Wikipedia List_of_UPI_Apps (2026-12-07),api

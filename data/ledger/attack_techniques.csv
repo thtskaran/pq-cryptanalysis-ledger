@@ -1,0 +1,326 @@
+row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,attacker_group,confidence,note
+0,addsig-3wise,2023-07-17,break-practical,minrank,yes,SmithTone2023,high,MinRank on specialised 2-tensors gives full key in seconds; also brute-force and interpolation results
+1,addsig-aimer,2023-07-20,category-drop,algebraic-groebner-xl,yes,LiuF2023,medium,Algebraic attack on equivalent representation of AIM (key search cheaper than claimed)
+2,addsig-aimer,2023-09-02,category-drop,parameter-estimate-refinement,yes,Saarinen2023,medium,Key-search circuit for AIM cheaper than AES circuit; gate-count shortfall estimate
+3,addsig-aimer,2023-09-18,category-drop,algebraic-groebner-xl,yes,ZhangK2023,high,Guess-and-determine plus linearisation on AIM-III/V
+5,addsig-aimer,2025-05-28,category-drop,algebraic-groebner-xl,yes,YangH2025,high,Polynomial-decomposition algebraic attack on AIM v1
+6,addsig-aimer,2025-12-18,category-drop,algebraic-groebner-xl,yes,SunY2025,high,Resultant-minimised algebraic model for AIM2
+7,addsig-aimer,2026-05-08,category-drop,algebraic-groebner-xl,yes,Biryukov2026,high,Extended linearisation (Magic Pot) over F_2^n[x] on AIM2
+8,addsig-aimer,2026-09-27,break-practical,proof-soundness-forgery,yes,LiuG2026,high,Null-branch witness: verifier accepts a witness that is not an OWF preimage (soundness gap)
+10,addsig-alteq,2024-02-21,break-theoretical,multi-target-attack,yes,Beullens2024,high,Seed expansion lets attacker search for a seed across many signatures (multi-target)
+11,addsig-alteq,2024-02-28,category-drop,algebraic-groebner-xl,yes,Ran2024,medium,Algebraic MCE/ATFE modelling with syzygies; disputed syzygy-count assumption
+12,addsig-alteq,2024-09-05,break-practical,weak-key-class,yes,Ran2024,high,Weak-key class (prob ~1/q) losing >=60 bits
+13,addsig-ascon-sign,2023-11-28,category-drop,meet-in-the-middle,yes,Saarinen2023,high,MitM second preimage using invertible Ascon permutation
+15,addsig-biscuit,2023-07-18,category-drop,algebraic-groebner-xl,yes,Bouillaguet2023,high,Crossbred / hybrid guess + F5 on Biscuit MQ system
+16,addsig-biscuit,2024-02-01,category-drop,algebraic-groebner-xl,yes,Bouillaguet2024,high,Biscuit preliminary cryptanalysis: same hybrid algebraic line with refined estimates
+17,addsig-biscuit,2024-02-29,break-theoretical,algebraic-groebner-xl,yes,LiuF2024,medium,Frobenius overdefined Groebner claim; semi-regularity disputed by Verbel
+20,addsig-cross,2025-01-27,category-drop,proof-soundness-forgery,yes,Battagliola2025,high,Forgery on fixed-weight parallel-repetition FS proof (Kales-Zaverucha style)
+23,addsig-dme-sign,2023-07-25,break-theoretical,missing-validation,yes,Saarinen2023,medium,Verifier domain not checked (zero words); forgery. Secondary generic 2^96 collision
+24,addsig-dme-sign,2023-09-05,break-practical,structural-key-recovery,no,Briaud2023,medium,Lift public key to GF(q^2) and peel layers; structural equivalent-key recovery
+25,addsig-eaglesign,2023-07-17,break-practical,signature-leakage-learning,yes,Tibouchi2023,high,Statistical leakage of G from unreduced z=G(y1+c)
+26,addsig-eaglesign,2023-12-10,break-theoretical,signature-leakage-learning,yes,Tibouchi2023,medium,EagleSign-V2 broken by same statistical leak; MitM used only for residual g search
+27,addsig-eaglesign,2024-07-12,break-practical,signature-leakage-learning,yes,Pulles2024,high,Known-message signatures leak key (statistical learning)
+28,addsig-eht,2023-07-25,category-drop,lattice-reduction,yes,Postlethwaite2023,high,Forgery via approximate CVP; BKZ blocksize estimate
+29,addsig-eht,2023-07-29,break-practical,signature-leakage-learning,yes,Ryan2023,high,Hidden-zonotope learning from signatures (Ducas-Nguyen)
+30,addsig-emle-sig-2.0,2023-07-18,break-theoretical,lattice-reduction,yes,Tibouchi2023,high,Scaled-ISIS lattice embedding for key recovery
+31,addsig-emle-sig-2.0,2023-07-20,break-practical,signature-leakage-learning,yes,Tibouchi2023,high,Statistical key leakage from ~2.5M signatures
+32,addsig-emle-sig-2.0,2023-07-23,break-practical,lattice-reduction,yes,Panny2023,high,G6K/BKZ implementation of lattice key recovery
+33,addsig-emle-sig-2.0,2023-08-02,break-practical,signature-leakage-learning,yes,Tibouchi2023,high,Revised EMLE still leaks statistically
+34,addsig-enhanced-pqsigrm,2023-07-29,break-practical,signature-leakage-learning,yes,DebrisAlazard2023,high,No rejection sampling: signature-bit correlations reveal (U|U+V) structure
+35,addsig-enhanced-pqsigrm,2023-09-29,break-theoretical,structural-key-recovery,no,Briaud2023,high,Key-only: dual-of-hull low-weight words (ISD) then Minder-Shokrollahi/Chizhov-Borodin
+37,addsig-fuleeca,2023-07-20,category-drop,signature-leakage-learning,yes,Hormann2023,medium,"Leaked sublattice from signatures then BKZ; leakage enabling, lattice reduction cost metric [recoded from lattice-reduction 2026-12-07 review: the attack exploits the leaked sublattice spanned by signatures; BKZ is the cost metric]"
+38,addsig-fuleeca,2024-02-27,break-practical,signature-leakage-learning,yes,Hormann2024,high,FuLeakage: learning attack on biased signatures
+48,addsig-hawk,2026-06-25,break-theoretical,subfield-subring-structure,yes,Nelson2026,medium,nrdPIP route with subfield approach (Lenstra-Silverberg) under heuristics; no implementation
+50,addsig-hawk,2026-07-28,category-drop,subfield-subring-structure,yes,Straznickas2026,medium,Galois-involution/descent reduces HAWK key recovery to SVP in dim n/2+1
+51,addsig-hawk,2026-07-29,break-theoretical,subfield-subring-structure,yes,LuoH2026,medium,Adjoint-lattice reduction to SVP in dim 3n/4; structure-based dimension reduction
+52,addsig-hawk,2026-07-30,break-theoretical,subfield-subring-structure,yes,Mureau2026,medium,Trace-zero approach: poly-many SVP calls in reduced dimension
+53,addsig-hppc,2023-07-18,break-theoretical,generic-bound-cap,yes,Beullens2023,high,Verification compares with 128-bit hash: birthday collision forgery
+54,addsig-hppc,2023-07-21,break-theoretical,minrank,yes,Briaud2023,medium,Non-semiregular public system predicts MinRank key recovery (not run)
+55,addsig-hppc,2025-07-23,break-practical,minrank,yes,Briaud2025,high,MinRank equivalent-key recovery on all HPPC sets
+58,addsig-kaz-sign,2023-07-17,break-practical,trivial-trapdoor,yes,Bernstein2023,high,Universal forgery from public key via trivially satisfiable verification
+59,addsig-kaz-sign,2023-07-17,break-theoretical,quantum-algorithm,yes,Fluhrer2023,medium,Shor on 2-DLP (and classical DLP); sketch only
+60,addsig-kaz-sign,2023-08-03,break-practical,trivial-trapdoor,yes,Bernstein2023,high,Universal forgery on KAZ v1.1/v1.2 same day
+61,addsig-kaz-sign,2023-08-31,break-practical,trivial-trapdoor,yes,Bernstein2023,high,Universal forgery on KAZ v1.3/v1.4 same day
+62,addsig-kaz-sign,2026-01-16,break-practical,trivial-trapdoor,yes,Huang2026,medium,Universal forgery from public key (v1.6.4) plus two-signature lattice key recovery (v2.0)
+68,addsig-mayo,2025-06-17,category-drop,uov-oil-space,no,RanL2025,medium,Wedge/exterior-algebra key recovery on char-2 UOV-type (MAYO)
+71,addsig-meds,2023-07-19,category-drop,missing-validation,yes,Saarinen2023,high,Response-matrix invertibility not checked: cheaper FS forgery
+72,addsig-meds,2024-02-28,category-drop,equivalence-problem-solver,no,Narayanan2024,high,Isomorphism invariants give birthday-type MCE algorithm
+80,addsig-prov,2024-02-19,break-practical,uov-oil-space,no,MoreiraFerreira2024,high,No secret seed: signatures reveal oil vector; Pebereau one-vector key recovery
+85,addsig-sdith,2023-07-31,category-drop,isd-decoding,no,Carrier2023,high,Peters ISD adapted to d-split SD; underlying SD assumption is code-based
+87,addsig-snova,2024-01-19,category-drop,uov-oil-space,no,Ikematsu2024,high,"SNOVA has (q,lv,lo) UOV structure; key recovery"
+88,addsig-snova,2024-01-25,category-drop,uov-oil-space,no,LiP2024,low,SNOVA cryptanalysis; per-set method not read
+89,addsig-snova,2024-08-19,category-drop,algebraic-groebner-xl,yes,Beullens2024,medium,Whipping-style forgery (direct algebraic attack) plus weak-key classes
+90,addsig-snova,2024-09-02,category-drop,uov-oil-space,no,Nakamura2024,medium,Lift to UOV over F_q^l; reconciliation
+91,addsig-snova,2024-10-30,category-drop,uov-oil-space,no,Cabarcas2024,medium,Commutative group-action stability speeds reconciliation/direct attack
+94,addsig-snova,2026-02-12,category-drop,uov-oil-space,no,Bros2026,high,Wedge attack adapted to SNOVA block-ring
+102,addsig-uov,2026-02-18,category-drop,algebraic-groebner-xl,yes,Furue2026,medium,XL on truncated polynomial rings plus intersection attack
+103,addsig-vox,2023-08-28,break-theoretical,minrank,yes,Furue2023,high,Rectangular MinRank on VOX
+104,addsig-vox,2024-02-05,break-practical,minrank,yes,GuoH2024,high,Padded MinRank key recovery on VOX
+105,addsig-vox,2024-02-09,break-practical,subfield-subring-structure,yes,Pebereau2024,high,Subfield attack on composite-degree QR extension
+106,addsig-vox,2024-02-13,category-drop,uov-oil-space,no,Pebereau2024,medium,Singular points of public variety; one-vector key recovery
+107,addsig-vox,2024-04-10,category-drop,minrank,yes,GuoH2024,high,Padded MinRank (practical) plus intermediate-field attack
+109,addsig-xifrat1-sign.i,2023-07-17,break-practical,trivial-trapdoor,yes,Panny2023,high,Quasigroup mixing is affine; key recovery is linear algebra
+110,kpqc-ipcc,2022-12-23,break-practical,statistical-distinguisher,yes,Bernstein2022,medium,Sparse ciphertext polynomials reveal plaintext by summing coefficients
+111,kpqc-ipcc,2023-10-04,break-practical,trivial-trapdoor,yes,Bernstein2023,medium,Secret keys read off public key by graph partition/encoding leak
+112,kpqc-layered-rollo-i,2023-04-10,category-drop,rank-decoding,no,LeeN2023,high,Rank-decoding costs recomputed below claim; reduces to ROLLO-I
+113,kpqc-layered-rollo-i,2023-09-05,category-drop,rank-decoding,no,Pellegrini2023,medium,Reduction to smaller ROLLO-I plus RSD costs
+114,kpqc-layered-rollo-i,2023-10-03,break-practical,rank-decoding,no,Pellegrini2023,medium,NMLROLLO message recovery: ciphertext to weak McEliece ciphertext; linear algebra on low rank part
+115,kpqc-ntru-plus,2023-08-04,break-theoretical,cca-transform-flaw,yes,LeeJ2023,medium,CCA attack via gaps in IND-CCA proof/spec; demo not verified
+120,kpqc-paloma,2024-07-19,break-practical,cca-transform-flaw,yes,Bernstein2024,high,CCA2 session-key recovery against PALOMA decapsulation/RO queries
+121,kpqc-redog,2023-08-08,break-practical,rank-decoding,no,Lange2023,medium,REDOG message recovery plus decryption incorrectness; rank-metric specific
+122,kpqc-redog,2024-09-20,category-drop,rank-decoding,no,Pellegrini2024,medium,Pad Thai: low rank weight of ciphertext part gives noise-free linear system
+125,kpqc-tiger,2023-07-10,category-drop,meet-in-the-middle,yes,LeeJ2023,high,Meet-LWE on TiGER
+128,kpqc-smaug-t,2024-05-27,category-drop,meet-in-the-middle,yes,LeeE2024,high,Improved Meet-LWE (ternary trees) on SMAUG-T/TiMER
+129,kpqc-aimer,2023-07-20,category-drop,algebraic-groebner-xl,yes,LiuF2023,high,DUP-OF:1 Same AIM paper as addsig-aimer
+134,kpqc-aimer,2026-09-27,break-practical,proof-soundness-forgery,yes,LiuG2026,high,DUP-OF:8 Null-branch witness forgery on AIMer v2.0
+135,kpqc-enhanced-pqsigrm,2023-07-29,break-practical,signature-leakage-learning,yes,DebrisAlazard2023,high,DUP-OF:34 Signature-bit correlation leakage on Enhanced pqsigRM
+136,kpqc-enhanced-pqsigrm,2023-09-29,break-theoretical,structural-key-recovery,no,Briaud2023,high,DUP-OF:35 Key-only structural recovery on Enhanced pqsigRM
+138,kpqc-gcksign,2023-12-02,break-theoretical,other,no,Cottaar2023,low,Placeholder from TU/e report (underlying GCKSign attacks unknown)
+139,kpqc-mq-sign,2023-03-24,break-practical,structural-key-recovery,no,Aulbach2023,high,Sparse central map plus equivalent-key structure key recovery (MQ-Sign-SS/RS)
+140,kpqc-mq-sign,2023-04-24,break-theoretical,structural-key-recovery,no,Ikematsu2023,medium,Extends MQ-Sign key recovery to general S; complexity not read
+141,kpqc-mq-sign,2024-11-20,category-drop,structural-key-recovery,no,Ran2024,medium,Row-shifted central map structure gives periodic-target preimages
+143,kpqc-peregrine,2023-01-06,break-practical,signature-leakage-learning,yes,Yu2023,high,Peregrine leaks trapdoor basis; Nguyen-Regev style learning
+144,kpqc-peregrine,2023-10-20,break-practical,signature-leakage-learning,yes,Lin2023,high,Hidden parallelepiped learning plus Prest decoding on Peregrine
+154,ngcc-afs-kex,2026-09-27,break-practical,protocol-binding-flaw,yes,Xiong2026,high,Impersonation and protocol-binding flaws in AFS-KEX
+178,ngcc-aigis-sig-plus,2026-10-03,category-drop,generic-bound-cap,yes,SunS2026,high,Short message representative caps forgery security
+194,ngcc-axis,2026-09-26,category-drop,hash-construction-flaw,yes,Saarinen2026,medium,Invertible AXIS state caps second-preimage security
+195,ngcc-axis,2026-10-09,break-theoretical,hash-construction-flaw,yes,Saarinen2026,low,Digest alignment below-target preimage route (unverified)
+203,ngcc-bag-loong,2026-10-05,category-drop,rank-decoding,no,Xiong2026,high,Merged support lowers rank-decoding cost
+207,ngcc-bag-piglet,2026-09-25,break-theoretical,cca-transform-flaw,yes,Saarinen2026,high,Rejection key does not bind ciphertext (FO-transform flaw)
+209,ngcc-bike-mlthre,2026-09-30,break-theoretical,isd-decoding,no,Saarinen2026,high,Same-key multi-instance decoding (DOOM-style ISD)
+210,ngcc-bit,2026-09-21,category-drop,generic-bound-cap,yes,Saarinen2026,high,512-bit unsalted representative caps forgery at 2^256
+211,ngcc-bit,2026-09-25,break-theoretical,signature-leakage-learning,yes,Feussner2026,high,Shared bimodal sign leaks equivalent signing key
+212,ngcc-bit,2026-09-25,break-practical,signature-leakage-learning,yes,Feussner2026,high,DUP-OF:211 Same finding with 200k-signature key recovery
+213,ngcc-bit,2026-09-27,break-practical,signature-leakage-learning,yes,Xiong2026,medium,Key recovery and forgery on BIT-768; mechanism not stated (likely sign leak)
+214,ngcc-bit,2026-10-17,break-theoretical,generic-bound-cap,yes,Saarinen2026,medium,Mask-seed collision (birthday on seed) recovers key; unverified
+235,ngcc-c-hash,2026-10-09,break-theoretical,hash-construction-flaw,yes,Chakraborty2026,medium,Backward tree lowers second-preimage work; unverified
+253,ngcc-champ,2026-09-21,category-drop,symmetric-primitive-structure,no,Aumasson2026,high,Palindrome messages: Cayley-hash algebraic structure gives collisions
+254,ngcc-champ,2026-09-21,break-theoretical,symmetric-primitive-structure,no,Idrassi2026,medium,Reduced-size subgroup collisions on CHAMP; unverified
+255,ngcc-champ,2026-09-22,break-practical,symmetric-primitive-structure,no,Idrassi2026,medium,Known-length preimage exact sqrt search on CHAMP
+257,ngcc-champ,2026-09-22,category-drop,symmetric-primitive-structure,no,Yuan2026,medium,CHAMP collision below birthday via structure
+259,ngcc-champ,2026-10-28,break-practical,symmetric-primitive-structure,no,WangS2026,medium,Explicit CHAMP-512 collisions
+260,ngcc-champ,2026-11-01,category-drop,symmetric-primitive-structure,no,Slaughter2026,medium,Palindromic commuting-product collisions on Cayley hash
+261,ngcc-champ,2026-11-05,break-practical,symmetric-primitive-structure,no,Slaughter2026,medium,Short commuting palindromes: sqrt collision search
+262,ngcc-champ,2026-11-25,break-practical,symmetric-primitive-structure,no,MechCrypto2026,medium,LLM-agent explicit collision witness for CHAMP; not independently verified
+266,ngcc-cheetahkem,2026-09-27,break-theoretical,subfield-subring-structure,yes,Xiong2026,high,Sub-ring projection IND-CPA break on reducible ring
+269,ngcc-cheetahkem,2026-10-31,break-theoretical,decryption-failure-reaction,yes,Saarinen2026,medium,Natural decryption failures recover key; unverified
+270,ngcc-cheetahkem,2026-11-25,break-theoretical,lattice-reduction,yes,MechCrypto2026,low,Core-SVP estimate 2^122.9 for key recovery; status Lead
+271,ngcc-chime,2026-09-22,category-drop,symmetric-primitive-structure,no,Cryptanalysts001-2026,high,Invariant subspace reduces CHIME collision bound
+272,ngcc-chime,2026-09-22,category-drop,symmetric-primitive-structure,no,Yuan2026,high,CHIME-512 collision via shift structure
+274,ngcc-chime,2026-11-25,break-theoretical,symmetric-primitive-structure,no,MechCrypto2026,medium,LLM-agent 2^66 collision family
+276,ngcc-chinith,2026-09-25,break-practical,proof-soundness-forgery,yes,Feussner2026,high,FS challenge omits a required value: universal forgery
+278,ngcc-chinith,2026-09-27,category-drop,proof-soundness-forgery,yes,Xiong2026,medium,SM4th-EM witness misalignment forgery (extrapolated)
+280,ngcc-chinith,2026-09-30,break-theoretical,proof-soundness-forgery,yes,IIE-AIC2026,low,uBlockith-EM witness misalignment fixed point; unverified; could be symmetric-structure
+301,ngcc-cretake,2026-09-30,break-theoretical,protocol-binding-flaw,yes,ManojG2026,high,Signatures omitted from KDF: transcript matching broken
+308,ngcc-cretake,2026-10-17,break-practical,signature-leakage-learning,yes,Feussner2026,medium,Embedded BiT signing oracle leaks credentials; derived from BiT sign-leak
+312,ngcc-cs,2026-09-21,break-practical,missing-validation,yes,Kwiatkowski2026,medium,Verifier challenge-sign blindness; missing check
+313,ngcc-cs,2026-09-24,break-practical,signature-leakage-learning,yes,LuX2026,medium,Compressed signatures leak equivalent key
+321,ngcc-ctl,2026-09-21,category-drop,generic-bound-cap,yes,Saarinen2026,high,Public-key space has at most 256 bits support
+324,ngcc-ctl,2026-11-25,category-drop,generic-bound-cap,yes,MechCrypto2026,medium,384-bit shared key below 512-bit requirement
+329,ngcc-darts,2026-09-26,break-theoretical,signature-leakage-learning,yes,Shi2026,medium,Compression-consistency restart leaks key (rejection leak)
+345,ngcc-dkex,2026-10-13,break-theoretical,generic-bound-cap,yes,Anon923930258-2026,high,256-bit keygen space caps authentication
+365,ngcc-facto-dsa,2026-09-22,break-practical,structural-key-recovery,no,LuoM2026,high,Public key yields universal signing trapdoor
+366,ngcc-facto-dsa,2026-09-27,break-practical,structural-key-recovery,no,Xiong2026,high,Public-key-only forgery via equivalent trapdoor
+367,ngcc-facto-dsa,2026-10-06,category-drop,generic-bound-cap,yes,Saarinen2026,medium,Unsalted hash targets permit signature transfer
+374,ngcc-flextree,2026-09-22,category-drop,parameter-estimate-refinement,yes,Kudinov2026,low,"PORS counter grinding reduces claimed levels; hash-based specific, forced-subset grinding"
+376,ngcc-flextree,2026-09-22,break-theoretical,missing-validation,yes,Kudinov2026,high,OTS verifier omits encoding checks
+400,ngcc-greatwall,2026-09-30,category-drop,generic-bound-cap,yes,Feussner2026,high,SHAKE256 capacity caps GreatWall-512 at 2^256
+402,ngcc-greatwall,2026-10-17,break-theoretical,multi-target-attack,yes,Saarinen2026,medium,Unindexed GGM nodes enable multi-target seed recovery; unverified
+403,ngcc-greatwall,2026-10-17,break-theoretical,multi-target-attack,yes,Saarinen2026,medium,Unindexed leaf commitments multi-target; unverified
+406,ngcc-hare,2026-10-03,break-theoretical,isd-decoding,no,Xiong2026,high,Same-key multi-instance decoding
+408,ngcc-hep-qc,2026-09-21,category-drop,generic-bound-cap,yes,Saarinen2026,high,At most 256-bit keygen support
+415,ngcc-hep-qc,2026-11-25,category-drop,generic-bound-cap,yes,MechCrypto2026,medium,512-level yields 256-bit shared key
+418,ngcc-juzihash,2026-09-27,category-drop,hash-construction-flaw,yes,Saarinen2026,high,Long-message second preimage (Kelsey-Schneier style)
+419,ngcc-juzihash,2026-11-25,break-theoretical,hash-construction-flaw,yes,MechCrypto2026,medium,Second-preimage for maximal message; status Lead
+426,ngcc-loom,2026-09-29,break-practical,signature-leakage-learning,yes,SunS2026,medium,Shuttle signing-key leakage enables impersonation; derived from Shuttle leak
+434,ngcc-loongkem,2026-09-27,category-drop,subfield-subring-structure,yes,Xiong2026,high,Reducible-ring sub-ring projection breaks IND-CPA
+436,ngcc-loongkem,2026-09-29,break-practical,trivial-trapdoor,yes,Xie2026,medium,Public consistency equations recover shared secret
+441,ngcc-lore,2026-10-06,break-theoretical,generic-bound-cap,yes,Saarinen2026,high,256-bit keygen seeds for 384/512 sets
+444,ngcc-lynxer,2026-09-27,break-practical,proof-soundness-forgery,yes,Feussner2026,high,Degenerate QuickSilver witness gives universal forgery
+445,ngcc-lynxer,2026-10-05,break-practical,multi-target-attack,yes,Xiong2026,high,Shared TCCR tweak: one-signature multi-target key recovery
+446,ngcc-lynxer,2026-10-05,break-practical,multi-target-attack,yes,Xiong2026,high,Fixed leaf-commitment tweaks multi-target
+453,ngcc-mamba-nike,2026-09-27,break-practical,key-mismatch-oracle,yes,Xiong2026,high,Static-key reconciliation active key recovery
+454,ngcc-mamba-nike,2026-09-27,break-practical,key-mismatch-oracle,yes,Xiong2026,high,DUP-OF:453 Static-key reconciliation recovery
+457,ngcc-mamba-viper,2026-10-17,category-drop,generic-bound-cap,yes,Saarinen2026,high,256-bit seed for encapsulation secret
+476,ngcc-mofang,2026-09-22,break-practical,symmetric-primitive-structure,no,TsinghuaHashLab2026,high,Round-key cancellation gives deterministic collisions
+477,ngcc-mofang,2026-09-22,break-practical,symmetric-primitive-structure,no,Yuan2026,high,Round-key cancellation collisions
+479,ngcc-mofang,2026-11-13,break-practical,symmetric-primitive-structure,no,ZhangZ2026,high,Revised implementation keeps round-key cancellation
+482,ngcc-mofang,2026-11-25,break-theoretical,symmetric-primitive-structure,no,MechCrypto2026,medium,Zero-search collision; status Lead
+489,ngcc-morning-atlas,2026-09-27,break-theoretical,signature-leakage-learning,yes,Feussner2026,high,Finite mask support leaks signing key
+490,ngcc-morning-atlas,2026-10-05,category-drop,generic-bound-cap,yes,Xiong2026,high,Challenge space only 322.67 bits
+491,ngcc-morning-atlas,2026-10-05,category-drop,generic-bound-cap,yes,Xiong2026,high,384-bit message representative caps forgery
+492,ngcc-morning-atlas,2026-10-05,category-drop,generic-bound-cap,yes,Xiong2026,high,256-bit mask key and seed cap ATLAS-512
+510,ngcc-neulaser,2026-09-22,break-practical,symmetric-primitive-structure,no,Cryptanalysts001-2026,high,Local feedback collision merges Neulaser states
+511,ngcc-neulaser,2026-09-22,break-practical,symmetric-primitive-structure,no,TsinghuaHashLab2026,high,Reduction mod 2^32-5 creates state mergers
+512,ngcc-neulaser,2026-09-22,break-practical,symmetric-primitive-structure,no,Yuan2026,high,Two states equal after one update
+514,ngcc-neulaser,2026-10-04,break-practical,hash-construction-flaw,yes,SunS2026,medium,Long random messages second preimage in one scan
+524,ngcc-niike,2026-09-23,break-practical,statistical-distinguisher,yes,Saarinen2026,high,Raw shared j-invariant distinguishable from uniform
+528,ngcc-niike,2026-09-27,break-practical,missing-validation,yes,Xiong2026,high,Missing public-key validation (NIIKE)
+531,ngcc-nss-hqc,2026-09-30,break-theoretical,decryption-failure-reaction,yes,ISCAMS2026,medium,Decryption failures enable equivalent-key recovery; status Probable
+532,ngcc-nss-hqc,2026-09-30,break-theoretical,isd-decoding,no,Saarinen2026,high,Ephemeral syndrome decoding below targets
+533,ngcc-nss-hqc,2026-10-05,category-drop,generic-bound-cap,yes,Xiong2026,high,256-bit sub-seed caps NSS-HQC-384/512
+535,ngcc-nss-hqc,2026-11-01,category-drop,isd-decoding,no,WangY2026,high,Same-key multi-instance decoding
+536,ngcc-nss-hqc,2026-11-01,break-theoretical,isd-decoding,no,WangY2026,high,Static-key decoding below targets
+542,ngcc-oaep-ntru,2026-09-25,break-theoretical,cca-transform-flaw,yes,Meijers2026,high,Noncanonical ciphertext encoding defeats IND-CCA
+549,ngcc-ops,2026-09-27,break-theoretical,generic-bound-cap,yes,Xiong2026,medium,Specified sampler gives small effective challenge space; toy-only
+550,ngcc-ops,2026-09-30,break-practical,generic-bound-cap,yes,Xiong2026,high,Fixed-support challenge permits 2^39 forgery
+553,ngcc-origami,2026-09-21,category-drop,generic-bound-cap,yes,Saarinen2026,high,512-bit prehash caps forgery at 2^256
+557,ngcc-origami,2026-09-24,break-practical,structural-key-recovery,no,Louiso2026,high,Public variable permutation permits forgery (Rainbow-type exposed structure)
+558,ngcc-origami,2026-09-27,break-practical,structural-key-recovery,no,Xiong2026,high,Public-key-only universal forgery; also found by Louiso et al.
+560,ngcc-origami,2026-10-07,break-practical,structural-key-recovery,no,Louiso2026,high,Equivalent secret key from public key (exposed central map)
+562,ngcc-origami,2026-11-25,break-theoretical,structural-key-recovery,no,MechCrypto2026,medium,LLM-agent public-key forgery; status Probable
+572,ngcc-polar-kem,2026-09-27,break-theoretical,structural-key-recovery,no,Xiao2026,high,Aligned basis exposes secret isometry
+574,ngcc-polar-kem,2026-09-27,break-theoretical,missing-validation,yes,Xiong2026,high,Norm-only validation gives ciphertext aliases
+575,ngcc-polar-kem,2026-09-27,break-practical,trivial-trapdoor,yes,Xiong2026,high,Keyless decapsulation from public values
+580,ngcc-qctm,2026-09-30,break-theoretical,isd-decoding,no,Saarinen2026,high,Same-key multi-instance decoding
+583,ngcc-qctm,2026-10-08,break-theoretical,structural-key-recovery,no,WangL2026,low,Reported structural key recovery; status Lead
+593,ngcc-qing-luan,2026-10-02,category-drop,drbg-randomness,yes,Feussner2026,medium,Random-generation state caps security at 256 bits
+594,ngcc-qing-luan,2026-10-03,break-practical,hash-construction-flaw,yes,Xiong2026,high,Nested SM3 multicollisions (Joux) give sub-target binding
+598,ngcc-qsh,2026-09-26,category-drop,hash-construction-flaw,yes,Saarinen2026,high,Truncated tree chaining values cap second preimage
+605,ngcc-qube,2026-11-01,category-drop,isd-decoding,no,WangY2026,high,Same-key multi-instance decoding
+607,ngcc-resolved-alpha,2026-10-01,category-drop,multi-target-attack,yes,Xiong2026,high,Shared TCCR tweak multi-target key recovery
+608,ngcc-resolved-alpha,2026-10-01,break-practical,multi-target-attack,yes,Xiong2026,high,Shared leaf-commitment tweak multi-target
+614,ngcc-rhyme,2026-10-01,break-practical,signature-leakage-learning,yes,Feussner2026,high,Undersized rejection envelope permits tail recovery
+622,ngcc-rudraksh2,2026-09-27,category-drop,generic-bound-cap,yes,Xiong2026,high,Reduction to 256-bit value; search not run
+628,ngcc-rudraksh2,2026-10-31,break-theoretical,dual-attack,yes,Saarinen2026,medium,Dual-hybrid attack estimate; status Probable
+633,ngcc-shuttle,2026-09-25,break-theoretical,signature-leakage-learning,yes,Feussner2026,medium,Reversed transition leaks signing key
+634,ngcc-shuttle,2026-09-25,break-practical,signature-leakage-learning,yes,Feussner2026,medium,DUP-OF:633 Equivalent keys recovered for all Shuttle sets
+635,ngcc-shuttle,2026-09-27,break-practical,structural-key-recovery,no,Xiong2026,medium,Signing-key recovery from public data; mechanism not stated
+637,ngcc-shuttle,2026-10-17,break-theoretical,generic-bound-cap,yes,Saarinen2026,medium,Lambda-bit masking seed exposes keys; status Probable
+641,ngcc-sigurd,2026-09-25,break-practical,signature-leakage-learning,yes,Feussner2026,high,Witnesses recovered from a few signatures
+654,ngcc-sqisign2d2,2026-09-28,break-practical,proof-soundness-forgery,yes,Feussner2026,medium,Detached compact challenge: message retargeting forgery
+660,ngcc-sqisigntriangle,2026-09-26,break-theoretical,proof-soundness-forgery,yes,Fouotsa2026,low,Known signature transfers to new message in 2^(lambda/2); could be generic bound
+662,ngcc-sqisigntriangle,2026-09-27,break-practical,proof-soundness-forgery,yes,Feussner2026,medium,Response rescaling forgery
+666,ngcc-sydo,2026-10-01,category-drop,parameter-estimate-refinement,yes,Xiong2026,medium,Two fewer grinding bits than claimed soundness
+678,ngcc-tins,2026-09-22,break-theoretical,signature-leakage-learning,yes,Xie2026,medium,One signature reveals signing witness
+695,ngcc-trike,2026-11-01,category-drop,isd-decoding,no,WangY2026,high,Same-key multi-instance decoding
+698,ngcc-trike,2026-11-18,category-drop,decryption-failure-reaction,yes,Annechini2026,high,DFR lower bound and key recovery from decoding failures
+700,ngcc-trine,2026-10-04,break-practical,generic-bound-cap,yes,Feussner2026,high,128-bit round seeds permit collision-accumulation forgery
+702,ngcc-trine,2026-10-12,break-theoretical,symmetric-primitive-structure,no,Saarinen2026,low,Invariant-attack estimate 5.5 bits below target; status Lead
+706,ngcc-triq-kem,2026-11-01,category-drop,isd-decoding,no,WangY2026,high,Same-key multi-instance decoding
+712,ngcc-tsuov,2026-09-21,category-drop,generic-bound-cap,yes,Saarinen2026,high,512-bit prehash caps forgery
+721,ngcc-uhash,2026-09-26,category-drop,hash-construction-flaw,yes,Saarinen2026,high,Narrow-pipe iteration limits second preimage on long messages
+726,ngcc-uhash,2026-11-25,break-practical,hash-construction-flaw,yes,MechCrypto2026,medium,Second preimage on overlong message
+731,ngcc-uvw-kem,2026-09-27,break-theoretical,decryption-failure-reaction,yes,Xiong2026,high,Failure-only reaction attack
+735,ngcc-uvw-kem,2026-10-26,break-practical,structural-key-recovery,no,WangL2026,high,Cubic-jet syzygies recover secret structure from public key
+736,ngcc-uvw-kem,2026-10-31,break-practical,structural-key-recovery,no,WangY2026,high,DUP-OF:735 Cubic-jet hidden-curve structural key recovery
+739,ngcc-uvw-sig,2026-09-27,break-practical,signature-leakage-learning,yes,Feussner2026,high,Pair-correlated signatures recover key
+750,ngcc-vdoo,2026-10-19,break-theoretical,uov-oil-space,no,LiS2026,medium,Wedge-intersection attack on VDOO; status Lead
+754,ngcc-wchain,2026-10-09,break-theoretical,hash-construction-flaw,yes,Chakraborty2026,medium,Reset prefix second preimage; unverified
+790,ngcc-zc-dm,2026-09-29,break-theoretical,symmetric-primitive-structure,no,QingheGroup2026,medium,Message-modification collision estimate; status Lead
+791,ngcc-zc-dm,2026-10-31,break-theoretical,symmetric-primitive-structure,no,Saarinen2026,medium,8-column iterative trail collision estimate; Lead
+792,ngcc-zc-dm,2026-11-02,break-theoretical,symmetric-primitive-structure,no,Niu2026,medium,Sparse trail collision estimate; Lead
+795,ngcc-zc-dmc,2026-09-29,break-theoretical,symmetric-primitive-structure,no,QingheGroup2026,medium,DUP-OF:790 Same attack on sibling scheme
+796,ngcc-zc-dmc,2026-10-31,break-theoretical,symmetric-primitive-structure,no,Saarinen2026,medium,DUP-OF:791 Same attack on sibling scheme
+797,ngcc-zc-dmc,2026-11-02,break-theoretical,symmetric-primitive-structure,no,Niu2026,medium,DUP-OF:792 Same attack on sibling scheme
+800,ngcc-zc-edmc,2026-09-29,break-theoretical,symmetric-primitive-structure,no,QingheGroup2026,medium,DUP-OF:790 Same attack on sibling scheme
+801,ngcc-zc-edmc,2026-11-02,break-theoretical,symmetric-primitive-structure,no,Niu2026,medium,DUP-OF:792 Same attack on sibling scheme
+819,nist1-kyber,2024-04-10,break-theoretical,quantum-algorithm,yes,Chen2024,high,Claimed quantum polynomial-time LWE algorithm (later flawed)
+836,nist1-ntru-prime,2018-10-22,break-theoretical,key-mismatch-oracle,yes,LiC2018,low,Claimed key recovery via ring property plus decapsulation feedback; withdrawn
+850,nist1-newhope,2019-01-25,break-practical,key-mismatch-oracle,yes,Bauer2019,high,Key-mismatch oracle with static CPA key
+851,nist1-newhope,2019-03-05,break-theoretical,key-mismatch-oracle,yes,Hamburg2019,high,Zero-divisor key-reuse
+852,nist1-newhope,2019-04-29,break-practical,key-mismatch-oracle,yes,Qin2019,high,Optimised key-mismatch attack
+856,nist1-lac,2018-01-14,break-theoretical,subfield-subring-structure,yes,AlperinSheriff2018,high,Ring x^n+1 factors mod 251: subfield/ideal-factor reduction
+859,nist1-lac,2018-02-16,break-theoretical,decryption-failure-reaction,yes,AlperinSheriff2018,high,CCA precomputation decryption-failure attack
+860,nist1-lac,2018-04-12,category-drop,decryption-failure-reaction,yes,Hamburg2018,high,Refined failure analysis with multi-target
+868,nist1-lac,2019-11-13,category-drop,decryption-failure-reaction,yes,GuoQ2019,high,Decryption-error CCA attack on LAC
+869,nist1-lac,2020-01-21,break-practical,key-mismatch-oracle,yes,Greuet2020,high,Mismatch oracle with reused static key
+873,nist1-round2,2018-05-25,break-theoretical,decryption-failure-reaction,yes,AlperinSheriff2018,high,Precomputation reaction attack on Round2 (retracted)
+880,nist1-round2,2020-02-25,break-theoretical,cca-transform-flaw,yes,Bellare2020,high,Oracle-cloning domain-separation flaw
+882,nist1-hila5,2017-12-18,break-practical,key-mismatch-oracle,yes,Bernstein2017,high,Fluhrer-style key-reuse reaction attack
+889,nist1-ledacrypt,2020-04-20,break-theoretical,isd-decoding,no,Apon2020,medium,Modified ISD on weak keys from H*Q product structure
+891,nist1-ledapkc,2018-02-07,break-theoretical,decryption-failure-reaction,yes,Fabsic2018,high,Reaction attack on decoding failures then ISD
+893,nist1-ledacrypt,2020-04-20,break-theoretical,isd-decoding,no,Apon2020,medium,DUP-OF:889 Same weak-key ISD paper on LEDApkc
+898,nist1-rollo,2019-10-02,break-theoretical,rank-decoding,no,Bardet2019,high,Groebner attack on rank syndrome decoding (ROLLO-I)
+900,nist1-rollo,2020-02-14,category-drop,rank-decoding,no,Bardet2020,high,MaxMinors algebraic RSD attack
+901,nist1-rollo,2020-04-21,category-drop,rank-decoding,no,Bardet2020,high,DERIV: ROLLO team parameter update after algebraic RSD attacks
+903,nist1-rollo,2020-07-22,category-drop,rank-decoding,no,Bardet2020,high,DERIV: NIST non-selection due to algebraic RSD attacks
+909,nist1-rollo,2019-10-02,break-theoretical,rank-decoding,no,Bardet2019,high,DUP-OF:898 Groebner RSD on ROLLO-II
+910,nist1-rollo,2020-02-14,category-drop,rank-decoding,no,Bardet2020,high,DUP-OF:900 MaxMinors on ROLLO-II
+911,nist1-rollo,2020-04-21,category-drop,rank-decoding,no,Bardet2020,high,DERIV: ROLLO-II parameter update
+913,nist1-rollo,2020-07-22,category-drop,rank-decoding,no,Bardet2020,high,DERIV: NIST non-selection of ROLLO
+916,nist1-rollo,2019-10-02,break-theoretical,rank-decoding,no,Bardet2019,high,DUP-OF:898 Groebner RSD on ROLLO-III
+917,nist1-rollo,2020-02-14,category-drop,rank-decoding,no,Bardet2020,high,DUP-OF:900 MaxMinors on ROLLO-III
+918,nist1-rollo,2020-04-21,category-drop,rank-decoding,no,Bardet2020,high,DERIV: ROLLO-III dropped after algebraic attacks
+919,nist1-rollo,2020-07-22,category-drop,rank-decoding,no,Bardet2020,high,DERIV: NIST non-selection of ROLLO-III
+922,nist1-rqc,2019-10-02,break-theoretical,rank-decoding,no,Bardet2019,high,DUP-OF:898 Groebner RSD on RQC
+923,nist1-rqc,2020-02-14,category-drop,rank-decoding,no,Bardet2020,high,DUP-OF:900 Improved algebraic RSD on RQC
+924,nist1-rqc,2020-04-21,category-drop,rank-decoding,no,Bardet2020,high,DERIV: RQC parameter update
+926,nist1-rqc,2020-07-22,category-drop,rank-decoding,no,Bardet2020,high,DERIV: NIST non-selection of RQC
+930,nist1-big-quake,2020-02-25,break-theoretical,cca-transform-flaw,yes,Bellare2020,high,DUP-OF:880 Oracle-cloning flaw on BIG QUAKE
+932,nist1-dags,2018-05-14,break-practical,structural-key-recovery,no,Barelli2018,high,Quasi-dyadic alternant structure (norm-trace) key recovery
+934,nist1-dags,2019-05-09,category-drop,algebraic-groebner-xl,yes,Bardet2019,high,Groebner/algebraic attack on DAGS keys
+935,nist1-edon-k,2018-01-05,break-theoretical,structural-key-recovery,no,Lequesne2018,high,Public code is super-code of LRPC; linear algebra recovery
+936,nist1-edon-k,2018-02-16,break-practical,structural-key-recovery,no,Lequesne2018,high,DUP-OF:935 Same attack with Sage script
+937,nist1-mcnie,2017-12-24,break-theoretical,isd-decoding,no,WangY2017,medium,Claimed Hamming-ISD using error-free c2; later REFUTED
+939,nist1-mcnie,2017-12-24,category-drop,isd-decoding,no,Gaborit2017,medium,Message attack using linear relations to shrink ISD problem
+940,nist1-mcnie,2018-09-03,break-theoretical,structural-key-recovery,no,Lau2018,medium,Key recovery exploiting P=identity
+942,nist1-mcnie,2019-07-19,break-theoretical,decryption-failure-reaction,yes,Samardjiska2019,medium,LRPC decoding-failure reaction attack; McNie scope not verified
+944,nist1-rlce-kem,2018-04-10,break-theoretical,structural-key-recovery,no,Couvreur2018,high,Filtration/square-code distinguisher key recovery
+946,nist1-rlce-kem,2026-11-01,break-practical,structural-key-recovery,no,AlperinSheriff2026,high,GIJS distinguisher based unmixing key recovery
+947,nist1-lepton,2017-12-29,category-drop,isd-decoding,no,Gaborit2017,high,Ring-CLPN as syndrome decoding; sublinear-weight ISD
+949,nist1-lepton,2019-05-19,break-theoretical,key-mismatch-oracle,yes,Baetu2019,high,Plaintext-checking oracle key recovery (misuse)
+952,nist1-sike,2022-07-05,category-drop,parameter-estimate-refinement,yes,NIST2022,high,Memory-limit assumption for SIKE categories; no new attack
+953,nist1-sike,2022-07-30,break-practical,torsion-point-isogeny,no,Castryck2022,high,Kani gluing / torsion-point images key recovery
+954,nist1-sike,2022-08-08,break-theoretical,torsion-point-isogeny,no,Maino2022,high,Generalised torsion-image attack arbitrary start curve
+955,nist1-sike,2022-08-10,break-theoretical,torsion-point-isogeny,no,Robert2022,high,Polynomial-time higher-dimensional isogeny attack
+956,nist1-sike,2025-03-11,break-practical,torsion-point-isogeny,no,Castryck2022,high,DERIV: NIST IR 8545 elimination citing torsion-point attacks
+960,nist1-guess-again,2017-12-21,break-practical,statistical-distinguisher,yes,Panny2017,high,Statistical ciphertext-only message recovery
+961,nist1-hk17,2017-12-25,break-practical,trivial-trapdoor,yes,Bernstein2017,high,F_p[oa] is commutative 2-dim; shared key by simple operations
+962,nist1-hk17,2017-12-26,break-theoretical,algebraic-groebner-xl,yes,WangY2017,medium,Solve homogeneous quadratic system; relinearization/Groebner
+963,nist1-hk17,2017-12-27,break-practical,trivial-trapdoor,yes,LiH2017,high,Octonion quadratic identity: linear system gives shared key
+964,nist1-hk17,2018-01-01,break-practical,trivial-trapdoor,yes,Bernstein2018,high,Linear algebra on monomials; near-instant
+965,nist1-rvb,2017-12-25,break-practical,lattice-reduction,yes,Panny2017,medium,Simultaneous-Diophantine style attack with LLL
+966,nist1-srtpi,2018-01-04,break-practical,trivial-trapdoor,yes,YangB2018,high,Affine decryption: linear algebra recovers M and v
+967,nist1-compact-lwe,2018-01-05,break-practical,lattice-reduction,yes,LiH2018,high,Ciphertext-only recovery via BKZ short vector
+968,nist1-compact-lwe,2018-01-05,break-practical,lattice-reduction,yes,Bootle2018,medium,Independent same-day ciphertext-only recovery; lattice-based extension
+969,nist1-compact-lwe,2018-01-14,break-practical,lattice-reduction,yes,LiH2018,high,Same lattice attack on revised Compact-LWE
+970,nist1-compact-lwe,2018-07-08,break-practical,lattice-reduction,yes,LiH2018,high,Orthogonal-lattice key recovery
+971,nist1-ding-key-exchange,2019-01-17,break-theoretical,key-mismatch-oracle,yes,WangK2019,high,Key-mismatch attack on reusable-key RLWE KEX
+972,nist1-emblem,2018-04-12,category-drop,parameter-estimate-refinement,yes,Seo2018,high,Parameters enlarged after estimator results
+984,nist1-giophantus,2017-12-22,break-practical,lattice-reduction,yes,Xagawa2017,high,Lattice attack on IEC parameters (NTRU-composite style)
+986,nist1-giophantus,2018-06-11,break-practical,lattice-reduction,yes,Beullens2018,medium,Low-dim lattice/LLL distinguisher with weak keys; method inferred
+987,nist1-giophantus,2018-06-13,category-drop,parameter-estimate-refinement,yes,Nguyen2018,high,Recentred BDD target lowers estimated cost
+988,nist1-giophantus,2019-09-19,break-theoretical,lattice-reduction,yes,Ding2019,high,Ciphertext leaks low-dim lattice; LLL distinguishes
+991,nist1-cfpkm,2018-01-02,break-practical,trivial-trapdoor,yes,Steinfeld2018,high,Shared secret from public values by rounding product
+992,nist1-cfpkm,2018-01-02,break-practical,trivial-trapdoor,yes,Albrecht2018,high,"Same-day: MSBs follow from public b1,b2"
+995,nist1-dme,2017-12-28,break-theoretical,algebraic-groebner-xl,yes,Beullens2017,medium,Weil descent plus functional decomposition plus Groebner
+996,nist1-dme,2018-01-05,break-theoretical,algebraic-groebner-xl,yes,Beullens2018,medium,Refined decomposition plus Groebner inversion
+998,nist1-dme,2018-10-16,break-practical,cca-transform-flaw,yes,Beullens2018,medium,IND-CCA attack via quasi-homogeneity plus unhashed secret and padding
+999,nist1-dme,2020-02-25,break-theoretical,structural-key-recovery,no,Avendano2020,high,Structural attack on first linear map via key malleability
+1001,nist1-dme,2024-02-26,break-practical,structural-key-recovery,no,Briaud2024,medium,Lift to F_q^2 and recover equivalent key
+1009,nist1-bike,2023-05-10,break-theoretical,decryption-failure-reaction,yes,WangT2023,medium,Weak-key class with high DFR; multi-target CCA key recovery
+1017,nist1-classic-mceliece,2022-07-05,category-drop,parameter-estimate-refinement,yes,NIST2022,high,Concrete re-estimate: mceliece460896 slightly short of cat 3
+1022,nist1-classic-mceliece,2026-08-07,break-theoretical,structural-key-recovery,no,Ghoshal2026,medium,Quasipolynomial distinguisher on Goppa; heuristic key recovery
+1023,nist1-classic-mceliece,2026-08-24,category-drop,structural-key-recovery,no,Saarinen2026,medium,Holdout structural key recovery cost estimates
+1025,nist1-classic-mceliece,2026-09-11,break-practical,structural-key-recovery,no,Saarinen2026,medium,Two-Anchor Holdout solves challenge instance
+1027,nist1-hqc,2020-05-04,break-theoretical,decryption-failure-reaction,yes,GuoQ2020,high,Decryption-failure attack on HQC
+1041,nist1-nts-kem,2020-12-21,break-practical,cca-transform-flaw,yes,Chou2020,high,IND-CCA2 attack by modifying ciphertext tail on NTS-KEM
+1055,nist1-qtesla,2019-04-14,break-practical,other,no,Lyubashevsky2019,low,Break of qTESLA hint variants; mechanism not stated in ledger
+1059,nist1-drs,2018-03-28,break-theoretical,signature-leakage-learning,yes,Yu2018,high,Learning attack on DRS signatures
+1061,nist1-rainbow,2020-06-11,category-drop,minrank,yes,Perlner2020,high,Band separation as MinRank-type analysis
+1062,nist1-rainbow,2020-10-26,category-drop,minrank,yes,Beullens2020,high,Intersection plus rectangular MinRank on Rainbow
+1063,nist1-rainbow,2021-12-21,category-drop,minrank,yes,Baena2021,high,Support-minors rank attack on Rainbow
+1064,nist1-rainbow,2022-02-25,break-practical,minrank,yes,Beullens2022,high,Practical rectangular MinRank key recovery on Rainbow
+1065,nist1-luov,2019-08-23,category-drop,subfield-subring-structure,yes,Ding2019,high,Subfield differential attack on LUOV
+1066,nist1-luov,2020-08-11,break-practical,subfield-subring-structure,yes,Ding2020,high,Nested-subset differential attack on LUOV
+1068,nist1-gemss,2020-11-15,category-drop,minrank,yes,Tao2020,high,MinRank key recovery on HFEv-
+1069,nist1-gemss,2021-12-21,category-drop,minrank,yes,Baena2021,high,Support-minors on GeMSS
+1070,nist1-mqdss,2019-08-05,category-drop,proof-soundness-forgery,yes,Kales2019,high,Forgery on MQDSS FS soundness
+1072,nist1-himq3,2018-10-24,category-drop,structural-key-recovery,no,Beullens2018,medium,Key recovery via larger equivalent-key family
+1073,nist1-gui,2018-04-27,category-drop,meet-in-the-middle,yes,Beullens2018,low,Generic Feistel-Patarin collision with distinguished points; classification uncertain
+1078,nist1-sphincsplus,2021-02-11,category-drop,multi-target-attack,yes,Stern2021,medium,Multi-target second preimage on SHA-256 H_msg
+1079,nist1-sphincsplus,2021-02-16,category-drop,hash-construction-flaw,yes,Kelsey2021,high,Long-message second preimage on SHA-256 H_msg
+1081,nist1-sphincsplus,2022-04-20,category-drop,hash-construction-flaw,yes,Antonov2022,high,Iterated internal collisions (claws) on SHA-256 chaining state
+1082,nist1-sphincsplus,2022-08-15,category-drop,hash-construction-flaw,yes,Perlner2022,high,Full forgery from Antonov observation
+1085,nist1-picnic,2018-12-05,break-theoretical,multi-target-attack,yes,Dinur2018,high,Multi-target key recovery on ZKB++
+1090,nist1-pqsigrm,2018-01-10,break-theoretical,structural-key-recovery,no,Perlner2018,high,Key-only recovery of permuted Reed-Muller code (ISD low-weight plus Minder-Shokrollahi)
+1091,nist1-pqsigrm,2018-03-09,break-practical,structural-key-recovery,no,Perlner2018,high,Equivalent key recovered in seconds; same structure attack
+1092,nist1-ranksign,2018-04-03,break-practical,structural-key-recovery,no,DebrisAlazard2018,medium,Low-rank codewords in augmented LRPC codes; algebraic
+1093,nist1-walnutdsa,2017-11-30,break-practical,braid-conjugacy-cloaking,no,Hart2017,medium,Pre-NIST WalnutDSA forgery via bypassing cloaked conjugacy
+1095,nist1-walnutdsa,2018-01-22,break-theoretical,generic-bound-cap,yes,Blackburn2018,medium,Small public-key search space enables square-root attack
+1096,nist1-walnutdsa,2018-02-01,break-theoretical,other,no,Beullens2018,medium,Matrix part spans 14-dim space: collisions; Walnut-specific
+1097,nist1-walnutdsa,2018-04-04,break-practical,braid-conjugacy-cloaking,no,Beullens2018,medium,Practical forgeries/equivalent keys on Walnut
+1098,nist1-walnutdsa,2018-05-01,break-practical,braid-conjugacy-cloaking,no,Kotov2018,medium,Strip cloaking elements; conjugacy equations
+1100,nist1-racoss,2017-12-23,break-practical,generic-bound-cap,yes,Huelsing2017,medium,Challenge space only 2^31 plus public-key-only signatures
+1101,nist1-racoss,2018-09-06,break-practical,generic-bound-cap,yes,Xagawa2018,medium,Same forgery adapted to patched RaCoSS

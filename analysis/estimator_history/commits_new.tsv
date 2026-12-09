@@ -1,0 +1,35 @@
+322193a6ba11c9c7f57a3bc5f9dcb426c53f4124	2021-10-29	quarter:2021Q1	fix scripts
+1cc72610f6890b0545eafcb44c7b2c3e2c151cc2	2021-11-05	keyword	add Kyber cost model and use it
+daf0cf7e8f1b0222cff4d8f1c81d6caefbeae572	2021-12-22	keyword	Merge pull request #11 from zama-ai/plain_dual
+51ef944adea2636976dbb11b77e4d306b24ef910	2022-01-03	quarter:2022Q1	Merge pull request #11 from zama-ai/main
+62aee7f289caf075f9033576139675f8d1889146	2022-01-19	keyword	Merge pull request #23 from malb/kyber-fixes
+aab17e49782f3aa88a657d05d401f088ab771f61	2022-02-11	keyword	Merge pull request #31 from malb/dual-simulator
+8cd0c51ae2879b4bb5e2d346473830045eb58a18	2022-04-06	quarter:2022Q2	run some basic sanity checks on outputs
+2a92d133901c0078c0c74814fb9e6ed1d4b11e52	2022-04-29	keyword	New list-decoding sieving estimates
+5bf0dfd335d0154146f8180d16d42d929d6aad40	2022-05-02	keyword	Merge pull request #35 from malb/matzov-sieving
+27a4a8b2b012faa99ced71790d80f92836bc97d5	2022-08-25	quarter:2022Q3	Merge pull request #40 from 3553x/main
+7db0e794894bece4194c3a0d83ccba4d0c66af8f	2022-10-11	quarter:2022Q4	Merge pull request #49 from cathieyun/lwe-params
+754232cbc05079a233b1ef7c4915a74eeb56ccdb	2022-10-20	keyword	(bugfix): fix mpfr error in hybrid-dual
+f9f4b3c69d5be6df2c16243e8b1faa80703f020c	2023-01-05	quarter:2023Q1	Merge pull request #66 from hamishun/minor
+2048e1aaa17e52f16a8d22926bcc4a7cd4e3ddeb	2023-04-14	quarter:2023Q2	Merge pull request #73 from bencrts/main
+8f85aa2fdc51097b5bf9fa0ba340afd92124067f	2023-08-23	quarter:2023Q3	Merge pull request #80 from malb/issue-78
+cc891e4c3eb5f5d628783f1c2b5f19975dcab168	2023-10-30	keyword	Make short_vectors consistently return sieve dim
+0dba276f3566ce913552527fd7331b2892bb1140	2023-10-31	quarter:2023Q4	Merge pull request #89 from ludopulles/main
+eae2fdb794eb5e1eb9dacd1ee13b62f6bdeb71b2	2024-01-23	quarter:2024Q1	typo
+132af5a741f2fa4261de59cba52d632ddef5da08	2024-02-25	keyword	adding "MATZOV" estimates
+7ea215a4d55f200e06394399d8aa728c9092c5ef	2024-04-08	quarter:2024Q2	Merge pull request #105 from malb/issue104
+bfbd74e7321833ee9a1a7d8786e36e65695130fd	2024-07-18	quarter:2024Q3	Merge pull request #117 from gong-cr/quickfix-chaloy21
+65bdb631265631c79fbc37d516ada6b38066a9b3	2024-08-02	keyword	make hybrid-dual faster
+5c25455a9420b6ca187f7d365124ec91f96da37f	2024-10-04	quarter:2024Q4	Merge pull request #127 from ludopulles/change-ND-fix-ST
+6b25d9d34c57b8f6eb0b10799b411ac45de54199	2025-01-27	quarter:2025Q1	Merge pull request #139 from psivesely/fix-trivial-sis-cases
+5ba00f56dd1086c3a42b98fc596c64907adb96ff	2025-04-17	quarter:2025Q2	Update issue templates
+3bd92f0390f7e19e441fedebb69ebd8d6621330c	2025-04-17	keyword	fixing inconsistency in Kyber.short_vectors
+52f4b7a99ae7b5dfd088c5c295070bd38ff0d1e0	2025-08-22	quarter:2025Q3	Merge pull request #164 from TabOg/primal-hybrid-embedding-factor
+2a799b25fb3ee968b4a43f14ac7691f4dc949a15	2026-01-08	quarter:2025Q4	Merge pull request #183 from TabOg/edit_beta_range
+a86b8126a9504f68449752561a7052c77bca40fa	2026-01-12	keyword	fix beta limits in dual class
+e24db5d6ed1c6ff088f7b73a90c50b29d72e5b41	2026-02-17	keyword	Merge pull request #187 from TabOg/reduction_cost_optional_sieve_dim
+6019056011d10d7e9c30a0d5da2d2f729fbc2eec	2026-04-28	quarter:2026Q2	improve performance of Primal Hybrid (#207)
+53da5982597709ba0fdf94ea37a84d822310fd84	2026-08-19	quarter:2026Q3	not sure this *should* go here, but maybe it can
+e4333d9bf9ef42fd8a29651b0c559fba7ce0d834	2026-10-17	quarter:2026Q4	Merge pull request #227 from swechchhaad/svp-dim
+1d5c3f5c2365ea41c536805626d3f937c4412e55	2026-11-20	keyword	Merge pull request #248 from Acentelles/dual-hybrid-modulus-search
+67e4e7d7f658b572128c22698a0fb6226e1e8358	2026-11-27	head	Merge pull request #250 from GaPhil/fix-180-bkw-sigma-set

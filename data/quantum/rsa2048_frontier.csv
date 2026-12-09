@@ -1,0 +1,10 @@
+date,authors,physical_qubits,error_rate,cycle_us,hardware_model,runtime,comparable,row_id,notes
+2012-09-01,Fowler et al.,1.0e9,1e-3,1,superconducting/surface,~1 day,yes,RE05,"~1e9 total incl. distillation; 2000-bit"
+2017-03-01,O'Gorman & Campbell,2.3e8,1e-3,1,abstract/surface,unknown,yes,RE07,"from Gidney–Ekerå 2019 Table 2 (low confidence)"
+2019-02-01,Gheorghiu & Mosca,1.72e8,1e-3,1,surface,1 day,yes,RE10,
+2019-05-23,Gidney & Ekerå,2.0e7,1e-3,1,superconducting/surface,8 h,yes,RE13,
+2025-05-21,Gidney,897864,1e-3,1,superconducting/surface+yoked,~5 days,yes,RE23,
+2026-02-01,Webster et al. (Iceberg Pinnacle v2),381000,1e-3,1,superconducting/QLDPC,1 day,yes,RE24,"94k at 1 month; 135k at 1 week; 381k at 1 day (v2 Table 6)"
+2026-09-01,Webster–Peham–Cohen (Frozen Pinnacle),120000,1e-3,1,superconducting degree-8/QLDPC,1 month,partial,RE25,"1-month runtime"
+2026-03-01,Cain et al. (Caltech/Harvard/Oratomic),102000,unknown,1000,neutral atom/LP qLDPC,~days (P=1160),partial,RE27,"1 ms cycle; 11,033 at ~months-years"
+2026-10-01,Pappalardo et al. (Alice & Bob),22593,n/a,n/a,cat qubits,3.14 days,partial,RE34,"different qubit type (biased noise)"

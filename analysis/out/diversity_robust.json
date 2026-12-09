@@ -1,0 +1,333 @@
+{
+ "C1|lattice+code": {
+  "n_A": 11,
+  "n_B": 22,
+  "rho_any_AB": 0.182,
+  "rho_win_AB": 0.182,
+  "rho_any_BA": 0.318,
+  "rho_win_BA": 0.182,
+  "ci_any_AB": [
+   0.0,
+   0.385
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.462
+  ],
+  "links": [
+   "decryption-failure-reaction"
+  ]
+ },
+ "C1|lattice+multivariate": {
+  "n_A": 11,
+  "n_B": 17,
+  "rho_any_AB": 0.273,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.235,
+  "rho_win_BA": 0.059,
+  "ci_any_AB": [
+   0.0,
+   0.5
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.375
+  ],
+  "links": [
+   "lattice-reduction",
+   "meet-in-the-middle",
+   "subfield-subring-structure"
+  ]
+ },
+ "C1|lattice+hash": {
+  "n_A": 11,
+  "n_B": 1,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 1.0,
+  "rho_win_BA": 1.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   1.0
+  ],
+  "links": [
+   "meet-in-the-middle"
+  ]
+ },
+ "C1|lattice+isogeny": {
+  "n_A": 11,
+  "n_B": 2,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": []
+ },
+ "C1|lattice+symmetric": {
+  "n_A": 11,
+  "n_B": 3,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": []
+ },
+ "C1|code+multivariate": {
+  "n_A": 22,
+  "n_B": 17,
+  "rho_any_AB": 0.045,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.15
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": [
+   "algebraic-groebner-xl"
+  ]
+ },
+ "C2|lattice+code": {
+  "n_A": 9,
+  "n_B": 15,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": []
+ },
+ "C2|lattice+multivariate": {
+  "n_A": 9,
+  "n_B": 17,
+  "rho_any_AB": 0.333,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.235,
+  "rho_win_BA": 0.059,
+  "ci_any_AB": [
+   0.0,
+   0.571
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.375
+  ],
+  "links": [
+   "lattice-reduction",
+   "meet-in-the-middle",
+   "subfield-subring-structure"
+  ]
+ },
+ "C2|lattice+hash": {
+  "n_A": 9,
+  "n_B": 1,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 1.0,
+  "rho_win_BA": 1.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   1.0
+  ],
+  "links": [
+   "meet-in-the-middle"
+  ]
+ },
+ "C2|lattice+isogeny": {
+  "n_A": 9,
+  "n_B": 2,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": []
+ },
+ "C2|lattice+symmetric": {
+  "n_A": 9,
+  "n_B": 3,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": []
+ },
+ "C2|code+multivariate": {
+  "n_A": 15,
+  "n_B": 17,
+  "rho_any_AB": 0.067,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.214
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": [
+   "algebraic-groebner-xl"
+  ]
+ },
+ "C3|lattice+code": {
+  "n_A": 9,
+  "n_B": 15,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": []
+ },
+ "C3|lattice+multivariate": {
+  "n_A": 9,
+  "n_B": 16,
+  "rho_any_AB": 0.333,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.188,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.571
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.333
+  ],
+  "links": [
+   "meet-in-the-middle",
+   "subfield-subring-structure"
+  ]
+ },
+ "C3|lattice+hash": {
+  "n_A": 9,
+  "n_B": 1,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 1.0,
+  "rho_win_BA": 1.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   1.0
+  ],
+  "links": [
+   "meet-in-the-middle"
+  ]
+ },
+ "C3|lattice+isogeny": {
+  "n_A": 9,
+  "n_B": 2,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": []
+ },
+ "C3|lattice+symmetric": {
+  "n_A": 9,
+  "n_B": 3,
+  "rho_any_AB": 0.0,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.0
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": []
+ },
+ "C3|code+multivariate": {
+  "n_A": 15,
+  "n_B": 16,
+  "rho_any_AB": 0.067,
+  "rho_win_AB": 0.0,
+  "rho_any_BA": 0.0,
+  "rho_win_BA": 0.0,
+  "ci_any_AB": [
+   0.0,
+   0.2
+  ],
+  "ci_any_BA": [
+   0.0,
+   0.0
+  ],
+  "links": [
+   "algebraic-groebner-xl"
+  ]
+ }
+}

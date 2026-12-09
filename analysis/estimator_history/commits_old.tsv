@@ -1,0 +1,20 @@
+6295aa59048daa5d9598378386cb61887a1fe949	2017-01-20	quarter:2017Q1	estimates for dual lattice attack on small, sparse secret instances
+20cbcd0ac60d0249f099796c5e68750d5875db9a	2017-01-31	keyword	be more precise in sieve estimate
+92d83a01e55c5f549b8121947b07bef518219a37	2017-04-01	quarter:2017Q2	flake8 checks
+8f8fe3f695ff5d5f459c696c224a91ecd0446bc9	2017-06-07	keyword	m_optimal wasn't optimal in dual_scale
+9924b6e36f059832071fb56a36deeb7e44dc2f85	2017-07-07	quarter:2017Q3	import fix for Sage 8.0
+76635ed630c0c660f2a258acbba92a1dedd75f5b	2018-01-18	keyword	generalised scaling for dual bounded_uniform secret
+58662bc7837929fdf04b155646a31c5cc686b018	2018-01-19	quarter:2017Q4	sometimes round can go wrong on symbolic inputs
+0b16750cf1f5444d3cc4bc943f65fe1eded6cca7	2018-04-23	quarter:2018Q2	fix doctest
+2094adaf7298b11e7963b88bc0817347fae9127c	2018-07-05	quarter:2018Q3	point to documentation in the readme
+88dd7c092dd51bc2dfbc966d15657407eab78c0b	2018-10-30	quarter:2018Q4	do not need the extra blank line
+206bf0dbd26cba5177b65e97678b9df881456d30	2019-01-07	quarter:2019Q1	link to Rachel's PhD
+c0b3717d521632a74eaa3330ef6a725ce0eb3acf	2019-09-09	quarter:2019Q2	fix doctests
+b0a23f4617202f7fff1f07a97e6216e2713953c6	2020-01-23	quarter:2019Q4	doctest fix
+348e820d78c363a5fd466adcb23f39ae6fdaaee2	2020-04-23	keyword	update drop_and_solve condition to bounded uniform for dual, usvp
+afbac785c09175414b90196781960d61ad2376b9	2020-05-13	quarter:2020Q2	Merged in bencrts/lwe-estimator (pull request #15)
+fff5652508808ff47db08943d98c2e790f6be1e0	2020-08-06	quarter:2020Q3	let's try creating a new directory
+34524eede97e934a6096e90571ecee5fa9bb8376	2020-08-06	keyword	Added doctests for primal and dual scale factors in the case of arbitrary Gaussian secret
+4e7513dd4af55824cf6b62b3051daeaa7afa33eb	2021-10-13	quarter:2020Q4	set env variables
+c50ab18d53ae05321f61f701eb809b1bc675c816	2022-05-17	quarter:2022Q1	and the link
+ac18c55eefb911e0cbb97b690b6ce07f74e33c02	2022-05-17	head	add a warning

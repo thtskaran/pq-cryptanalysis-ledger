@@ -1,0 +1,40 @@
+# Second-coder verification of the technique taxonomy
+
+Coder 2 coded 60 rows blind from TECHNIQUES.md plus each row's notes/source/scheme (no ePrint fetches were needed; notes were sufficient). Coder 1's `attack_techniques.csv` was opened only afterwards and was not edited. Coding: `verification_techniques_coder2.csv`.
+
+**Sample.** seed 2026, `random.sample` over the eligible 0-based row indices of `attacks.csv` (event_class in break-practical / break-theoretical / category-drop, scope != 'variant'), n=60, sorted. Note: the eligible pool is **284** rows, not the 325 stated in TECHNIQUES.md (325 apparently includes `variant`-scope rows or is otherwise counted differently); see problem 6.
+
+## Agreement
+
+| variable | raw agreement | Cohen's kappa |
+|---|---|---|
+| technique (31 codes defined; 21 observed in the sample) | 55/60 = 91.7% | 0.911 |
+| level (assumption/design, using the level list in the task) | 57/60 = 95.0% | 0.900 |
+| attacker_group (exact string) | 48/60 = 80.0% | 0.795 |
+
+Caveats: kappa for technique and group uses many sparse categories on n=60, so confidence intervals are wide (technique kappa roughly 0.83-0.99). The task said 32 codes; TECHNIQUES.md defines 31 (counting `other`). Level for coder 1 was derived mechanically from coder 1's technique via the task's assumption list, so level disagreement is a pure function of technique disagreement. Agreement is inflated because many NGCC notes name the mechanism outright ("same-key multi-instance decoding", "capacity caps"), and the codebook examples column mirrors these notes almost verbatim.
+
+All 12 attacker_group disagreements are string-format only (same person): Liu/LiuF (rows 1, 129), Li/LiP (88), Lee/LeeJ (115, 125), Sun/SunS (178, 426), Li/LiC (836), Alperin-Sheriff/AlperinSheriff (856), Li/LiH (963, 967), Guo/GuoQ (1027). Taking those as equivalent, group agreement is 60/60; the disagreement is caused by the codebook's collision rule (problem 3).
+
+## Technique disagreements (5)
+
+| row | scheme | coder 2 | coder 1 | level (c2/c1) | adjudication |
+|---|---|---|---|---|---|
+| 111 | kpqc-ipcc | structural-key-recovery | trivial-trapdoor | design/design | Genuinely ambiguous; slight lean to coder 2: keys read from the public key via vertex-partition/encoding leak is "public key reveals structure", but "no hardness assumption survives" also fits. |
+| 660 | ngcc-sqisigntriangle | other | proof-soundness-forgery | design/design | Genuinely ambiguous: note says only "known signature transfers to a new message in about 2^(lambda/2)"; coder 1 itself flagged low confidence and "could be generic bound". Coder 1's soundness code is a guess; `other` or `generic-bound-cap` is more honest. |
+| 836 | nist1-ntru-prime | subfield-subring-structure | key-mismatch-oracle | assumption/design | Genuinely ambiguous, withdrawn claim: note names both "a ring property" and "decapsulation feedback" (an oracle). Two-technique attack; the codebook says to code the primary exploit and gives no tie-break. Coder 1's oracle reading is defensible; this also flips level. |
+| 1022 | nist1-classic-mceliece | statistical-distinguisher | structural-key-recovery | assumption/design | Coder 2 now thinks coder 1 is slightly more right on content (the paper also gives heuristic key recovery, and a Goppa distinguisher is structure-exploiting), but neither code fits well; "statistical" is wrong for an algebraic quasi-polynomial distinguisher. Ambiguous; flips level. |
+| 1096 | nist1-walnutdsa | braid-conjugacy-cloaking | other | assumption/design | Coder 2 is right per the codebook, whose `braid-conjugacy-cloaking` definition says "WalnutDSA attacks"; but the actual mechanism (14-dim matrix span, collisions) is neither braid cloaking nor conjugacy. The code is defined by scheme, not mechanism (problem 1). Row 1095 (Blackburn, same scheme) was coded `generic-bound-cap` by both coders, so the two Walnut rows now sit in different codes. |
+
+Where coders agreed but only by following mechanism wording, I note that rows 88 (SNOVA, mechanism "not read") and 426/635 (Loom/Shuttle key leakage) were both coded the same by both at low or medium confidence; agreement there is not evidence of validity.
+
+## Systematic problems in the codebook
+
+1. **Scheme-defined codes mixed with mechanism-defined codes.** `braid-conjugacy-cloaking` ("specific to WalnutDSA"), and to a lesser degree `rank-decoding`, `uov-oil-space`, `torsion-point-isogeny`, are defined by the target family, not the exploited idea. Any WalnutDSA row (1095, 1096) then splits between this code, `generic-bound-cap` and `other`. This also contaminates the family-agnostic analysis the taxonomy exists for: "no" codes are tautologically single-family.
+2. **Unfalsifiable catch-alls.** `structural-key-recovery` is acknowledged as a bucket of unrelated exploits (19 schemes, 32 rows) and `trivial-trapdoor` overlaps it (row 111: key falls out of the public key by simple computation). No rule separates "structure hidden in the key" from "no hardness assumption survives". `other` is used for rows with insufficient notes (660) rather than genuinely unclassifiable ones.
+3. **attacker_group collision rule is not deterministic.** "Initial added where surnames collide" depends on which surnames happen to collide in the whole ledger, requires an inventory, and no initial is given for hyphenated or Chinese-ordered names (Alperin-Sheriff, "Sun Shuzhou", "Chen Li" / "Li" ambiguity of given-vs-family name). All 12 group disagreements came from this. Fix: always store surname plus first initial, or key on a normalised author ID; define handling of hyphens.
+4. **Multi-mechanism attacks have no tie-break.** Rows 836 (ring property + decapsulation feedback) and 102 (XL plus intersection) describe two techniques; "primary" is defined by "what the attack exploits" but not which of two exploits dominates. The rule also conflicts with itself: cost-metric framing is excluded, yet `parameter-estimate-refinement` is defined partly by cost re-estimation.
+5. **Overlapping code boundaries.** `statistical-distinguisher` vs `lattice-reduction`/`structural-key-recovery` for distinguishers (rows 988, 1022); `generic-bound-cap` vs `multi-target-attack` vs `hash-construction-flaw` for capacity/seed bounds (not disagreed here but borderline: 400, 446, 721); `signature-leakage-learning` vs `protocol-binding-flaw` for key-leakage-enables-impersonation (row 426, both coders took the former at medium confidence); `cca-transform-flaw` vs `key-mismatch-oracle` vs `decryption-failure-reaction` for oracle attacks.
+6. **Level mapping is not part of the codebook.** The assumption/design split lives only in the task text. `statistical-distinguisher`, `parameter-estimate-refinement`, `decryption-failure-reaction` and `weak-key-class` are placed on the assumption side though they are arguably design-level (a re-estimate or failure bias is a property of the scheme's parameters, not the hard problem). Level then inherits every technique disagreement (all 3 level disagreements here). Recommend recording level per code in TECHNIQUES.md.
+7. **Counts in the document are stale or inconsistent.** Header says 31 codes (task said 32); the scope says 325 rows while the stated filter yields 284 in `attacks.csv` (the 325 appears to include variant-scope rows, which this verification excluded). Reconcile before publishing the summary table.
+8. **Notes-driven coding risk.** Many NGCC notes state a mechanism in a short title ("Same-key multi-instance decoding", "capacity caps"), and the examples column in the codebook reuses those titles, so high agreement partly measures shared reading of the same sentence rather than independent validity. Rows whose notes say "mechanism not stated / not read" (88, 635, 660) should be flagged as unverifiable and excluded from technique-by-family claims. DERIV rows (924, 926) were coded by both with the original attack's technique and group (Bardet2020); that rule works but the original's author is not stated in the note, so it needs a lookup the notes do not support.

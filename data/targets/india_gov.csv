@@ -1,0 +1,759 @@
+host,category,entity,country,source,host_role
+abdm.gov.in,gov/central,ABDM (Ayushman Bharat Digital Mission),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+ndhm.gov.in,gov/central,ABDM (Ayushman Bharat Digital Mission),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.abdm.gov.in,gov/central,ABDM (Ayushman Bharat Digital Mission),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ndhm.gov.in,gov/central,ABDM (Ayushman Bharat Digital Mission),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+aicte.gov.in,gov/central,AICTE,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.aicte-india.org,gov/central,AICTE,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.aicte.gov.in,gov/central,AICTE,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+aai.aero,gov/central,Airports Authority of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.aai.aero,gov/central,Airports Authority of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+autodiscover.aai.aero,gov/central,Airports Authority of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.aai.aero,gov/central,Airports Authority of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api-meeseva.ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+api.apsbcl.ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+api.mgnregs.ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+api.vswsonline.ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+auth.ehs.ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+mail.apsrtc.ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+portal.apdpms.ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+retail.apsbcl.ap.gov.in,gov/state_ut,Andhra Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+arunachal.gov.in,gov/state_ut,Arunachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.arunachal.gov.in,gov/state_ut,Arunachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+assam.gov.in,gov/state_ut,Assam,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+sewasetu.assam.gov.in,gov/state_ut,Assam,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.assam.gov.in,gov/state_ut,Assam,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.sewasetu.assam.gov.in,gov/state_ut,Assam,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+eservices.assam.gov.in,gov/state_ut,Assam,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mail.assampolice.assam.gov.in,gov/state_ut,Assam,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+online.assam.gov.in,gov/state_ut,Assam,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.eservices.assam.gov.in,gov/state_ut,Assam,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+bsnl.co.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.bsnl.co.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+epay.bsnl.co.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+imap.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.acskl.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.bsnl.co.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+pop.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+portal.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+smtp.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+webmail.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+www.epay.bsnl.co.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+www.mail.bsnl.co.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+www.mail.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+www.smtp.bsnl.in,gov/central,BSNL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+bharatkosh.gov.in,gov/central,Bharatkosh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.bharatkosh.gov.in,gov/central,Bharatkosh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+bihar.gov.in,gov/state_ut,Bihar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+serviceonline.bihar.gov.in,gov/state_ut,Bihar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+state.bihar.gov.in,gov/state_ut,Bihar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+autodiscover.bihar.gov.in,gov/state_ut,Bihar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+hrms-mobile.bihar.gov.in,gov/state_ut,Bihar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+mail.bihar.gov.in,gov/state_ut,Bihar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+patnaswm-api.bihar.gov.in,gov/state_ut,Bihar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+portal.mseva.bihar.gov.in,gov/state_ut,Bihar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+webmail.bihar.gov.in,gov/state_ut,Bihar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+bis.gov.in,gov/central,Bureau of Indian Standards,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+manakonline.in,gov/central,Bureau of Indian Standards,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.bis.gov.in,gov/central,Bureau of Indian Standards,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.manakonline.in,gov/central,Bureau of Indian Standards,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+apis.bis.gov.in,gov/central,Bureau of Indian Standards,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+mobile.manakonline.in,gov/central,Bureau of Indian Standards,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+services.bis.gov.in,gov/central,Bureau of Indian Standards,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.portal.bis.gov.in,gov/central,Bureau of Indian Standards,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.services.bis.gov.in,gov/central,Bureau of Indian Standards,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+cag.gov.in,gov/central,CAG,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cag.gov.in,gov/central,CAG,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cbse.gov.in,gov/central,CBSE,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cbse.nic.in,gov/central,CBSE,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cbse.gov.in,gov/central,CBSE,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cbse.nic.in,gov/central,CBSE,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cdsco.gov.in,gov/central,CDSCO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cdsco.gov.in,gov/central,CDSCO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cert-in.org.in,gov/central,CERT-In,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cert-in.org.in,gov/central,CERT-In,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+pgportal.gov.in,gov/central,CPGRAMS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pgportal.gov.in,gov/central,CPGRAMS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.pgportal.gov.in,gov/central,CPGRAMS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.api.pgportal.gov.in,gov/central,CPGRAMS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+csc.gov.in,gov/central,CSC SPV,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.csc.gov.in,gov/central,CSC SPV,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+registration.csc.gov.in,gov/central,CSC SPV,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+wallet.csc.gov.in,gov/central,CSC SPV,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+censusindia.gov.in,gov/central,Census / Registrar General,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+crsorgi.gov.in,gov/central,Census / Registrar General,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.censusindia.gov.in,gov/central,Census / Registrar General,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.crsorgi.gov.in,gov/central,Census / Registrar General,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.crsorgi.gov.in,gov/central,Census / Registrar General,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+eprocure.gov.in,gov/central,Central Public Procurement Portal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.eprocure.gov.in,gov/central,Central Public Procurement Portal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cg.gov.in,gov/state_ut,Chhattisgarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cgstate.gov.in,gov/state_ut,Chhattisgarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cg.gov.in,gov/state_ut,Chhattisgarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cgstate.gov.in,gov/state_ut,Chhattisgarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.cmhelpline.cg.gov.in,gov/state_ut,Chhattisgarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+auth.dta.cg.gov.in,gov/state_ut,Chhattisgarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+edistrict.cgstate.gov.in,gov/state_ut,Chhattisgarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mail.vyapamcg.cgstate.gov.in,gov/state_ut,Chhattisgarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+www.auth.dta.cg.gov.in,gov/state_ut,Chhattisgarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+cowin.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mohfw.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cowin.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mohfw.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api-meraaspataal.mohfw.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+api-swasthbharat.mohfw.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+api.rch.mohfw.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+sso.ni-kshay.mohfw.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.api-meraaspataal.mohfw.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.api-swasthbharat.mohfw.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.api.rch.mohfw.gov.in,gov/central,CoWIN / MoHFW,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+cca.gov.in,gov/central,Controller of Certifying Authorities,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cca.gov.in,gov/central,Controller of Certifying Authorities,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+dgca.gov.in,gov/central,DGCA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.dgca.gov.in,gov/central,DGCA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+dgft.gov.in,gov/central,DGFT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.dgft.gov.in,gov/central,DGFT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+diksha.gov.in,gov/central,DIKSHA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.diksha.gov.in,gov/central,DIKSHA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+drdo.gov.in,gov/central,DRDO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.drdo.gov.in,gov/central,DRDO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+delhipolice.gov.in,gov/central,Delhi Police / eChallan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.delhipolice.gov.in,gov/central,Delhi Police / eChallan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+doj.gov.in,gov/central,Department of Justice,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.doj.gov.in,gov/central,Department of Justice,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+dot.gov.in,gov/central,Department of Telecommunications / Sanchar Saathi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+sancharsaathi.gov.in,gov/central,Department of Telecommunications / Sanchar Saathi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.dot.gov.in,gov/central,Department of Telecommunications / Sanchar Saathi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.sancharsaathi.gov.in,gov/central,Department of Telecommunications / Sanchar Saathi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+eservices.dot.gov.in,gov/central,Department of Telecommunications / Sanchar Saathi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.eservices.dot.gov.in,gov/central,Department of Telecommunications / Sanchar Saathi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+digilocker.gov.in,gov/central,DigiLocker,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.digilocker.gov.in,gov/central,DigiLocker,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+dic.gov.in,gov/central,Digital India Corporation,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.dic.gov.in,gov/central,Digital India Corporation,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+epfindia.gov.in,gov/central,EPFO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+epfindia.nic.in,gov/central,EPFO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.epfindia.gov.in,gov/central,EPFO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.epfindia.nic.in,gov/central,EPFO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+esic.gov.in,gov/central,ESIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+esic.in,gov/central,ESIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.esic.gov.in,gov/central,ESIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.esic.in,gov/central,ESIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mailgw.esic.in,gov/central,ESIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+eci.gov.in,gov/central,Election Commission of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+ecisveep.nic.in,gov/central,Election Commission of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+nvsp.in,gov/central,Election Commission of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.eci.gov.in,gov/central,Election Commission of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ecisveep.nic.in,gov/central,Election Commission of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nvsp.in,gov/central,Election Commission of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+foscos.fssai.gov.in,gov/central,FSSAI,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+fssai.gov.in,gov/central,FSSAI,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.fssai.gov.in,gov/central,FSSAI,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mail.fssai.gov.in,gov/central,FSSAI,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+gst.gov.in,gov/central,GST Network,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+gstn.org.in,gov/central,GST Network,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.gst.gov.in,gov/central,GST Network,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.gstn.org.in,gov/central,GST Network,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+auth.irndedup.gst.gov.in,gov/central,GST Network,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+payment.gst.gov.in,gov/central,GST Network,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+services.gst.gov.in,gov/central,GST Network,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+gem.gov.in,gov/central,GeM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.gem.gov.in,gov/central,GeM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+goa.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+goaonline.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.goa.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.goaonline.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+registration.goa.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+scllsmart.service.goa.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+services.goaonline.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.registration.goa.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.scllsmart.service.goa.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.services.goaonline.gov.in,gov/state_ut,Goa,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+digitalgujarat.gov.in,gov/state_ut,Gujarat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+gujarat.gov.in,gov/state_ut,Gujarat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+gujaratindia.gov.in,gov/state_ut,Gujarat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.digitalgujarat.gov.in,gov/state_ut,Gujarat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.gujarat.gov.in,gov/state_ut,Gujarat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.gujaratindia.gov.in,gov/state_ut,Gujarat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+autodiscover.gujarat.gov.in,gov/state_ut,Gujarat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+sso.gujarat.gov.in,gov/state_ut,Gujarat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+webmail.gujarat.gov.in,gov/state_ut,Gujarat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+haryana.gov.in,gov/state_ut,Haryana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+saralharyana.gov.in,gov/state_ut,Haryana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.haryana.gov.in,gov/state_ut,Haryana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.saralharyana.gov.in,gov/state_ut,Haryana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+banking.haryana.gov.in,gov/state_ut,Haryana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+himachal.nic.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.himachal.nic.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+app.emerginghimachal.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+auth.samarth.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+edistrict.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mail.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+online.himachaltransport.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+sso.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.app.emerginghimachal.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+www.edistrict.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.online.himachaltransport.hp.gov.in,gov/state_ut,Himachal Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+ibps.in,gov/central,IBPS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ibps.in,gov/central,IBPS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cbic-gst.gov.in,gov/central,ICEGATE / CBIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cbic.gov.in,gov/central,ICEGATE / CBIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+icegate.gov.in,gov/central,ICEGATE / CBIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cbic-gst.gov.in,gov/central,ICEGATE / CBIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cbic.gov.in,gov/central,ICEGATE / CBIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.icegate.gov.in,gov/central,ICEGATE / CBIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+icegate-ui-prod.apps.prod.icegate.gov.in,gov/central,ICEGATE / CBIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+mobile.cbic.gov.in,gov/central,ICEGATE / CBIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+webmail.icegate.gov.in,gov/central,ICEGATE / CBIC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+ipindia.gov.in,gov/central,IP India (Patents/Trademarks),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ipindia.gov.in,gov/central,IP India (Patents/Trademarks),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+irctc.com,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.irctc.com,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+corporate.irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mx.irctc.com,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+pay.irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+payment.irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+pg.irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+www.corporate.irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.pay.irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+www.payment.irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+www.pg.irctc.co.in,gov/central,IRCTC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+www.isro.gov.in,gov/central,ISRO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+apps.isro.gov.in,gov/central,ISRO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+mail.isro.gov.in,gov/central,ISRO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.sac.isro.gov.in,gov/central,ISRO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+incometaxindia.gov.in,gov/central,Income Tax Department,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.incometax.gov.in,gov/central,Income Tax Department,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.incometaxindia.gov.in,gov/central,Income Tax Department,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+eportal.incometax.gov.in,gov/central,Income Tax Department,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+services.incometax.gov.in,gov/central,Income Tax Department,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+webmail.incometax.gov.in,gov/central,Income Tax Department,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+indiacode.nic.in,gov/central,India Code,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.indiacode.nic.in,gov/central,India Code,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+indiapost.gov.in,gov/central,India Post,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.indiapost.gov.in,gov/central,India Post,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+indianrail.gov.in,gov/central,Indian Railways,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+indianrailways.gov.in,gov/central,Indian Railways,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.indianrail.gov.in,gov/central,Indian Railways,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.indianrailways.gov.in,gov/central,Indian Railways,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api-divyangjanid.indianrail.gov.in,gov/central,Indian Railways,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+cms.indianrail.gov.in,gov/central,Indian Railways,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+enquiry.indianrail.gov.in,gov/central,Indian Railways,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.cms.indianrail.gov.in,gov/central,Indian Railways,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.enquiry.indianrail.gov.in,gov/central,Indian Railways,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+jaljeevanmission.gov.in,gov/central,Jal Shakti / PM-KUSUM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+jalshakti-ddws.gov.in,gov/central,Jal Shakti / PM-KUSUM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.jaljeevanmission.gov.in,gov/central,Jal Shakti / PM-KUSUM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.jalshakti-ddws.gov.in,gov/central,Jal Shakti / PM-KUSUM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+jeevanpramaan.gov.in,gov/central,Jeevan Pramaan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.jeevanpramaan.gov.in,gov/central,Jeevan Pramaan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+jharkhand.gov.in,gov/state_ut,Jharkhand,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+jharsewa.jharkhand.gov.in,gov/state_ut,Jharkhand,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.jharkhand.gov.in,gov/state_ut,Jharkhand,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+sevasindhu.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.sevasindhu.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+apps.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+auth.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+autodiscover.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mobile.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+mx1.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mx2.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+sso.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.mobile.karnataka.gov.in,gov/state_ut,Karnataka,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+email.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+kavach.mail.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.email.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.kavach.mail.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+auths.email.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+logapp.email.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+lsmgr.email.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+passapp.email.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+retreiveid.email.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+retrieveid.email.gov.in,gov/central,Kavach / NIC email,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.edistrict.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+app.cmo.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+edistrict.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+epay.kwa.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+online.kwa.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+registration.arc.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+registration.haritham.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+registration.kdisc.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+registration.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+registration.kmi.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+registration.ksc.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+registration.mm.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+registration.pravasi.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+sso.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.app.cmo.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+www.online.kwa.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.portal.dmg.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.registration.arc.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.registration.haritham.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.registration.kdisc.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.registration.kmi.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.registration.mm.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.registration.pravasi.kerala.gov.in,gov/state_ut,Kerala,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.yas.gov.in,gov/central,Khelo India / Youth Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+yas.gov.in,gov/central,Khelo India / Youth Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mnregaweb4.nic.in,gov/central,MGNREGA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+nrega.nic.in,gov/central,MGNREGA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nrega.nic.in,gov/central,MGNREGA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mp.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mpedistrict.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mponline.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mp.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mpedistrict.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mponline.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api-digipass.mp.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+mail.mp.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+services.mp.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+sso.mp.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.services.mp.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.sso.mp.gov.in,gov/state_ut,Madhya Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+maharashtra.gov.in,gov/state_ut,Maharashtra,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.maharashtra.gov.in,gov/state_ut,Maharashtra,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+apps.dgipr.maharashtra.gov.in,gov/state_ut,Maharashtra,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+mail.cidco.maharashtra.gov.in,gov/state_ut,Maharashtra,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.mumbaipolice.maharashtra.gov.in,gov/state_ut,Maharashtra,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+manipur.gov.in,gov/state_ut,Manipur,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.manipur.gov.in,gov/state_ut,Manipur,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+meghalaya.gov.in,gov/state_ut,Meghalaya,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.meghalaya.gov.in,gov/state_ut,Meghalaya,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+digitalindia.gov.in,gov/central,MeitY,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+meity.gov.in,gov/central,MeitY,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.digitalindia.gov.in,gov/central,MeitY,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.meity.gov.in,gov/central,MeitY,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.meity.gov.in,gov/central,MeitY,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+portal.meity.gov.in,gov/central,MeitY,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+agriwelfare.gov.in,gov/central,Ministry of Agriculture,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.agriwelfare.gov.in,gov/central,Ministry of Agriculture,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+consumeraffairs.nic.in,gov/central,Ministry of Consumer Affairs / e-Daakhil,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+consumerhelpline.gov.in,gov/central,Ministry of Consumer Affairs / e-Daakhil,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.consumeraffairs.nic.in,gov/central,Ministry of Consumer Affairs / e-Daakhil,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.consumerhelpline.gov.in,gov/central,Ministry of Consumer Affairs / e-Daakhil,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mca.gov.in,gov/central,Ministry of Corporate Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mca.gov.in,gov/central,Ministry of Corporate Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+app.mca.gov.in,gov/central,Ministry of Corporate Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+mail.mca.gov.in,gov/central,Ministry of Corporate Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mod.gov.in,gov/central,Ministry of Defence,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mod.gov.in,gov/central,Ministry of Defence,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+education.gov.in,gov/central,Ministry of Education,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.education.gov.in,gov/central,Ministry of Education,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+indianvisaonline.gov.in,gov/central,Ministry of External Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mea.gov.in,gov/central,Ministry of External Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.indianvisaonline.gov.in,gov/central,Ministry of External Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mea.gov.in,gov/central,Ministry of External Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+dea.gov.in,gov/central,Ministry of Finance,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+dor.gov.in,gov/central,Ministry of Finance,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+financialservices.gov.in,gov/central,Ministry of Finance,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.dea.gov.in,gov/central,Ministry of Finance,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.dor.gov.in,gov/central,Ministry of Finance,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.financialservices.gov.in,gov/central,Ministry of Finance,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mha.gov.in,gov/central,Ministry of Home Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mha.gov.in,gov/central,Ministry of Home Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api-ncrp.mha.gov.in,gov/central,Ministry of Home Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+api-sahyog.mha.gov.in,gov/central,Ministry of Home Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.api-ncrp.mha.gov.in,gov/central,Ministry of Home Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.api-sahyog.mha.gov.in,gov/central,Ministry of Home Affairs,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+mohua.gov.in,gov/central,Ministry of Housing (PMAY),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+pmay-urban.gov.in,gov/central,Ministry of Housing (PMAY),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+pmaymis.gov.in,gov/central,Ministry of Housing (PMAY),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mohua.gov.in,gov/central,Ministry of Housing (PMAY),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pmay-urban.gov.in,gov/central,Ministry of Housing (PMAY),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pmaymis.gov.in,gov/central,Ministry of Housing (PMAY),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mopng.gov.in,gov/central,Ministry of Petroleum / PAHAL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mopng.gov.in,gov/central,Ministry of Petroleum / PAHAL,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+railmadad.indianrailways.gov.in,gov/central,Ministry of Railways / RailMadad,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.railmadad.indianrailways.gov.in,gov/central,Ministry of Railways / RailMadad,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+rural.gov.in,gov/central,Ministry of Rural Development,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.rural.gov.in,gov/central,Ministry of Rural Development,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+socialjustice.gov.in,gov/central,Ministry of Social Justice,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.socialjustice.gov.in,gov/central,Ministry of Social Justice,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+incredibleindia.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+tourism.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.incredibleindia.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.tourism.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+email.incredibleindia.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+m.email.incredibleindia.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+m2.mail.incredibleindia.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+res.email.incredibleindia.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+res2.mail.incredibleindia.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+t.email.incredibleindia.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+t2.mail.incredibleindia.gov.in,gov/central,Ministry of Tourism / Incredible India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+cpanel.api.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+cpanel.online.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+edistrict.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mail.acb.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.api.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+mail.ati.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.csc.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.dat.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.dbt.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.dmr.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.dst.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.online.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+online.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+webdisk.api.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+webdisk.online.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+webmail.api.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+webmail.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+webmail.online.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.api.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.edistrict.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.online.mizoram.gov.in,gov/state_ut,Mizoram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mygov.in,gov/central,MyGov,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.mygov.in,gov/central,MyGov,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.mygov.in,gov/central,MyGov,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+ncert.gov.in,gov/central,NCERT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+ncert.nic.in,gov/central,NCERT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ncert.gov.in,gov/central,NCERT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ncert.nic.in,gov/central,NCERT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+app.prashast.ncert.gov.in,gov/central,NCERT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+apps.learning.ncert.gov.in,gov/central,NCERT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+board-api.parakh.ncert.gov.in,gov/central,NCERT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.app.prashast.ncert.gov.in,gov/central,NCERT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+ncrb.gov.in,gov/central,NCRB,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ncrb.gov.in,gov/central,NCRB,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+ndma.gov.in,gov/central,NDMA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ndma.gov.in,gov/central,NDMA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+ihmcl.co.in,gov/central,NHAI / FASTag (IHMCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+nhai.gov.in,gov/central,NHAI / FASTag (IHMCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ihmcl.co.in,gov/central,NHAI / FASTag (IHMCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nhai.gov.in,gov/central,NHAI / FASTag (IHMCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mail.ihmcl.co.in,gov/central,NHAI / FASTag (IHMCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+cloud.gov.in,gov/central,NIC Cloud (MeghRaj),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cloud.gov.in,gov/central,NIC Cloud (MeghRaj),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+nios.ac.in,gov/central,NIOS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nios.ac.in,gov/central,NIOS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+niti.gov.in,gov/central,NITI Aayog,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.niti.gov.in,gov/central,NITI Aayog,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+dbtbharat.gov.in,gov/central,NREGA / DBT Bharat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.dbtbharat.gov.in,gov/central,NREGA / DBT Bharat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.dbtbharat.gov.in,gov/central,NREGA / DBT Bharat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.api.dbtbharat.gov.in,gov/central,NREGA / DBT Bharat,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+nsdcindia.org,gov/central,NSDC / Skill India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+skillindiadigital.gov.in,gov/central,NSDC / Skill India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nsdcindia.org,gov/central,NSDC / Skill India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.skillindiadigital.gov.in,gov/central,NSDC / Skill India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+connect.nsdcindia.org,gov/central,NSDC / Skill India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+nagaland.gov.in,gov/state_ut,Nagaland,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nagaland.gov.in,gov/state_ut,Nagaland,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.lrsror.nagaland.gov.in,gov/state_ut,Nagaland,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+apps.nagaland.gov.in,gov/state_ut,Nagaland,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+epay.ifms.nagaland.gov.in,gov/state_ut,Nagaland,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+services.nagaland.gov.in,gov/state_ut,Nagaland,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.apps.nagaland.gov.in,gov/state_ut,Nagaland,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+ncs.gov.in,gov/central,National Career Service,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ncs.gov.in,gov/central,National Career Service,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cybercrime.gov.in,gov/central,National Cybercrime Reporting Portal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cybercrime.gov.in,gov/central,National Cybercrime Reporting Portal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+nhm.gov.in,gov/central,National Health Mission / NHP,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+nhp.gov.in,gov/central,National Health Mission / NHP,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nhm.gov.in,gov/central,National Health Mission / NHP,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+mail.nhp.gov.in,gov/central,National Health Mission / NHP,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+www.api-meraaspataal.nhp.gov.in,gov/central,National Health Mission / NHP,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.mail.nhp.gov.in,gov/central,National Health Mission / NHP,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+nic.gov.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nic.gov.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nic.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.iisfm.nic.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+apps-cms.nic.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+apps.nic.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+ehradm-cms.nic.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mail.ncrb.nic.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+portal.mobileapps.nic.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+secure.evidhan.nic.in,gov/central,National Informatics Centre,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+india.gov.in,gov/central,National Portal of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.india.gov.in,gov/central,National Portal of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+scholarships.gov.in,gov/central,National Scholarship Portal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.scholarships.gov.in,gov/central,National Scholarship Portal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+nta.ac.in,gov/central,National Testing Agency,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+nta.nic.in,gov/central,National Testing Agency,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nta.ac.in,gov/central,National Testing Agency,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api-nittt.nta.ac.in,gov/central,National Testing Agency,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+negd.gov.in,gov/central,NeGD,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.negd.gov.in,gov/central,NeGD,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+odishaone.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.odishaone.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.saharsathi.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+app-akai.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+apps.odishaone.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+auth.amasahar.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+auth.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+edistrict.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+imap.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+smtp.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+subhadra-ctz-api.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+subhadra-dept-api.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+subhadra-grievance-api.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+subhadra-sup-api.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.auth.odisha.gov.in,gov/state_ut,Odisha,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+data.gov.in,gov/central,Open Government Data,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.data.gov.in,gov/central,Open Government Data,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+pfms.gov.in,gov/central,PFMS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+pfms.nic.in,gov/central,PFMS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pfms.gov.in,gov/central,PFMS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pfms.nic.in,gov/central,PFMS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.pfms.gov.in,gov/central,PFMS,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+pib.gov.in,gov/central,PIB,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pib.gov.in,gov/central,PIB,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+nha.gov.in,gov/central,PM-JAY / NHA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+pmjay.gov.in,gov/central,PM-JAY / NHA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.nha.gov.in,gov/central,PM-JAY / NHA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pmjay.gov.in,gov/central,PM-JAY / NHA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+apis.pmjay.gov.in,gov/central,PM-JAY / NHA,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+pmkisan.gov.in,gov/central,PM-KISAN,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pmkisan.gov.in,gov/central,PM-KISAN,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+pmfby.gov.in,gov/central,PMFBY,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pmfby.gov.in,gov/central,PMFBY,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+pmindia.gov.in,gov/central,PMO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pmindia.gov.in,gov/central,PMO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.pmindia.gov.in,gov/central,PMO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+origin1-api.pmindia.gov.in,gov/central,PMO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+morth.gov.in,gov/central,Parivahan (MoRTH),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+morth.nic.in,gov/central,Parivahan (MoRTH),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+parivahan.gov.in,gov/central,Parivahan (MoRTH),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.morth.gov.in,gov/central,Parivahan (MoRTH),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.morth.nic.in,gov/central,Parivahan (MoRTH),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.parivahan.gov.in,gov/central,Parivahan (MoRTH),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+rajyasabha.nic.in,gov/central,Parliament (Sansad),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+sansad.in,gov/central,Parliament (Sansad),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.rajyasabha.nic.in,gov/central,Parliament (Sansad),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.sansad.in,gov/central,Parliament (Sansad),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cms.rajyasabha.nic.in,gov/central,Parliament (Sansad),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+passportindia.gov.in,gov/central,Passport Seva,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.passportindia.gov.in,gov/central,Passport Seva,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+cpao.nic.in,gov/central,Pensioners Portal / CPAO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+pensionersportal.gov.in,gov/central,Pensioners Portal / CPAO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.cpao.nic.in,gov/central,Pensioners Portal / CPAO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.pensionersportal.gov.in,gov/central,Pensioners Portal / CPAO,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+bharatpetroleum.in,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+hindustanpetroleum.com,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+iocl.com,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.bharatpetroleum.in,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.hindustanpetroleum.com,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.iocl.com,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+autodiscover.bharatpetroleum.in,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.bharatpetroleum.in,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+www.mail.bharatpetroleum.in,gov/central,Petroleum PSUs (IOCL/BPCL/HPCL),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+ntpc.co.in,gov/central,Power / UJALA / NTPC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+powergrid.in,gov/central,Power / UJALA / NTPC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ntpc.co.in,gov/central,Power / UJALA / NTPC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.powergrid.in,gov/central,Power / UJALA / NTPC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+autodiscover.powergrid.in,gov/central,Power / UJALA / NTPC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mapp.ntpc.co.in,gov/central,Power / UJALA / NTPC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+presidentofindia.gov.in,gov/central,President of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+rashtrapatibhavan.gov.in,gov/central,President of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.presidentofindia.gov.in,gov/central,President of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.rashtrapatibhavan.gov.in,gov/central,President of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+asp.portal.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+assisted-service.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+auth.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+cms.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+ekycservices.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+esign.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+kyc.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+onlineservices.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+opvapi.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+pandashboard.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+pregw.esign.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+sa.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.asp.portal.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.auth.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.ekycservices.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.esign.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.kyc.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.onlineservices.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.opvapi.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.pregw.esign.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.sa.egov.proteantech.in,gov/central,Protean eGov (NSDL e-Gov: PAN/NPS),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+punjab.gov.in,gov/state_ut,Punjab,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.connect.punjab.gov.in,gov/state_ut,Punjab,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.punjab.gov.in,gov/state_ut,Punjab,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+autodiscover.mrsafpi.punjab.gov.in,gov/state_ut,Punjab,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+connect.punjab.gov.in,gov/state_ut,Punjab,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+eservices.punjab.gov.in,gov/state_ut,Punjab,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mail.mrsafpi.punjab.gov.in,gov/state_ut,Punjab,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+webmail.mrsafpi.punjab.gov.in,gov/state_ut,Punjab,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+www.eservices.punjab.gov.in,gov/state_ut,Punjab,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+rti.gov.in,gov/central,RTI Online,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+rtionline.gov.in,gov/central,RTI Online,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.rti.gov.in,gov/central,RTI Online,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.rtionline.gov.in,gov/central,RTI Online,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+emitra.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.sewadwaar.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+app.sipfportal.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+cms.rajvc.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+m.sipfportal.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+mail.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+sso.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.api.sewadwaar.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.m.sipfportal.rajasthan.gov.in,gov/state_ut,Rajasthan,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+ssc.gov.in,gov/central,SSC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+ssc.nic.in,gov/central,SSC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ssc.gov.in,gov/central,SSC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ssc.nic.in,gov/central,SSC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+swayam.gov.in,gov/central,SWAYAM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.swayam.gov.in,gov/central,SWAYAM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+online-degree.swayam.gov.in,gov/central,SWAYAM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+sso.swayam.gov.in,gov/central,SWAYAM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.online-degree.swayam.gov.in,gov/central,SWAYAM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+labour.gov.in,gov/central,Shram Suvidha / Labour,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+shramsuvidha.gov.in,gov/central,Shram Suvidha / Labour,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.labour.gov.in,gov/central,Shram Suvidha / Labour,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.shramsuvidha.gov.in,gov/central,Shram Suvidha / Labour,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.shramsuvidha.gov.in,gov/central,Shram Suvidha / Labour,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+apps.labour.gov.in,gov/central,Shram Suvidha / Labour,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+registration.shramsuvidha.gov.in,gov/central,Shram Suvidha / Labour,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.api.shramsuvidha.gov.in,gov/central,Shram Suvidha / Labour,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.registration.shramsuvidha.gov.in,gov/central,Shram Suvidha / Labour,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+sikkim.gov.in,gov/state_ut,Sikkim,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.sikkim.gov.in,gov/state_ut,Sikkim,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+eservices.sikkim.gov.in,gov/state_ut,Sikkim,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.eservices.sikkim.gov.in,gov/state_ut,Sikkim,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+dpiit.gov.in,gov/central,Startup India / DPIIT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+startupindia.gov.in,gov/central,Startup India / DPIIT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.dpiit.gov.in,gov/central,Startup India / DPIIT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.startupindia.gov.in,gov/central,Startup India / DPIIT,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+sci.gov.in,gov/central,Supreme Court of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.sci.gov.in,gov/central,Supreme Court of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.sci.nic.in,gov/central,Supreme Court of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.sci.gov.in,gov/central,Supreme Court of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+efiling.sci.gov.in,gov/central,Supreme Court of India,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+trai.gov.in,gov/central,TRAI,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.trai.gov.in,gov/central,TRAI,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+tnesevai.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.tnesevai.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+audit.cms.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+cms.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+eservices.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mail.ctd.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+mail.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+tnega.sso.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.cms.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.tnega.sso.tn.gov.in,gov/state_ut,Tamil Nadu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+meeseva.telangana.gov.in,gov/state_ut,Telangana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+telangana.gov.in,gov/state_ut,Telangana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.meeseva.telangana.gov.in,gov/state_ut,Telangana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.telangana.gov.in,gov/state_ut,Telangana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.dsd.meeseva.telangana.gov.in,gov/state_ut,Telangana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+mail.tsiic.telangana.gov.in,gov/state_ut,Telangana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+portal.mdm.telangana.gov.in,gov/state_ut,Telangana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+registration.telangana.gov.in,gov/state_ut,Telangana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+webmail.tsrtc.telangana.gov.in,gov/state_ut,Telangana,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+tripura.gov.in,gov/state_ut,Tripura,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.tripura.gov.in,gov/state_ut,Tripura,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+connect.trise.tripura.gov.in,gov/state_ut,Tripura,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+edistrict.tripura.gov.in,gov/state_ut,Tripura,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.edistrict.tripura.gov.in,gov/state_ut,Tripura,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+ugc.gov.in,gov/central,UGC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ugc.gov.in,gov/central,UGC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+uidai.gov.in,gov/central,UIDAI (Aadhaar),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.uidai.gov.in,gov/central,UIDAI (Aadhaar),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+developer.uidai.gov.in,gov/central,UIDAI (Aadhaar),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+umang.gov.in,gov/central,UMANG,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.umang.gov.in,gov/central,UMANG,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+upsc.gov.in,gov/central,UPSC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+upsconline.nic.in,gov/central,UPSC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.upsc.gov.in,gov/central,UPSC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.upsconline.nic.in,gov/central,UPSC,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+and.nic.in,gov/state_ut,UT Andaman & Nicobar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.and.nic.in,gov/state_ut,UT Andaman & Nicobar,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+chandigarh.gov.in,gov/state_ut,UT Chandigarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+chdservices.gov.in,gov/state_ut,UT Chandigarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.chandigarh.gov.in,gov/state_ut,UT Chandigarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.chdservices.gov.in,gov/state_ut,UT Chandigarh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+daman.nic.in,gov/state_ut,UT Dadra & Nagar Haveli and Daman & Diu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+ddd.gov.in,gov/state_ut,UT Dadra & Nagar Haveli and Daman & Diu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.daman.nic.in,gov/state_ut,UT Dadra & Nagar Haveli and Daman & Diu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ddd.gov.in,gov/state_ut,UT Dadra & Nagar Haveli and Daman & Diu,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+delhi.gov.in,gov/state_ut,UT Delhi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+edistrict.delhigovt.nic.in,gov/state_ut,UT Delhi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.delhi.gov.in,gov/state_ut,UT Delhi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+edistrict.delhi.gov.in,gov/state_ut,UT Delhi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.edistrict.delhi.gov.in,gov/state_ut,UT Delhi,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+jk.gov.in,gov/state_ut,UT Jammu & Kashmir,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+jkgad.nic.in,gov/state_ut,UT Jammu & Kashmir,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+ladakh.gov.in,gov/state_ut,UT Ladakh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ladakh.gov.in,gov/state_ut,UT Ladakh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+connect.ladakh.gov.in,gov/state_ut,UT Ladakh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+www.connect.ladakh.gov.in,gov/state_ut,UT Ladakh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+lakshadweep.gov.in,gov/state_ut,UT Lakshadweep,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+lakshadweep.nic.in,gov/state_ut,UT Lakshadweep,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.lakshadweep.gov.in,gov/state_ut,UT Lakshadweep,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.lakshadweep.nic.in,gov/state_ut,UT Lakshadweep,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+py.gov.in,gov/state_ut,UT Puducherry,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.py.gov.in,gov/state_ut,UT Puducherry,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+msme.gov.in,gov/central,Udyam Registration (MSME),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+udyamregistration.gov.in,gov/central,Udyam Registration (MSME),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.msme.gov.in,gov/central,Udyam Registration (MSME),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.udyamregistration.gov.in,gov/central,Udyam Registration (MSME),IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+up.nic.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.msme1connect.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+card.information.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+cms.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+edistrict.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+integration.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+msme.api.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+pet-api-registration.gorakhpurnagarnigam.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+pet-registration.gorakhpurnagarnigam.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.edistrict.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.integration.up.gov.in,gov/state_ut,Uttar Pradesh,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+uk.gov.in,gov/state_ut,Uttarakhand,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.uk.gov.in,gov/state_ut,Uttarakhand,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+edistrict.uk.gov.in,gov/state_ut,Uttarakhand,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+eservices.uk.gov.in,gov/state_ut,Uttarakhand,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.edistrict.uk.gov.in,gov/state_ut,Uttarakhand,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+kvsangathan.nic.in,gov/central,Vidyalaya / Kendriya,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+wb.gov.in,gov/state_ut,West Bengal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.wb.gov.in,gov/state_ut,West Bengal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+edistrict.wb.gov.in,gov/state_ut,West Bengal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+eservices.wb.gov.in,gov/state_ut,West Bengal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.edistrict.wb.gov.in,gov/state_ut,West Bengal,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+mta.eoffice.gov.in,gov/central,e-Office / NIC apps,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mail
+ecourts.gov.in,gov/central,eCourts,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.ecourts.gov.in,gov/central,eCourts,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+api.ecourts.gov.in,gov/central,eCourts,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),api
+app.ecourts.gov.in,gov/central,eCourts,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),mobile-backend
+efiling-tap.ecourts.gov.in,gov/central,eCourts,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+filing.ecourts.gov.in,gov/central,eCourts,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+pay.ecourts.gov.in,gov/central,eCourts,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),other
+services.ecourts.gov.in,gov/central,eCourts,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+www.efiling-tap.ecourts.gov.in,gov/central,eCourts,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),netbanking
+egazette.gov.in,gov/central,eGazette,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.egazette.gov.in,gov/central,eGazette,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+enam.gov.in,gov/central,eNAM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.enam.gov.in,gov/central,eNAM,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+esanjeevani.mohfw.gov.in,gov/central,eSanjeevani,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+eshram.gov.in,gov/central,eShram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage
+www.eshram.gov.in,gov/central,eShram,IN,SECONDARY: curated from india.gov.in / igod.gov.in knowledge (2026-12-07),homepage

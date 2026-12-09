@@ -1,0 +1,5 @@
+{
+ "8.9": "sagemath/sagemath@sha256:a75cbdb2bc1c26d548d978664bfe9e81eb41740fbb1494dac253f48d272c31a1",
+ "9.3": "sagemath/sagemath@sha256:b50d44feb79ebd5e8852a2e4c0d21c41c83279e790c9727b966d7f5f98a1bd74",
+ "latest": "sagemath/sagemath@sha256:310dfe23fc786f3a5a06a7b0387c60201ec79b32c0db941b7624505ee5edb565"
+}

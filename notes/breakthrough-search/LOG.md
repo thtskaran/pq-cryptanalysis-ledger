@@ -66,6 +66,36 @@ included, in the order made.
 - What it leaves: a description worth one paragraph in the paper, labelled as having failed its pre-registered
   test. No claim.
 
+### Attempt 2: does a first severe result predict an independent second one? INCONCLUSIVE (not a result)
+- Pre-registration: `PREREG_02_second_strike.md`, commit 8989365, before computation.
+- Run: `analysis/second_strike.py`; output `analysis/out/second_strike.md`.
+- Primary: hazard ratio of "has had a first severe event" for an independent second one, stratified Cox:
+  **0.72**, attacker-cluster bootstrap 95% [0.46, 1.04], 99% [0.40, 1.20]; 132 first events, 36 independent second
+  events among 131 candidates observed after a first. The rule needed the 99% interval above 1. **Verdict:
+  inconclusive.** My recorded expectation (2 to 4) was wrong in direction: the point estimate is below 1.
+- Secondary: 0.61 without NGCC, 0.83 in NGCC alone; 0.59 where the first event was patched (10 second events
+  among 45), 0.78 where it was not; with family group as a covariate 0.64 (Wald 0.43-0.95). Of 122 candidates
+  observed at least 30 days after a first event, 35 had an independent second one (median gap 10 days).
+- What it leaves: no support for "one strike predicts another", and a hint of the opposite that these data
+  cannot establish. The pre-registration set no equivalence band, so "a patched candidate is as good as a clean
+  one" is not a result either.
+
+### Attempt 3: do glue findings predict a later break of the core mathematics? INCONCLUSIVE (not a result)
+- Pre-registration: `PREREG_03_glue_predicts_core.md`, commit 8989365, before computation.
+- Primary: hazard ratio **1.18**, attacker-cluster bootstrap 95% [0.49, 2.70], 99% [0.38, 3.59]; 85 first core
+  events, 13 of them after a glue finding. Neither "yes" (99% above 1) nor "no association of practical size"
+  (95% inside 0.5 to 2.0). **Verdict: inconclusive.** My expectation (0.7 to 1.7) contains the point estimate, but
+  the interval is too wide to say so.
+- Secondary: NGCC alone 0.64 (0.22-1.85), earlier processes 1.91 (0.84-4.33); mirror direction 0.61 (0.25-1.51).
+- What it leaves: with 13 exposed events the question cannot be answered here.
+
+### What the three failures say about the search
+All three asked for a moderate effect in 215 candidates at the 99% level. The ledger can settle only large
+effects or proportions far from a threshold. The next attempts are chosen with that in mind, and the choice is
+written down before they are designed in detail: (a) a proportion with a stated threshold that needs new coding
+from primary sources (what a larger parameter set would have saved a deployer), and (b) what a claimed security
+proof predicts, split by the level of the break.
+
 ## Waiting for me (Karan)
 
 - Making anything public: posting the preprint, the obvix.io articles.

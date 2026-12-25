@@ -1,0 +1,238 @@
+{
+ "02_primary": {
+  "hr": 0.7225760303435935,
+  "ci95": [
+   0.486058366613957,
+   1.0741839982394275
+  ],
+  "p": 0.10822570809661543,
+  "events_Z1": 36,
+  "events_Z0": 132,
+  "exposed_candidates": 131,
+  "boot_ci95": [
+   0.46421032569197834,
+   1.0377778099993997
+  ],
+  "boot_ci99": [
+   0.3973034594465351,
+   1.2003156709942147
+  ],
+  "boot_p_two_sided": 0.069,
+  "failed_share": 0.0,
+  "replicates": 2000
+ },
+ "02_verdict": "INCONCLUSIVE",
+ "02_secondary": {
+  "without NGCC": {
+   "hr": 0.6136944281388753,
+   "ci95": [
+    0.34650426513576305,
+    1.0869154842326059
+   ],
+   "p": 0.09409394124458809,
+   "events_Z1": 16,
+   "events_Z0": 78,
+   "exposed_candidates": 77
+  },
+  "NGCC alone": {
+   "hr": 0.8268312268348342,
+   "ci95": [
+    0.47110392100673576,
+    1.4511657559721782
+   ],
+   "p": 0.5076217000743259,
+   "events_Z1": 20,
+   "events_Z0": 54,
+   "exposed_candidates": 54
+  },
+  "first event a break": {
+   "hr": 0.7031270963881499,
+   "ci95": [
+    0.4393170260212259,
+    1.1253552318533266
+   ],
+   "p": 0.14215654594646815,
+   "events_Z1": 23,
+   "events_Z0": 132,
+   "exposed_candidates": 83
+  },
+  "first event a category-drop": {
+   "hr": 0.7399846303738489,
+   "ci95": [
+    0.4012218254563775,
+    1.3647743428879258
+   ],
+   "p": 0.3349500862278732,
+   "events_Z1": 13,
+   "events_Z0": 132,
+   "exposed_candidates": 48
+  },
+  "first event patched": {
+   "hr": 0.5923946377030913,
+   "ci95": [
+    0.2926746533369247,
+    1.1990495342806038
+   ],
+   "p": 0.14556516249722104,
+   "events_Z1": 10,
+   "events_Z0": 132,
+   "exposed_candidates": 45
+  },
+  "first event not patched": {
+   "hr": 0.7835950334578123,
+   "ci95": [
+    0.4943907892089156,
+    1.2419753560584277
+   ],
+   "p": 0.2993762274466458,
+   "events_Z1": 26,
+   "events_Z0": 132,
+   "exposed_candidates": 86
+  },
+  "family group added": {
+   "hr": 0.6360708038700114,
+   "ci95": [
+    0.4251874181358069,
+    0.9515476006080116
+   ],
+   "p": 0.027690660709842947,
+   "events_Z1": 36,
+   "events_Z0": 132,
+   "exposed_candidates": 131
+  },
+  "second event must also differ in level": {
+   "hr": 0.27826751490907853,
+   "ci95": [
+    0.1613238845358322,
+    0.47998354413834704
+   ],
+   "p": 4.2489760489054924e-06,
+   "events_Z1": 16,
+   "events_Z0": 132,
+   "exposed_candidates": 131
+  }
+ },
+ "02_counts": {
+  "first_events": 132,
+  "observed_30d_after": 122,
+  "with_second": 35,
+  "median_gap_days": 10.0
+ },
+ "03_primary": {
+  "hr": 1.1847659026473931,
+  "ci95": [
+   0.6086727649360266,
+   2.306116397738647
+  ],
+  "p": 0.6178231032729473,
+  "events_Z1": 13,
+  "events_Z0": 72,
+  "exposed_candidates": 60,
+  "boot_ci95": [
+   0.4880317897122287,
+   2.6961157440629933
+  ],
+  "boot_ci99": [
+   0.3769148112598954,
+   3.593266808077944
+  ],
+  "boot_p_two_sided": 0.695,
+  "failed_share": 0.0,
+  "replicates": 2000
+ },
+ "03_verdict": "INCONCLUSIVE",
+ "03_secondary": {
+  "NGCC alone": {
+   "hr": 0.6435115943466942,
+   "ci95": [
+    0.22337898630723743,
+    1.853832264638616
+   ],
+   "p": 0.4141776741547807,
+   "events_Z1": 5,
+   "events_Z0": 20,
+   "exposed_candidates": 34
+  },
+  "earlier processes alone": {
+   "hr": 1.9119930666200666,
+   "ci95": [
+    0.8444049793046975,
+    4.3293414610290535
+   ],
+   "p": 0.12009490884491288,
+   "events_Z1": 8,
+   "events_Z0": 52,
+   "exposed_candidates": 26
+  },
+  "mirror: core finding, then first glue event": {
+   "hr": 0.6096220153283043,
+   "ci95": [
+    0.24622121380054568,
+    1.5093703578035063
+   ],
+   "p": 0.2846458738588168,
+   "events_Z1": 6,
+   "events_Z0": 62,
+   "exposed_candidates": 69
+  },
+  "exposure: glue other than generic-bound-cap": {
+   "hr": 1.0310716703613991,
+   "ci95": [
+    0.4877575212401721,
+    2.179584615566328
+   ],
+   "p": 0.9361421209074472,
+   "events_Z1": 9,
+   "events_Z0": 76,
+   "exposed_candidates": 44
+  },
+  "exposure: strong glue findings": {
+   "hr": 1.4983144861898459,
+   "ci95": [
+    0.7092865705318772,
+    3.1650765611463774
+   ],
+   "p": 0.28927433244456346,
+   "events_Z1": 9,
+   "events_Z0": 76,
+   "exposed_candidates": 33
+  },
+  "outcome: strong core events": {
+   "hr": 1.3147757977580063,
+   "ci95": [
+    0.5943454653558854,
+    2.9084690624082077
+   ],
+   "p": 0.49931386769171293,
+   "events_Z1": 9,
+   "events_Z0": 53,
+   "exposed_candidates": 63
+  }
+ },
+ "03_table": {
+  "NIST-PQC": [
+   34,
+   7,
+   29,
+   3
+  ],
+  "KpqC": [
+   4,
+   5,
+   7,
+   1
+  ],
+  "NIST-ADDSIG": [
+   15,
+   6,
+   13,
+   7
+  ],
+  "NGCC": [
+   30,
+   29,
+   15,
+   10
+  ]
+ }
+}

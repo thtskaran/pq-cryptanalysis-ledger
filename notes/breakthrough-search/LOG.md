@@ -221,6 +221,11 @@ proof predicts, split by the level of the break.
   functions, the only like-for-like comparison, there is no excess at all. NGCC's rate is still the highest of
   seven cohorts. This goes into the paper as a qualification of the headline, not as a result.
 
+### Attempt 7: does a stated security reduction predict fewer core breaks? Re-measurement (coding in progress)
+- Pre-registration: `PREREG_07_stated_reduction.md`, commit 27f0335, with units and codebook; analysis script
+  `analysis/stated_reduction.py` committed (13f4507) before any coding came back.
+- Two blind passes over all 215 specifications started 2026-12-26, five coders each.
+
 ### Reproduction of v2.4 (2026-12-26, about 04:20 IST)
 `bash analysis/run_all.sh`, run through `capped.sh -m 6G`, 37 steps including the five search analyses and the
 proof re-coding check: exit 0. Every data file and output is byte-identical to the commit; the only change is the

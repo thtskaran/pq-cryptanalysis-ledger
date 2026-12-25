@@ -185,16 +185,12 @@ proof predicts, split by the level of the break.
   proofs." It also confirmed from git that the pre-registration preceded the analysis script by 16 minutes.
   This agrees with the re-coding check. Attempt 5 stays not established. Tests 3 and 5 are not pursued for it.
 
-### State when the session's usage limit was reached (2026-12-26, about 00:25 IST)
-- Five attempts made, none established. v2.4 of the paper and article records them (Appendix J) and withdraws the
-  two v2.2 statements that used the proof feature.
-- NOT done: the full pipeline (`bash analysis/run_all.sh` through `capped.sh`) has not been re-run since the
-  search scripts were added to it; each script was run on its own and its output committed. The v2.4 numbers have
-  not had an independent check. The adversarial reviewer of attempt 5 was still running; its report, if it
-  finishes, is at /tmp/claude-1000/s/559030490202/scratchpad/adversary/REPORT.md and is not yet in the repo.
-- Ideas not yet tried are listed under "Candidate questions"; one more considered since: first-year attrition in
-  earlier open competitions (SHA-3, CAESAR, NIST lightweight) as an outside test of the 55% figure, which needs a
-  new ledger slice.
+### Reproduction of v2.4 (2026-12-26, about 04:20 IST)
+`bash analysis/run_all.sh`, run through `capped.sh -m 6G`, 37 steps including the five search analyses and the
+proof re-coding check: exit 0. Every data file and output is byte-identical to the commit; the only change is the
+date in the title line of `data/ledger/VALIDATION.md`. The adversarial reviewer's report for attempt 5 is now in
+the repo (`ADVERSARY_05_report.md`). Still not done for v2.4: an independent check of the new numbers in the
+paper.
 
 ## Waiting for me (Karan)
 

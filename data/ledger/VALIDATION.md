@@ -1,4 +1,4 @@
-# Ledger validation (2026-12-25)
+# Ledger validation (2026-12-26)
 
 schemes: 250  attacks: 1298
 

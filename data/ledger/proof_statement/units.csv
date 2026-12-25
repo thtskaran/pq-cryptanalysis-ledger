@@ -1,0 +1,216 @@
+scheme_id,name,competition,type,merged_successor,chunk
+nist1-big-quake,BIG QUAKE,NIST-PQC,KEM,False,nist1
+nist1-bike,BIKE,NIST-PQC,KEM,False,nist1
+nist1-cfpkm,CFPKM,NIST-PQC,KEM,False,nist1
+nist1-classic-mceliece,Classic McEliece,NIST-PQC,KEM,False,nist1
+nist1-compact-lwe,Compact LWE,NIST-PQC,KEM,False,nist1
+nist1-dags,DAGS,NIST-PQC,KEM,False,nist1
+nist1-dilithium,CRYSTALS-DILITHIUM,NIST-PQC,SIG,False,nist1
+nist1-ding-key-exchange,Ding Key Exchange,NIST-PQC,KEM,False,nist1
+nist1-dme,DME,NIST-PQC,KEM,False,nist1
+nist1-drs,DRS,NIST-PQC,SIG,False,nist1
+nist1-dualmodems,DualModeMS,NIST-PQC,SIG,False,nist1
+nist1-edon-k,Edon-K,NIST-PQC,KEM,False,nist1
+nist1-emblem,EMBLEM and R.EMBLEM,NIST-PQC,KEM,False,nist1
+nist1-falcon,FALCON,NIST-PQC,SIG,False,nist1
+nist1-frodokem,FrodoKEM,NIST-PQC,KEM,False,nist1
+nist1-gemss,GeMSS,NIST-PQC,SIG,False,nist1
+nist1-giophantus,Giophantus,NIST-PQC,KEM,False,nist1
+nist1-gravity-sphincs,Gravity-SPHINCS,NIST-PQC,SIG,False,nist1
+nist1-guess-again,Guess Again,NIST-PQC,KEM,False,nist1
+nist1-gui,Gui,NIST-PQC,SIG,False,nist1
+nist1-hila5,HILA5,NIST-PQC,KEM,False,nist1
+nist1-himq3,HiMQ-3,NIST-PQC,SIG,False,nist1
+nist1-hk17,HK17,NIST-PQC,KEM,False,nist1
+nist1-hqc,HQC,NIST-PQC,KEM,False,nist1
+nist1-kcl,KCL (pka OKCN/AKCN/CNKE),NIST-PQC,KEM,False,nist1
+nist1-kindi,KINDI,NIST-PQC,KEM,False,nist1
+nist1-kyber,CRYSTALS-KYBER,NIST-PQC,KEM,False,nist1
+nist1-lac,LAC,NIST-PQC,KEM,False,nist1
+nist1-lake,LAKE,NIST-PQC,KEM,False,nist1
+nist1-ledacrypt,LEDAcrypt (merged LEDAkem + LEDApkc),NIST-PQC,KEM,True,nist1
+nist1-ledakem,LEDAkem,NIST-PQC,KEM,False,nist1
+nist1-ledapkc,LEDApkc,NIST-PQC,KEM,False,nist1
+nist1-lepton,Lepton,NIST-PQC,KEM,False,nist1
+nist1-lima,LIMA,NIST-PQC,KEM,False,nist1
+nist1-lizard,Lizard,NIST-PQC,KEM,False,nist1
+nist1-locker,LOCKER,NIST-PQC,KEM,False,nist1
+nist1-lotus,LOTUS,NIST-PQC,KEM,False,nist1
+nist1-luov,LUOV,NIST-PQC,SIG,False,nist2
+nist1-mcnie,McNie,NIST-PQC,KEM,False,nist2
+nist1-mersenne-756839,Mersenne-756839,NIST-PQC,KEM,False,nist2
+nist1-mqdss,MQDSS,NIST-PQC,SIG,False,nist2
+nist1-newhope,NewHope,NIST-PQC,KEM,False,nist2
+nist1-ntru,NTRU (merged NTRU-HRSS-KEM + NTRUEncrypt),NIST-PQC,KEM,True,nist2
+nist1-ntru-hrss-kem,NTRU-HRSS-KEM,NIST-PQC,KEM,False,nist2
+nist1-ntru-prime,NTRU Prime,NIST-PQC,KEM,False,nist2
+nist1-ntruencrypt,NTRUEncrypt,NIST-PQC,KEM,False,nist2
+nist1-nts-kem,NTS-KEM,NIST-PQC,KEM,False,nist2
+nist1-odd-manhattan,Odd Manhattan,NIST-PQC,KEM,False,nist2
+nist1-ouroboros-r,Ouroboros-R,NIST-PQC,KEM,False,nist2
+nist1-picnic,Picnic,NIST-PQC,SIG,False,nist2
+nist1-pqntrusign,pqNTRUSign,NIST-PQC,SIG,False,nist2
+nist1-pqrsa-enc,Post-quantum RSA-Encryption,NIST-PQC,KEM,False,nist2
+nist1-pqrsa-sig,Post-quantum RSA-Signature,NIST-PQC,SIG,False,nist2
+nist1-pqsigrm,pqsigRM,NIST-PQC,SIG,False,nist2
+nist1-qc-mdpc-kem,QC-MDPC KEM,NIST-PQC,KEM,False,nist2
+nist1-qtesla,qTESLA,NIST-PQC,SIG,False,nist2
+nist1-racoss,RaCoSS,NIST-PQC,SIG,False,nist2
+nist1-rainbow,Rainbow,NIST-PQC,SIG,False,nist2
+nist1-ramstake,Ramstake,NIST-PQC,KEM,False,nist2
+nist1-ranksign,RankSign,NIST-PQC,SIG,False,nist2
+nist1-rlce-kem,RLCE-KEM,NIST-PQC,KEM,False,nist2
+nist1-rollo,ROLLO (merged LAKE + LOCKER + Ouroboros-R),NIST-PQC,KEM,True,nist2
+nist1-round2,Round2,NIST-PQC,KEM,False,nist2
+nist1-round5,Round5 (merged Round2 + HILA5),NIST-PQC,KEM,True,nist2
+nist1-rqc,RQC,NIST-PQC,KEM,False,nist2
+nist1-rvb,RVB,NIST-PQC,KEM,False,nist2
+nist1-saber,SABER,NIST-PQC,KEM,False,nist2
+nist1-sike,SIKE,NIST-PQC,KEM,False,nist2
+nist1-sphincsplus,SPHINCS+,NIST-PQC,SIG,False,nist2
+nist1-srtpi,SRTPI,NIST-PQC,KEM,False,nist2
+nist1-three-bears,Three Bears,NIST-PQC,KEM,False,nist2
+nist1-titanium,Titanium,NIST-PQC,KEM,False,nist2
+nist1-walnutdsa,WalnutDSA,NIST-PQC,SIG,False,nist2
+addsig-3wise,3WISE,NIST-ADDSIG,SIG,False,addsig
+addsig-aimer,AIMer,NIST-ADDSIG,SIG,False,addsig
+addsig-alteq,ALTEQ,NIST-ADDSIG,SIG,False,addsig
+addsig-ascon-sign,Ascon-Sign,NIST-ADDSIG,SIG,False,addsig
+addsig-biscuit,Biscuit,NIST-ADDSIG,SIG,False,addsig
+addsig-cross,CROSS,NIST-ADDSIG,SIG,False,addsig
+addsig-dme-sign,DME-Sign,NIST-ADDSIG,SIG,False,addsig
+addsig-eaglesign,EagleSign,NIST-ADDSIG,SIG,False,addsig
+addsig-eht,EHTv3 and EHTv4,NIST-ADDSIG,SIG,False,addsig
+addsig-emle-sig-2.0,eMLE-Sig 2.0,NIST-ADDSIG,SIG,False,addsig
+addsig-enhanced-pqsigrm,Enhanced pqsigRM,NIST-ADDSIG,SIG,False,addsig
+addsig-faest,FAEST,NIST-ADDSIG,SIG,False,addsig
+addsig-fuleeca,FuLeeca,NIST-ADDSIG,SIG,False,addsig
+addsig-haetae,HAETAE,NIST-ADDSIG,SIG,False,addsig
+addsig-hawk,HAWK,NIST-ADDSIG,SIG,False,addsig
+addsig-hppc,HPPC,NIST-ADDSIG,SIG,False,addsig
+addsig-hufu,HuFu,NIST-ADDSIG,SIG,False,addsig
+addsig-kaz-sign,KAZ-SIGN,NIST-ADDSIG,SIG,False,addsig
+addsig-less,LESS,NIST-ADDSIG,SIG,False,addsig
+addsig-mayo,MAYO,NIST-ADDSIG,SIG,False,addsig
+addsig-meds,MEDS,NIST-ADDSIG,SIG,False,addsig
+addsig-mira,MIRA,NIST-ADDSIG,SIG,False,addsig
+addsig-mirath,Mirath (MIRA + MiRitH merger),NIST-ADDSIG,SIG,True,addsig
+addsig-mirith,MiRitH,NIST-ADDSIG,SIG,False,addsig
+addsig-mqom,MQOM,NIST-ADDSIG,SIG,False,addsig
+addsig-perk,PERK,NIST-ADDSIG,SIG,False,addsig
+addsig-preon,Preon,NIST-ADDSIG,SIG,False,addsig
+addsig-prov,PROV,NIST-ADDSIG,SIG,False,addsig
+addsig-qr-uov,QR-UOV,NIST-ADDSIG,SIG,False,addsig
+addsig-raccoon,Raccoon,NIST-ADDSIG,SIG,False,addsig
+addsig-ryde,RYDE,NIST-ADDSIG,SIG,False,addsig
+addsig-sdith,SDitH,NIST-ADDSIG,SIG,False,addsig
+addsig-snova,SNOVA,NIST-ADDSIG,SIG,False,addsig
+addsig-sphincs-alpha,SPHINCS-alpha,NIST-ADDSIG,SIG,False,addsig
+addsig-sqisign,SQIsign,NIST-ADDSIG,SIG,False,addsig
+addsig-squirrels,SQUIRRELS,NIST-ADDSIG,SIG,False,addsig
+addsig-tuov,TUOV,NIST-ADDSIG,SIG,False,addsig
+addsig-uov,UOV,NIST-ADDSIG,SIG,False,addsig
+addsig-vox,VOX,NIST-ADDSIG,SIG,False,addsig
+addsig-wave,Wave,NIST-ADDSIG,SIG,False,addsig
+addsig-xifrat1-sign.i,Xifrat1-Sign.I,NIST-ADDSIG,SIG,False,addsig
+kpqc-aimer,AIMer,KpqC,SIG,False,kpqc_ngcc1
+kpqc-enhanced-pqsigrm,Enhanced pqsigRM,KpqC,SIG,False,kpqc_ngcc1
+kpqc-fibs,FIBS,KpqC,SIG,False,kpqc_ngcc1
+kpqc-gcksign,GCKSign,KpqC,SIG,False,kpqc_ngcc1
+kpqc-haetae,HAETAE,KpqC,SIG,False,kpqc_ngcc1
+kpqc-ipcc,IPCC,KpqC,KEM,False,kpqc_ngcc1
+kpqc-layered-rollo-i,Layered ROLLO-I,KpqC,KEM,False,kpqc_ngcc1
+kpqc-mq-sign,MQ-Sign,KpqC,SIG,False,kpqc_ngcc1
+kpqc-ncc-sign,NCC-Sign,KpqC,SIG,False,kpqc_ngcc1
+kpqc-ntru-plus,NTRU+,KpqC,KEM,False,kpqc_ngcc1
+kpqc-paloma,PALOMA,KpqC,KEM,False,kpqc_ngcc1
+kpqc-peregrine,Peregrine,KpqC,SIG,False,kpqc_ngcc1
+kpqc-redog,REDOG,KpqC,KEM,False,kpqc_ngcc1
+kpqc-smaug,SMAUG,KpqC,KEM,False,kpqc_ngcc1
+kpqc-smaug-t,SMAUG-T,KpqC,KEM,False,kpqc_ngcc1
+kpqc-solmae,SOLMAE,KpqC,SIG,False,kpqc_ngcc1
+kpqc-tiger,TiGER,KpqC,KEM,False,kpqc_ngcc1
+ngcc-adkex,ADKEX (Authenticated Ding Key Exchange),NGCC,KEM,False,kpqc_ngcc1
+ngcc-afs-kex,AFS-KEX,NGCC,KEM,False,kpqc_ngcc1
+ngcc-aigis-enc-plus,Aigis-Enc+,NGCC,KEM,False,kpqc_ngcc1
+ngcc-aigis-sig-plus,Aigis-Sig+,NGCC,SIG,False,kpqc_ngcc1
+ngcc-amoeba,Amoeba,NGCC,KEM,False,kpqc_ngcc1
+ngcc-bag-loong,BAG-Loong,NGCC,KEM,False,kpqc_ngcc1
+ngcc-bag-piglet,BAG-Piglet,NGCC,KEM,False,kpqc_ngcc1
+ngcc-bike-mlthre,BIKE-MLThre,NGCC,KEM,False,kpqc_ngcc1
+ngcc-bit,BIT,NGCC,SIG,False,kpqc_ngcc1
+ngcc-bra,BRA,NGCC,KEM,False,kpqc_ngcc1
+ngcc-brqc,BRQC,NGCC,KEM,False,kpqc_ngcc1
+ngcc-bw-kem,BW-KEM,NGCC,KEM,False,kpqc_ngcc1
+ngcc-c-multi-ur-ag,C-Multi-UR-AG,NGCC,KEM,False,kpqc_ngcc1
+ngcc-cedrus-alpha,CEDRUSα,NGCC,SIG,False,kpqc_ngcc1
+ngcc-cedrus-plus-c,CEDRUS+C,NGCC,SIG,False,kpqc_ngcc1
+ngcc-cheetahkem,CheetahKEM,NGCC,KEM,False,kpqc_ngcc1
+ngcc-chinith,Chinith,NGCC,SIG,False,kpqc_ngcc1
+ngcc-compass-kem,COMPASS-KEM,NGCC,KEM,False,kpqc_ngcc1
+ngcc-compass-sig,COMPASS-SIG,NGCC,SIG,False,kpqc_ngcc1
+ngcc-cretake,CreTAKE,NGCC,KEM,False,kpqc_ngcc1
+ngcc-cs,CS,NGCC,SIG,False,kpqc_ngcc1
+ngcc-ctl,CTL Algorithm,NGCC,KEM,False,kpqc_ngcc1
+ngcc-darts,DARTS,NGCC,SIG,False,kpqc_ngcc1
+ngcc-dkem,DKEM (Ding Key Encapsulation),NGCC,KEM,False,kpqc_ngcc1
+ngcc-dkex,DKEX (Ding Key Exchange),NGCC,KEM,False,kpqc_ngcc1
+ngcc-dove,DOVE,NGCC,SIG,False,kpqc_ngcc1
+ngcc-dtru,DTRU,NGCC,KEM,False,kpqc_ngcc1
+ngcc-facto-dsa,Facto-DSA,NGCC,SIG,False,kpqc_ngcc1
+ngcc-flextree,FlexTree,NGCC,SIG,False,ngcc2
+ngcc-flit,FLIT,NGCC,KEM,False,ngcc2
+ngcc-galas,Galas Signature Scheme,NGCC,SIG,False,ngcc2
+ngcc-greatwall,GreatWall Signature Algorithm,NGCC,SIG,False,ngcc2
+ngcc-hare,HARE,NGCC,KEM,False,ngcc2
+ngcc-hep-qc,Hybrid Equivalent Punctured and Quasi-Cyclic,NGCC,KEM,False,ngcc2
+ngcc-loom,Loom,NGCC,KEM,False,ngcc2
+ngcc-loongkem,LoongKEM,NGCC,KEM,False,ngcc2
+ngcc-lore,Lore,NGCC,KEM,False,ngcc2
+ngcc-lynxer,Lynxer,NGCC,SIG,False,ngcc2
+ngcc-mamba-frost,MAMBA-Frost,NGCC,KEM,False,ngcc2
+ngcc-mamba-nike,MAMBA-NIKE,NGCC,KEM,False,ngcc2
+ngcc-mamba-viper,MAMBA-Viper,NGCC,KEM,False,ngcc2
+ngcc-mithril,Mithril,NGCC,KEM,False,ngcc2
+ngcc-mito,Mito,NGCC,KEM,False,ngcc2
+ngcc-morning-atlas,MORNING-ATLAS,NGCC,SIG,False,ngcc2
+ngcc-morning-scabbard,MORNING-Scabbard,NGCC,KEM,False,ngcc2
+ngcc-nev,NEV,NGCC,KEM,False,ngcc2
+ngcc-nev-ake,NEV-AKE,NGCC,KEM,False,ngcc2
+ngcc-niike,NIIKE,NGCC,KEM,False,ngcc2
+ngcc-nss-hqc,NSS-HQC,NGCC,KEM,False,ngcc2
+ngcc-ntre,NTRE Key Encapsulation Mechanism,NGCC,KEM,False,ngcc2
+ngcc-oaep-ntru,OAEP-NTRU,NGCC,KEM,False,ngcc2
+ngcc-octarine,Octarine,NGCC,SIG,False,ngcc2
+ngcc-ops,OPS Digital Signature Algorithm,NGCC,SIG,False,ngcc2
+ngcc-origami,Origami,NGCC,SIG,False,ngcc2
+ngcc-phoenix,Phoenix,NGCC,SIG,False,ngcc2
+ngcc-polar-kem,Polar-KEM,NGCC,KEM,False,ngcc2
+ngcc-polarlac,PolarLAC,NGCC,KEM,False,ngcc2
+ngcc-qctm,Quasi-Cyclic Twisted McEliece Key Encapsulation Mechanism,NGCC,KEM,False,ngcc2
+ngcc-qimen-pike,QIMEN-PIKE,NGCC,KEM,False,ngcc2
+ngcc-qing-luan,Qing Luan,NGCC,SIG,False,ngcc2
+ngcc-qube,QUBE,NGCC,KEM,False,ngcc2
+ngcc-resolved-alpha,ReSolveD-α,NGCC,SIG,False,ngcc2
+ngcc-rhyme,Rhyme,NGCC,SIG,False,ngcc2
+ngcc-rudraksh2,Rudraksh2,NGCC,KEM,False,ngcc2
+ngcc-scloud-plus,Scloud+,NGCC,KEM,False,ngcc2
+ngcc-shuttle,Shuttle,NGCC,SIG,False,ngcc2
+ngcc-sigurd,Sigurd,NGCC,SIG,False,ngcc2
+ngcc-sqisign2d-push-half,SQIsign2D-push1/2,NGCC,SIG,False,ngcc2
+ngcc-sqisign2d2,SQIsign2D2,NGCC,SIG,False,ngcc2
+ngcc-sqisigntriangle,SQIsignTriangle,NGCC,SIG,False,ngcc2
+ngcc-sydo,SYDO,NGCC,SIG,False,ngcc2
+ngcc-tins,Tins,NGCC,SIG,False,ngcc2
+ngcc-trike,TRIKE,NGCC,KEM,False,ngcc2
+ngcc-trine,TRINE,NGCC,SIG,False,ngcc2
+ngcc-triq-kem,TriQ-KEM,NGCC,KEM,False,ngcc2
+ngcc-triq-kex,TriQ-KEX,NGCC,KEM,False,ngcc2
+ngcc-tsuov,TSUOV,NGCC,SIG,False,ngcc2
+ngcc-uvw-kem,UVW Key Encapsulation Mechanism,NGCC,KEM,False,ngcc2
+ngcc-uvw-sig,UVW signature,NGCC,SIG,False,ngcc2
+ngcc-vdoo,VDOO: Vinegar-Diagonal-Oil-Oil,NGCC,SIG,False,ngcc2
+ngcc-weaver,Weaver,NGCC,KEM,False,ngcc2
+ngcc-yuanyang-dsa,YuanYang.DSA,NGCC,SIG,False,ngcc2
+ngcc-yuanyang-kem,YuanYang.KEM,NGCC,KEM,False,ngcc2
+ngcc-zen,ZEN,NGCC,KEM,False,ngcc2

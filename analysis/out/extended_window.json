@@ -1,0 +1,151 @@
+{
+ "all severe|78": {
+  "ngcc": [
+   54,
+   84
+  ],
+  "addsig": [
+   15,
+   41
+  ],
+  "nist": [
+   15,
+   73
+  ],
+  "rr_addsig": 1.76,
+  "rr_addsig_cluster": "[0.92, 3.21]",
+  "rr_nist": 3.13,
+  "rr_nist_cluster": "[1.63, 6.05]"
+ },
+ "all severe|95": {
+  "ngcc": [
+   57,
+   84
+  ],
+  "addsig": [
+   15,
+   41
+  ],
+  "nist": [
+   15,
+   73
+  ],
+  "rr_addsig": 1.85,
+  "rr_addsig_cluster": "[1.01, 3.25]",
+  "rr_nist": 3.3,
+  "rr_nist_cluster": "[1.70, 6.47]"
+ },
+ "harmonised|78": {
+  "ngcc": [
+   51,
+   84
+  ],
+  "addsig": [
+   15,
+   41
+  ],
+  "nist": [
+   15,
+   73
+  ],
+  "rr_addsig": 1.66,
+  "rr_addsig_cluster": "[0.86, 3.05]",
+  "rr_nist": 2.95,
+  "rr_nist_cluster": "[1.49, 5.88]"
+ },
+ "harmonised|95": {
+  "ngcc": [
+   54,
+   84
+  ],
+  "addsig": [
+   15,
+   41
+  ],
+  "nist": [
+   15,
+   73
+  ],
+  "rr_addsig": 1.76,
+  "rr_addsig_cluster": "[0.95, 3.23]",
+  "rr_nist": 3.13,
+  "rr_nist_cluster": "[1.66, 6.15]"
+ },
+ "strong|78": {
+  "ngcc": [
+   26,
+   84
+  ],
+  "addsig": [
+   14,
+   41
+  ],
+  "nist": [
+   14,
+   73
+  ],
+  "rr_addsig": 0.91,
+  "rr_addsig_cluster": "[0.25, 2.01]",
+  "rr_nist": 1.61,
+  "rr_nist_cluster": "[0.44, 3.72]"
+ },
+ "strong|95": {
+  "ngcc": [
+   26,
+   84
+  ],
+  "addsig": [
+   14,
+   41
+  ],
+  "nist": [
+   14,
+   73
+  ],
+  "rr_addsig": 0.91,
+  "rr_addsig_cluster": "[0.25, 2.01]",
+  "rr_nist": 1.61,
+  "rr_nist_cluster": "[0.44, 3.72]"
+ },
+ "practical breaks only|78": {
+  "ngcc": [
+   24,
+   84
+  ],
+  "addsig": [
+   8,
+   41
+  ],
+  "nist": [
+   10,
+   73
+  ],
+  "rr_addsig": 1.46,
+  "rr_addsig_cluster": "[0.35, 4.43]",
+  "rr_nist": 2.09,
+  "rr_nist_cluster": "[0.46, 6.19]"
+ },
+ "practical breaks only|95": {
+  "ngcc": [
+   24,
+   84
+  ],
+  "addsig": [
+   8,
+   41
+  ],
+  "nist": [
+   10,
+   73
+  ],
+  "rr_addsig": 1.46,
+  "rr_addsig_cluster": "[0.35, 4.43]",
+  "rr_nist": 2.09,
+  "rr_nist_cluster": "[0.46, 6.19]"
+ },
+ "gained_all_severe": [
+  "ngcc-galas",
+  "ngcc-phoenix",
+  "ngcc-triq-kex"
+ ]
+}

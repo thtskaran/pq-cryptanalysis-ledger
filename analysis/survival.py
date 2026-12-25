@@ -57,6 +57,12 @@ def drop_refuted(A):
             n = str(x["notes"])
             if not retract_re.search(n):
                 continue
+            # A tracker record that was withdrawn carries its own finding id ('[kem-06-11] ...'): it retracts that
+            # finding only, never another finding of the same scheme that happens to share the tracker as source
+            # (fixed in v2.2: with later tracker rows merged, an unrelated withdrawn note removed a severe row).
+            xfid = re.match(r"\[[a-z]+-\d+-\d+\]", n)
+            if xfid and not (fid and fid.group(0) == xfid.group(0)):
+                continue
             xsrc = re.sub(r"^(eprint|arxiv):", "", str(x["source"])).strip()
             same_src = (len(src) > 5 and src == xsrc and pd.to_datetime(x["event_date"]) > pd.to_datetime(r["event_date"]))
             if (len(src) > 5 and src in n) or (r["event_date"] in n) or (fid and fid.group(0) in n) or same_src:

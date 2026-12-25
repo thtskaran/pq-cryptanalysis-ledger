@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Rebuild every ledger-dependent output of the paper, in order (v2.2). From the repository root:
+#     bash analysis/run_all.sh
+# Takes about 30 minutes. The India scan, the quantum-frontier fit and the migration fit do not depend on the
+# ledger and are not re-run here (analysis/india_ci.py, quantum_fit.py, migration_fit.py).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+PY=${PY:-.venv/bin/python}
+step() { echo "== $*"; "$@" > /dev/null; }
+
+step $PY analysis/ngcc_tracker_update.py          # NGCC tracker findings after TR2's cut-off (from the saved snapshot)
+step $PY analysis/ngcc_costs_apply.py             # coded post-attack costs of NGCC severe findings
+step $PY analysis/ledger_merge.py
+for v in "" --strict --human-only --strong --origin-submission --harmonised "--strong --harmonised" --practical; do
+  step $PY analysis/survival.py $v
+done
+step $PY analysis/late_life.py
+step $PY analysis/rate_ratios_78d.py
+step $PY analysis/ledger_descriptives.py
+for z in strong_point strong_upper95 pooled_all_families; do echo "== mosca_mc $z"; ZC_SCENARIO=$z $PY analysis/mosca_mc.py > /dev/null; done
+for r in 0.2 0.5 0.7; do echo "== mosca_mc rho $r"; ZC_SCENARIO=strong_point RHO_COMMON_MODE=$r $PY analysis/mosca_mc.py > /dev/null; done
+step $PY analysis/robustness.py
+step $PY analysis/diversity.py --no-refinement
+step $PY analysis/diversity_robust.py
+step $PY analysis/predict_breaks.py
+step $PY analysis/provenance_extras.py
+step $PY analysis/standardized_contrast.py        # Table B1 (about 10 minutes)
+step $PY analysis/strong_definition_sensitivity.py
+step $PY analysis/extended_window.py
+step $PY analysis/maturity_standardised_cohorts.py
+step $PY analysis/figures.py
+echo "done; build the PDF with: python3 paper/build_pdf.py"

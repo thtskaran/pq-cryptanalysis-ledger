@@ -1,0 +1,120 @@
+finding_id,sec_after_bits,sec_before_bits,conditional,basis
+hash-02-3,743.0,768,no,'2^743.0-2^743.5 states per side at AXIS-768' (lowest; AXIS-1024 figures are 2^751.5 and 2^768); MITM states read as work
+hash-02-4,743,768,no,AXIS-768: '2^569-2^572 digest-state trials plus a windowed meet-in-the-middle of about 2^743 states per side' - route total taken as the 2^743 term (AXIS-1024 total about 2^892)
+hash-03-1,983,1024,model,'About 2^983 C-Engine calls ... in the two-level model'; C-Hash-1024
+hash-04-1,128,512,no,"'At most 2^128 and 2^256 hash evaluations'; lowest is CHAMP-512, level from set name (collision target not stated in this record)"
+hash-04-2,64,256,no,"'projected O(sqrt(p) log p) work with leading factors about 2^64 and 2^128, against 2^256 and 2^512 collision targets'"
+hash-04-3,256,512,no,'2^256 for a 512-bit input and 2^512 for a 1024-bit input'; 512-bit case paired with CHAMP-512
+hash-04-6,unknown,unknown,no,"executed search 'in about six seconds'; candidate and pair counts only, no stated work figure"
+hash-04-7,unknown,unknown,no,'Expected O(sqrt(p)) class evaluations' - formula in p with no value of p given in the record
+hash-05-2,457.6,512,data,"'approximately 2^457.6, 2^713 and 2^968 at the required 2^64-bit message length'; lowest is uHash-512; cost depends on the stated target length"
+hash-13-1,970,1024,data,'About 2^970 work for a target of 2^54 blocks'; JuziHash-1024
+hash-19-1,unknown,unknown,no,'Trivial'
+hash-21-1,unknown,unknown,no,"'Trivial after a 175,493-input local search' - executed, no stated work figure"
+hash-21-2,unknown,unknown,no,'Trivial'
+hash-21-4,unknown,unknown,no,"'one-pass scans of 12 GB random targets had approximately 60% success' - executed run, no work figure"
+hash-21-6,17,512,no,"'2^17 half-evaluations of the feedback (about 50 ms) per word'; same cost at all three sets, lowest level Neulaser-512"
+hash-24-2,462,512,data,'approximately 2^462 for QSH-512 and 2^975 for QSH-1024 at the 2^64-bit maximum message length'
+hash-26-1,64,512,no,"'Approximately 2^64 and 2^160 evaluations'; lowest is CHIME-512, level from set name"
+hash-30-1,288,768,model,'Conditional 2^288 later-round candidate tests for -768'
+hash-30-2,125.1,512,model,'Estimated 2^125.1 (-512) ... conditional on independence over ten probabilistic rounds'
+hash-30-3,144,512,model,'Conditional 2^144 candidate trials'; ZC-DM-1280-512
+hash-31-2,288,768,model,'Conditional 2^288 later-round candidate tests for -768'
+hash-31-3,125.1,512,model,'Estimated 2^125.1 (-512) ... conditional on independence over ten probabilistic rounds'
+hash-31-4,144,512,model,'Conditional 2^144 candidate trials'; ZC-DMC-1280-512
+hash-32-2,288,768,model,'Conditional 2^288 later-round candidate tests for -768'
+hash-32-3,144,512,model,'Conditional 2^144 candidate trials'; ZC-EDMC-1280-512
+hash-34-1,292,512,no,'Reporter estimates about 2^292 and 2^580 work'; lowest is WChain-V1-512
+kem-03-4,243.3,256,no,"'Estimated classical key-recovery costs of 2^243.3, 2^333.3, and 2^432.9'; BAG-Loong-256"
+kem-03-6,113.1,128,no,'2^113.1 ... with the reported refinements'; BAG-Loong-128
+kem-04-2,unknown,unknown,data,"only decapsulation-query counts ('57,057 ... decapsulation queries'); no work figure"
+kem-04-3,114.6,128,no,"'2^118.4, or 2^114.6 with the reported refinement, against a 128-bit target'"
+kem-05-2,127.9,128,data,'About 2^127.89 work after 2^69 ciphertexts'; BIKE-MLThre-128
+kem-06-8,116.0,128,model,'2^116.0 ... at the specification's omega = 2'; BRA-128 holds only 'in the specification's cost model'
+kem-09-5,95,128,data,'2^77.3-2^79.8 queries from about 2^95 encapsulations for Cheetah128' - encapsulations read as offline work; query counts not used
+kem-11-6,378.8,384,model,"'Estimated 2^378.8 operations ... (lattice-estimator MATZOV dual hybrid, default gate-count model)'"
+kem-12-1,256,512,no,'Approximately 2^256 key-generation trials'; CTL-512
+kem-16-2,255.4,256,data,'About 2^255.44 work after 2^72 ciphertexts'; HARE-256
+kem-17-2,256,unknown,no,'Approximately 2^256 key-generation trials'; HEP-QC-7 level in bits not stated in the record
+kem-18-3,12,128,no,"'followed by 2^12, 2^16 and 2^20 public re-encryptions' (lattice step only called 'Practical', no figure); Loong128"
+kem-19-2,256,384,no,'offline public-key seed search costs at most 2^256 trials'; lowest affected Lore-384
+kem-21-2,256,384,no,'the full 2^256 enumeration was not run' (2^16 is a reduced search); lowest affected Viper-384
+kem-26-2,unknown,unknown,data,'about 2^27 adaptive decapsulations' is a query count; no work figure
+kem-26-3,226.5,256,no,'Approximately 2^226.51 ... bit operations after the standard QC/DOOM discount'; NSS-HQC-256
+kem-26-4,279.4,384,no,"'About 2^279.4 and 2^280.6 bit operations, respectively'; NSS-HQC-384"
+kem-26-6,127.6,128,both,'Conditional 2^127.624 bit-operation estimate after 2^77 observed honest ciphertexts'
+kem-26-7,373.0,384,no,'Stern estimates of 2^372.995 and 2^489.799 bit operations'; NSS-HQC-384
+kem-28-1,unknown,unknown,no,'One decapsulation query'; no work figure
+kem-29-2,unknown,unknown,no,'Polynomial-time exact linear algebra; 0.235 seconds at 128'
+kem-29-4,unknown,unknown,no,'One decapsulation query'; no work figure
+kem-32-2,127.7,128,data,'About 2^127.66 work after 2^79 ciphertexts'; QCTM128
+kem-32-5,141.3,256,model,"'The reporter estimates 2^141.3 and 2^142.0 bit operations'; QCTM256, 'conditional on lifting the quotient attack to the full KEM'"
+kem-33-5,127.8,128,both,"'Conditional 2^127.846 ... bit-operation estimates'; QUBE-128, one reused key, 'checked model through 2^80 sessions'"
+kem-34-5,495.5,512,model,"'Estimated 2^495.5 operations ... (MATZOV dual-hybrid, lattice-estimator gate-count model)'"
+kem-36-9,255.7,unknown,both,"'Conditional 2^255.682 ... bit-operation estimates'; TRIKE-5, whose level in bits the record does not state; 'through 2^80 sessions'"
+kem-37-3,127.5,128,model,'Conditional 2^127.522 ... bit-operation estimates'; TriQ-KEM-128; reused key but no session count stated
+kem-38-8,unknown,unknown,no,'recovered in under a minute on 28 cores ... polynomial in n'
+kem-41-6,497.1,512,model,'Estimated 2^497.1 (ZGSA shape) ... in the lattice-estimator's MATZOV gate-count model'
+kex-03-19,66.5,128,data,'With 2^64 stored signatures ... about 2^66.5 ... trials at BiT-128' (the record also gives 2^50.5 at 2^80 signatures)
+kex-03-2,unknown,unknown,no,'One alternate valid signature and standard AKE reveal queries'; no work figure
+kex-03-20,497.1,512,model,'Estimated 2^497.1 (ZGSA shape) ... in the lattice-estimator's MATZOV gate-count model'
+kex-03-9,unknown,unknown,data,"signature counts only ('250,000 signatures harvested'); no work figure"
+kex-04-3,256,512,no,'At most 2^256 signing-seed trials'; DKEX-512
+kex-05-14,64,128,data,"'about 2^lambda/Q evaluations ..., 2^64, 2^192 and 2^448 at Q = 2^64'; LoomKEX-128"
+kex-05-3,unknown,unknown,data,"'175,000/275,000/300,000 accepted handshakes' - session counts only"
+kex-06-2,unknown,unknown,data,'213-666 session-key reveals' / '71 queries' - query counts only
+kex-08-1,unknown,unknown,no,'Polynomial-time real-or-random distinguisher'
+kex-09-11,127.5,128,both,'Conditional 2^127.522 ... bit-operation estimates to decode one static ciphertext among 2^73 ... honest sessions'
+sign-01-8,192,unknown,no,'about 2^192 or 2^384 hash evaluations'; claimed level of Aigis-Sig+ II not stated in the record
+sign-02-1,256,512,no,'Approximately 2^256 hash evaluations'; BiT-512
+sign-02-2,unknown,unknown,data,"'200,000 public BiT-128 signatures' - signature counts only"
+sign-02-3,50.5,128,data,'With 2^80 stored signatures ... about 2^50.5 ... trials' at BiT-128 (collision route: 'about 2^66 time and memory')
+sign-03-5,35.4,160,spec-only,'geometric mean of about 2^35.4 (160s) ... hash trials'; 'the submitted verifier is unaffected'; level from set name 160s
+sign-05-4,135.5,256,spec-only,'Spec-literal universal forgery estimated at about 2^135.5 work'; uBlockith-EM 256s/f; submitted source has a completeness failure instead
+sign-05-9,126.4,128,no,'probability d/2^lambdaF per hash call (2^126.4 to 2^510.4 calls)'; lowest is the 128 sets
+sign-07-2,108.1,128,no,'Approximately 2^108.08 ... hash trials'; CS-128
+sign-07-3,unknown,unknown,data,"'2.3 million ordinary signatures ... 65.7 aggregate CPU minutes' - executed, signature counts only"
+sign-08-2,unknown,unknown,data,"'About 20-30 million public signatures at DARTS-128, followed by seconds of CPU work'"
+sign-10-2,unknown,unknown,no,'Seconds to recover an equivalent trapdoor'
+sign-10-3,96.2,128,no,'About 2^96.23 ... target evaluations at 50% success'; Facto-DSA-128; one signing query
+sign-11-1,134,unknown,data,'Approximately 2^134 to 2^489 work after 2^64 signing queries'; record does not say which set or level the 2^134 belongs to
+sign-11-3,40.4,160,spec-only,'About 2^40.4 work for a full FlexTree-160s forgery'; 'submitted verifier is unaffected'; level from set name
+sign-12-8,254,256,no,"'exhaustive search over 2^254, 2^382 or 2^510 keys, one Gala evaluation each'; Galas-256"
+sign-12-9,254.4,256,no,"'about 2^254.42, 2^382.42 or 2^510.42 calls'; Galas-256 (the 160 sets are not affected)"
+sign-13-1,256,512,no,'Approximately 2^256 classical Keccak evaluations and one signing query'; GreatWall-512
+sign-13-3,unknown,unknown,no,only 'a reduced-width (2^20) parent-seed recovery'; 'no full-width search' and no full-width figure
+sign-13-4,unknown,unknown,no,only 'a reduced-width (2^20) hidden-leaf seed recovery'; no full-width figure
+sign-13-9,127,128,no,"'about 2^127, 2^255 or 2^511 calls'; GreatWall-128"
+sign-14-1,unknown,unknown,no,'Comparable to one honest signature'
+sign-14-10,unknown,unknown,spec-only,'at about the cost of one signature'; 'the submitted build ... does not reach the branch'
+sign-14-2,248.2,256,no,'About 2^248.2 ... TCCR evaluations from one signature'; Lynxer-256
+sign-14-3,250.9,256,no,'About 2^251.5/2^250.9 ... evaluations for the s/f profiles'; Lynxer-256f
+sign-14-9,255,256,no,"'about 2^255, 2^383 or 2^511 calls'; Lynxer-256"
+sign-15-10,256,512,no,"'About 2^256 trials, below the 512-bit claim'"
+sign-15-7,unknown,unknown,data,"'3,000,000 ordinary chosen-message signatures; 996 seconds' - executed, signature counts only"
+sign-15-8,322.7,512,no,'About 2^322.67 message trials'; ATLAS-512
+sign-15-9,192,256,no,"'About 2^192 hash evaluations and one signing query'; same cost for ATLAS-256 and -512, lowest level taken"
+sign-17-1,39,unknown,spec-only,"'about 2^39, 2^45, or 2^90 trials'; 'submitted reference and AVX2 implementations are unaffected'; set levels not stated"
+sign-18-1,256,384,no,'Approximately 2^256 hash evaluations'; lowest affected Origami-384
+sign-18-5,unknown,unknown,no,'Public-key-only forgery ... with no signing queries'; no work figure
+sign-19-13,126.8,128,both,'After the 2^64 signatures ... about 2^126.8 ... H_msg trials'; 'submitted reference and AVX2 verifiers are unaffected'
+sign-20-3,256,384,no,'a fixed-prefix second preimage costs about 2^256 times a polynomial in the pipe count'; lowest below-target set QingLuan-384
+sign-20-5,256,384,no,'At most 2^256 trials to enumerate a key-generation root'; lowest affected QingLuan-384
+sign-21-1,248.2,256,no,'One signature; about 2^248.2 ... TCCR evaluations'; ReSolveD-alpha-256
+sign-21-2,250.9,256,no,'about 2^250.87 ... leaf-PRG evaluations'; ReSolveD-alpha-256
+sign-21-9,255,256,no,"'about 2^255, 2^383 or 2^511 calls'; ReSolveD-alpha-256"
+sign-22-4,unknown,unknown,both,"'At most 40,000 ... chosen-message signatures, followed by seconds of regression'; 'the submitted SHAKE signers are excluded'"
+sign-23-1,unknown,unknown,data,"'175,000/275,000/300,000 valid signatures' - signature counts only"
+sign-23-3,192,256,data,'for SHUTTLE-256 and -512 the multi-target search costs about 2^192 and 2^448 seed trials after 2^64 signatures' (no full-width figure for -128)
+sign-24-8,253.4,256,no,'about 2^253.4 (Sigurd-256) ... Fiat-Shamir trials'
+sign-24-9,unknown,unknown,data,'recovered from 4 (Sigurd-128) or 5 (Sigurd-512) ordinary signatures'; no work figure
+sign-25-3,unknown,unknown,no,"'One signing query, followed by one public commitment reconstruction and hash'"
+sign-27-3,64,128,no,"'About 2^64, 2^80, 2^128, or 2^256 classical hash trials'; title 'about 2^(lambda/2)' so lambda = 128"
+sign-27-5,unknown,unknown,no,'One signing query ... forged within one second'
+sign-28-1,158,160,no,"'about 2^158, 2^254 or 2^510 hash calls'; lowest is the 160-bit sets, listed in affected (only the 256/512 sets 'miss their NGCC targets')"
+sign-29-1,unknown,unknown,no,"'One signature and binary Gaussian elimination on at most 1,044 unknowns'"
+sign-30-2,94.3,128,both,"'At most 2^64-1 ordinary signatures and about 2^94.25 ... attacker cycles, below the 128-bit target'; 'submitted C implementation is salted and excluded'"
+sign-30-4,506.5,512,model,'Conditional estimate of about 2^506.5 bit operations against the 512-bit target'
+sign-31-1,256,512,no,'Approximately 2^256 hash evaluations'; TSUOV-512
+sign-32-3,unknown,unknown,data,'300 known-message signatures; ... about one minute'
+sign-33-9,379.2,512,model,'about 2^379.18 gates under semi-regularity and generic-rank heuristics'; VDOO-512

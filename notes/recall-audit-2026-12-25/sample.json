@@ -1,0 +1,1485 @@
+[
+ {
+  "scheme_id": "nist1-big-quake",
+  "name": "BIG QUAKE",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "goppa",
+  "assumption": "decoding l-quasi-cyclic codes + indistinguishability of QC binary Goppa codes",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2019-07-14",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2019/797",
+    "note": "Remote timing attack on the non-constant-time root finding of the error-locator polynomial in BIG QUAKE's decoder (Strenzke-style bit-flip timing); message recovered in about 17 minutes with precision M=500 (LATINCRYPT 2019 slides); constant-time root-finding "
+   },
+   {
+    "date": "2020-02-25",
+    "class": "break-theoretical",
+    "scope": "all-params",
+    "source": "eprint:2020/241",
+    "note": "'Separate your domains' (EUROCRYPT 2020): oracle-cloning (domain-separation) mistake in how BIG QUAKE instantiates its multiple random oracles from one hash lets an attacker recover the symmetric key K from the ciphertext and public key in about the time of on"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-dilithium",
+  "name": "CRYSTALS-DILITHIUM",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE + Module-SIS (SelfTargetMSIS)",
+  "final_status": "standardized",
+  "status_date": "2024-08-13",
+  "max_round": "final",
+  "ledger_rows": [
+   {
+    "date": "2018-01-02",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/CRYSTALS-DILITHIUM-official-comment.pdf",
+    "note": "Submitted reference code reused randomness for pairs of coefficients of the masking vector y (rej_gamma1m1 bug); team states it is easily exploitable for key recovery; software fixed and KATs re-issued."
+   },
+   {
+    "date": "2018-04-18",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2018/355",
+    "note": "Differential fault attack on deterministic signing (nonce reuse via single random fault) demonstrated by clock glitching on Cortex-M4; round-2 Dilithium added a randomized-signing option (IR 8309)."
+   },
+   {
+    "date": "2018-09-06",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2018/821",
+    "note": "Shows existential forgery is possible from knowledge of s1 alone (side-channel-assisted); highlights s1 as the critical secret; no break of the scheme itself."
+   },
+   {
+    "date": "2021-12-06",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "https://www.iacr.org/archive/asiacrypt2021/130900114/130900114.pdf",
+    "note": "Faster dual lattice attack (FFT/Bleichenbacher-style) applied to Dilithium and Kyber (ASIACRYPT 2021); no ePrint; event_date = ASIACRYPT 2021 opening day, first-public date not verified (confidence low). Cited by IR 8413 as lowering estimated security in the R"
+   },
+   {
+    "date": "2022-04-04",
+    "class": "estimate-drop",
+    "scope": "some-params",
+    "source": "https://doi.org/10.5281/zenodo.6412487",
+    "note": "Report on the Security of LWE: Improved Dual Lattice Attack; IR 8413 says two of the three Dilithium parameter sets fall slightly below their targets when memory-access cost is ignored. NIST kept the parameters; estimate-drop rather than category-drop because "
+   },
+   {
+    "date": "2023-02-28",
+    "class": "claim-refuted",
+    "scope": "all-params",
+    "source": "eprint:2023/302",
+    "note": "Shows the independence heuristics underlying the Guo-Johansson/MATZOV dual-sieve estimates are contradicted (partial refutation; later refined by eprint:2023/1850). Negative polarity row for the two estimate-drop rows above."
+   },
+   {
+    "date": "2026-11-30",
+    "class": "break-theoretical",
+    "scope": "variant",
+    "source": "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices",
+    "note": "Quasi-polynomial quantum algorithms for Module-LWE over power-of-two cyclotomic rings; formalised thresholds n >= 2^29 vs deployed n = 256; CIRG assessment: no deployed parameter set affected. Applies equally to ML-KEM and FN-DSA assumptions. Scope variant (no"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-dualmodems",
+  "name": "DualModeMS",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "hfe",
+  "assumption": "HFEv- inner layer (GeMSS-like) + Merkle 'dual mode' outer layer",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "max_round": "1",
+  "ledger_rows": []
+ },
+ {
+  "scheme_id": "nist1-mersenne-756839",
+  "name": "Mersenne-756839",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "other",
+  "structure": "na",
+  "assumption": "Mersenne Low Hamming Combination / Low Hamming Ratio (AJPS; eprint 2017/481)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2017-12-06",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "eprint:2017/1171",
+    "note": "Meet-in-the-middle attack on AJPS via locality-sensitive hashing (plus a quantum version) refuting the brute-force-is-optimal claim; also refines the Beunardeau et al. LLL attack; concrete effect on the submitted n=756839 parameters not verified (PDF not reada"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-newhope",
+  "name": "NewHope",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "ring",
+  "assumption": "Ring-LWE over power-of-2 cyclotomic (n=512/1024; q=12289); CPA-KEM and FO CCA-KEM",
+  "final_status": "eliminated",
+  "status_date": "2020-07-22",
+  "max_round": "2",
+  "ledger_rows": [
+   {
+    "date": "2019-01-25",
+    "class": "break-practical",
+    "scope": "variant",
+    "source": "eprint:2019/075",
+    "note": "Key-mismatch (key-reuse) attack on NewHope-CPA-KEM: active attacker with a mismatch oracle recovers the full private key with several thousand queries (verified in Magma); applies only to misuse of the CPA KEM with static keys; CCA-KEM unaffected"
+   },
+   {
+    "date": "2019-03-05",
+    "class": "break-theoretical",
+    "scope": "variant",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/post-quantum-cryptography/documents/round-2/official-comments/NewHope-round2-official-comment.pdf",
+    "note": "Zero-divisor key-reuse note: NTT-domain zero-divisor capsule restricts the derived key to q=12289 candidates per coefficient so ~340 chosen messages recover NTT(s) if the recipient confirms the key first; CPA mode with reused keys only; Hamburg states it is no"
+   },
+   {
+    "date": "2019-04-29",
+    "class": "break-practical",
+    "scope": "variant",
+    "source": "eprint:2019/435",
+    "note": "Complete and optimized key-mismatch attack on NewHope KEM under public-key reuse: 96.88% success recovering the whole secret key in ~137 ms; misuse setting (static CPA keys); raised on pqc-forum 2019-09-04"
+   },
+   {
+    "date": "2019-06-08",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/post-quantum-cryptography/documents/round-2/official-comments/NewHope-round2-official-comment.pdf",
+    "note": "Provable-security sanity check (latticeproofs Sec 7.5): DRLWE sample-count definition and Theorem 4.4 inconsistent so the assumed problem is potentially weaker than the analyzed one; NewHope team (Poeppelmann 2019-07-10) fixed the DRLWE notation and Theorem 4."
+   },
+   {
+    "date": "2019-08-20",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2019/948",
+    "note": "Generic EM side-channel-assisted chosen-ciphertext key-recovery attacks on pqm4 (Cortex-M4) implementations of about six round-2 LWE/LWR CCA KEMs (TCHES 2020); NewHope listed as a target from memory only; scheme list not verifiable from the abstract page (PDF "
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-ntru",
+  "name": "NTRU (merged NTRU-HRSS-KEM + NTRUEncrypt)",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "ntru",
+  "assumption": "NTRU problem (HPS/HRSS parameter families)",
+  "final_status": "eliminated",
+  "status_date": "2022-07-05",
+  "max_round": "3",
+  "ledger_rows": [
+   {
+    "date": "2020-07-22",
+    "class": "estimate-drop",
+    "scope": "one-param",
+    "source": "nist:IR8309",
+    "note": "Merged NTRU (variant): IR8309 3.3 notes that under the non-local CoreSVP-like cost model ntruhps2048509 does not meet category 1 and no category-5 set exists; NTRU's local model is more aggressive; NIST used the non-local model (IR8413 dropped hps2048509 from "
+   },
+   {
+    "date": "2020-07-30",
+    "class": "estimate-drop",
+    "scope": "one-param",
+    "source": "eprint:2020/292",
+    "note": "Merged NTRU (variant): updated 'LWE with side information' paper (first posted 2020-03-06) adds Section 6.3 on NTRU symmetries in the primal attack: ntruhps2048509 from 379 to 368 bikz (about 3-4 bits); May-Silverman trick found slightly counter-productive; do"
+   },
+   {
+    "date": "2020-07-31",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/post-quantum-cryptography/documents/round-3/official-comments/NTRU-round3-official-comment.pdf",
+    "note": "Merged NTRU (variant): sample.c shift bug (<<15 instead of <<16) in the round-2 submission and jschanck/ntru repo so the implemented sampling differs from the specification; patch supplied. [re-pointed from nist1-ntru-hrss-kem to merged successor nist1-ntru, 2"
+   },
+   {
+    "date": "2021-05-31",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2021/718",
+    "note": "Merged NTRU (variant): generic side-channel-assisted chosen-ciphertext attacks (plaintext-checking / decryption-failure / full-decryption oracles) on unprotected pqm4 implementations; full key recovery with a few thousand chosen ciphertexts via EM on Cortex-M4"
+   },
+   {
+    "date": "2021-06-14",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2021/790",
+    "note": "Merged NTRU (variant): single-trace side-channel attack on secret-key unpacking in the submitted NTRU implementation recovers a large part of the key; lattice reduction recovers the rest; cited in IR8413 [94]. [re-pointed from nist1-ntru-hrss-kem to merged suc"
+   },
+   {
+    "date": "2022-08-30",
+    "class": "side-channel",
+    "scope": "some-params",
+    "source": "eprint:2022/1125",
+    "note": "Merged NTRU (variant; NTRU-HRSS sets): a one-time single-bit fault (e.g. natural DRAM bit flip) in the last 256 bits of the stored secret key lets a chosen-ciphertext attacker recover all previous NTRU-HRSS session keys; enabled by removal of plaintext confirm"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-ntru-hrss-kem",
+  "name": "NTRU-HRSS-KEM",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "ntru",
+  "assumption": "NTRU (OW-CPA NTRU over Z_q[x]/(x^n-1); q power of 2; uniform ternary f g r m)",
+  "final_status": "merged",
+  "status_date": "2018-11-30",
+  "max_round": "1",
+  "ledger_rows": []
+ },
+ {
+  "scheme_id": "nist1-ouroboros-r",
+  "name": "Ouroboros-R",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "ideal rank syndrome decoding (RLWE-like construction; no LRPC distinguishing assumption)",
+  "final_status": "merged",
+  "status_date": "2018-11-30",
+  "max_round": "1",
+  "ledger_rows": []
+ },
+ {
+  "scheme_id": "nist1-pqrsa-sig",
+  "name": "Post-quantum RSA-Signature",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "other",
+  "structure": "na",
+  "assumption": "Integer factoring with multi-gigabyte RSA moduli",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "max_round": "1",
+  "ledger_rows": []
+ },
+ {
+  "scheme_id": "nist1-round2",
+  "name": "Round2",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "ring",
+  "assumption": "General LWR (decisional LWR / Ring-LWR over prime cyclotomic) with sparse ternary secrets; ring (nRound2) and non-ring (uRound2) variants",
+  "final_status": "merged",
+  "status_date": "2018-08-04",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2018-01-12",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/Round2-official-comment.pdf",
+    "note": "Flaw in the IND-CPA proofs of ROUND2.CPA-PKE and CPA-KEM: the G3->G4 hop gives the adversary extra information on secret R via v so its advantage may exceed the dGLWR advantage; suggests Saber-style extra games; proof reworked in the Round5 merger"
+   },
+   {
+    "date": "2018-01-12",
+    "class": "estimate-drop",
+    "scope": "some-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/Round2-official-comment.pdf",
+    "note": "Category claims questioned: Table 11 hybrid-attack costs for nRound2.KEM n=d read 2^74/2^97/2^106/2^139/2^139 for NIST1-5 which appear below the claimed categories unless the attack model differs; no public reply in the comment file; weaker class chosen becaus"
+   },
+   {
+    "date": "2018-05-25",
+    "class": "break-theoretical",
+    "scope": "some-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/Round2-official-comment.pdf",
+    "note": "Claimed precomputation reaction (CCA) attack on nRound2.KEM n=d: >2^64 but <2^128 work finds 2^64 messages with elevated decryption-failure probability so failures appear within the allowed 2^64 queries; declared all nRound2.KEM n=d parameters dead; retracted "
+   },
+   {
+    "date": "2018-06-06",
+    "class": "claim-refuted",
+    "scope": "some-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/Round2-official-comment.pdf",
+    "note": "Retraction of the 2018-05-25 claim: the Round2 KEM is the CPA version (not CCA) so no precomputation reaction attack applies assuming the stated error rates are correct"
+   },
+   {
+    "date": "2020-02-25",
+    "class": "break-theoretical",
+    "scope": "all-params",
+    "source": "eprint:2020/241",
+    "note": "'Separate your domains' (EUROCRYPT 2020): oracle-cloning (domain-separation) mistake in how the round-1 Round2 KEM builds its multiple random oracles from one hash lets an attacker recover the symmetric key K from the ciphertext and public key in about the tim"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-saber",
+  "name": "SABER",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWR",
+  "final_status": "eliminated",
+  "status_date": "2022-07-05",
+  "max_round": "3",
+  "ledger_rows": [
+   {
+    "date": "2019-06-08",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/post-quantum-cryptography/documents/round-2/official-comments/SABER-round2-official-comment.pdf",
+    "note": "Round-2 official comment: Theorem 6.1 (IND-CPA of Saber.PKE under Mod-LWR + PRF) is stated without an efficiency requirement and its proof is wrong outside the ROM (latticeproofs paper sec 4.1); must be weakened to a ROM statement (same error copied into Round"
+   },
+   {
+    "date": "2020-06-18",
+    "class": "side-channel",
+    "scope": "variant",
+    "source": "eprint:2020/743",
+    "note": "Key-recovery timing attack on non-constant-time FO ciphertext comparison; demonstrated on FrodoKEM; abstract says several round-2 schemes susceptible; applicability to Saber reference code NOT verified (PDF blocked)."
+   },
+   {
+    "date": "2020-09-09",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/post-quantum-cryptography/documents/round-3/official-comments/SABER-round3-official-comment.pdf",
+    "note": "Error in the round-2 security estimates found via Ducas's leaky-LWE estimator and a bug in Albrecht's LWE estimator (secret/error size swap; Albrecht comment 2020-09-08): corrected Core-SVP classical/quantum LightSaber 118/107 (was 125/114), Saber 189/172 (203"
+   },
+   {
+    "date": "2021-01-22",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2021/079",
+    "note": "Deep-learning power analysis on a first-order masked IND-CCA Saber (TCHES 2021): session key and long-term key recovered from 16 traces via a new leakage point in masked logical shift; IR8413 ref [77] (follow-up: Ngo-Dubrova-Johansson ASHES 2021 on masked+shuf"
+   },
+   {
+    "date": "2022-04-04",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "https://doi.org/10.5281/zenodo.6412487",
+    "note": "Improved dual lattice attack report (zenodo 2022-04-04): says the improvements bring Kyber, Saber and Dilithium below NIST's thresholds in the RAM model; IR8413 4.3.4: all three Saber sets 'fall slightly below' their targets when memory-access cost is ignored."
+   },
+   {
+    "date": "2023-02-28",
+    "class": "claim-refuted",
+    "scope": "all-params",
+    "source": "eprint:2023/302",
+    "note": "Dual-sieve-FFT heuristics (MATZOV/Guo-Johansson) shown to contradict theorems and experiments; claimed success probabilities significantly overestimated; applies equally to the Saber estimates."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-titanium",
+  "name": "Titanium",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "unstructured",
+  "assumption": "Middle-Product LWE (MP-LWE; as hard as the hardest PLWE over a large family of rings)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2018-12-27",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/Titanium-official-comment.pdf",
+    "note": "Self-reported: the submitted C code's % mod reductions may compile to non-constant-time code; rewritten in spec v1.1 (constant-time; plus Titanium-AES variant and liboqs integration); no attack demonstrated"
+   },
+   {
+    "date": "2019-10-10",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "eprint:2019/1179",
+    "note": "Designers' journal version: 'optimised cryptanalysis of MP-LWE that narrows the complexity gap' to the security proof and re-tuned Titanium parameters; concrete bit changes not verified (abstract only); weakest class chosen"
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-faest",
+  "name": "FAEST",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "One-wayness of AES-128/192/256 (optionally Even-Mansour) via VOLE-in-the-Head ZK proof",
+  "final_status": "active",
+  "status_date": "2026-05-14",
+  "max_round": "3",
+  "ledger_rows": [
+   {
+    "date": "2025-02-27",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2025/378",
+    "note": "Four practical side-channel / fault-injection attacks on a masked FAEST implementation (ARM Cortex-M4) recovering the full key from a single signature with probability > 0.87 (TCHES 2026); countermeasures proposed; IR 8610: does not undermine the scheme."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-hufu",
+  "name": "HuFu",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "unstructured",
+  "assumption": "Plain LWE (key) + SIS (forgery); GPV hash-and-sign with gadget trapdoors on unstructured lattices",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2023-07-29",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/Hq-wRFDbIaU",
+    "note": "Bit-flipping produces second valid signatures (ambiguous rANS encoding; breaks claimed strong unforgeability) and an unchecked 16-bit sig_len in crypto_sign_open gives a buffer overflow; HuFu v1.1.0 makes the rANS decoder bijective."
+   },
+   {
+    "date": "2025-03-25",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2025/548",
+    "note": "Non-profiled power analysis of the reference implementation recovers about half the secret-matrix entries from a few hundred traces, then BKZ completes the key (CASCADE 2025)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-mirath",
+  "name": "Mirath (MIRA + MiRitH merger)",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "MinRank / MinRank-syndrome (TCitH, optional VOLEitH, dual-support modelling)",
+  "final_status": "eliminated",
+  "status_date": "2026-05-14",
+  "max_round": "2",
+  "ledger_rows": [
+   {
+    "date": "2026-01-27",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/132",
+    "note": "Kernel-search MinRank solvers with hints plus a profiling side-channel attack on the Mirath reference implementation (abstract only; demonstration details not verified)."
+   },
+   {
+    "date": "2026-11-03",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "eprint:2026/2733",
+    "note": "'Cryptanalysis of MinRank 2.0': shared linear algebra across guesses lowers kernel-search cost by 3-6 bits on Mirath parameters; corrected Kipnis-Shamir estimates stay above the best other attack (post-elimination)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-mqom",
+  "name": "MQOM",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "Random multivariate quadratic (MQ) systems with n=m (MPC-in-the-Head; round 2 uses TCitH)",
+  "final_status": "active",
+  "status_date": "2026-05-14",
+  "max_round": "3",
+  "ledger_rows": [
+   {
+    "date": "2024-02-21",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/tjhrrmv837w",
+    "note": "KeyGen uses only 128 bits of randomness (also PROV, SDitH, ALTEQ): recover one of X keys with ~2^128/X keygens; Rivain (2024-02-23) acknowledged for MQOM and SDitH and doubled the master seed."
+   },
+   {
+    "date": "2024-06-12",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "https://doi.org/10.1007/978-3-031-62746-0_6",
+    "note": "Polynomial XL (PQCrypto 2024); IR 8528 3.5: 'may have a small effect on the MQOM parameters needed to meet the target security levels'. Event date = PQCrypto 2024 start; first-public date and any ePrint ID not verified (confidence low)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-perk",
+  "name": "PERK",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "Permuted Kernel Problem (PKP); MPC-in-the-Head, round 2 uses VOLEitH",
+  "final_status": "eliminated",
+  "status_date": "2026-05-14",
+  "max_round": "2",
+  "ledger_rows": [
+   {
+    "date": "2024-10-24",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "nist:IR8528",
+    "note": "IR 8528 3.6: the submitted version 'relied on a possibly stronger assumption than the Permuted Kernel Problem'; PERK's 2024-06-16 improvement note and round-2 spec revert to standard PKP. First-public date of the concern not found; dated by IR 8528 (confidence"
+   },
+   {
+    "date": "2025-11-10",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "eprint:2025/2073",
+    "note": "Recursion-enabled PKP algorithm improving on Santini-Baldi-Chiaraluce with double-digit bit reductions on representative instances, but 'these improvements do not affect the parameter-set choices in PERK'."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-raccoon",
+  "name": "Raccoon",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE + Module-SIS (Fiat-Shamir without aborts, masking-friendly sum-of-uniforms noise)",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "max_round": "1",
+  "ledger_rows": []
+ },
+ {
+  "scheme_id": "addsig-ryde",
+  "name": "RYDE",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "Rank Syndrome Decoding (RSD / RSDS variant); MPC-in-the-Head, round 2 uses TCitH",
+  "final_status": "eliminated",
+  "status_date": "2026-05-14",
+  "max_round": "2",
+  "ledger_rows": [
+   {
+    "date": "2024-12-24",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "eprint:2024/2070",
+    "note": "Partial key exposure attacks on rank-based schemes; for RYDE also 'slightly improves the best generic attack without partial knowledge by up to 9 bits'. (IR 8610 cites this work as ePrint 2024/1628, which is a different paper; 2024/2070 verified.)"
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-sphincs-alpha",
+  "name": "SPHINCS-alpha",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "hash",
+  "structure": "na",
+  "assumption": "Standard hash-function properties (SPHINCS+ framework with constant-sum WOTS+ encoding)",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "max_round": "1",
+  "ledger_rows": []
+ },
+ {
+  "scheme_id": "addsig-sqisign",
+  "name": "SQIsign",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "isogeny",
+  "structure": "other",
+  "assumption": "Supersingular isogeny / endomorphism-ring problem (not SIDH-style torsion-point information); Fiat-Shamir on isogeny-based ID protocol",
+  "final_status": "active",
+  "status_date": "2026-05-14",
+  "max_round": "3",
+  "ledger_rows": [
+   {
+    "date": "2025-05-09",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2025/830",
+    "note": "First SPA attack: secret-derived ephemeral exponent in Cornacchia's algorithm recovered from power traces, then used to reconstruct the signing key; IR 8610 asks for fully constant-time signing."
+   },
+   {
+    "date": "2026-07-20",
+    "class": "estimate-drop",
+    "scope": "all-params",
+    "source": "eprint:2026/1486",
+    "note": "Supersingular isogeny problem in time and memory p^(1/3+o(1)) (vs p^(1/2)) under a smoothness heuristic; concrete impact 'remains to be clarified' (superpolynomial o(1) overhead, high memory). pqc-forum (2026-07-30/31) discussion: SQIsign re-evaluated paramete"
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-tuov",
+  "name": "TUOV",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "uov",
+  "assumption": "'TUOV problem' (triangular UOV central map); claimed MQ -> TUOV reduction",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2024-02-08",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2024/193",
+    "note": "'MQ Does Not Reduce to TUOV': argues spec Theorem 1 (MQ-hard implies TUOV-hard) fails; explicitly not an attack on TUOV's concrete security. Forum thread https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2gZgFRImxRg (2024-02-09)."
+   },
+   {
+    "date": "2024-04-25",
+    "class": "claim-refuted",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2gZgFRImxRg",
+    "note": "Author: 'my argument was in error'; preprint withdrawn (ePrint last revision 2024-04-25). Notes the reduction only applies when n > m(m+3)/2, outside actual parameters."
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-fibs",
+  "name": "FIBS",
+  "competition": "KpqC",
+  "type": "SIG",
+  "family": "isogeny",
+  "structure": "other",
+  "assumption": "isogeny-based (CGL) hash functions inside a SPHINCS+-like WOTS+/FORS construction",
+  "final_status": "eliminated",
+  "status_date": "2023-12-07",
+  "max_round": "1",
+  "ledger_rows": []
+ },
+ {
+  "scheme_id": "kpqc-haetae",
+  "name": "HAETAE",
+  "competition": "KpqC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE + Module-SIS (Fiat-Shamir with aborts, bimodal hyperball rejection sampling)",
+  "final_status": "selected",
+  "status_date": "2025-01-16",
+  "max_round": "final",
+  "ledger_rows": [
+   {
+    "date": "2026-06-30",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/1344",
+    "note": "Differential fault attack on challenge sampling in deterministic ML-DSA and HAETAE: a single faulted signature suffices for secret-key recovery enabling forgeries; practical fault injection with 100% identification of intended faults; countermeasure proposed."
+   },
+   {
+    "date": "2026-11-28",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3100",
+    "note": "Passive key recovery from honest signatures: the Gaussian sampling table stores interval masses where the Bernoulli test expects point masses (plus non-equivariant commitment quantisers); ~2^40 (level 2) / ~2^42 (level 5) signatures recover full secret vectors"
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-ncc-sign",
+  "name": "NCC-Sign",
+  "competition": "KpqC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "ring",
+  "assumption": "Ring-LWE + Ring-SIS (self-target) over non-cyclotomic trinomial rings (Dilithium-style Fiat-Shamir with aborts)",
+  "final_status": "eliminated",
+  "status_date": "2025-01-16",
+  "max_round": "2",
+  "ledger_rows": [
+   {
+    "date": "2024-09-04",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "https://groups.google.com/g/kpqc-bulletin/c/aAn-0zExJE4",
+    "note": "TIMECOP: divisions with secret inputs in NCC-Sign (compilers emit division instructions); decompose() rewritten for SUPERCOP; NIMS applied the patches (v2.1, 2024-10-31). Related SUPERCOP threads report an ETA=1 randomness bug and reference/optimized output mi"
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-smaug",
+  "name": "SMAUG",
+  "competition": "KpqC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE + Module-LWR with sparse ternary secrets",
+  "final_status": "merged",
+  "status_date": "2023-12-07",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2022-12-28",
+    "class": "estimate-drop",
+    "scope": "one-param",
+    "source": "https://groups.google.com/g/kpqc-bulletin/c/GejJ_lp3GLI",
+    "note": "'combinatorial lattice security?': Core-SVP ignores combinatorial attacks on sparse ternary secrets; back-of-envelope May-2021 Meet-LWE estimate puts SMAUG256 at ~237.8 bits vs 260 claimed (explicitly not a serious attack analysis). SMAUG team (2023-02-06) com"
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-solmae",
+  "name": "SOLMAE",
+  "competition": "KpqC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "ntru",
+  "assumption": "NTRU hash-and-sign (Mitaka/Falcon-style hybrid sampler with novel key generation)",
+  "final_status": "eliminated",
+  "status_date": "2023-12-07",
+  "max_round": "1",
+  "ledger_rows": []
+ },
+ {
+  "scheme_id": "ngcc-amoeba",
+  "name": "Amoeba",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "ring",
+  "assumption": "Ring-LWE (with error-correcting decoder)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-22",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-02-1] The FO check compares only every fourth ciphertext byte. Severity=Critical; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-09-23",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-02-2] Secret-derived ECC decoding indexes a syndrome table. Severity=Low; layer=Side-channel; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-09-23",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-02-3] The decryption-failure bound omits detected two-error rejections. Severity=Medium; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-09-25",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-02-4] A one-bit ciphertext change writes outside the Hamming correction buffer. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-09-26",
+    "class": "claim-refuted",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-02-5] Withdrawn \u2014 unseeded caller repeats Amoeba keys (record retired; negative-polarity row)."
+   },
+   {
+    "date": "2026-09-27",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-02-6] Pre-FO decoder failures give a full chosen-ciphertext key recovery. Severity=Critical; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-02-7] Four-way ECC loops overrun a 523-byte plaintext buffer. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum; automated non-LLM tool credited"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-02-8] Amoeba\u2019s four-call SM3 expansion has only a 256-bit internal state. Severity=Critical; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-12-06",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-02-9] Failed allocations return an all-zero or public session key, or a public key pair. Severity=Medium; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: If one fixed-size "
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-brqc",
+  "name": "BRQC",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "rank syndrome decoding (quasi-cyclic)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-23",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-07-1] The decoder address trace gives a candidate-specific key-recovery route. Severity=High; layer=Side-channel; status Lead = not fully verified (AI-claimed, not human-confirmed)"
+   },
+   {
+    "date": "2026-09-25",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-07-2] Ignored padding bits make ciphertexts malleable without changing the key. Severity=Critical; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-10-03",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-07-3] Secret-key expansion depends on the external DRBG. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-07-4] Short ciphertexts reach BRQC\u2019s fixed-offset parser. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum; automated non-LLM tool credited"
+   },
+   {
+    "date": "2026-11-16",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-07-5] Failed hash or seeding allocations give zero coins and public-derived keys. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-11-25",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3050",
+    "note": "MechCrypto principal result (LLM agent on DeepSeek V4.1 Flash-1017, campaign 2026-11-13..21): one-query IND-CCA break under original byte-string interface. Severity=Critical; layer=Implementation; status=Confirmed per the authors' own verification gate; machin"
+   },
+   {
+    "date": "2026-12-04",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-07-6] A ciphertext computed from the public key drives the BRQC decoder out of bounds. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: One full-length ciphert"
+   },
+   {
+    "date": "2026-12-07",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-07-7] An unlocked reference count lets concurrent KEM calls free the quotient-ring modulus under each other. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: T"
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-dove",
+  "name": "DOVE",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "uov",
+  "assumption": "Double Oil-and-Vinegar (UOV family)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-22",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-09-1] The unauthenticated signature salt invalidates the salted-target analysis. Severity=Medium; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-10-15",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-09-2] The EUF-CMA reduction treats trapdoor recovery as public-key indistinguishability. Severity=Medium; layer=Design; status Proof gap = not fully verified; disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-10-15",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-09-3] Signing and verification read beyond declared input buffers. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-10-24",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-09-4] The EUF-CMA proof neither embeds the MQ target nor justifies signature simulation. Severity=Medium; layer=Design; status Proof gap = not fully verified (AI-claimed, not human-confirmed); disclosed on ICCS NGCC forum"
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-dtru",
+  "name": "DTRU",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "ntru",
+  "assumption": "NTRU",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-23",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-14-1] Caller-declared ciphertext length overflows a decapsulation stack buffer. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-09-27",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-14-2] Decapsulation return value exposes the implicit-rejection branch. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-09-27",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-14-3] Rejection key omits the specified public-key binding. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-09-28",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-14-4] Ring-paired DoubleE8 blocks invalidate DTRU\u2019s failure estimates. Severity=Medium; layer=Design; status Proof gap = not fully verified"
+   },
+   {
+    "date": "2026-09-28",
+    "class": "structural-flaw",
+    "scope": "some-params",
+    "source": "eprint:2026/2250",
+    "note": "Correlated decoding blocks: covariance-aware DFR for six of seven DTRU sets rises by ~50-110 bits; first-failure cost 2^85-2^111; DTRU-648/768/Prime fit within 2^64 queries after 2^22-2^26 offline encapsulations; no key recovery."
+   },
+   {
+    "date": "2026-11-28",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-14-5] The printed DoubleE8 generator matrix and decoder input differ from the submitted code. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: An encoder writt"
+   },
+   {
+    "date": "2026-12-03",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-14-6] Performance-optimized DTRU AVX2 code writes a polynomial past a stack array and reads past the public key. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracke"
+   },
+   {
+    "date": "2026-12-06",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-14-7] A failed hash allocation leaves the previous session key in encapsulation. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: If one hash allocation fails,"
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-mamba-frost",
+  "name": "MAMBA-Frost",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "unknown",
+  "assumption": "Learning-with-Quantization (LWQ)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-27",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/2232",
+    "note": "MAMBA-Frost multi-ciphertext attack (specification review); scaled check only, no lattice attack; AI-assisted."
+   },
+   {
+    "date": "2026-10-04",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-20-1] Fail-open key generation creates publicly decapsulatable keys. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-11-15",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-20-2] Decapsulation branches on the sign bit of every secret coefficient. Severity=Low; layer=Side-channel; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-11-16",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-20-3] A failed XOF makes the encapsulated key computable from the ciphertext. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-12-05",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-20-4] S, R, U and V are filled and serialised column by column against the specified row-major order. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: An imple"
+   },
+   {
+    "date": "2026-12-06",
+    "class": "side-channel",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-20-5] With Clang, the E8 decoder branches on one decrypted message bit per block. Severity=Low; layer=Side-channel; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: Local branch trace of one bit "
+   },
+   {
+    "date": "2026-12-06",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-20-6] Optimized key generation copies `E_zero` through `uint32_t` pointers, and GCC builds with the Makefile flags derive mismatched keys. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process"
+   },
+   {
+    "date": "2026-12-07",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-20-7] The reference AES expansion of A keeps its block pointer in a file-scope variable, so concurrent calls use a wrong A. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation"
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-nev",
+  "name": "NEV",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "ntru",
+  "assumption": "NTRU/Ring-LWE hybrid",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-10-01",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-25-1] Compressed NEV sets omit the implicit rejection required by their security argument. Severity=Medium; layer=Design; status Proof gap = not fully verified; disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-10-21",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-25-2] The sspRLWE reduction treats correlated transformed error as spherical. Severity=Low; layer=Design; status Proof gap = not fully verified (AI-claimed, not human-confirmed)"
+   },
+   {
+    "date": "2026-11-15",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-25-3] The specified ternary sampler rejects on secret coins. Severity=Low; layer=Side-channel; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-11-23",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-25-4] The IND-CCA proofs overstate ciphertext spreadness and omit H3 queries from a QROM bound. Severity=Low; layer=Design; status Proof gap = not fully verified. Exploitation per tracker: None; two stated proof bounds are false, and the corrected terms a"
+   },
+   {
+    "date": "2026-12-03",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-25-5] The submitted NEV-C2 key distributions give a 2^-141.6 failure bound, not the published 2^-162. Severity=Medium; layer=Design; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: None demonstr"
+   },
+   {
+    "date": "2026-12-03",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-25-6] The KEM API ignores declared input lengths and over-reads short buffers. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: Out-of-bounds read from a calle"
+   },
+   {
+    "date": "2026-12-03",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-25-7] AVX2 key generation over-reads a sampler buffer and relies on an unaligned table being 32-byte aligned. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: "
+   },
+   {
+    "date": "2026-12-07",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-25-8] NEV-D3 multiplication wraps unreduced 16-bit sums, and rejected honest ciphertexts give the secret key. Severity=Critical; layer=Implementation; status Probable = not fully verified. Exploitation per tracker: About one honest decapsulation in 790,00"
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-nev-ake",
+  "name": "NEV-AKE",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "ntru",
+  "assumption": "NTRU/Ring-LWE AKE (NEV-based)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-21",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kex-07-1] Both party identities are hard-wired to zero. Severity=Medium; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-10-20",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kex-07-2] Short responder messages reach fixed-size decryption without a length check. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-11-15",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kex-07-3] Re-encryption rejection-samples from coins derived from the decrypted message. Severity=Low; layer=Side-channel; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-11-25",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/3050",
+    "note": "MechCrypto principal result (LLM agent on DeepSeek V4.1 Flash-1017, campaign 2026-11-13..21): gaps in reduction and model binding. Severity=Medium; layer=Design; status=Proof gap per the authors' own verification gate; machine-graded, NOT independently human-c"
+   },
+   {
+    "date": "2026-12-03",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kex-07-4] AVX2 key generation over-reads a sampler buffer and relies on an unaligned table being 32-byte aligned. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: "
+   },
+   {
+    "date": "2026-12-05",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kex-07-5] The submitted NEV-AKE-C2 key distributions give a 2^-141.6 failure bound, not the published 2^-162. Severity=Medium; layer=Design; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: None demo"
+   },
+   {
+    "date": "2026-12-05",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kex-07-6] AVX2 NEV-AKE-R3 multiplies unreduced ephemeral-KEM operands, so 16-bit lane sums wrap in about one honest session in 2,000. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploi"
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-octarine",
+  "name": "Octarine",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE/SIS (Fiat-Shamir)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-23",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-16-1] The stated hash requirement is too weak for the EUF-CMA target. Severity=Medium; layer=Design; status Proof gap = not fully verified (AI-claimed, not human-confirmed)"
+   },
+   {
+    "date": "2026-09-23",
+    "class": "structural-flaw",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-16-2] Polynomial solutions of the relaxed Octarine-512 SIS estimates. Severity=Medium; layer=Design; status Proof gap = not fully verified; disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-11-19",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-16-3] A failed hash allocation leaves the previous digest in the verifier. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum; automated non-LLM tool credite"
+   },
+   {
+    "date": "2026-11-19",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-16-4] A failed mask-seed allocation makes signing reuse the previous mask and leaks the signing key. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-11-19",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-16-5] A failed key-derivation allocation makes key generation return the previous key pair. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-11-28",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[sign-16-6] The challenge sign stream is requested with length 11 at every level instead of the specified \u2308\u03c4/8\u2309. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: A "
+   },
+   {
+    "date": "2026-12-05",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[sign-16-7] The samplers apply the key-decoding map Dec_b to the XOF fields, which the specified D_A, D_y and D_s do not. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tr"
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-phoenix",
+  "name": "Phoenix",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "hash",
+  "structure": "na",
+  "assumption": "hash-based (SM3)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-29",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-19-1] Phoenix parameter sets define incompatible signature languages. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-19-2] SHAKE-384f AVX2 can exceed its declared signature buffer. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum; automated non-LLM tool credited"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-19-3] AVX2 SM3 chain and tree hashes omit the public seed. Severity=Medium; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum; automated non-LLM tool credited"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-19-4] A 256-bit SM3 prehash caps message-retargeting security. Severity=Critical; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-19-5] Every high-level SM3 signature exposes part of SK.prf. Severity=Medium; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-19-6] Reference high-level SM3 hashes copy past their digest buffers. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-11-15",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-19-7] The index sampler can run out of randomness, and the failure is ignored. Severity=Medium; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-11-23",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[sign-19-8] SM3 fixed points extend any signed message under its own signature. Severity=Critical; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: A forgery that reuses one of q"
+   },
+   {
+    "date": "2026-12-04",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[sign-19-9] Four AVX2 \"s\" parameter headers set the wrong GWOTS checksum width. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: From the same seed the AVX2 builds "
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-polarlac",
+  "name": "PolarLAC",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE with polar decoding (LAC successor)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-27",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-30-1] Re-encryption rejection sampling leaks the decrypted-message class. Severity=Critical; layer=Side-channel; status Probable = not fully verified"
+   },
+   {
+    "date": "2026-10-04",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-30-2] Secret-indexed LLR tables expose PolarLAC decoding through the cache. Severity=Medium; layer=Side-channel; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-30-3] Reference and optimized PolarLAC fail cross-decapsulation. Severity=Low; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum; automated non-LLM tool credited"
+   },
+   {
+    "date": "2026-11-22",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-30-4] Reference PolarLAC-Light public-key decoding reads past its selector and the key. Severity=Low; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: A correctly sized malf"
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-scloud-plus",
+  "name": "Scloud+",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "unstructured",
+  "assumption": "unstructured LWE with Barnes-Wall decoding",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-27",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/2232",
+    "note": "Re-encryption timing side channel in Scloud+ decapsulation measured at L256/L384/L512; no key recovery; AI-assisted."
+   },
+   {
+    "date": "2026-10-01",
+    "class": "side-channel",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[kem-35-1] Re-encryption rejection sampling leaks the decrypted-message class. Severity=High; layer=Side-channel; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-12-05",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "note": "[kem-35-2] SM3-family hash failures give a fixed key pair or a public shared secret. Severity=Medium; layer=Implementation; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: If one fixed-size allocatio"
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-yuanyang-dsa",
+  "name": "YuanYang.DSA",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "ntru",
+  "assumption": "NTRU hash-and-sign (Falcon-type Gaussian sampler)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "max_round": "1",
+  "ledger_rows": [
+   {
+    "date": "2026-09-22",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-34-1] Wrong perturbation covariance leaks secret-basis information. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-09-22",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-34-2] Non-injective public-key packing creates key aliases. Severity=Medium; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-09-27",
+    "class": "structural-flaw",
+    "scope": "all-params",
+    "source": "eprint:2026/2232",
+    "note": "YuanYang.DSA sampler-constant leakage; ~2^35 signatures for key recovery projected by simulation only; AI-assisted."
+   },
+   {
+    "date": "2026-09-30",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-34-3] Wrong wide-sampler constant leaks secret-basis information through signature means. Severity=High; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-09-30",
+    "class": "implementation",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-34-4] The Delta2 rejection test makes returned signatures depend on a secret quadratic form. Severity=Medium; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum"
+   },
+   {
+    "date": "2026-10-06",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-34-5] An unsalted 256-bit prehash permits signature transfer at the higher levels. Severity=Critical; layer=Implementation; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)"
+   },
+   {
+    "date": "2026-10-17",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "note": "[sign-34-6] The 1024 and 2048 sets reuse the 512 set\u2019s Delta1 normalisation constant. Severity=Medium; layer=Implementation; status Proof gap = not fully verified (AI-claimed, not human-confirmed)"
+   },
+   {
+    "date": "2026-11-25",
+    "class": "implementation",
+    "scope": "some-params",
+    "source": "eprint:2026/3050",
+    "note": "MechCrypto principal result (LLM agent on DeepSeek V4.1 Flash-1017, campaign 2026-11-13..21): unseeded export API yields repeated keys and a forgery witness (512). Severity=Critical; layer=Implementation; status=Lead per the authors' own verification gate; mac"
+   }
+  ]
+ }
+]

@@ -30,5 +30,10 @@ step $PY analysis/standardized_contrast.py        # Table B1 (about 10 minutes)
 step $PY analysis/strong_definition_sensitivity.py
 step $PY analysis/extended_window.py
 step $PY analysis/maturity_standardised_cohorts.py
+# pre-registered analyses of the search after v2.3 (notes/breakthrough-search/LOG.md); about 30 minutes of bootstrap
+step $PY analysis/level_of_excess.py              # attempt 1: level of the AI-era excess
+step $PY analysis/second_strike.py                # attempts 2 and 3: recurrence of severe results
+step $PY analysis/proof_by_level.py               # attempt 5: what a claimed security proof predicts
+step $PY analysis/top_set.py                      # attempt 4: fate of the largest parameter set
 step $PY analysis/figures.py
 echo "done; build the PDF with: python3 paper/build_pdf.py"

@@ -96,6 +96,40 @@ written down before they are designed in detail: (a) a proportion with a stated 
 from primary sources (what a larger parameter set would have saved a deployer), and (b) what a claimed security
 proof predicts, split by the level of the break.
 
+### Attempt 4: would the largest parameter set have saved a deployer? (coding in progress)
+- Pre-registration: `PREREG_04_top_parameter_set.md`, commit 34d0220; sheet and codebook committed before coding.
+- Two independent coding passes over 92 candidates; pass A started 2026-12-25.
+
+### Attempt 5: what does a claimed security proof predict? PASSES ITS PRE-REGISTERED TEST (tests 2 to 5 still open)
+- Pre-registration: `PREREG_05_proof_claims_by_level.md`, commit 34d0220, before computation.
+- Run: `analysis/proof_by_level.py`; output `analysis/out/proof_by_level.md`.
+- Primary (hazard ratio of a claimed full proof for the first core event, stratified by process, with type;
+  200 candidates with a coded proof feature, 121 claiming a full proof; 35 and 46 core events): **0.34**,
+  attacker-cluster bootstrap 95% [0.19, 0.52], 99% [0.15, 0.58], no bootstrap replicate at or above 1 in 2,000
+  (Wald p = 0.00001). The rule needed the 99% interval below 1. **Verdict: yes.** Multiplicity: this is attempt 5
+  of 5, tested at 0.01; the Wald p-value would survive a Bonferroni correction for several thousand attempts.
+  My recorded expectation was about 0.6; the estimate is stronger.
+- Secondary, as pre-registered: first glue event 0.94 (bootstrap 95% [0.44, 1.73]); ratio of the two 0.36 (95%
+  [0.16, 0.82], 99% [0.12, 1.17]); NGCC alone 0.43 (Wald 0.18-1.05) for core, 1.83 (0.64-5.23) for glue, 1.07 for
+  any severe event; earlier processes 0.31 for core, 0.60 (0.28-1.30) for glue; without low-confidence feature rows
+  0.37; with assumption novelty 0.41 (0.25-0.67).
+- Post hoc robustness, run after seeing the result and labelled so in the output:
+  - **With family group as a covariate the hazard ratio is 0.60 (Wald 0.35-1.00, p = 0.052); with family and
+    novelty 0.67 (0.39-1.14).** Proof claims are unevenly spread over families (48 of 60 coded structured
+    lattices claim one, 7 of 26 multivariate candidates, 2 of 13 in the "other" family), so part of the result is
+    the family effect the paper already reports. This is the main weakness.
+  - It is not a lattice effect: without lattices 0.35 (0.20-0.59). Within code-based candidates 0.39 (0.17-0.92).
+  - Gradient: partial proof against full 1.82, no proof against full 10.9.
+  - Under coding C1 0.44; strong core events only 0.27; practical core breaks only 0.23; human-credited only 0.30.
+  - The 15 uncoded candidates imputed against the result: 0.48 (0.31-0.74).
+- What can be claimed so far: a claimed full reduction is a strong marker of a lower core-break hazard, in the
+  earlier processes and (less surely) in NGCC, and about half of that marker is shared with design family. It
+  shows no association with glue findings, but the interval there is wide and the two cohorts point in different
+  directions. Nothing here says that proving makes a scheme safe.
+- Still to do before this can be called anything: novelty search (test 2), pipeline reproduction (test 3), a
+  blind re-coding of the proof feature and an adversarial check by a fresh agent (test 4), the importance
+  paragraph (test 5).
+
 ## Waiting for me (Karan)
 
 - Making anything public: posting the preprint, the obvix.io articles.

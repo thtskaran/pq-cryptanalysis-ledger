@@ -96,7 +96,7 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 235,ngcc-c-hash,2026-10-09,break-theoretical,hash-construction-flaw,yes,Chakraborty2026,medium,Backward tree lowers second-preimage work; unverified
 253,ngcc-champ,2026-09-21,category-drop,symmetric-primitive-structure,no,Aumasson2026,high,Palindrome messages: Cayley-hash algebraic structure gives collisions
 254,ngcc-champ,2026-09-21,break-theoretical,symmetric-primitive-structure,no,Idrassi2026,medium,Reduced-size subgroup collisions on CHAMP; unverified
-255,ngcc-champ,2026-09-22,break-practical,symmetric-primitive-structure,no,Idrassi2026,medium,Known-length preimage exact sqrt search on CHAMP
+255,ngcc-champ,2026-09-22,break-theoretical,symmetric-primitive-structure,no,Idrassi2026,medium,Known-length preimage exact sqrt search on CHAMP
 257,ngcc-champ,2026-09-22,category-drop,symmetric-primitive-structure,no,Yuan2026,medium,CHAMP collision below birthday via structure
 259,ngcc-champ,2026-10-28,break-practical,symmetric-primitive-structure,no,WangS2026,medium,Explicit CHAMP-512 collisions
 260,ngcc-champ,2026-11-01,category-drop,symmetric-primitive-structure,no,Slaughter2026,medium,Palindromic commuting-product collisions on Cayley hash
@@ -113,7 +113,7 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 280,ngcc-chinith,2026-09-30,break-theoretical,proof-soundness-forgery,yes,IIE-AIC2026,low,uBlockith-EM witness misalignment fixed point; unverified; could be symmetric-structure
 301,ngcc-cretake,2026-09-30,break-theoretical,protocol-binding-flaw,yes,ManojG2026,high,Signatures omitted from KDF: transcript matching broken
 308,ngcc-cretake,2026-10-17,break-practical,signature-leakage-learning,yes,Feussner2026,medium,Embedded BiT signing oracle leaks credentials; derived from BiT sign-leak
-312,ngcc-cs,2026-09-21,break-practical,missing-validation,yes,Kwiatkowski2026,medium,Verifier challenge-sign blindness; missing check
+312,ngcc-cs,2026-09-21,break-theoretical,missing-validation,yes,Kwiatkowski2026,medium,Verifier challenge-sign blindness; missing check
 313,ngcc-cs,2026-09-24,break-practical,signature-leakage-learning,yes,LuX2026,medium,Compressed signatures leak equivalent key
 321,ngcc-ctl,2026-09-21,category-drop,generic-bound-cap,yes,Saarinen2026,high,Public-key space has at most 256 bits support
 324,ngcc-ctl,2026-11-25,category-drop,generic-bound-cap,yes,MechCrypto2026,medium,384-bit shared key below 512-bit requirement
@@ -137,8 +137,8 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 436,ngcc-loongkem,2026-09-29,break-practical,trivial-trapdoor,yes,Xie2026,medium,Public consistency equations recover shared secret
 441,ngcc-lore,2026-10-06,break-theoretical,generic-bound-cap,yes,Saarinen2026,high,256-bit keygen seeds for 384/512 sets
 444,ngcc-lynxer,2026-09-27,break-practical,proof-soundness-forgery,yes,Feussner2026,high,Degenerate QuickSilver witness gives universal forgery
-445,ngcc-lynxer,2026-10-05,break-practical,multi-target-attack,yes,Xiong2026,high,Shared TCCR tweak: one-signature multi-target key recovery
-446,ngcc-lynxer,2026-10-05,break-practical,multi-target-attack,yes,Xiong2026,high,Fixed leaf-commitment tweaks multi-target
+445,ngcc-lynxer,2026-10-05,break-theoretical,multi-target-attack,yes,Xiong2026,high,Shared TCCR tweak: one-signature multi-target key recovery
+446,ngcc-lynxer,2026-10-05,break-theoretical,multi-target-attack,yes,Xiong2026,high,Fixed leaf-commitment tweaks multi-target
 453,ngcc-mamba-nike,2026-09-27,break-practical,key-mismatch-oracle,yes,Xiong2026,high,Static-key reconciliation active key recovery
 454,ngcc-mamba-nike,2026-09-27,break-practical,key-mismatch-oracle,yes,Xiong2026,high,DUP-OF:453 Static-key reconciliation recovery
 457,ngcc-mamba-viper,2026-10-17,category-drop,generic-bound-cap,yes,Saarinen2026,high,256-bit seed for encapsulation secret
@@ -175,11 +175,11 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 580,ngcc-qctm,2026-09-30,break-theoretical,isd-decoding,no,Saarinen2026,high,Same-key multi-instance decoding
 583,ngcc-qctm,2026-10-08,break-theoretical,structural-key-recovery,no,WangL2026,low,Reported structural key recovery; status Lead
 593,ngcc-qing-luan,2026-10-02,category-drop,drbg-randomness,yes,Feussner2026,medium,Random-generation state caps security at 256 bits
-594,ngcc-qing-luan,2026-10-03,break-practical,hash-construction-flaw,yes,Xiong2026,high,Nested SM3 multicollisions (Joux) give sub-target binding
+594,ngcc-qing-luan,2026-10-03,break-theoretical,hash-construction-flaw,yes,Xiong2026,high,Nested SM3 multicollisions (Joux) give sub-target binding
 598,ngcc-qsh,2026-09-26,category-drop,hash-construction-flaw,yes,Saarinen2026,high,Truncated tree chaining values cap second preimage
 605,ngcc-qube,2026-11-01,category-drop,isd-decoding,no,WangY2026,high,Same-key multi-instance decoding
 607,ngcc-resolved-alpha,2026-10-01,category-drop,multi-target-attack,yes,Xiong2026,high,Shared TCCR tweak multi-target key recovery
-608,ngcc-resolved-alpha,2026-10-01,break-practical,multi-target-attack,yes,Xiong2026,high,Shared leaf-commitment tweak multi-target
+608,ngcc-resolved-alpha,2026-10-01,break-theoretical,multi-target-attack,yes,Xiong2026,high,Shared leaf-commitment tweak multi-target
 614,ngcc-rhyme,2026-10-01,break-practical,signature-leakage-learning,yes,Feussner2026,high,Undersized rejection envelope permits tail recovery
 622,ngcc-rudraksh2,2026-09-27,category-drop,generic-bound-cap,yes,Xiong2026,high,Reduction to 256-bit value; search not run
 628,ngcc-rudraksh2,2026-10-31,break-theoretical,dual-attack,yes,Saarinen2026,medium,Dual-hybrid attack estimate; status Probable
@@ -195,7 +195,7 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 678,ngcc-tins,2026-09-22,break-theoretical,signature-leakage-learning,yes,Xie2026,medium,One signature reveals signing witness
 695,ngcc-trike,2026-11-01,category-drop,isd-decoding,no,WangY2026,high,Same-key multi-instance decoding
 698,ngcc-trike,2026-11-18,category-drop,decryption-failure-reaction,yes,Annechini2026,high,DFR lower bound and key recovery from decoding failures
-700,ngcc-trine,2026-10-04,break-practical,generic-bound-cap,yes,Feussner2026,high,128-bit round seeds permit collision-accumulation forgery
+700,ngcc-trine,2026-10-04,break-theoretical,generic-bound-cap,yes,Feussner2026,high,128-bit round seeds permit collision-accumulation forgery
 702,ngcc-trine,2026-10-12,break-theoretical,symmetric-primitive-structure,no,Saarinen2026,low,Invariant-attack estimate 5.5 bits below target; status Lead
 706,ngcc-triq-kem,2026-11-01,category-drop,isd-decoding,no,WangY2026,high,Same-key multi-instance decoding
 712,ngcc-tsuov,2026-09-21,category-drop,generic-bound-cap,yes,Saarinen2026,high,512-bit prehash caps forgery

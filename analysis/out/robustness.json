@@ -7,8 +7,8 @@
    "pq_only": 0.402,
    "hybrid_classical_pq": 0.273,
    "hybrid_pq_pq": 0.24,
-   "hybrid_classical_pq_pq": 0.175,
-   "breakeven": 0.0659,
+   "hybrid_classical_pq_pq": 0.174,
+   "breakeven": 0.066,
    "P_worse": 0.201
   },
   {
@@ -17,9 +17,9 @@
    "classical": 0.579,
    "pq_only": 0.423,
    "hybrid_classical_pq": 0.32,
-   "hybrid_pq_pq": 0.289,
+   "hybrid_pq_pq": 0.288,
    "hybrid_classical_pq_pq": 0.235,
-   "breakeven": 0.0684,
+   "breakeven": 0.0685,
    "P_worse": 0.187
   },
   {
@@ -30,19 +30,19 @@
    "hybrid_classical_pq": 0.418,
    "hybrid_pq_pq": 0.394,
    "hybrid_classical_pq_pq": 0.364,
-   "breakeven": 0.0735,
-   "P_worse": 0.161
+   "breakeven": 0.0737,
+   "P_worse": 0.16
   },
   {
    "posterior": "structured lattice (1 event)",
    "sector": "india_gov_state",
    "classical": 0.579,
    "pq_only": 0.506,
-   "hybrid_classical_pq": 0.47,
+   "hybrid_classical_pq": 0.469,
    "hybrid_pq_pq": 0.452,
    "hybrid_classical_pq_pq": 0.432,
-   "breakeven": 0.0769,
-   "P_worse": 0.145
+   "breakeven": 0.0771,
+   "P_worse": 0.144
   },
   {
    "posterior": "structured-lattice KEMs only (0 events)",
@@ -52,7 +52,7 @@
    "hybrid_classical_pq": 0.199,
    "hybrid_pq_pq": 0.174,
    "hybrid_classical_pq_pq": 0.133,
-   "breakeven": 0.0659,
+   "breakeven": 0.066,
    "P_worse": 0.13
   },
   {
@@ -62,8 +62,8 @@
    "pq_only": 0.324,
    "hybrid_classical_pq": 0.257,
    "hybrid_pq_pq": 0.233,
-   "hybrid_classical_pq_pq": 0.2,
-   "breakeven": 0.0684,
+   "hybrid_classical_pq_pq": 0.199,
+   "breakeven": 0.0685,
    "P_worse": 0.123
   },
   {
@@ -71,11 +71,11 @@
    "sector": "india_psu_bank",
    "classical": 0.579,
    "pq_only": 0.415,
-   "hybrid_classical_pq": 0.378,
+   "hybrid_classical_pq": 0.377,
    "hybrid_pq_pq": 0.359,
    "hybrid_classical_pq_pq": 0.34,
-   "breakeven": 0.0735,
-   "P_worse": 0.11
+   "breakeven": 0.0737,
+   "P_worse": 0.109
   },
   {
    "posterior": "structured-lattice KEMs only (0 events)",
@@ -83,10 +83,10 @@
    "classical": 0.579,
    "pq_only": 0.465,
    "hybrid_classical_pq": 0.441,
-   "hybrid_pq_pq": 0.428,
+   "hybrid_pq_pq": 0.427,
    "hybrid_classical_pq_pq": 0.415,
-   "breakeven": 0.0769,
-   "P_worse": 0.102
+   "breakeven": 0.0771,
+   "P_worse": 0.101
   },
   {
    "posterior": "all families pooled",
@@ -94,10 +94,10 @@
    "classical": 0.579,
    "pq_only": 0.562,
    "hybrid_classical_pq": 0.371,
-   "hybrid_pq_pq": 0.377,
-   "hybrid_classical_pq_pq": 0.259,
-   "breakeven": 0.0659,
-   "P_worse": 0.486
+   "hybrid_pq_pq": 0.376,
+   "hybrid_classical_pq_pq": 0.258,
+   "breakeven": 0.066,
+   "P_worse": 0.485
   },
   {
    "posterior": "all families pooled",
@@ -107,30 +107,30 @@
    "hybrid_classical_pq": 0.404,
    "hybrid_pq_pq": 0.404,
    "hybrid_classical_pq_pq": 0.308,
-   "breakeven": 0.0684,
-   "P_worse": 0.453
+   "breakeven": 0.0685,
+   "P_worse": 0.452
   },
   {
    "posterior": "all families pooled",
    "sector": "india_psu_bank",
    "classical": 0.579,
-   "pq_only": 0.556,
+   "pq_only": 0.555,
    "hybrid_classical_pq": 0.471,
    "hybrid_pq_pq": 0.465,
    "hybrid_classical_pq_pq": 0.411,
-   "breakeven": 0.0735,
-   "P_worse": 0.387
+   "breakeven": 0.0737,
+   "P_worse": 0.385
   },
   {
    "posterior": "all families pooled",
    "sector": "india_gov_state",
    "classical": 0.579,
-   "pq_only": 0.56,
+   "pq_only": 0.559,
    "hybrid_classical_pq": 0.506,
    "hybrid_pq_pq": 0.499,
    "hybrid_classical_pq_pq": 0.465,
-   "breakeven": 0.0769,
-   "P_worse": 0.345
+   "breakeven": 0.0771,
+   "P_worse": 0.343
   }
  ],
  "decryption_relevant": {
@@ -153,143 +153,143 @@
    "cif": 0.467
   },
   "1": {
-   "one_minus_km": 0.541,
-   "cif": 0.539
+   "one_minus_km": 0.547,
+   "cif": 0.545
   },
   "2": {
-   "one_minus_km": 0.631,
-   "cif": 0.588
+   "one_minus_km": 0.646,
+   "cif": 0.6
   },
   "5": {
-   "one_minus_km": 0.789,
-   "cif": 0.643
+   "one_minus_km": 0.849,
+   "cif": 0.669
   }
  },
  "cluster_cox": [
   {
    "covariate": "group_braid",
-   "exp(coef)": 6.088,
-   "exp(coef) lower 95%": 0.765,
-   "exp(coef) upper 95%": 48.483,
-   "p": 0.088,
-   "robust lower": 3.417,
-   "robust upper": 10.849,
+   "exp(coef)": 5.626,
+   "exp(coef) lower 95%": 0.712,
+   "exp(coef) upper 95%": 44.474,
+   "p": 0.102,
+   "robust lower": 3.245,
+   "robust upper": 9.755,
    "robust p": 0.0
   },
   {
    "covariate": "group_code",
-   "exp(coef)": 2.261,
-   "exp(coef) lower 95%": 1.449,
-   "exp(coef) upper 95%": 3.528,
-   "p": 0.0,
-   "robust lower": 1.563,
-   "robust upper": 3.271,
+   "exp(coef)": 2.1,
+   "exp(coef) lower 95%": 1.357,
+   "exp(coef) upper 95%": 3.249,
+   "p": 0.001,
+   "robust lower": 1.464,
+   "robust upper": 3.011,
    "robust p": 0.0
   },
   {
    "covariate": "group_hash",
-   "exp(coef)": 0.953,
-   "exp(coef) lower 95%": 0.347,
-   "exp(coef) upper 95%": 2.615,
-   "p": 0.925,
-   "robust lower": 0.404,
-   "robust upper": 2.248,
-   "robust p": 0.912
+   "exp(coef)": 0.814,
+   "exp(coef) lower 95%": 0.3,
+   "exp(coef) upper 95%": 2.208,
+   "p": 0.686,
+   "robust lower": 0.36,
+   "robust upper": 1.842,
+   "robust p": 0.621
   },
   {
    "covariate": "group_isogeny",
-   "exp(coef)": 0.985,
-   "exp(coef) lower 95%": 0.367,
-   "exp(coef) upper 95%": 2.641,
-   "p": 0.976,
-   "robust lower": 0.423,
-   "robust upper": 2.296,
-   "robust p": 0.972
+   "exp(coef)": 1.067,
+   "exp(coef) lower 95%": 0.434,
+   "exp(coef) upper 95%": 2.627,
+   "p": 0.887,
+   "robust lower": 0.538,
+   "robust upper": 2.116,
+   "robust p": 0.852
   },
   {
    "covariate": "group_lattice-unstructured",
-   "exp(coef)": 1.543,
-   "exp(coef) lower 95%": 0.755,
-   "exp(coef) upper 95%": 3.153,
-   "p": 0.234,
-   "robust lower": 0.801,
-   "robust upper": 2.973,
-   "robust p": 0.195
+   "exp(coef)": 1.447,
+   "exp(coef) lower 95%": 0.712,
+   "exp(coef) upper 95%": 2.938,
+   "p": 0.307,
+   "robust lower": 0.762,
+   "robust upper": 2.747,
+   "robust p": 0.259
   },
   {
    "covariate": "group_multivariate",
-   "exp(coef)": 2.608,
-   "exp(coef) lower 95%": 1.488,
-   "exp(coef) upper 95%": 4.573,
-   "p": 0.001,
-   "robust lower": 1.539,
-   "robust upper": 4.42,
-   "robust p": 0.0
+   "exp(coef)": 2.23,
+   "exp(coef) lower 95%": 1.286,
+   "exp(coef) upper 95%": 3.866,
+   "p": 0.004,
+   "robust lower": 1.316,
+   "robust upper": 3.778,
+   "robust p": 0.003
   },
   {
    "covariate": "group_other",
-   "exp(coef)": 3.739,
-   "exp(coef) lower 95%": 1.775,
-   "exp(coef) upper 95%": 7.877,
+   "exp(coef)": 3.495,
+   "exp(coef) lower 95%": 1.67,
+   "exp(coef) upper 95%": 7.317,
    "p": 0.001,
-   "robust lower": 1.645,
-   "robust upper": 8.498,
-   "robust p": 0.002
+   "robust lower": 1.548,
+   "robust upper": 7.894,
+   "robust p": 0.003
   },
   {
    "covariate": "group_symmetric",
-   "exp(coef)": 1.097,
-   "exp(coef) lower 95%": 0.503,
-   "exp(coef) upper 95%": 2.395,
-   "p": 0.816,
-   "robust lower": 0.481,
-   "robust upper": 2.502,
-   "robust p": 0.826
+   "exp(coef)": 1.016,
+   "exp(coef) lower 95%": 0.482,
+   "exp(coef) upper 95%": 2.139,
+   "p": 0.967,
+   "robust lower": 0.475,
+   "robust upper": 2.174,
+   "robust p": 0.968
   },
   {
    "covariate": "type_SIG",
-   "exp(coef)": 1.414,
-   "exp(coef) lower 95%": 0.917,
-   "exp(coef) upper 95%": 2.18,
-   "p": 0.117,
-   "robust lower": 0.91,
-   "robust upper": 2.198,
-   "robust p": 0.124
+   "exp(coef)": 1.567,
+   "exp(coef) lower 95%": 1.025,
+   "exp(coef) upper 95%": 2.395,
+   "p": 0.038,
+   "robust lower": 1.024,
+   "robust upper": 2.397,
+   "robust p": 0.038
   },
   {
    "covariate": "competition_KpqC",
-   "exp(coef)": 1.704,
-   "exp(coef) lower 95%": 0.892,
-   "exp(coef) upper 95%": 3.254,
-   "p": 0.106,
-   "robust lower": 1.032,
-   "robust upper": 2.813,
-   "robust p": 0.037
+   "exp(coef)": 1.901,
+   "exp(coef) lower 95%": 1.009,
+   "exp(coef) upper 95%": 3.581,
+   "p": 0.047,
+   "robust lower": 1.192,
+   "robust upper": 3.034,
+   "robust p": 0.007
   },
   {
    "covariate": "competition_NGCC",
-   "exp(coef)": 4.294,
-   "exp(coef) lower 95%": 2.7,
-   "exp(coef) upper 95%": 6.828,
+   "exp(coef)": 4.425,
+   "exp(coef) lower 95%": 2.777,
+   "exp(coef) upper 95%": 7.051,
    "p": 0.0,
-   "robust lower": 2.503,
-   "robust upper": 7.365,
+   "robust lower": 2.556,
+   "robust upper": 7.662,
    "robust p": 0.0
   },
   {
    "covariate": "competition_NIST-ADDSIG",
-   "exp(coef)": 1.089,
-   "exp(coef) lower 95%": 0.632,
-   "exp(coef) upper 95%": 1.877,
-   "p": 0.759,
-   "robust lower": 0.606,
-   "robust upper": 1.956,
-   "robust p": 0.775
+   "exp(coef)": 1.153,
+   "exp(coef) lower 95%": 0.68,
+   "exp(coef) upper 95%": 1.954,
+   "p": 0.598,
+   "robust lower": 0.654,
+   "robust upper": 2.031,
+   "robust p": 0.623
   }
  ],
  "km1y_cluster_ci": [
-  0.416,
-  0.633
+  0.431,
+  0.642
  ],
  "origin_sensitivity": [
   [
@@ -333,7 +333,7 @@
    "classical": 0.332,
    "pq_only": 0.335,
    "hybrid_classical_pq": 0.233,
-   "hybrid_pq_pq": 0.254,
+   "hybrid_pq_pq": 0.253,
    "hybrid_classical_pq_pq": 0.2
   },
   {
@@ -352,7 +352,7 @@
    "pq_only": 0.402,
    "hybrid_classical_pq": 0.273,
    "hybrid_pq_pq": 0.24,
-   "hybrid_classical_pq_pq": 0.175
+   "hybrid_classical_pq_pq": 0.174
   },
   {
    "quantum": "GRI-mid",
@@ -368,7 +368,7 @@
    "sector": "india_gov_state",
    "classical": 0.579,
    "pq_only": 0.506,
-   "hybrid_classical_pq": 0.47,
+   "hybrid_classical_pq": 0.469,
    "hybrid_pq_pq": 0.452,
    "hybrid_classical_pq_pq": 0.432
   },
@@ -388,13 +388,13 @@
    "pq_only": 0.575,
    "hybrid_classical_pq": 0.546,
    "hybrid_pq_pq": 0.494,
-   "hybrid_classical_pq_pq": 0.479
+   "hybrid_classical_pq_pq": 0.478
   },
   {
    "quantum": "fast CRQC (GRI pessimistic)",
    "sector": "india_gov_state",
    "classical": 0.749,
-   "pq_only": 0.63,
+   "pq_only": 0.629,
    "hybrid_classical_pq": 0.612,
    "hybrid_pq_pq": 0.575,
    "hybrid_classical_pq_pq": 0.566
@@ -413,7 +413,7 @@
    "sector": "india_private_bank",
    "classical": "0.579 (0.58-0.58)",
    "pq_only": "0.429 (0.41-0.46)",
-   "hybrid_classical_pq": "0.329 (0.29-0.38)",
+   "hybrid_classical_pq": "0.328 (0.29-0.38)",
    "hybrid_pq_pq": "0.298 (0.25-0.35)",
    "hybrid_classical_pq_pq": "0.247 (0.19-0.31)"
   },
@@ -421,14 +421,14 @@
    "sector": "india_gov_central",
    "classical": "0.579 (0.58-0.58)",
    "pq_only": "0.472 (0.41-0.55)",
-   "hybrid_classical_pq": "0.408 (0.30-0.53)",
+   "hybrid_classical_pq": "0.407 (0.30-0.53)",
    "hybrid_pq_pq": "0.384 (0.27-0.52)",
    "hybrid_classical_pq_pq": "0.351 (0.21-0.51)"
   },
   {
    "sector": "india_psu_bank",
    "classical": "0.579 (0.58-0.58)",
-   "pq_only": "0.484 (0.42-0.56)",
+   "pq_only": "0.483 (0.42-0.56)",
    "hybrid_classical_pq": "0.428 (0.31-0.55)",
    "hybrid_pq_pq": "0.407 (0.28-0.55)",
    "hybrid_classical_pq_pq": "0.378 (0.22-0.54)"
@@ -437,14 +437,14 @@
    "sector": "india_self_hosted",
    "classical": "0.579 (0.58-0.58)",
    "pq_only": "0.504 (0.42-0.57)",
-   "hybrid_classical_pq": "0.463 (0.33-0.57)",
+   "hybrid_classical_pq": "0.462 (0.33-0.57)",
    "hybrid_pq_pq": "0.445 (0.29-0.57)",
    "hybrid_classical_pq_pq": "0.423 (0.24-0.57)"
   },
   {
    "sector": "india_gov_state",
    "classical": "0.579 (0.58-0.58)",
-   "pq_only": "0.508 (0.43-0.58)",
+   "pq_only": "0.508 (0.42-0.58)",
    "hybrid_classical_pq": "0.469 (0.33-0.57)",
    "hybrid_pq_pq": "0.453 (0.30-0.57)",
    "hybrid_classical_pq_pq": "0.432 (0.25-0.57)"

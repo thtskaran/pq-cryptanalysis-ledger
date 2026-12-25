@@ -54,7 +54,9 @@ def append_update_techniques(A, rep):
                 rep.append(f"update technique row {r['scheme_id']} {r['event_date']}: {len(hit)} matching attack rows")
                 continue
             add.append({"row_index": str(hit[0]), **{c: r[c] for c in T.columns if c != "row_index"}})
-    pd.concat([T, pd.DataFrame(add, columns=T.columns)], ignore_index=True).to_csv(tech_path, index=False)
+    T = pd.concat([T, pd.DataFrame(add, columns=T.columns)], ignore_index=True)
+    T["event_class"] = [A.loc[int(i), "event_class"] for i in T["row_index"]]   # the class column mirrors attacks.csv
+    T.to_csv(tech_path, index=False)
 
 
 def main():

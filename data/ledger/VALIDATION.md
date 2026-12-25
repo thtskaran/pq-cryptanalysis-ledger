@@ -28,8 +28,8 @@ symmetric        30     22
 ## attacks by event_class x discoverer
 discoverer         human  llm-assisted
 event_class                           
-break-practical       81            35
-break-theoretical     67            42
+break-practical       79            30
+break-theoretical     69            47
 category-drop         80            33
 claim-refuted         19             2
 estimate-drop         65             6

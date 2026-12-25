@@ -1,6 +1,6 @@
 # Revised common-mode analysis (after review)
 
-Severe technique rows after removing 7 retracted claims and duplicate/derivative rows: 262 on 128 KEM/SIG schemes. Link threshold: technique broke >= 2 distinct schemes in B at assumption level. Window for co-failure: +/-365 days. Joint scheme-cluster bootstrap, 2000 replicates.
+Severe technique rows after removing 7 retracted claims and duplicate/derivative rows: 267 on 133 KEM/SIG schemes. Link threshold: technique broke >= 2 distinct schemes in B at assumption level. Window for co-failure: +/-365 days. Joint scheme-cluster bootstrap, 2000 replicates.
 
 ## C1: decryption failures assumption-level (as in diversity.py)
 

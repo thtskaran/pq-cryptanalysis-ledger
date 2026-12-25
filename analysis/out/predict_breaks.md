@@ -23,16 +23,16 @@ Schemes with features: 209 / 211 have n_authors; 208 have assumption_age.
 ## train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC), outcome = severe within 365 days
 | model                            |   n |   events |   AUC |   AUC_lo |   AUC_hi |   Brier |   prec@top20% |   base_rate | calib_gate          | test_cohorts   |
 |:---------------------------------|----:|---------:|------:|---------:|---------:|--------:|--------------:|------------:|:--------------------|:---------------|
-| family-only baseline             |  39 |       19 | 0.629 |    0.443 |    0.807 |   0.241 |          0.57 |        0.49 | nan                 | nan            |
-| logistic, hard features only     |  39 |       19 | 0.866 |    0.743 |    0.963 |   0.168 |          1    |        0.49 | pass (1 bins n>=10) | NIST-ADDSIG    |
-| logistic, all features           |  39 |       19 | 0.868 |    0.73  |    0.968 |   0.166 |          1    |        0.49 | nan                 | nan            |
-| gradient boosting, hard features |  39 |       19 | 0.595 |    0.383 |    0.778 |   0.272 |          0.86 |        0.49 | nan                 | nan            |
-| gradient boosting, all features  |  39 |       19 | 0.713 |    0.505 |    0.881 |   0.23  |          1    |        0.49 | nan                 | nan            |
+| family-only baseline             |  39 |       20 | 0.583 |    0.398 |    0.766 |   0.255 |          0.57 |        0.51 | nan                 | nan            |
+| logistic, hard features only     |  39 |       20 | 0.826 |    0.677 |    0.937 |   0.188 |          1    |        0.51 | pass (1 bins n>=10) | NIST-ADDSIG    |
+| logistic, all features           |  39 |       20 | 0.842 |    0.697 |    0.947 |   0.186 |          1    |        0.51 | nan                 | nan            |
+| gradient boosting, hard features |  39 |       20 | 0.582 |    0.373 |    0.762 |   0.289 |          0.86 |        0.51 | nan                 | nan            |
+| gradient boosting, all features  |  39 |       20 | 0.689 |    0.479 |    0.849 |   0.25  |          1    |        0.51 | nan                 | nan            |
 
 Calibration (logistic, all features):
 | bin           |   n |   pred |   obs |
 |:--------------|----:|-------:|------:|
-| (-0.001, 0.2] |  16 |   0.1  |  0.25 |
+| (-0.001, 0.2] |  16 |   0.1  |  0.31 |
 | (0.2, 0.4]    |  10 |   0.31 |  0.2  |
 | (0.4, 0.6]    |   5 |   0.53 |  1    |
 | (0.6, 0.8]    |   5 |   0.68 |  1    |
@@ -41,7 +41,7 @@ Calibration (logistic, all features):
 Calibration (logistic, hard features):
 | bin           |   n |   pred |   obs |
 |:--------------|----:|-------:|------:|
-| (-0.001, 0.2] |   9 |   0.12 |  0.11 |
+| (-0.001, 0.2] |   9 |   0.12 |  0.22 |
 | (0.2, 0.4]    |  11 |   0.28 |  0.36 |
 | (0.4, 0.6]    |   9 |   0.47 |  0.44 |
 | (0.6, 0.8]    |   8 |   0.68 |  1    |
@@ -100,16 +100,16 @@ cat__structure_other                         0.58
 ## train NIST17 -> test ADDSIG 2023 (pre-AI era only), outcome = severe within 365 days
 | model                            |   n |   events |   AUC |   AUC_lo |   AUC_hi |   Brier |   prec@top20% |   base_rate | calib_gate          | test_cohorts   |
 |:---------------------------------|----:|---------:|------:|---------:|---------:|--------:|--------------:|------------:|:--------------------|:---------------|
-| family-only baseline             |  39 |       19 | 0.555 |    0.362 |    0.719 |   0.248 |          0.57 |        0.49 | nan                 | nan            |
-| logistic, hard features only     |  39 |       19 | 0.811 |    0.666 |    0.934 |   0.187 |          1    |        0.49 | fail (2 bins n>=10) | NIST-ADDSIG    |
-| logistic, all features           |  39 |       19 | 0.832 |    0.655 |    0.957 |   0.182 |          1    |        0.49 | nan                 | nan            |
-| gradient boosting, hard features |  39 |       19 | 0.796 |    0.627 |    0.929 |   0.247 |          1    |        0.49 | nan                 | nan            |
-| gradient boosting, all features  |  39 |       19 | 0.789 |    0.653 |    0.923 |   0.23  |          1    |        0.49 | nan                 | nan            |
+| family-only baseline             |  39 |       20 | 0.509 |    0.313 |    0.666 |   0.262 |          0.57 |        0.51 | nan                 | nan            |
+| logistic, hard features only     |  39 |       20 | 0.784 |    0.622 |    0.913 |   0.207 |          1    |        0.51 | fail (2 bins n>=10) | NIST-ADDSIG    |
+| logistic, all features           |  39 |       20 | 0.811 |    0.642 |    0.942 |   0.203 |          1    |        0.51 | nan                 | nan            |
+| gradient boosting, hard features |  39 |       20 | 0.77  |    0.603 |    0.901 |   0.269 |          1    |        0.51 | nan                 | nan            |
+| gradient boosting, all features  |  39 |       20 | 0.761 |    0.609 |    0.904 |   0.254 |          1    |        0.51 | nan                 | nan            |
 
 Calibration (logistic, all features):
 | bin           |   n |   pred |   obs |
 |:--------------|----:|-------:|------:|
-| (-0.001, 0.2] |  22 |   0.08 |  0.23 |
+| (-0.001, 0.2] |  22 |   0.08 |  0.27 |
 | (0.2, 0.4]    |   5 |   0.27 |  0.4  |
 | (0.4, 0.6]    |   4 |   0.51 |  1    |
 | (0.6, 0.8]    |   4 |   0.7  |  1    |
@@ -118,7 +118,7 @@ Calibration (logistic, all features):
 Calibration (logistic, hard features):
 | bin           |   n |   pred |   obs |
 |:--------------|----:|-------:|------:|
-| (-0.001, 0.2] |  14 |   0.09 |  0.21 |
+| (-0.001, 0.2] |  14 |   0.09 |  0.29 |
 | (0.2, 0.4]    |  12 |   0.29 |  0.42 |
 | (0.4, 0.6]    |   3 |   0.45 |  0.33 |
 | (0.6, 0.8]    |   6 |   0.69 |  1    |
@@ -144,27 +144,27 @@ cat__structure_other                     0.74
 ```
 
 ## Paired bootstrap, AUC(hard) - AUC(family-only), primary 365-day cell
-difference 0.237, 95% CI [0.045, 0.425], share of replicates <= 0: 0.0050
+difference 0.243, 95% CI [0.053, 0.430], share of replicates <= 0: 0.0050
 
 ## Permutation null (training labels shuffled 300x), primary 365-day cell, hard features
-observed AUC 0.866; null 95th percentile 0.724, 99th 0.800; permutation p <= 0.0033 (floor 1/301)
+observed AUC 0.826; null 95th percentile 0.732, 99th 0.800; permutation p <= 0.0066 (floor 1/301)
 
-## Cox with submission-time features: train NIST17+KpqC, test ADDSIG+NGCC concordance = 0.582
+## Cox with submission-time features: train NIST17+KpqC, test ADDSIG+NGCC concordance = 0.593
 ```
                                       exp(coef)      p
 covariate                                             
-has_constant_time_impl_claim_yes          0.627  0.052
-structure_other                           1.697  0.096
-proof_model_none                          1.614  0.116
-has_constant_time_impl_claim_unknown      2.567  0.120
-structure_module                          0.565  0.157
-has_security_proof_yes                    0.727  0.217
-family_lattice                            0.736  0.251
-n_institutions                            0.951  0.284
-family_symmetric                          2.188  0.299
-structure_ntru                            0.703  0.394
-structure_hfe                             0.627  0.415
-structure_qc-mdpc                         0.570  0.426
+has_constant_time_impl_claim_yes          0.634  0.056
+structure_other                           1.678  0.103
+has_constant_time_impl_claim_unknown      2.638  0.112
+proof_model_none                          1.594  0.125
+has_security_proof_yes                    0.751  0.265
+n_institutions                            0.953  0.293
+structure_ntru                            0.658  0.307
+family_lattice                            0.766  0.316
+family_symmetric                          2.036  0.341
+structure_hfe                             0.598  0.369
+structure_qc-mdpc                         0.540  0.383
+structure_module                          0.734  0.427
 ```
 
 
@@ -173,11 +173,11 @@ structure_qc-mdpc                         0.570  0.426
 ### train<2023 -> test 2023+, W=365
 | model         |   n |   events |   AUC |   AUC_lo |   AUC_hi |   Brier |   prec@top20% |   base_rate |
 |:--------------|----:|---------:|------:|---------:|---------:|--------:|--------------:|------------:|
-| family-only   |  31 |       12 | 0.537 |    0.328 |    0.746 |   0.247 |          0.5  |        0.39 |
-| logistic hard |  31 |       12 | 0.798 |    0.618 |    0.949 |   0.173 |          0.83 |        0.39 |
+| family-only   |  31 |       13 | 0.476 |    0.254 |    0.663 |   0.262 |          0.5  |        0.42 |
+| logistic hard |  31 |       13 | 0.744 |    0.554 |    0.927 |   0.196 |          0.83 |        0.42 |
 
 ### train NIST17 -> test ADDSIG, W=365
 | model         |   n |   events |   AUC |   AUC_lo |   AUC_hi |   Brier |   prec@top20% |   base_rate |
 |:--------------|----:|---------:|------:|---------:|---------:|--------:|--------------:|------------:|
-| family-only   |  31 |       12 | 0.581 |    0.346 |    0.798 |   0.251 |          0.5  |        0.39 |
-| logistic hard |  31 |       12 | 0.759 |    0.562 |    0.921 |   0.182 |          0.83 |        0.39 |
+| family-only   |  31 |       13 | 0.519 |    0.298 |    0.722 |   0.267 |          0.5  |        0.42 |
+| logistic hard |  31 |       13 | 0.726 |    0.526 |    0.891 |   0.204 |          0.83 |        0.42 |

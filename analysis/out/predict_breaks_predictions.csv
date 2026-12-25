@@ -8,7 +8,7 @@ train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC),addsig-wave,NIST-ADDSIG,cod
 train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC),addsig-sqisign,NIST-ADDSIG,isogeny,0.028,0.0
 train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC),addsig-eaglesign,NIST-ADDSIG,lattice,0.179,1.0
 train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC),addsig-eht,NIST-ADDSIG,lattice,0.603,1.0
-train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC),addsig-haetae,NIST-ADDSIG,lattice,0.122,0.0
+train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC),addsig-haetae,NIST-ADDSIG,lattice,0.122,1.0
 train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC),addsig-hawk,NIST-ADDSIG,lattice,0.015,0.0
 train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC),addsig-hufu,NIST-ADDSIG,lattice,0.246,0.0
 train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC),addsig-raccoon,NIST-ADDSIG,lattice,0.042,0.0
@@ -47,7 +47,7 @@ train NIST17 -> test ADDSIG 2023 (pre-AI era only),addsig-wave,NIST-ADDSIG,code,
 train NIST17 -> test ADDSIG 2023 (pre-AI era only),addsig-sqisign,NIST-ADDSIG,isogeny,0.111,0.0
 train NIST17 -> test ADDSIG 2023 (pre-AI era only),addsig-eaglesign,NIST-ADDSIG,lattice,0.271,1.0
 train NIST17 -> test ADDSIG 2023 (pre-AI era only),addsig-eht,NIST-ADDSIG,lattice,0.747,1.0
-train NIST17 -> test ADDSIG 2023 (pre-AI era only),addsig-haetae,NIST-ADDSIG,lattice,0.08,0.0
+train NIST17 -> test ADDSIG 2023 (pre-AI era only),addsig-haetae,NIST-ADDSIG,lattice,0.08,1.0
 train NIST17 -> test ADDSIG 2023 (pre-AI era only),addsig-hawk,NIST-ADDSIG,lattice,0.019,0.0
 train NIST17 -> test ADDSIG 2023 (pre-AI era only),addsig-hufu,NIST-ADDSIG,lattice,0.269,0.0
 train NIST17 -> test ADDSIG 2023 (pre-AI era only),addsig-raccoon,NIST-ADDSIG,lattice,0.062,0.0

@@ -159,7 +159,7 @@ def r3_competing(S, A):
     T = kemsig(sv.build_table(S, A))
     stop = T["final_status"].isin(["eliminated", "withdrawn", "merged"])
     code = np.where(T["event"], 1, np.where(stop, 2, 0))
-    aj = AalenJohansenFitter(calculate_variance=True, seed=1).fit(T["T_years"], code, event_of_interest=1)
+    aj = AalenJohansenFitter(calculate_variance=True, seed=1).fit(T["T_years"].to_numpy(), code, event_of_interest=1)  # arrays: lifelines breaks ties by jitter and needs matching indexes
     km = KaplanMeierFitter().fit(T["T_years"], T["event"])
     md.append("| age (y) | 1 - KM | Aalen-Johansen CIF | 95% CI |")
     md.append("|---:|---:|---:|---|")

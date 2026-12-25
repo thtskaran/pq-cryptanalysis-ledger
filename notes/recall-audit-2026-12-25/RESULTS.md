@@ -18,8 +18,8 @@ a second pass; the passage read is quoted.
 About one in ten of the sampled "no severe event" candidates had one that the ledger lacked or held under a
 weaker class. None of the four is a practical break; all are parameter-level shortfalls or attacks that need the
 full signature budget. The four confirmed misses are corrected in the ledger (`data/ledger/CORRECTIONS.md`,
-items 11 to 15). The rate is an estimate of what remains among the 85 unsampled no-event candidates; it is not
-extrapolated into the survival figures.
+items 11 to 15). The rate is an estimate of what remains among the 50 unsampled no-event candidates (about five at the same rate);
+it is not extrapolated into the survival figures.
 
 ## Confirmed misses (4)
 

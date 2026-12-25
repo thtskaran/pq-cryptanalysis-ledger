@@ -6,20 +6,20 @@
   "exposure": 35.08,
   "mean": 0.0428
  },
- "pooled_all_families": 0.1633,
- "all_point": 0.0308,
- "all_upper95": 0.1715,
+ "pooled_all_families": 0.2579,
+ "all_point": 0.0812,
+ "all_upper95": 0.2933,
  "all_jeffreys": {
-  "shape": 1.5,
-  "exposure": 32.479,
-  "mean": 0.0462
+  "shape": 2.5,
+  "exposure": 24.637,
+  "mean": 0.1015
  },
- "all_harmonised_point": 0.0308,
- "all_harmonised_upper95": 0.1715,
+ "all_harmonised_point": 0.075,
+ "all_harmonised_upper95": 0.2711,
  "all_harmonised_jeffreys": {
-  "shape": 1.5,
-  "exposure": 32.479,
-  "mean": 0.0462
+  "shape": 2.5,
+  "exposure": 26.653,
+  "mean": 0.0938
  },
  "strong_harmonised_point": 0.0285,
  "strong_harmonised_upper95": 0.1588,
@@ -29,11 +29,11 @@
   "mean": 0.0428
  },
  "reestimate_sensitivity": {
-  "as coded (lattice re-estimates minor, McEliece/SIKE severe) | structured lattice": 0.0308,
-  "as coded (lattice re-estimates minor, McEliece/SIKE severe) | all families": 0.1633,
-  "all re-estimates severe (lattice MATZOV rows -> category-drop) | structured lattice": 0.1749,
-  "all re-estimates severe (lattice MATZOV rows -> category-drop) | all families": 0.2637,
-  "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | structured lattice": 0.0308,
-  "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | all families": 0.1383
+  "as coded (lattice re-estimates minor, McEliece/SIKE severe) | structured lattice": 0.0812,
+  "as coded (lattice re-estimates minor, McEliece/SIKE severe) | all families": 0.2579,
+  "all re-estimates severe (lattice MATZOV rows -> category-drop) | structured lattice": 0.203,
+  "all re-estimates severe (lattice MATZOV rows -> category-drop) | all families": 0.3366,
+  "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | structured lattice": 0.0812,
+  "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | all families": 0.2232
  }
 }

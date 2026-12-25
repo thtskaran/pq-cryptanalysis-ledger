@@ -1,5 +1,5 @@
 # Survival analysis: all severe events
-(n=215 KEM/SIG candidates, events=126, time origin = public release of specs, cutoff 2026-12-07; hash functions excluded: n=35)
+(n=215 KEM/SIG candidates, events=131, time origin = public release of specs, cutoff 2026-12-07; hash functions excluded: n=35)
 
 ## Kaplan-Meier: cumulative probability of a severe event
 
@@ -9,13 +9,13 @@
 | braid        |   1 |        1 |           1    |   1    |  1    |  1    |  1    |  1    |
 | code         |  53 |       40 |           0.47 |   0.56 |  0.65 |  0.8  |  0.93 |  1    |
 | hash         |   8 |        4 |           0.25 |   0.44 |  0.44 |  0.44 |  1    |  1    |
-| isogeny      |   8 |        4 |           0.38 |   0.38 |  0.38 |  0.38 |  1    |  1    |
-| lattice      |  87 |       36 |           0.33 |   0.39 |  0.42 |  0.44 |  0.5  |  0.5  |
+| isogeny      |   8 |        5 |           0.38 |   0.38 |  0.38 |  0.38 |  1    |  1    |
+| lattice      |  87 |       39 |           0.33 |   0.39 |  0.44 |  0.49 |  0.62 |  0.62 |
 | multivariate |  28 |       24 |           0.43 |   0.54 |  0.66 |  0.8  |  0.95 |  0.95 |
 | other        |  13 |        9 |           0.62 |   0.62 |  0.69 |  0.69 |  0.69 |  0.69 |
-| symmetric    |  17 |        8 |           0.35 |   0.35 |  0.48 |  0.48 |  0.48 |  0.48 |
+| symmetric    |  17 |        9 |           0.35 |   0.35 |  0.48 |  0.48 |  0.74 |  0.74 |
 
-log-rank p = 0.0053
+log-rank p = 0.0169
 
 ### by group
 | group                |   n |   events |   P(break)@3mo |   @6mo |   @1y |   @2y |   @5y |   @8y |
@@ -23,22 +23,22 @@ log-rank p = 0.0053
 | braid                |   1 |        1 |           1    |   1    |  1    |  1    |  1    |  1    |
 | code                 |  53 |       40 |           0.47 |   0.56 |  0.65 |  0.8  |  0.93 |  1    |
 | hash                 |   8 |        4 |           0.25 |   0.44 |  0.44 |  0.44 |  1    |  1    |
-| isogeny              |   8 |        4 |           0.38 |   0.38 |  0.38 |  0.38 |  1    |  1    |
-| lattice-structured   |  68 |       27 |           0.32 |   0.35 |  0.39 |  0.42 |  0.49 |  0.49 |
+| isogeny              |   8 |        5 |           0.38 |   0.38 |  0.38 |  0.38 |  1    |  1    |
+| lattice-structured   |  68 |       30 |           0.32 |   0.35 |  0.42 |  0.48 |  0.63 |  0.63 |
 | lattice-unstructured |  19 |        9 |           0.37 |   0.51 |  0.51 |  0.51 |  0.51 |  0.51 |
 | multivariate         |  28 |       24 |           0.43 |   0.54 |  0.66 |  0.8  |  0.95 |  0.95 |
 | other                |  13 |        9 |           0.62 |   0.62 |  0.69 |  0.69 |  0.69 |  0.69 |
-| symmetric            |  17 |        8 |           0.35 |   0.35 |  0.48 |  0.48 |  0.48 |  0.48 |
+| symmetric            |  17 |        9 |           0.35 |   0.35 |  0.48 |  0.48 |  0.74 |  0.74 |
 
-log-rank p = 0.0080
+log-rank p = 0.0268
 
 ### by competition
 | competition   |   n |   events |   P(break)@3mo |   @6mo |   @1y |   @2y |   @5y |   @8y |
 |:--------------|----:|---------:|---------------:|-------:|------:|------:|------:|------:|
-| KpqC          |  17 |       12 |           0.12 |   0.29 |  0.59 |  0.76 |  0.76 |  0.76 |
+| KpqC          |  17 |       13 |           0.12 |   0.29 |  0.59 |  0.88 |  0.88 |  0.88 |
 | NGCC          |  84 |       54 |           0.64 |   0.64 |  0.64 |  0.64 |  0.64 |  0.64 |
-| NIST-ADDSIG   |  41 |       23 |           0.37 |   0.39 |  0.46 |  0.56 |  0.69 |  0.69 |
-| NIST-PQC      |  73 |       37 |           0.21 |   0.3  |  0.36 |  0.47 |  0.7  |  0.77 |
+| NIST-ADDSIG   |  41 |       26 |           0.37 |   0.39 |  0.49 |  0.58 |  0.85 |  0.85 |
+| NIST-PQC      |  73 |       38 |           0.21 |   0.3  |  0.36 |  0.47 |  0.74 |  0.82 |
 
 log-rank p = 0.0000
 
@@ -46,9 +46,9 @@ log-rank p = 0.0000
 | type   |   n |   events |   P(break)@3mo |   @6mo |   @1y |   @2y |   @5y |   @8y |
 |:-------|----:|---------:|---------------:|-------:|------:|------:|------:|------:|
 | KEM    | 111 |       59 |           0.37 |   0.45 |  0.52 |  0.61 |  0.74 |  0.87 |
-| SIG    | 104 |       67 |           0.43 |   0.49 |  0.57 |  0.66 |  0.79 |  0.79 |
+| SIG    | 104 |       72 |           0.43 |   0.49 |  0.58 |  0.68 |  0.91 |  0.91 |
 
-log-rank p = 0.1921
+log-rank p = 0.0614
 
 ## Early-life hazard by competition cohort
 | competition   |   window_days |   n |   events |   scheme_years |   hazard_per_scheme_year |
@@ -61,7 +61,7 @@ log-rank p = 0.1921
 | NGCC          |           365 |  84 |      nan |          nan   |                   nan    |
 | NIST-ADDSIG   |            90 |  41 |       15 |            6.7 |                     2.25 |
 | NIST-ADDSIG   |           180 |  41 |       16 |           13   |                     1.24 |
-| NIST-ADDSIG   |           365 |  41 |       19 |           24.2 |                     0.78 |
+| NIST-ADDSIG   |           365 |  41 |       20 |           23.9 |                     0.84 |
 | NIST-PQC      |            90 |  73 |       15 |           14.9 |                     1    |
 | NIST-PQC      |           180 |  73 |       22 |           28.2 |                     0.78 |
 | NIST-PQC      |           365 |  73 |       26 |           52.6 |                     0.49 |
@@ -71,50 +71,50 @@ log-rank p = 0.1921
 ```
                              coef  exp(coef)  exp(coef) lower 95%  exp(coef) upper 95%      p
 covariate                                                                                    
-group_braid                 1.806      6.088                0.765               48.483  0.088
-group_code                  0.816      2.261                1.449                3.528  0.000
-group_hash                 -0.048      0.953                0.347                2.615  0.925
-group_isogeny              -0.015      0.985                0.367                2.641  0.976
-group_lattice-unstructured  0.434      1.543                0.755                3.153  0.234
-group_multivariate          0.959      2.608                1.488                4.573  0.001
-group_other                 1.319      3.739                1.775                7.877  0.001
-group_symmetric             0.093      1.097                0.503                2.395  0.816
-type_SIG                    0.346      1.414                0.917                2.180  0.117
-competition_KpqC            0.533      1.704                0.892                3.254  0.106
-competition_NIST-ADDSIG     0.085      1.089                0.632                1.877  0.759
-competition_NGCC            1.457      4.294                2.700                6.828  0.000
+group_braid                 1.727      5.626                0.712               44.474  0.102
+group_code                  0.742      2.100                1.357                3.249  0.001
+group_hash                 -0.206      0.814                0.300                2.208  0.686
+group_isogeny               0.065      1.067                0.434                2.627  0.887
+group_lattice-unstructured  0.369      1.447                0.712                2.938  0.307
+group_multivariate          0.802      2.230                1.286                3.866  0.004
+group_other                 1.251      3.495                1.670                7.317  0.001
+group_symmetric             0.016      1.016                0.482                2.139  0.967
+type_SIG                    0.449      1.567                1.025                2.395  0.038
+competition_KpqC            0.643      1.901                1.009                3.581  0.047
+competition_NIST-ADDSIG     0.142      1.153                0.680                1.954  0.598
+competition_NGCC            1.487      4.425                2.777                7.051  0.000
 ```
 
 Proportional-hazards check (scaled Schoenfeld residuals, rank transform): p-values per covariate
 ```
                             test_statistic      p
-competition_KpqC                     6.909  0.009
-competition_NGCC                     0.912  0.340
-competition_NIST-ADDSIG              4.138  0.042
-group_braid                          1.913  0.167
-group_code                           6.045  0.014
-group_hash                           3.167  0.075
-group_isogeny                        0.003  0.953
-group_lattice-unstructured           0.085  0.771
-group_multivariate                   5.687  0.017
-group_other                          0.819  0.365
-group_symmetric                      0.180  0.671
-type_SIG                             1.705  0.192
+competition_KpqC                     7.698  0.006
+competition_NGCC                     1.058  0.304
+competition_NIST-ADDSIG              3.106  0.078
+group_braid                          1.413  0.235
+group_code                           3.902  0.048
+group_hash                           1.613  0.204
+group_isogeny                        0.158  0.691
+group_lattice-unstructured           0.000  0.993
+group_multivariate                   2.313  0.128
+group_other                          1.205  0.272
+group_symmetric                      0.061  0.805
+type_SIG                             0.243  0.622
 ```
 
 ## Cox stratified by competition cohort
 ```
                             exp(coef)  exp(coef) lower 95%  exp(coef) upper 95%      p
 covariate                                                                             
-group_braid                     7.921                0.943               66.545  0.057
-group_code                      2.283                1.463                3.563  0.000
-group_hash                      0.979                0.355                2.700  0.967
-group_isogeny                   0.973                0.362                2.611  0.956
-group_lattice-unstructured      1.606                0.785                3.288  0.195
-group_multivariate              2.994                1.685                5.317  0.000
-group_other                     4.145                1.934                8.885  0.000
-group_symmetric                 1.250                0.567                2.754  0.580
-type_SIG                        1.353                0.869                2.109  0.181
+group_braid                     6.913                0.832               57.471  0.074
+group_code                      2.131                1.374                3.304  0.001
+group_hash                      0.859                0.314                2.344  0.766
+group_isogeny                   1.094                0.443                2.701  0.845
+group_lattice-unstructured      1.514                0.743                3.084  0.253
+group_multivariate              2.546                1.449                4.473  0.001
+group_other                     3.813                1.791                8.120  0.001
+group_symmetric                 1.136                0.533                2.419  0.742
+type_SIG                        1.492                0.965                2.305  0.072
 ```
 
 ## Same-window comparison: first 78 days after release (NGCC follow-up length)
@@ -131,10 +131,10 @@ P(severe event in the next k years | survived s years), pooled KM:
 
 |   survived_years |   P(break in 1y) |   P(break in 2y) |   P(break in 5y) |
 |-----------------:|-----------------:|-----------------:|-----------------:|
-|                0 |            0.541 |            0.631 |            0.789 |
-|                1 |            0.197 |            0.33  |            0.655 |
-|                2 |            0.165 |            0.263 |            0.57  |
-|                5 |            0.25  |            0.25  |            0.25  |
+|                0 |            0.547 |            0.646 |            0.849 |
+|                1 |            0.22  |            0.355 |            0.778 |
+|                2 |            0.173 |            0.431 |            0.716 |
+|                5 |            0.333 |            0.333 |            0.333 |
 |                8 |            0     |            0     |            0     |
 
 

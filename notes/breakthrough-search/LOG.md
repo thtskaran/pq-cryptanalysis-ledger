@@ -96,9 +96,28 @@ written down before they are designed in detail: (a) a proportion with a stated 
 from primary sources (what a larger parameter set would have saved a deployer), and (b) what a claimed security
 proof predicts, split by the level of the break.
 
-### Attempt 4: would the largest parameter set have saved a deployer? (coding in progress)
+### Attempt 4: would the largest parameter set have saved a deployer? INCONCLUSIVE (not a result)
 - Pre-registration: `PREREG_04_top_parameter_set.md`, commit 34d0220; sheet and codebook committed before coding.
-- Two independent coding passes over 92 candidates; pass A started 2026-12-25.
+- Coding: two independent passes over the 92 strongly broken candidates (`data/ledger/top_set/coder_a_*.csv`,
+  `coder_b_*.csv`), every code resting on a primary source the coder opened; agreement on the fate of the top set
+  0.91 (Cohen's kappa 0.85), on levels 0.98. The 44 units not coded "falls" by both passes, or coded differently,
+  had a third reading at the primary source (`adjudication_ngcc.csv` by this session against the saved tracker
+  reports, `adjudication_non_ngcc.csv` by a third reader); `final.csv`.
+- One rule was added at adjudication, after both passes were in and before the count: when a submission offers
+  several sets at its top level, the code is "survives" if a source shows at least one of them keeping 2^128, and
+  "falls" only if every top-level set the sources evaluate falls. It decided MQ-Sign (survives through the RR
+  variant), RLCE and qTESLA (unknown). A requirement stated as a number of signatures with no work figure, for a
+  set that was not run, was coded "unknown" (BiT, CreTAKE, CS).
+- Primary, 84 multi-level candidates (`analysis/out/top_set.md`): the highest-security set **fell in 42, survived
+  in 25, unknown in 17**. S_upper (not fallen) 0.50, one-sided 99% upper limit 0.63 exact and 0.64 clustered;
+  S_lower (survived outright) 0.30, 99% lower limit 0.19 and 0.16. "Yes" needed the upper limit below 0.5, "no"
+  the lower limit above 0.5. **Verdict: inconclusive.** My expectation (0.15 to 0.35 not fallen) was too low.
+- Secondary: where the first strong event was a run break, the top set survived in 2 of 36 and fell in 27; where
+  it was a costed estimate below 2^128, it survived in 23 of 48 and fell in 15. By process the not-fallen share
+  runs from 0.40 (NIST 2017) to 0.56 (NGCC). Eight submissions offered a single level. 21 surviving sets have a
+  stated post-attack cost (median 2^215; five within 2^128 to 2^136).
+- What it leaves: a description. A deployer of the largest set would have kept 128 bits in something between
+  three and five of every ten strong breaks, and almost never when the break was one that was actually run.
 
 ### Attempt 5: what does a claimed security proof predict? Passed its pre-registered test, then FAILED the measurement check: NOT ESTABLISHED
 - Pre-registration: `PREREG_05_proof_claims_by_level.md`, commit 34d0220, before computation.

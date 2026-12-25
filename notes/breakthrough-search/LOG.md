@@ -185,6 +185,42 @@ proof predicts, split by the level of the break.
   proofs." It also confirmed from git that the pre-registration preceded the analysis script by 16 minutes.
   This agrees with the re-coding check. Attempt 5 stays not established. Tests 3 and 5 are not pursued for it.
 
+### Attempt 6: is the AI-era early break rate out of range for a human-era open competition? INCONCLUSIVE (not a result)
+- Pre-registration: `PREREG_06_outside_baseline.md`, commit f6016a1, with units and codebook, before any coding.
+  Analysis script committed before any coding result (bd1469a is the coding; the script is one commit earlier).
+- New data: first severe result for every first-round candidate of SHA-3 2008 (51), CAESAR 2014 (57 submissions;
+  SCREAM and iSCREAM are one) and NIST lightweight 2019 (56), by two independent passes from the organisers'
+  comment archives, mailing lists and the SHA-3 Zoo's page histories. The passes agree on "severe within 78 days"
+  for 164 of 165 rows (Cohen's kappa 0.99). The one disagreement (Lilliput-AE: a report dated day 77, public on
+  day 81 or 84) was settled by this session at NIST's comment file; seven date disagreements that do not touch
+  the 78-day code were settled by a third reader (`adjudication.csv`). `final.csv`; merge rules in
+  `analysis/competitions_final.py`.
+- Clarifications made after pass A reported and before pass B ran, both in the direction of the codebook's
+  "first public date": a date printed on a report that was not yet public does not count; a forgery that yields a
+  valid tag for an unqueried input in the claimed model is severe whatever it is called.
+- 78-day risk of a first severe result: SHA-3 20/51 (0.39), CAESAR 16/57 (0.28), lightweight 13/56 (0.23);
+  pooled 49/164 (0.30). NGCC KEM and signature candidates 54/84 (0.64).
+- Primary: risk ratio NGCC / pooled three = **2.15**. Katz interval 95% [1.62, 2.86], 99.17% [1.47, 3.15];
+  attacker-cluster bootstrap 95% [1.20, 3.21], 99.17% [0.85, 3.74]. NGCC is above each competition singly. The
+  rule needed both 99.17% intervals above 1; the clustered one is not. **Verdict: inconclusive.** My expectation
+  (yes, ratio 2 to 3, SHA-3 closest) was right about the numbers and wrong about the verdict: I did not allow for
+  how few attackers stand behind NGCC's events (17 groups for 54 first events, three of them for 35; the three
+  earlier competitions have 34 groups for 49).
+- Secondary: against SHA-3 alone 1.64 (clustered 95% 0.88-3.16), CAESAR 2.29, lightweight 2.77. SHA-3 against
+  NIST PQC 2017: 1.91 (Katz 95% 1.08-3.36; clustered 0.90-3.92). Like for like, NGCC's hash track against SHA-3:
+  13/35 against 20/51, ratio **0.95** (Katz 95% 0.55-1.64). Over the six human-era cohorts the 78-day risk runs
+  from 0.12 to 0.39 (mean 0.27, s.d. 0.10); NGCC's 0.64 is 1.64 times the highest. Run breaks only: 20/84 against
+  17/164, ratio 2.30 (clustered 95% 0.63-5.06). One-year risk: CAESAR 23/57 (0.40), NIST PQC 2017 26/73 (0.36).
+- Novelty search (`NOVELTY_06_outside_baseline.md`): no earlier cross-competition comparison under one definition,
+  and no comparison of NGCC with any competition other than NIST PQC 2017. Precedents for the framing: Bernstein,
+  "Cryptographic competitions" (ePrint 2020/1608), which defines the probability of a break within M months and
+  gives one data point (5 of 15 AES submissions within 12 months); single-competition counts for SHA-3 round 1 in
+  the SHA-3 Zoo, which match ours (21 of 51 at day 70 counting two near-generic results we exclude).
+- What it leaves, and it matters for the paper: the headline "3.1 times NIST PQC 2017" was measured against the
+  second-lowest of six human-era baselines. Against SHA-3 2008 the ratio is 1.6 and not established; for hash
+  functions, the only like-for-like comparison, there is no excess at all. NGCC's rate is still the highest of
+  seven cohorts. This goes into the paper as a qualification of the headline, not as a result.
+
 ### Reproduction of v2.4 (2026-12-26, about 04:20 IST)
 `bash analysis/run_all.sh`, run through `capped.sh -m 6G`, 37 steps including the five search analyses and the
 proof re-coding check: exit 0. Every data file and output is byte-identical to the commit; the only change is the

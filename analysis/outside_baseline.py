@@ -229,7 +229,7 @@ def main():
     res["weak_counted"], res["practical_only"] = r5, r6
     md += ["| NGCC / pooled three, weaker results counted for the three " + fmt(r5),
            "| NGCC / pooled three, run breaks only " + fmt(r6), ""]
-    und = D[(D["first_severe_date"].isin(["unknown", ""])) | D["note"].str.contains("undat", case=False, na=False)]
+    und = D[D["first_severe_date"].isin(["unknown", ""])]
     md += [f"Candidates with a severe result whose date could not be fixed to the day (counted as no event within 78 days): {len(und)}"
            + (": " + ", ".join(und["candidate"]) if len(und) else "") + ".", ""]
     with open(os.path.join(OUT, "outside_baseline.md"), "w") as f:

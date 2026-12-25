@@ -61,7 +61,7 @@ def main():
             r["note"] = (r.get("note", "") + " One submission with iSCREAM on the organiser's first-round list; counted once.").strip()
         rows.append({"competition": k[0], "candidate": k[1], **r})
     F = pd.DataFrame(rows)
-    d = (pd.to_datetime(F["first_severe_date"], errors="coerce") - pd.to_datetime(F["t0"])).dt.days
+    d = (pd.to_datetime(F["first_severe_date"], errors="coerce", format="%Y-%m-%d") - pd.to_datetime(F["t0"], format="%Y-%m-%d")).dt.days
     F["severe_within_78d"] = ["yes" if pd.notna(x) and x <= 78 else "no" for x in d]
     F.to_csv(os.path.join(DIR, "final.csv"), index=False)
     print(F.groupby("competition")["severe_within_78d"].value_counts().unstack(fill_value=0))

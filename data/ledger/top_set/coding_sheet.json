@@ -1,0 +1,3047 @@
+[
+ {
+  "scheme_id": "addsig-3wise",
+  "name": "3WISE",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "other",
+  "assumption": "Inverting a cubic element-wise (x -> x^3 over F_17) trapdoor hidden by linear maps (no standard named problem)",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 0,
+    "event_date": "2023-07-17",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/fsfGqHCgGvY",
+    "authors": "Daniel Smith-Tone",
+    "sec_before_bits": "146",
+    "sec_after_bits": "unknown",
+    "notes": "Three results: brute force 2^131 gates vs the 2^143 category floor; inverse map x^11 recoverable by interpolation; and a MinRank attack on specialised 2-tensors recovering equivalent input/output transformations (full key) for all parameter sets in <30 s (level-1 set ~1.2 s). Write-up eprint:2023/1535 (2023-10-07): 'no reparametrization would yield a secure version'."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-aimer",
+  "name": "AIMer",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "One-wayness of the dedicated AIM primitive (Mersenne power maps over GF(2^n)); BN++ MPC-in-the-Head",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "12",
+  "strong_rows": [
+   {
+    "row_index": 1,
+    "event_date": "2023-07-20",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "eprint:2023/1133",
+    "authors": "Fukang Liu, Mohammad Mahzoun, Morten Oygarden, Willi Meier",
+    "sec_before_bits": "128",
+    "sec_after_bits": "115",
+    "notes": "Fast exhaustive search on an equivalent representation of AIM: ~2^115 / 2^178 / 2^241 AIM calls vs 128/192/256 (ToSC/FSE 2024); 'AIM does not reach the security levels required'. Team replaced AIM by AIM2 (eprint:2023/1474, 2023-09-25)."
+   },
+   {
+    "row_index": 2,
+    "event_date": "2023-09-02",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/BI2ilXblNy0",
+    "authors": "Markku-Juhani O. Saarinen",
+    "sec_before_bits": "128",
+    "sec_after_bits": "112",
+    "notes": "Key-search circuit for AIM (substitute z = x^-1) is simpler than an AES key-search circuit; estimates >= 16-bit shortfall (sec_after approximate); Python model published."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-alteq",
+  "name": "ALTEQ",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "other",
+  "structure": "na",
+  "assumption": "Alternating Trilinear Form Equivalence (ATFE), GMW-style sigma protocol + Fiat-Shamir (q = 2^32 - 5)",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "6",
+  "strong_rows": [
+   {
+    "row_index": 11,
+    "event_date": "2024-02-28",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "eprint:2024/364",
+    "authors": "Lars Ran, Simona Samardjiska, Monika Trimoska",
+    "sec_before_bits": "128",
+    "sec_after_bits": "108",
+    "notes": "Algebraic (MCE-modelling, degree-3 syzygies) algorithm for ATFE 'below the estimated security levels of ALTEQ by more than 20 bits for NIST level I' (sec_after approximate), requiring re-parametrisation at all levels; Youming Qiao disputed the syzygy-count assumption (2024-03-07); no re-parametrisation before the round-2 cut."
+   },
+   {
+    "row_index": 12,
+    "event_date": "2024-09-05",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2024/1396",
+    "authors": "Lars Ran, Simona Samardjiska",
+    "sec_before_bits": "128",
+    "sec_after_bits": "68",
+    "notes": "'Bermuda triangles': weak keys with probability ~1/q = 2^-32 lose >= 60 bits at all levels (sec_after approximate); a level-I weak key recovered in 1501 s; no efficient weak-key filter. Posted to pqc-forum 2024-10-02; team considering doubling q (2024-10-08)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-biscuit",
+  "name": "Biscuit",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "PowAff2: structured quadratic systems with one multiplication per equation (MPC-in-the-Head + Fiat-Shamir)",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "6",
+  "strong_rows": [
+   {
+    "row_index": 15,
+    "event_date": "2023-07-18",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/sw8NueiNek0",
+    "authors": "Charles Bouillaguet",
+    "sec_before_bits": "160",
+    "sec_after_bits": "124",
+    "notes": "Crossbred-style guess-n/2-variables attack: initially 2^174/2^236 vs claimed 192/256 (L3/L5); refined 2023-07-24/28 with hybrid+F5 (MQEstimator) to 124.2/163.4/214.9 bits vs spec Table 11 claims 160/210/276 (all sets short; cat 1 by 4 bits vs 143 floor per team's count). Team acknowledged (Perret 2023-07-23/27) and moved to v2 parameters (2023-11-14)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-dme-sign",
+  "name": "DME-Sign",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "other",
+  "assumption": "Composition of linear layers and exponential/monomial maps over F_{q^2} ('DME' trapdoor permutation, PSS00 padding); ad hoc hardness",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 23,
+    "event_date": "2023-07-25",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/E0mMMGI5eWE",
+    "authors": "Markku-Juhani O. Saarinen",
+    "sec_before_bits": "143",
+    "sec_after_bits": "96",
+    "notes": "Setting two signature words to zero collapses most monomials (bijectivity only holds on a domain the code never checks): forgery with ~2^96 work at level 1; a second 2^96 collision forgery via the 192-bit check in the spec. Team added input validation and full-g check (2023-07-28 / 2023-08-02); no parameter change."
+   },
+   {
+    "row_index": 24,
+    "event_date": "2023-09-05",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/aoXpl4TlNh4",
+    "authors": "Pierre Briaud, Maxime Bros, Ray Perlner, Daniel Smith-Tone",
+    "sec_before_bits": "143",
+    "sec_after_bits": "unknown",
+    "notes": "Lift the public key to GF(q^2) where linear layers nearly commute with power-of-2 maps and peel layers via low-degree bilinear systems: equivalent key for the 32-bit (level-1) variant in <0.5 s; Luengo: 'our first impression is that the attack works'. Paper eprint:2024/333 (2024-02-26) practical on all DME parameters; DME-minus variant announced 2024-02-08."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-eaglesign",
+  "name": "EagleSign",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE + Module-NTRU style; Fiat-Shamir without aborts",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 25,
+    "event_date": "2023-07-17",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/zas5PLiBe6A",
+    "authors": "Mehdi Tibouchi; PoC also by Ludo N. Pulles",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "z = G(y1+c) computed without modular reduction, so E[z|c] leaks G linearly; PoC (2023-07-19) recovers G of EagleSign-3 from 100k signatures; Pulles' EagleHasFlown recovers G with 300/500 signatures (EagleSign3/5) and D with 2000. Security proof shown incorrect."
+   },
+   {
+    "row_index": 27,
+    "event_date": "2024-07-12",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2024/1137",
+    "authors": "Ludo N. Pulles, Mehdi Tibouchi",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Cryptanalysis of EagleSign (SCN 2024): a few hundred known-message signatures give full key recovery for all proposed parameters; V2 also flawed."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-eht",
+  "name": "EHTv3 and EHTv4",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "unstructured",
+  "assumption": "Approximate SVP/CVP in q-ary lattices with tiny modulus q=47 (secret C sparse, T triangular); hidden-parallelepiped resistance argued",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "2",
+  "strong_rows": [
+   {
+    "row_index": 28,
+    "event_date": "2023-07-25",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/mFl_5Rq6-RU",
+    "authors": "Eamonn Postlethwaite, Wessel van Woerden",
+    "sec_before_bits": "128",
+    "sec_after_bits": "60",
+    "notes": "EHTv3 forgery via approximate CVP: BKZ-205 suffices for level 1 (~60 bits core-SVP vs 128 claimed); 'Z-shape' small-q attack needs blocksize ~170/300/400 for L1/L3/L5. 2023-08-30: van Woerden solved the team's 80-bit challenge in <3 h."
+   },
+   {
+    "row_index": 29,
+    "event_date": "2023-07-29",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/bkJKBFq3TDY",
+    "authors": "Keegan Ryan, Adam Suhl",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Hidden-zonotope (Ducas-Nguyen) learning attack: EHTv3 category-1 key recovered and a signature forged from 500,000 signatures in ~122 core-hours; team later confirmed it also broke EHTv4-1. No ePrint found. Team revision 2023-11-26 (https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/rM7BkkoL2HE)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-emle-sig-2.0",
+  "name": "eMLE-Sig 2.0",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "other",
+  "structure": "na",
+  "assumption": "Embedded multilayer equations (eMLE) over Z[x]/(x^n-1) with layered moduli (successor of Compact-LWE)",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 31,
+    "event_date": "2023-07-20",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/zas5PLiBe6A",
+    "authors": "Mehdi Tibouchi",
+    "sec_before_bits": "145",
+    "sec_after_bits": "unknown",
+    "notes": "Statistical key-leakage attack: full level-I signing key from ~2.5 million signatures (github.com/mti/attack_emle); Liu (2023-07-21): 'Your leakage attack works.'"
+   },
+   {
+    "row_index": 32,
+    "event_date": "2023-07-23",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/zas5PLiBe6A",
+    "authors": "Lorenz Panny",
+    "sec_before_bits": "145",
+    "sec_after_bits": "unknown",
+    "notes": "Implements Tibouchi's lattice attack with G6K progressive BKZ (blocksize ~80-90): recovers 83 of the 100 level-1 KAT secret keys from public keys alone, a few single-core hours each; recovered keys verified to forge."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-enhanced-pqsigrm",
+  "name": "Enhanced pqsigRM",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "code",
+  "structure": "other",
+  "assumption": "Hash-and-sign (GPV-like) on modified Reed-Muller (U|U+V) codes; indistinguishability of the public code + leak-free signatures",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 34,
+    "event_date": "2023-07-29",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/yQ1CKOLbGng",
+    "authors": "Thomas Debris-Alazard, Pierre Loisel, Valentin Vasseur",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "No rejection sampling in the (U|U+V) decoder leaks correlations between signature bits 4096 apart; ~100k signatures recover the secret (U|U+V) structure (scripts github.com/vvasseur/pqsigRM). Full write-up eprint:2024/1134 (received 2024-07-12)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-fuleeca",
+  "name": "FuLeeca",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "code",
+  "structure": "other",
+  "assumption": "Finding low Lee-weight codewords in quasi-cyclic codes over F_p (p=65521); hash-and-sign with concentration step",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 37,
+    "event_date": "2023-07-20",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/KvIege2EbuM",
+    "authors": "Felicitas Hormann, Wessel van Woerden",
+    "sec_before_bits": "160",
+    "sec_after_bits": "111",
+    "notes": "Signatures hold over the integers and span a leaked sublattice whose shortest vectors are the secret rows; BKZ blocksize < 310 suffices for FuLeeca-I (claimed 160 bits); later quantified as 160/224/288 -> 111/155/199 bits (CRYPTO 2024 slides). Team (Patrick Karl, 2023-07-21): 'FuLeeca in its current form is susceptible'."
+   },
+   {
+    "row_index": 38,
+    "event_date": "2024-02-27",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2024/353",
+    "authors": "Felicitas Hormann, Wessel van Woerden",
+    "sec_before_bits": "160",
+    "sec_after_bits": "unknown",
+    "notes": "FuLeakage (CRYPTO 2024): learning attack on the biased concentration step gives full classical key recovery for all levels with <= 175,000 signatures in under an hour; also quantum polynomial-time key recovery via ideal structure."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-hawk",
+  "name": "HAWK",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "search module-LIP of rank 2 (smLIP) for key recovery + one-more-SVP (omSVP) for unforgeability, over power-of-two cyclotomic rings",
+  "final_status": "withdrawn",
+  "status_date": "2026-07-29",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 50,
+    "event_date": "2026-07-28",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2r2u6SbHun4",
+    "authors": "Zygimantas Straznickas, Stephen A. Weis (Anthropic; found by Claude Mythos Preview)",
+    "sec_before_bits": "150",
+    "sec_after_bits": "108",
+    "notes": "HAWK-n key recovery reduces to poly(n) exact-SVP calls in dimension n/2+1 via the Galois involution automorphism + van Gent-Pulles descent: HAWK-512 2^150 -> 2^108 and HAWK-1024 2^288 -> 2^182 gates (AGPS'20 model); HAWK-256 (challenge set, est. 2^64 -> 2^38) recovered end-to-end in a few hours on one server. Posted to pqc-forum 2026-07-28 with Anthropic blog; eprint:2026/1593 received 2026-08-03. Verified independently by Daniel Apon (2026-07-29). HAWK team withdrew 2026-07-29."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-hppc",
+  "name": "HPPC",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "hfe",
+  "assumption": "HFE-type (Dembowski-Ostrom) central map F(X)=l1(X)*l2(l1(X)) over F_{2^n}, MQ hardness assumed semi-regular",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 53,
+    "event_date": "2023-07-18",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/KRh8w03PW4E",
+    "authors": "Ward Beullens",
+    "sec_before_bits": "146",
+    "sec_after_bits": "64",
+    "notes": "Verification compares F(sig,pk) with a 128/192/256-bit hash, so chosen-message forgery by hash collision (or key-only claw finding) costs ~2^64/2^96/2^128 for levels 1/3/5. Submitter agreed and suggested mitigations; no revised spec."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-kaz-sign",
+  "name": "KAZ-SIGN",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "other",
+  "structure": "na",
+  "assumption": "'Second-order discrete logarithm' (g^(Q^x) mod N, N a product of small primes with public phi(N)); spec admits it is not a known hard problem",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 58,
+    "event_date": "2023-07-17",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2ljDcgtawFw",
+    "authors": "Daniel J. Bernstein",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Sage script universally forges a signature on any message for essentially any public key (fails ~1/256 of inputs), verified against the reference crypto_sign_open for kaz458."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-mayo",
+  "name": "MAYO",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "uov",
+  "assumption": "UOV with 'whipped' small (mini-UOV) public map; forgery = underdetermined MQ, key recovery = oil-space finding",
+  "final_status": "active",
+  "status_date": "2026-05-14",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 68,
+    "event_date": "2025-06-17",
+    "event_class": "category-drop",
+    "scope": "one-param",
+    "source": "eprint:2025/1143",
+    "authors": "Lars Ran",
+    "sec_before_bits": "143",
+    "sec_after_bits": "115",
+    "notes": "Wedge (exterior-algebra) key-recovery attack on characteristic-2 UOV: MAYO2 reduced by 28 bits (abstract) / 'deficiency of roughly 30 bits' (IR 8610 3.12, which attributes it to the ratio of quadratic forms to oil-space codimension, not whipping). sec_after approximate (143-28). Round-3 response pending (tweak deadline 2026-08-14)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-meds",
+  "name": "MEDS",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "code",
+  "structure": "other",
+  "assumption": "Matrix Code Equivalence (MCE) for rank-metric matrix codes; Fiat-Shamir on GMW-style sigma protocol",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 71,
+    "event_date": "2023-07-19",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/CtCe8WXUoXI",
+    "authors": "Markku-Juhani O. Saarinen, Ward Beullens (reported by MEDS team / Ruben Niederhagen)",
+    "sec_before_bits": "128",
+    "sec_after_bits": "89",
+    "notes": "Variant of the ALTEQ attack: verification did not check invertibility of response matrices, reducing Fiat-Shamir forgery cost to 2^89.1 / 2^105.9 for the two level-1 sets (Beullens: 'very far from a practical attack'); spec/implementation fixed 2023-07-26."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-prov",
+  "name": "PROV",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "uov",
+  "assumption": "UOV public-key indistinguishability + MQ, with provable-security (BUFF-style) design",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 80,
+    "event_date": "2024-02-19",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2024/279",
+    "authors": "River Moreira Ferreira, Ludovic Perret",
+    "sec_before_bits": "143",
+    "sec_after_bits": "unknown",
+    "notes": "Spec v1.0 sets v = Hash(3||msg) with no secret seed, so each signature reveals an oil-space vector; Pebereau's one-vector attack (eprint:2023/1131) then recovers the full key in <= 8 s for every level. Posted to pqc-forum 2024-02-20; PROV v1.1 adds the secret seed (Goubin, 2024-04-04). Not a structural flaw of UOV."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-snova",
+  "name": "SNOVA",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "uov",
+  "assumption": "UOV over a noncommutative matrix ring F_q[S] (block-structured oil space; MAYO-like whipping)",
+  "final_status": "active",
+  "status_date": "2026-05-14",
+  "n_parameter_sets_feature": "12",
+  "strong_rows": [
+   {
+    "row_index": 89,
+    "event_date": "2024-08-19",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "eprint:2024/1297",
+    "authors": "Ward Beullens",
+    "sec_before_bits": "143",
+    "sec_after_bits": "97",
+    "notes": "SNOVA implicitly uses MAYO-style whipping: forgery attacks cut the security margin by 2^8 to 2^39; for SNOVA-37-17-2 (level 1) ~1/500 keys allow universal forgery at 2^97 and ~1/143,000 keys are breakable in minutes. Team (2024-08-22) deprecated l=2,3 pending fixes; 2024-09-26 'A Note on the SNOVA Security' (eprint:2024/1517) fixes the A, B, Q matrices without size change."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-vox",
+  "name": "VOX",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "uov",
+  "assumption": "UOV + 'hat-plus' random quadratics + quotient-ring (QR) compression; UOV/MQ hardness, no proof",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 103,
+    "event_date": "2023-08-28",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/icHfTrzkfw4",
+    "authors": "Hiroki Furue, Yasuhiko Ikematsu",
+    "sec_before_bits": "134",
+    "sec_after_bits": "39",
+    "notes": "Rectangular MinRank (Beullens' Rainbow attack via the QR structure): ~2^39 / 2^42 / 2^41 operations vs claimed 134/197.7/271 bits because t+v < v+o; team's own re-estimate 2^50.8/54.8/55.3; fix adds constraint t >= o (eprint:2023/1822, 2023-11-27) with nine updated sets."
+   },
+   {
+    "row_index": 105,
+    "event_date": "2024-02-09",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2024/196",
+    "authors": "Pierre Pebereau",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Subfield attack on composite-degree QR extensions turns the direct attack into key recovery: round-1 sets I/III/V in 0.3 s / 1.35 s / 0.56 s on a laptop; several updated sets (IIIa 56.7 s, Vb 6.11 s) also practical (IACR CiC 2026)."
+   },
+   {
+    "row_index": 107,
+    "event_date": "2024-04-10",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/csrc/media/Events/2024/fifth-pqc-standardization-conference/documents/papers/practical-theoretical-cryptanalysis-vox.pdf",
+    "authors": "Hao Guo, Yi Jin, Yuansheng Pan, Xiaoou He, Boru Gong, Jintai Ding",
+    "sec_before_bits": "128",
+    "sec_after_bits": "112",
+    "notes": "'Practical and Theoretical Cryptanalysis of VOX' (5th NIST PQC conference; PQCrypto 2024): practical padded-MinRank key recovery on the nine updated sets (6/9 in <2 s, worst 7.6 h) and intermediate-field attack giving 112/69/48 bits vs 128/192/256. Event date = conference start (first-public date not verified, confidence medium). VOX team abandoned QR (FOX v1.1, 2024-05-17)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "addsig-xifrat1-sign.i",
+  "name": "Xifrat1-Sign.I",
+  "competition": "NIST-ADDSIG",
+  "type": "SIG",
+  "family": "other",
+  "structure": "na",
+  "assumption": "Random 16-element restricted commutative quasigroup with 3 mixing layers ('arcane and poorly studied' per the spec)",
+  "final_status": "eliminated",
+  "status_date": "2024-10-24",
+  "n_parameter_sets_feature": "1",
+  "strong_rows": [
+   {
+    "row_index": 109,
+    "event_date": "2023-07-17",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/9FXtBZKWueA",
+    "authors": "Lorenz Panny",
+    "sec_before_bits": "207",
+    "sec_after_bits": "unknown",
+    "notes": "Quasigroup multiplication rewrites as C + Ax + By over an abelian group (F_2^4) with commuting automorphisms, so all mixing functions are affine-linear and key recovery is linear algebra; Sage script recovers the KAT #1 secret key in about 4 minutes on 24 cores."
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-enhanced-pqsigrm",
+  "name": "Enhanced pqsigRM",
+  "competition": "KpqC",
+  "type": "SIG",
+  "family": "code",
+  "structure": "other",
+  "assumption": "hash-and-sign over modified Reed-Muller (U|U+V) codes (decoding / code-structure hiding)",
+  "final_status": "eliminated",
+  "status_date": "2023-12-07",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 135,
+    "event_date": "2023-07-29",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/yQ1CKOLbGng",
+    "authors": "Thomas Debris-Alazard, Pierre Loisel, Valentin Vasseur",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Signature leakage: without rejection sampling, signature bits 4096 apart are correlated; ~100k signatures reveal the (U|U+V) structure, then linear algebra recovers an equivalent key (scripts announced). Full paper eprint:2024/1134 (2024-07-12; ISIT 2024): equivalent secret key from 100,000 signatures at the 128-bit level. KpqC round-1 elimination 2023-12-07; also NIST ADDSIG round-1 candidate."
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-ipcc",
+  "name": "IPCC",
+  "competition": "KpqC",
+  "type": "KEM",
+  "family": "other",
+  "structure": "na",
+  "assumption": "perfect dominating set in 3-regular graphs (graph-based multivariate polynomial encryption)",
+  "final_status": "eliminated",
+  "status_date": "2023-12-07",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 110,
+    "event_date": "2022-12-23",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/g/kpqc-bulletin/c/vy0BSMg4cI4",
+    "authors": "Daniel J. Bernstein, Jolijn Cottaar, Tanja Lange",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Message recovery: ciphertext polynomials are so sparse that ~15 coefficients sum (mod p) to the plaintext; >90% success on the KAT ciphertexts of the reference implementation. IPCC team acknowledged 2023-01-08 and moved to higher-order invariant polynomials (IPCC7)."
+   },
+   {
+    "row_index": 111,
+    "event_date": "2023-10-04",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/g/kpqc-bulletin/c/gms6izhzp04",
+    "authors": "Daniel J. Bernstein, Jolijn Cottaar, Tanja Lange",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "IPCC7 secret keys recovered from public keys with a Sage script (10/10 keys partitioned into decryption-capable vertex sets); designers reported similar results. Simpler attack: A-B edges listed before A-C edges leak A. Scheme not advanced to round 2 (2023-12-07)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-layered-rollo-i",
+  "name": "Layered ROLLO-I",
+  "competition": "KpqC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "rank syndrome decoding (blockwise interleaved ideal LRPC codes)",
+  "final_status": "eliminated",
+  "status_date": "2023-12-07",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 113,
+    "event_date": "2023-09-05",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://groups.google.com/g/kpqc-bulletin/c/8nOd28f2K7k",
+    "authors": "Alex Pellegrini, Tanja Lange",
+    "sec_before_bits": "128",
+    "sec_after_bits": "84",
+    "notes": "On the 2023-05-19 version: RSD cost 93.7/105.9/114.1 bits for levels 128/192/256; attack.sage reduces any instance to a smaller ROLLO-I instance in 2-4 s and recovers the P_O and P_I parts of the private key; remaining ROLLO-I cost 84.5/95.0/99.7 bits (sec_after given for level 128). Designers responded 2023-09-22 with NMLROLLO-I."
+   },
+   {
+    "row_index": 114,
+    "event_date": "2023-10-03",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/g/kpqc-bulletin/c/8nOd28f2K7k",
+    "authors": "Alex Pellegrini, Tanja Lange",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Full message-recovery attack on NMLROLLO-I (all announced versions): ciphertext transformed into a weak McEliece ciphertext, shared secret recovered by linear algebra; 50/50 test ciphertexts per level in 2.2/3.2/6.7 s. Consolidated in IACR CiC vol.1 no.3 (2024-10-07, doi:10.62056/a6qgy11zn4) covering all four versions. Not advanced to round 2."
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-mq-sign",
+  "name": "MQ-Sign",
+  "competition": "KpqC",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "uov",
+  "assumption": "UOV with sparse / row-shifted central map (variants SS, RS, SR, RR; round 2: RR and LR)",
+  "final_status": "eliminated",
+  "status_date": "2025-01-16",
+  "n_parameter_sets_feature": "12",
+  "strong_rows": [
+   {
+    "row_index": 139,
+    "event_date": "2023-03-24",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "eprint:2023/432",
+    "authors": "Thomas Aulbach, Simona Samardjiska, Monika Trimoska",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Polynomial-time key recovery on MQ-Sign-SS and MQ-Sign-RS (sparse central map + equivalent-key structure; <7 s at level V) and a forgery on MQ-Sign-SR below the claimed level; MQ-Sign-RR (plain UOV) unaffected. Round 2 dropped the sparse variants (RR and LR only)."
+   },
+   {
+    "row_index": 141,
+    "event_date": "2024-11-20",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "eprint:2024/1891",
+    "authors": "Lars Ran, Monika Trimoska",
+    "sec_before_bits": "128",
+    "sec_after_bits": "112",
+    "notes": "MQ-Sign-LR (row-shifted central map): structured algebraic system yields preimages for d-periodic targets with 63% probability at all levels (6 s to 14 h); choosing d=v/2 reduces the security claim at every level; universal forgery in 2^112 via salt trials (bulletin 7m5TdJdgCAY, 2024-11-26). practical=yes for the restricted-message forgery. MQ-Sign not selected 2025-01-16."
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-paloma",
+  "name": "PALOMA",
+  "competition": "KpqC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "goppa",
+  "assumption": "syndrome decoding (binary separable Goppa codes, Niederreiter/McEliece-type)",
+  "final_status": "eliminated",
+  "status_date": "2025-01-16",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 120,
+    "event_date": "2024-07-19",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/g/kpqc-bulletin/c/h2A4UL9wni0",
+    "authors": "Daniel J. Bernstein, Tanja Lange",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "CCA2 session-key recovery against PALOMA as specified (and the patched software): 1 RO_G query plus O(n) decapsulation/RO_H queries; 100/100 PALOMA-128 KATs in ~30 s each (PALOMA-256 <7 min); plus partial key recovery (position of 0 in the support) and an infinite-loop timing oracle. Root cause: extended Patterson decoder returns zero vector, no weight check / re-encryption. PALOMA Ver.1.2 with new proof announced 2024-09-06."
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-peregrine",
+  "name": "Peregrine",
+  "competition": "KpqC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "ntru",
+  "assumption": "NTRU hash-and-sign (Falcon variant with centered-binomial sampler instead of Gaussian)",
+  "final_status": "eliminated",
+  "status_date": "2023-12-07",
+  "n_parameter_sets_feature": "2",
+  "strong_rows": [
+   {
+    "row_index": 143,
+    "event_date": "2023-01-06",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://groups.google.com/g/kpqc-bulletin/c/B4cFSHYcwiY",
+    "authors": "Yang Yu, Thomas Espitau, Xiuhan Lin, Moeto Suzuki, Mehdi Tibouchi, Shiduo Zhang",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Preliminary report: Peregrine signatures leak the trapdoor basis (no Falcon-style randomization); Nguyen-Regev-style statistical learning recovers the n=512 reference-implementation key from ~30,000 signatures; also notes reference code deviates from the spec (no Gram-Schmidt norm check; mu=6 instead of 26)."
+   },
+   {
+    "row_index": 144,
+    "event_date": "2023-10-20",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2023/1628",
+    "authors": "Xiuhan Lin, Moeto Suzuki, Shiduo Zhang, Thomas Espitau, Yang Yu, Mehdi Tibouchi, Masayuki Abe",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Full cryptanalysis (PKC 2024): hidden-parallelepiped learning plus Prest's decoding recovers the Peregrine-512 key in a few hours from ~25,000 signatures (reference implementation) or ~11 million (specification). Bulletin announcement 2023-10-23 (1qR4HgSLFBE). Not advanced to round 2 (2023-12-07)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-redog",
+  "name": "REDOG",
+  "competition": "KpqC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "rank syndrome decoding (LRPC/Gabidulin, two-layer rank-metric encryption)",
+  "final_status": "eliminated",
+  "status_date": "2025-01-16",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 121,
+    "event_date": "2023-08-08",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2023/1205",
+    "authors": "Tanja Lange, Alex Pellegrini, Alberto Ravagnani",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Proves REDOG is incorrect (decryption can fail), gives an efficient message-recovery attack on the implementation and shows security far below the claim; proposes two fixes (one also raising security). Full version 2023-11-15 (ICISC 2023) with updated rank-decoding estimates (bulletin dFzY_KLX58w, 2023-11-21). Designers adopted a fix (matrix space for P^-1 modified; t split into t1,t2)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "kpqc-smaug-t",
+  "name": "SMAUG-T",
+  "competition": "KpqC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE + Module-LWR with sparse ternary secrets (merger of SMAUG and TiGER; TiMER level-1 IoT set)",
+  "final_status": "selected",
+  "status_date": "2025-01-16",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 128,
+    "event_date": "2024-05-27",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "eprint:2024/824",
+    "authors": "Eunmin Lee, Joohee Lee, Yongha Son, Yuntao Wang",
+    "sec_before_bits": "144",
+    "sec_after_bits": "122",
+    "notes": "Improved Meet-LWE via ternary trees (bulletin 2024-06-14): TiMER 122 (team's Meet-LWE table 144), SMAUG-T128 147 (164), SMAUG-T192 182 (214), SMAUG-T256 231 (283) bits; authors recommend min(h_s,h_r) = 114/192/225 for TiMER/T192/T256. TiMER falls below 128, hence category-drop. SMAUG-T v4.0 (2024-10-04) increased secret Hamming weights citing this analysis."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-afs-kex",
+  "name": "AFS-KEX",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE AKE",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 154,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Impersonation and protocol-binding attacks on AFS-KEX, 200/200 at three levels with controls; no MLWE break; AI-assisted."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-bag-loong",
+  "name": "BAG-Loong",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "rank syndrome decoding",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 1125,
+    "event_date": "2026-11-23",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "authors": "Tianrui Wang, Anyu Wang, Yuxuan Li, Qicheng Teng and Bo Pang; evaluation of Theorem 3.4 and cost replay by Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "113.1",
+    "notes": "[kem-03-6] The specification's maximal-minors formula gives costs below all four targets. Severity=Critical; layer=Design; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: Estimated classical costs of 2^120.7, 2^221.8, 2^310.7 and 2^393.9 from the specification's own formula, and 2^113.1, 2^212.3, 2^299.1 and 2^386.7 with the reported refinements; no attack executed. Added in v2.2 from the tracker (after TR2's 2026-11-20 cut-off); classified by reading the record: maximal-minors cost from the specification's own formula falls below all four targets; no attack run.",
+    "tracker": {
+     "finding_id": "kem-03-6",
+     "report_url": "https://ngcc.dev/reports/kem-03/",
+     "title": "The specification's maximal-minors formula gives costs below all four targets",
+     "affected": "BAG-Loong-128, -256, -384 and -512 parameters",
+     "exploitation": "Estimated classical costs of 2^120.7, 2^221.8, 2^310.7 and 2^393.9 from the specification's own formula, and 2^113.1, 2^212.3, 2^299.1 and 2^386.7 with the reported refinements; no attack executed"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-bag-piglet",
+  "name": "BAG-Piglet",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "rank syndrome decoding",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 1126,
+    "event_date": "2026-11-23",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "authors": "Tianrui Wang, Anyu Wang, Yuxuan Li, Qicheng Teng and Bo Pang; cost replay by Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "114.6",
+    "notes": "[kem-04-3] Removing one error block puts maximal-minors key recovery below the BAG-Piglet-128 target. Severity=Critical; layer=Design; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: Estimated classical key-recovery cost of 2^118.4, or 2^114.6 with the reported refinement, against a 128-bit target; no attack executed. Added in v2.2 from the tracker (after TR2's 2026-11-20 cut-off); classified by reading the record: maximal-minors key recovery estimated at 2^118.4 against the 128-bit target; no attack run.",
+    "tracker": {
+     "finding_id": "kem-04-3",
+     "report_url": "https://ngcc.dev/reports/kem-04/",
+     "title": "Removing one error block puts maximal-minors key recovery below the BAG-Piglet-128 target",
+     "affected": "BAG-Piglet-128 parameters; BAG-Piglet-256 is within about 2 bits of its target by an unvalidated estimate and is not claimed",
+     "exploitation": "Estimated classical key-recovery cost of 2^118.4, or 2^114.6 with the reported refinement, against a 128-bit target; no attack executed"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-bike-mlthre",
+  "name": "BIKE-MLThre",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "qc-mdpc",
+  "assumption": "QC-MDPC syndrome decoding (BIKE variant)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 209,
+    "event_date": "2026-09-30",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "authors": "Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "127.9",
+    "notes": "[kem-05-2] Same-key multi-instance decoding misses BIKE-MLThre-128 and -256 targets. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "kem-05-2",
+     "report_url": "https://ngcc.dev/reports/kem-05/",
+     "title": "Same-key multi-instance decoding misses BIKE-MLThre-128 and -256 targets",
+     "affected": "BIKE-MLThre-128 and BIKE-MLThre-256",
+     "exploitation": "About 2^127.89 work after 2^69 ciphertexts, or 2^255.78 work after 2^73 ciphertexts"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-bit",
+  "name": "BIT",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE/SIS (Fiat-Shamir, bimodal triangular distribution)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 212,
+    "event_date": "2026-09-25",
+    "event_class": "break-practical",
+    "scope": "one-param",
+    "source": "https://freenode.net/article/an-ai-broke-five-of-chinas-new-crypto-candidates-in-a-day",
+    "authors": "Martin Feussner (OpenAI Codex, Daybreak Blue)",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Equivalent signing key for BiT-128 recovered from 200,000 signatures in ~139 s; AI-found, reproduced same day."
+   },
+   {
+    "row_index": 213,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Full key recovery and forgery for BIT-768 (bit-key-recovery package); AI-assisted."
+   },
+   {
+    "row_index": 214,
+    "event_date": "2026-10-17",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "authors": "Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "66",
+    "notes": "[sign-02-3] Mask-seed collisions recover an equivalent BiT-128 signing key. Severity=Critical; layer=Design; status Probable = not fully verified (AI-claimed, not human-confirmed)",
+    "tracker": {
+     "finding_id": "sign-02-3",
+     "report_url": "https://ngcc.dev/reports/sign-02/",
+     "title": "Mask-seed collisions and an offline mask-seed search recover an equivalent BiT signing key",
+     "affected": "BiT-128, BiT-256 and BiT-512 specification, reference and AVX2 implementations; seed collisions apply to BiT-128, while an offline search of the κ-bit seed against 2^80 signatures costs about 2^50.5, 2^176.9 and 2^433.6 trials at the three levels (estimated)",
+     "exploitation": "About 2^65.3 BiT-128 signatures contain a usable seed collision with probability 1/2 (0.10 at 2^64); sorting the public commitments finds it, and it gives an equivalent key in about 2^66 time and memory. With 2^80 stored signatures, enumerating the κ-bit seed against the public y_0 candidates gives s0 from a single signature in about 2^50.5, 2^176.9 and 2^433.6 trials at the three levels, with a table of 2^81 entries. Both attacks ran end to end with reduced-width seeds (16 and 24 bits for collisions at BiT-128; 12 and 16 bits for the search at all three levels), including an accepted fresh-message forgery, but not at full size"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-bra",
+  "name": "BRA",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "rank syndrome decoding (ideal codes)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 1132,
+    "event_date": "2026-11-23",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "authors": "Tianrui Wang, Anyu Wang, Yuxuan Li, Qicheng Teng and Bo Pang; exponent sensitivity, cost replay and transposition check by Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "116.0",
+    "notes": "[kem-06-8] Transposing the ideal code puts maximal-minors key recovery below the BRA targets. Severity=Critical; layer=Design; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: Estimated classical key-recovery costs of 2^116.0, 2^166.5 and 2^321.8 at the specification's ω = 2, and 2^149.9, 2^205.4 and 2^371.7 at ω = 2.807; no attack executed. Added in v2.2 from the tracker (after TR2's 2026-11-20 cut-off); classified by reading the record: maximal-minors key recovery estimated below the BRA targets in the specification's cost model; no attack run.",
+    "tracker": {
+     "finding_id": "kem-06-8",
+     "report_url": "https://ngcc.dev/reports/kem-06/",
+     "title": "Transposing the ideal code puts maximal-minors key recovery below the BRA targets",
+     "affected": "BRA-128, -256 and -512 parameters in the specification's cost model (ω = 2); BRA-256 and -512 for every ω up to 3",
+     "exploitation": "Estimated classical key-recovery costs of 2^116.0, 2^166.5 and 2^321.8 at the specification's ω = 2, and 2^149.9, 2^205.4 and 2^371.7 at ω = 2.807; no attack executed"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-cedrus-plus-c",
+  "name": "CEDRUS+C",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "hash",
+  "structure": "na",
+  "assumption": "hash-based stateless (SM3-derived primitives)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "8",
+  "strong_rows": [
+   {
+    "row_index": 1243,
+    "event_date": "2026-12-03",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "ngcc.dev tracker, snapshot 2026-12-24 (continues eprint:2026/3132)",
+    "authors": "Hugo Louiso and Jintai Ding (PQC-X), with AI assistance",
+    "sec_before_bits": "160",
+    "sec_after_bits": "35.4",
+    "notes": "[sign-03-5] The specified OTS verifier omits the zero-bit and digit-sum checks. Severity=Critical; layer=Design; human-confirmed (tracker status Confirmed, per the ngcc.dev verification process). Exploitation per tracker: From one genuine OTS signature, a geometric mean of about 2^35.4 (160s) to 2^134.7 (512f) hash trials per targeted one-time key and an expected 2^39.3 to 2^144.5, below every claimed level; landing under the signed top-layer leaf adds at most 3 to 8 bits; the forgery was not run. Added in v2.2 from the tracker (after TR2's 2026-11-20 cut-off); classified by reading the record: the specified verifier omits two checks (the submitted verifier is unaffected); same wording class as the v2.1 row 'The specified OTS verifier omits its encoding checks'.",
+    "tracker": {
+     "finding_id": "sign-03-5",
+     "report_url": "https://ngcc.dev/reports/sign-03/",
+     "title": "The specified OTS verifier omits the zero-bit and digit-sum checks",
+     "affected": "Verifiers written from Algorithm 6 or Construction 1, all eight parameter sets; the submitted verifier is unaffected",
+     "exploitation": "From one genuine OTS signature, a geometric mean of about 2^35.4 (160s) to 2^134.7 (512f) hash trials per targeted one-time key and an expected 2^39.3 to 2^144.5, below every claimed level; landing under the signed top-layer leaf adds at most 3 to 8 bits; the forgery was not run"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-cheetahkem",
+  "name": "CheetahKEM",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Ring/Module-LWE",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 266,
+    "event_date": "2026-09-27",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "128",
+    "sec_after_bits": "53.4",
+    "notes": "Sub-ring projection IND-CPA break of CheetahKEM at ~2^53.4; toy pipeline only, full key recovery not achieved; AI-assisted."
+   },
+   {
+    "row_index": 269,
+    "event_date": "2026-10-31",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "95",
+    "notes": "[kem-09-5] Natural decryption failures recover the secret key. Severity=Critical; layer=Design; status Probable = not fully verified (AI-claimed, not human-confirmed)",
+    "tracker": {
+     "finding_id": "kem-09-5",
+     "report_url": "https://ngcc.dev/reports/kem-09/",
+     "title": "Natural decryption failures recover the secret key",
+     "affected": "Cheetah128 and Cheetah256; for Cheetah384 and Cheetah512 the estimated cost of this route far exceeds the target within 2^80 queries",
+     "exploitation": "Estimated 2^63.1 decapsulation queries for Cheetah256 and 2^77.3–2^79.8 queries from about 2^95 encapsulations for Cheetah128; key recovery executed on simulated failures only"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-chinith",
+  "name": "Chinith",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "VOLE-in-the-head over SM4-based OWF",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "14",
+  "strong_rows": [
+   {
+    "row_index": 276,
+    "event_date": "2026-09-25",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://freenode.net/article/an-ai-broke-five-of-chinas-new-crypto-candidates-in-a-day",
+    "authors": "Martin Feussner (OpenAI Codex, Daybreak Blue)",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Universal forgery on all 14 Chinith parameter sets (0.011-2.66 s): both submitted implementations omit a value required in the Fiat-Shamir challenge; AI-found, reproduced same day."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-cretake",
+  "name": "CreTAKE",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "unknown",
+  "assumption": "composite lattice AKE (KEM + signature)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 308,
+    "event_date": "2026-10-17",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "authors": "Martin Feussner, with OpenAI Codex (Daybreak Blue) assistance (BiT-128 shared-sign re- covery method and code); CreTAKE signing-oracle application by Markku-Juhani O. Saarinen, with AI",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[kex-03-9] The embedded BiT-128 signing oracle enables credential recovery and impersonation. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "kex-03-9",
+     "report_url": "https://ngcc.dev/reports/kex-03/",
+     "title": "The embedded BiT signing oracle enables credential recovery and impersonation",
+     "affected": "CreTAKE-K2S-PLAC128-BiT128 (end to end); K2S-ZEN128-BiT128, S2K-BiT128-PLAC128, S2K-BiT128-ZEN128, S2S-BiT128-ePLAC128 and S2S-BiT128-eZEN128 by source (same signer, signatures exposed by the protocol); the six BiT-256 instances (K2S-PLAC256-BiT256, K2S-ZEN256-BiT256, S2K-BiT256-PLAC256, S2K-BiT256-ZEN256, S2S-BiT256-ePLAC256 and S2S-BiT256-eZEN256) by source, with an equivalent key recovered from signatures of the embedded BiT-256 copy; the six BiT-512 instances (K2S-PLAC512-BiT512, K2S-ZEN512-BiT512, S2K-BiT512-PLAC512, S2K-BiT512-ZEN512, S2S-BiT512-ePLAC512 and S2S-BiT512-eZEN512) as a Probable scope extension (leakage measured on the embedded copy, no key recovered)",
+     "exploitation": "250,000 signatures harvested through the K2S responder API, an equivalent BiT-128 key recovered from public data, and 5/5 fresh responder impersonations in which the attacker knows the honest initiator's session key; S2K and S2S impersonations were not run; at BiT-256, 1,400,000 ordinary signatures of the embedded copy gave an equivalent key and an accepted fresh-message forgery, and about 2 million signatures are estimated at BiT-512"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-cs",
+  "name": "CS",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE (Fiat-Shamir)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 312,
+    "event_date": "2026-09-21",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Kris Kwiatkowski",
+    "sec_before_bits": "128",
+    "sec_after_bits": "108.1",
+    "notes": "[sign-07-2] Verifier challenge-sign blindness enables universal forgery. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum Reclassified from break-practical in v2.2: the tracker record states a cost of about 2^108.1, so no break was run.",
+    "tracker": {
+     "finding_id": "sign-07-2",
+     "report_url": "https://ngcc.dev/reports/sign-07/",
+     "title": "Verifier challenge-sign blindness enables universal forgery",
+     "affected": "CS-128, CS-256, and CS-512",
+     "exploitation": "Approximately 2^108.08, 2^212.46, and 2^394.18 hash trials, respectively"
+    }
+   },
+   {
+    "row_index": 313,
+    "event_date": "2026-09-24",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Xianhui Lu and Yijian Liu, with AI assistance; practical completion by Martin Feussner, with OpenAI Codex (Daybreak Blue) assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[sign-07-3] Compressed signatures enable practical equivalent-key recovery and forgery. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "sign-07-3",
+     "report_url": "https://ngcc.dev/reports/sign-07/",
+     "title": "Compressed signatures enable practical equivalent-key recovery and forgery",
+     "affected": "CS-128 full compressed scheme (Confirmed); CS-256 and CS-512 (Probable scope extension, leakage measured but no key recovered); reference and optimized implementations (identical by source)",
+     "exploitation": "2.3 million ordinary signatures for the demonstrated fixed key; 65.7 aggregate CPU minutes reported; at CS-256 and CS-512 an estimated 2^32.6 and 2^31.6 signatures at most (about 2^22 at CS-256 when a stage-1 estimate drives stage 2); no recovery was run there"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-facto-dsa",
+  "name": "Facto-DSA",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "other",
+  "assumption": "cubic polynomial factorisation trapdoor",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 365,
+    "event_date": "2026-09-22",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "MingLLuo (GitHub @MingLLuo), with AI assistance disclosed by the submitter",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[sign-10-2] The public key yields a universal signing trapdoor. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "sign-10-2",
+     "report_url": "https://ngcc.dev/reports/sign-10/",
+     "title": "The public key yields a universal signing trapdoor",
+     "affected": "Standard Facto-DSA-128 parameter set",
+     "exploitation": "Seconds to recover an equivalent trapdoor, then below one second per message in the submitted experiments"
+    }
+   },
+   {
+    "row_index": 366,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Public-key-only forgery on Facto-DSA-128 (equivalent signing trapdoor from public key); 256/512 extrapolated only (out of memory); AI-assisted."
+   },
+   {
+    "row_index": 367,
+    "event_date": "2026-10-06",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "authors": "Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "96.2",
+    "notes": "[sign-10-3] Unsalted hash targets permit below-level signature transfers. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "sign-10-3",
+     "report_url": "https://ngcc.dev/reports/sign-10/",
+     "title": "Unsalted hash targets permit below-level signature transfers",
+     "affected": "Facto-DSA-128, -256 and -512 (specification and all nine submitted trees)",
+     "exploitation": "About 2^96.23, 2^248.23 and 2^488.22 target evaluations at 50% success to find two messages whose targets agree up to a scalar, followed by one signing query and a rescaled signature on the fresh message"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-flextree",
+  "name": "FlexTree",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "hash",
+  "structure": "na",
+  "assumption": "hash-based stateless (SM3-derived; PORS/HPORS)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 376,
+    "event_date": "2026-09-22",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Mikhail Kudinov",
+    "sec_before_bits": "160",
+    "sec_after_bits": "40.4",
+    "notes": "[sign-11-3] The specified OTS verifier omits its encoding checks. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "sign-11-3",
+     "report_url": "https://ngcc.dev/reports/sign-11/",
+     "title": "The specified OTS verifier omits its encoding checks",
+     "affected": "Specification-conformant verifiers, all parameter sets; submitted verifier is unaffected",
+     "exploitation": "About 2^40.4 work for a full FlexTree-160s forgery"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-loom",
+  "name": "Loom",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "hybrid KEM/signature AKE (Weaver + Shuttle)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 426,
+    "event_date": "2026-09-29",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Sun Shuzhou, with GLM-5.3 assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[kex-05-3] Shuttle signing-key leakage enables permanent responder impersonation. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "kex-05-3",
+     "report_url": "https://ngcc.dev/reports/kex-05/",
+     "title": "Shuttle signing-key leakage enables permanent responder impersonation",
+     "affected": "LoomKEX-128, LoomKEX-256, and LoomKEX-512",
+     "exploitation": "175,000/275,000/300,000 accepted handshakes for full identity-key recovery"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-loongkem",
+  "name": "LoongKEM",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "unknown",
+  "assumption": "LWE over reducible ring",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 434,
+    "event_date": "2026-09-27",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "128",
+    "sec_after_bits": "77",
+    "notes": "Reducible-ring sub-ring projection breaks IND-CPA: cost ~2^77/2^107/2^208 vs claimed 128/384/512 (sec_before/after given for the 128 set); full key recovery not claimed; AI-assisted."
+   },
+   {
+    "row_index": 436,
+    "event_date": "2026-09-29",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Tianyuan Xie, on behalf of the openHiTLS team, with GLM-5.3 assistance (corrected 2026-09- 30)",
+    "sec_before_bits": "128",
+    "sec_after_bits": "12",
+    "notes": "[kem-18-3] Public consistency equations recover Loong128, Loong256 and Loong384 shared secrets. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "kem-18-3",
+     "report_url": "https://ngcc.dev/reports/kem-18/",
+     "title": "Public consistency equations recover Loong128, Loong256 and Loong384 shared secrets",
+     "affected": "Loong128, Loong256 and Loong384; Loong512 was not evaluated",
+     "exploitation": "Practical 48-, 96- and 160-variable lattice recoveries followed by 2^12, 2^16 and 2^20 public re-encryptions"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-lynxer",
+  "name": "Lynxer",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "VOLE-in-the-head (Lynx OWF, QuickSilver)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "8",
+  "strong_rows": [
+   {
+    "row_index": 444,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Martin Feussner, with OpenAI Codex (Daybreak Blue) assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[sign-14-1] A degenerate QuickSilver witness gives universal public-key-only forgeries. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "sign-14-1",
+     "report_url": "https://ngcc.dev/reports/sign-14/",
+     "title": "A degenerate QuickSilver witness gives universal public-key-only forgeries",
+     "affected": "Lynxer-256s/f, -384s/f, and -512s/f; the 160-bit sets use different constraints",
+     "exploitation": "Comparable to one honest signature; full-size forgeries reproduced at all six affected parameter sets"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-mamba-nike",
+  "name": "MAMBA-NIKE",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "unknown",
+  "assumption": "lattice NIKE (LWQ reconciliation)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "5",
+  "strong_rows": [
+   {
+    "row_index": 453,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Zhenyu Xiong and Mingsheng Wang; deployed-API recovery by Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[kex-06-2] Static-key reconciliation allows active key recovery. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "kex-06-2",
+     "report_url": "https://ngcc.dev/reports/kex-06/",
+     "title": "Static-key reconciliation allows active key recovery",
+     "affected": "All five MAMBA-NIKE parameter sets",
+     "exploitation": "Complete static-key recovery through the deployed hashed-key responder from 213–666 session-key reveals, depending on the set; the raw-reconciliation oracle recovers MAMBA-NIKE-128 and -384 in 71 queries"
+    }
+   },
+   {
+    "row_index": 454,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Static-key recovery of MAMBA-NIKE via static-key reconciliation: 128/384 reliable, 192 ~60%; ~2^15 deployed-API query figure asserted; AI-assisted."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-niike",
+  "name": "NIIKE",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "isogeny",
+  "structure": "other",
+  "assumption": "isogeny-based NIKE",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 524,
+    "event_date": "2026-09-23",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[kex-08-1] The raw shared j-invariant is distinguishable from a uniform key. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "kex-08-1",
+     "report_url": "https://ngcc.dev/reports/kex-08/",
+     "title": "The raw shared j-invariant is distinguishable from a uniform key",
+     "affected": "NIIKE-lv128, -lv256, and -lv512 specification and reference API",
+     "exploitation": "Polynomial-time real-or-random distinguisher; no shared-key recovery"
+    }
+   },
+   {
+    "row_index": 528,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "NIIKE missing public-key validation demonstrated at lv128 and lv256; NGCC-III non-functional; AI-assisted."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-nss-hqc",
+  "name": "NSS-HQC",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "other",
+  "assumption": "syndrome decoding (HQC-type quasi-cyclic)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 535,
+    "event_date": "2026-11-01",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "authors": "Yongge Wang, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "127.6",
+    "notes": "[kem-26-6] Same-key multi-instance decoding puts NSS-HQC-128 below its target. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "kem-26-6",
+     "report_url": "https://ngcc.dev/reports/kem-26/",
+     "title": "Same-key multi-instance decoding puts NSS-HQC-128 below its target",
+     "affected": "NSS-HQC-128 under one reused encapsulation key",
+     "exploitation": "Conditional 2^127.624 bit-operation estimate after 2^77 observed honest ciphertexts; full-size decoding not executed"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-ops",
+  "name": "OPS Digital Signature Algorithm",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE/SIS (Fiat-Shamir)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 549,
+    "event_date": "2026-09-27",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "128",
+    "sec_after_bits": "39",
+    "notes": "OPS forgery via the specified sampler: completed at toy tau, real L1 cost 2^39 extrapolated; AI-assisted."
+   },
+   {
+    "row_index": 550,
+    "event_date": "2026-09-30",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Zhenyu Xiong and Mingsheng Wang, with GLM-5.3 assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "39",
+    "notes": "[sign-17-1] The specified fixed-support challenge permits public-key forgeries in 239 , 245 , and 290. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum Class changed from break-practical in v2.3 (practical-break re-read): the tracker report says a reduced-tau witness forges and that 'at the real parameters, direct enumeration gives the bounds above without requiring the full searches to be run'; the submitted implementations are unaffected.",
+    "tracker": {
+     "finding_id": "sign-17-1",
+     "report_url": "https://ngcc.dev/reports/sign-17/",
+     "title": "The specified fixed-support challenge permits public-key forgeries in 2^39, 2^45, and 2^90",
+     "affected": "Written OPS-SIG specification, all three parameter sets; submitted reference and AVX2 implementations are unaffected",
+     "exploitation": "Public-key-only forgery in about 2^39, 2^45, or 2^90 trials; no signing query"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-origami",
+  "name": "Origami",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "rainbow",
+  "assumption": "layered MQ (bilinear/Rainbow-type central map)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 557,
+    "event_date": "2026-09-24",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Hugo Louiso, Hao Guo, Peigen Li, Pierre Pébereau, Siyong Tao, and Jintai Ding",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[sign-18-5] Public variable permutation permits signature forgery. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "sign-18-5",
+     "report_url": "https://ngcc.dev/reports/sign-18/",
+     "title": "Public variable permutation permits signature forgery",
+     "affected": "Origami-128, Origami-256, Origami-384, and Origami-512; independently reproduced here on Origami-128",
+     "exploitation": "Public-key-only forgery for a chosen message, with no signing queries"
+    }
+   },
+   {
+    "row_index": 558,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Public-key-only universal forgery on Origami accepted at all parameter sets (origami-pk-forgery); AI-assisted. Independently found by humans (eprint:2026/2390)."
+   },
+   {
+    "row_index": 560,
+    "event_date": "2026-10-07",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/2390",
+    "authors": "Hugo Louiso, Hao Guo, Peigen Li, Pierre Pebereau, Siyong Tao, Jintai Ding",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Universal forgery from the public key alone: bilinear construction is a Rainbow-type scheme with exposed central map; equivalent secret key from public key; forgery at ~cost of one verification (~0.01 s at Origami-128); all four reference parameter sets; security-proof inversion assumption refuted."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-polar-kem",
+  "name": "Polar-KEM",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "unknown",
+  "assumption": "polar-code-defined lattice",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 575,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Keyless decapsulation of Polar-KEM (session key from public key and ciphertext), 10/10 across three runs; AI-assisted."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-qctm",
+  "name": "Quasi-Cyclic Twisted McEliece Key Encapsulation Mechanism",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "other",
+  "assumption": "quasi-cyclic twisted McEliece (Goppa-like twisted codes)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 580,
+    "event_date": "2026-09-30",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "authors": "Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "127.7",
+    "notes": "[kem-32-2] Same-key multi-instance decoding misses QCTM-128 and -256 targets. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "kem-32-2",
+     "report_url": "https://ngcc.dev/reports/kem-32/",
+     "title": "Same-key multi-instance decoding misses QCTM-128 and -256 targets",
+     "affected": "QCTM128 and QCTM256",
+     "exploitation": "About 2^127.66 work after 2^79 ciphertexts, or 2^255.34 work after 2^76 ciphertexts"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-qube",
+  "name": "QUBE",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "other",
+  "assumption": "syndrome decoding",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "5",
+  "strong_rows": [
+   {
+    "row_index": 605,
+    "event_date": "2026-11-01",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Yongge Wang, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "127.8",
+    "notes": "[kem-33-5] Same-key multi-instance decoding puts four QUBE sets below target. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "kem-33-5",
+     "report_url": "https://ngcc.dev/reports/kem-33/",
+     "title": "Same-key multi-instance decoding puts four QUBE sets below target",
+     "affected": "QUBE-128, -256 and -384 against NGCC targets, and specified QUBE-192 against its own 192-bit claim, under one reused encapsulation key; QUBE-512 does not cross in the checked model through 2^80 sessions",
+     "exploitation": "Conditional 2^127.846, 2^191.437, 2^255.933 and 2^383.527 bit-operation estimates; full-size decoding not executed"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-rhyme",
+  "name": "Rhyme",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module lattice (Fiat-Shamir / hash-and-sign hybrid; secret basis)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 614,
+    "event_date": "2026-10-01",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Martin Feussner, with OpenAI Codex (Daybreak Blue) assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[sign-22-4] An undersized rejection envelope permits practical secret-tail recovery and forgery. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "sign-22-4",
+     "report_url": "https://ngcc.dev/reports/sign-22/",
+     "title": "An undersized rejection envelope permits practical secret-tail recovery and forgery",
+     "affected": "A deterministic Rhyme-SHAKE completion at all four levels (128, 256, 384 and 512) using the specification's stated closed-form boundary and a central-first fixed order; the submitted SHAKE signers are excluded, and Rhyme-SM3 completions were not run",
+     "exploitation": "At most 40,000 (Rhyme-SHAKE-128), 100,000 (-256 and -384) or 120,000 (-512) chosen-message signatures, followed by seconds of regression"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-shuttle",
+  "name": "Shuttle",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "module",
+  "assumption": "Module-LWE + Module-SIS (Fiat-Shamir)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 634,
+    "event_date": "2026-09-25",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://freenode.net/article/an-ai-broke-five-of-chinas-new-crypto-candidates-in-a-day",
+    "authors": "Martin Feussner (OpenAI Codex, Daybreak Blue)",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Equivalent keys recovered for all three Shuttle parameter sets (Shuttle-512 run ~37 min); AI-found, reproduced same day."
+   },
+   {
+    "row_index": 635,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Full signing-key recovery at Shuttle-768/1536/3072 from public data; forgery accepted by unmodified verifier (shuttle-key-recovery package). Authors state all findings obtained with AI assistance (GLM-5.3 per TR2 credit)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-sigurd",
+  "name": "Sigurd",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "code",
+  "structure": "other",
+  "assumption": "regular syndrome decoding (VOLE-in-the-head)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 641,
+    "event_date": "2026-09-25",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://freenode.net/article/an-ai-broke-five-of-chinas-new-crypto-candidates-in-a-day",
+    "authors": "Martin Feussner (OpenAI Codex, Daybreak Blue)",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Sigurd signing witnesses recovered from 4-8 ordinary signatures, forgeries for all 35 tested keys across three parameter sets (<17 s); AI-found, reproduced by Saarinen same day."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-sqisign2d2",
+  "name": "SQIsign2D2",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "isogeny",
+  "structure": "other",
+  "assumption": "SQIsign2D (supersingular isogeny / quaternion)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "8",
+  "strong_rows": [
+   {
+    "row_index": 654,
+    "event_date": "2026-09-28",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Martin Feussner, with OpenAI Codex (Daybreak Blue) assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[sign-25-3] Detached compact challenge enables one-query message-retargeting forgeries. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "sign-25-3",
+     "report_url": "https://ngcc.dev/reports/sign-25/",
+     "title": "Detached compact challenge enables one-query message-retargeting forgeries",
+     "affected": "All eight compact SQIsign2D2 parameter sets; uncompressed mode is not affected by this attack",
+     "exploitation": "One signing query, followed by one public commitment reconstruction and hash per fresh-message forgery"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-sqisigntriangle",
+  "name": "SQIsignTriangle",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "isogeny",
+  "structure": "other",
+  "assumption": "SQIsign-type (supersingular isogeny / quaternion)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 660,
+    "event_date": "2026-09-26",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Tako Boris Fouotsa",
+    "sec_before_bits": "128",
+    "sec_after_bits": "64",
+    "notes": "[sign-27-3] A known signature transfers to a new message in about 2λ/2 work. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "sign-27-3",
+     "report_url": "https://ngcc.dev/reports/sign-27/",
+     "title": "A known signature transfers to a new message in about 2^(lambda/2) work",
+     "affected": "All four SQIsignTriangle parameter sets",
+     "exploitation": "About 2^64, 2^80, 2^128, or 2^256 classical hash trials; about 2^(lambda/4) generic quantum queries"
+    }
+   },
+   {
+    "row_index": 662,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Martin Feussner, with OpenAI Codex (Daybreak Blue) assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[sign-27-5] Response rescaling gives a practical fresh-message forgery. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process)",
+    "tracker": {
+     "finding_id": "sign-27-5",
+     "report_url": "https://ngcc.dev/reports/sign-27/",
+     "title": "Response rescaling gives a practical fresh-message forgery",
+     "affected": "All four submitted SQIsignTriangle parameter sets",
+     "exploitation": "One signing query for an eligible response, followed by public verifier-scale work; all 12 full-size trials forged within one second on this host"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-trike",
+  "name": "TRIKE",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "qc-mdpc",
+  "assumption": "QC-MDPC syndrome decoding (bit-flipping decoder)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "6",
+  "strong_rows": [
+   {
+    "row_index": 698,
+    "event_date": "2026-11-18",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "eprint:2026/2935",
+    "authors": "Alessandro Annechini, Alessandro Barenghi, Gerardo Pelosi",
+    "sec_before_bits": "128",
+    "sec_after_bits": "65.52",
+    "notes": "Near-codeword DFR lower bound far above 2^-lambda for all TRIKE sets (breaks IND-CCA requirement); key recovery from decoding failures at level 1 with <2^80 ciphertexts and ~2^65.52 bit operations; validated on a toy set with 2^29.5 queries."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-trine",
+  "name": "TRINE",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "other",
+  "structure": "na",
+  "assumption": "trilinear-form group action equivalence",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "6",
+  "strong_rows": [
+   {
+    "row_index": 700,
+    "event_date": "2026-10-04",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "authors": "Martin Feussner, with OpenAI Codex (Daybreak Blue) assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "94.3",
+    "notes": "[sign-30-2] The specified 128-bit round seeds permit collision-accumulation forgeries. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum Reclassified from break-practical in v2.2: the tracker record states a cost of about 2^94.3, so no break was run.",
+    "tracker": {
+     "finding_id": "sign-30-2",
+     "report_url": "https://ngcc.dev/reports/sign-30/",
+     "title": "The specified 128-bit round seeds permit collision-accumulation forgeries",
+     "affected": "TRINE-128 Balanced and TRINE-128 ShortSig specification; submitted C implementation is salted and excluded",
+     "exploitation": "At most 2^64−1 ordinary signatures and about 2^94.25 or 2^96.99 attacker cycles, below the 128-bit target; full-size execution was not run"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-triq-kem",
+  "name": "TriQ-KEM",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "other",
+  "assumption": "syndrome decoding",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 706,
+    "event_date": "2026-11-01",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Yongge Wang, with AI assistance",
+    "sec_before_bits": "128",
+    "sec_after_bits": "127.5",
+    "notes": "[kem-37-3] Same-key multi-instance decoding puts all TriQ-KEM sets below target. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "kem-37-3",
+     "report_url": "https://ngcc.dev/reports/kem-37/",
+     "title": "Same-key multi-instance decoding puts all TriQ-KEM sets below target",
+     "affected": "TriQ-KEM-128, -256, -384 and -512 under one reused encapsulation key",
+     "exploitation": "Conditional 2^127.522, 2^255.557, 2^383.352 and 2^511.537 bit-operation estimates; full-size decoding not executed"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-uvw-kem",
+  "name": "UVW Key Encapsulation Mechanism",
+  "competition": "NGCC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "other",
+  "assumption": "(U|U+V) masked code encryption",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 731,
+    "event_date": "2026-09-27",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2026/2232",
+    "authors": "Zhenyu Xiong, Mingsheng Wang",
+    "sec_before_bits": "128",
+    "sec_after_bits": "53",
+    "notes": "UVW-KEM failure-only reaction attack: 430 UVW-128 pairs recovered in simulation (~2^53 queries); 256/512 extrapolated; AI-assisted."
+   },
+   {
+    "row_index": 735,
+    "event_date": "2026-10-26",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2026/3132",
+    "authors": "Liping Wang (wanglp, NGCC PKC Forum sender) for the cubic-jet distinguishing route; syzygy key recovery and full-size decapsulation by Markku-Juhani O. Saarinen, with AI assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[kem-38-8] Cubic-jet syzygies recover UVW’s secret structure from the public key. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "kem-38-8",
+     "report_url": "https://ngcc.dev/reports/kem-38/",
+     "title": "Cubic-jet syzygies recover UVW's secret structure from the public key",
+     "affected": "UVW-KEM-128, with key recovery and decapsulation demonstrated; UVW-KEM-256, where the distinguishing step is confirmed on a submitted key but recovery was not run; UVW-KEM-512 has the same structure, but neither step was run",
+     "exploitation": "From a UVW-KEM-128 public key alone, the twin pairing, scalings and Reed–Solomon description are recovered in under a minute on 28 cores, after which every ciphertext decapsulates in about 0.4 seconds; the method is polynomial in n"
+    }
+   },
+   {
+    "row_index": 736,
+    "event_date": "2026-10-31",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "eprint:2026/2710",
+    "authors": "Yongge Wang",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Cubic-jet / hidden-curve structural key recovery on (U|U+V) masked codes; key recovery demonstrated at UVW-KEM-128; every UVW parameter set has the predicted cubic deficiency (October 2026 key recovery referenced)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "ngcc-uvw-sig",
+  "name": "UVW signature",
+  "competition": "NGCC",
+  "type": "SIG",
+  "family": "code",
+  "structure": "other",
+  "assumption": "ternary syndrome decoding, (U|U+V) generalized codes (Wave-type)",
+  "final_status": "active",
+  "status_date": "unknown",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 739,
+    "event_date": "2026-09-27",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "eprint:2026/3132",
+    "authors": "Martin Feussner, with OpenAI Codex (Daybreak Blue) assistance",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "[sign-32-3] Pair-correlated signatures recover an equivalent UVW-128 or UVW-256 signing key. Severity=Critical; layer=Design; human-confirmed (independently reproduced per ngcc.dev/TR2 verification process); disclosed on ICCS NGCC forum",
+    "tracker": {
+     "finding_id": "sign-32-3",
+     "report_url": "https://ngcc.dev/reports/sign-32/",
+     "title": "Pair-correlated signatures recover an equivalent UVW-128 or UVW-256 signing key",
+     "affected": "UVW-128, -256, and -512 specify the forced-pair sampler; practical recovery was demonstrated for UVW-128 and UVW-256",
+     "exploitation": "300 known-message signatures; public recovery and one forgery in about one minute after collection"
+    }
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-bike",
+  "name": "BIKE",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "qc-mdpc",
+  "assumption": "decisional QCSD + QCCF (with parity restriction)",
+  "final_status": "eliminated",
+  "status_date": "2025-03-11",
+  "n_parameter_sets_feature": "9",
+  "strong_rows": [
+   {
+    "row_index": 1009,
+    "event_date": "2023-05-10",
+    "event_class": "break-theoretical",
+    "scope": "one-param",
+    "source": "eprint:2023/659",
+    "authors": "Tianrui Wang, Anyu Wang, Xiaoyun Wang",
+    "sec_before_bits": "128",
+    "sec_after_bits": "119.88",
+    "notes": "CRYPTO 2023: new weak-key class (gathering property via ring isomorphism) with average DFR >= 2^-122.57 (IR8545: at least 2^-117) for BIKE level 1; multi-target CCA key recovery with estimated complexity 2^119.88 < 2^128 (extrapolated DFRs); BIKE team responded with BIKE-flip decoder (security patch; IR8545 3.2; Bernstein pqc-forum 2024-11-15)"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-cfpkm",
+  "name": "CFPKM",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "multivariate",
+  "structure": "other",
+  "assumption": "PoSSo with Noise (solving a system of noisy non-linear multivariate polynomials)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 991,
+    "event_date": "2018-01-02",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "pqc-forum:https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/t0IQjM-UhpU/m/UEU8QzVPAgAJ",
+    "authors": "Ron Steinfeld",
+    "sec_before_bits": "128",
+    "sec_after_bits": "0",
+    "notes": "Shared secret recovered from ciphertext and public key alone: rounding the component-wise product b1*b2 equals the legitimate rounding of f(s_b)*b1 w.h.p.; costs m (81/116) multiplications i.e. cheaper than honest decryption (hence 0 bits); succeeded on all 100 KATs for CFPKM128 and CFPKM182 (claimed 128/192-bit IND-CPA); no designer response found"
+   },
+   {
+    "row_index": 992,
+    "event_date": "2018-01-02",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "pqc-forum:https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/t0IQjM-UhpU/m/UEU8QzVPAgAJ",
+    "authors": "Martin R. Albrecht, Eamonn W. Postlethwaite, Fernando Virdia",
+    "sec_before_bits": "128",
+    "sec_after_bits": "0",
+    "notes": "Independent same-day attack: Key_b = MSB(f(s_b)*f(s_a)+small) while b1*b2 = f(s_a)*f(s_b)+small so the shared secret's MSBs follow from public b1 and b2; Sage script run on the CFPKM128 KATs (forwarded by NIST because the attachment was blocked)"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-compact-lwe",
+  "name": "Compact LWE",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "unstructured",
+  "assumption": "Compact-LWE (non-standard LWE variant with tiny dimension n=8; claimed hard even if CVP/SIS are easy)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "1",
+  "strong_rows": [
+   {
+    "row_index": 967,
+    "event_date": "2018-01-05",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2018/020",
+    "authors": "Haoyu Li, Renzhang Liu, Yanbin Pan, Tianyuan Xie",
+    "sec_before_bits": "192",
+    "sec_after_bits": "unknown",
+    "notes": "Ciphertext-only message recovery without the private key: find a short l' with the same (la; lpk; lpk') by BKZ on a 128-dim lattice; all ciphertexts decrypted in experiments; posted the same day as OFFICIAL COMMENT on pqc-forum (ePrint received 2018-01-05)"
+   },
+   {
+    "row_index": 968,
+    "event_date": "2018-01-05",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/Compact-LWE-official-comment.pdf",
+    "authors": "Jonathan Bootle, Mehdi Tibouchi, Keita Xagawa",
+    "sec_before_bits": "192",
+    "sec_after_bits": "unknown",
+    "notes": "Independent same-day attack: Sage script (gist xagawa/ee91d51a56bda5292235e52640f57707) decrypts ciphertexts without the secret key (10/10; ~3.4 s each); extension of the plaintext-recovery attack of eprint 2017/742 on the pre-NIST version; published at CT-RSA 2018"
+   },
+   {
+    "row_index": 970,
+    "event_date": "2018-07-08",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2018/020",
+    "authors": "Haoyu Li, Renzhang Liu, Yanbin Pan, Tianyuan Xie",
+    "sec_before_bits": "192",
+    "sec_after_bits": "unknown",
+    "notes": "Revised ePrint version adds a key-recovery attack: equivalent private keys recovered from the public key alone (orthogonal-lattice techniques) for more than 80% of random instances; date is the ePrint revision date"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-dags",
+  "name": "DAGS",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "other",
+  "assumption": "syndrome decoding of quasi-dyadic alternant (generalized Srivastava) codes over F_2^5/F_2^6 with extension degree 2",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 932,
+    "event_date": "2018-05-14",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "arxiv:1805.05429",
+    "authors": "Elise Barelli, Alain Couvreur",
+    "sec_before_bits": "128",
+    "sec_after_bits": "58",
+    "notes": "Structural key recovery on quasi-dyadic alternant codes with extension degree 2 (norm-trace code); partial brute force costs 2^70/2^80/2^58 for DAGS_1/3/5 (claimed 128/192/256); Groebner-basis version breaks DAGS_5 in ~35 s and DAGS_1 in ~20 min in Magma (fails on DAGS_3); posted to pqc-forum 2018-05-16 (also eprint:2018/456 received 2018-05-21; Asiacrypt 2018); DAGS team enlarged base fields GF(2^6)/GF(2^8) and changed DAGS_5 code parameters the same day"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-dme",
+  "name": "DME",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "multivariate",
+  "structure": "other",
+  "assumption": "inversion of the DME map (composition of secret linear maps and public matrix-exponentiation maps over F_{2^48}); no standard assumption",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 996,
+    "event_date": "2018-01-05",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "pqc-forum:https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/YiRH4tDXe_k",
+    "authors": "Ward Beullens",
+    "sec_before_bits": "256",
+    "sec_after_bits": "74",
+    "notes": "Refinement: each quadratic component has degree of regularity 3 so it is inverted by a Groebner basis once decomposed (a component of DME(3,2,24) inverted in 565 s with PolyBoRi); attack cost dominated by decomposition (~2^74 for submitted (3,2,48); 2^81 for DME(4,2,64)/(6,2,44); 2^122 for DME3(4,2,36)); decomposition step itself not implemented; Bernstein eprint 2023/1838 counts DME as broken in round 1 on this basis (taking 2^81)"
+   },
+   {
+    "row_index": 998,
+    "event_date": "2018-10-16",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "pqc-forum:https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/pR-O1CjHBtY/m/dkPKlJWrBwAJ",
+    "authors": "Ward Beullens",
+    "sec_before_bits": "256",
+    "sec_after_bits": "unknown",
+    "notes": "IND-CCA attack independent of the decomposition attack: exploits the quasi-homogeneity symmetry of the DME map plus the submitted implementation's dummy padding (3 bytes fixed to 0x01) and unhashed shared secret; ~2^24 decapsulation queries recover a shared secret in a few hours on a laptop (code DME_ATTACK.zip attached); if ss were hashed a reaction attack with 6*2^24 queries + 2^144 brute force still beats level 5; designers responded 2018-10-17 and released DME-(4,2,48) with OAEP padding on 2018-12-21 keeping their level-5 claim"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-drs",
+  "name": "DRS",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "unstructured",
+  "assumption": "Diagonal-dominant reduction (GGH/PSW-style lattice signature)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 1059,
+    "event_date": "2018-03-28",
+    "event_class": "break-theoretical",
+    "scope": "one-param",
+    "source": "eprint:2018/294",
+    "authors": "Yang Yu, Leo Ducas",
+    "sec_before_bits": "128",
+    "sec_after_bits": "80",
+    "notes": "Learning strikes again: statistical model trained on ~100,000 signatures recovers partial secret-key information; with it the first DRS parameter set falls to BKZ-138, i.e. below 80 (maybe 70) bits vs 128 claimed. Team changed key generation (DRS v2, 2018-11-30, larger dimensions); scheme not selected for round 2. Bernstein 2023/1838 counts this as broken (80)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-edon-k",
+  "name": "Edon-K",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "rank-metric decoding of Edon-K codes over F_2^128 (code is a super-code of a rank-2 LRPC code)",
+  "final_status": "withdrawn",
+  "status_date": "2018-02-20",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 935,
+    "event_date": "2018-01-05",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/Edon-K-official-comment.pdf",
+    "authors": "Matthieu Lequesne, Nicolas Sendrier, Jean-Pierre Tillich",
+    "sec_before_bits": "128",
+    "sec_after_bits": "20",
+    "notes": "Public code is a super-code of a rank-2 LRPC code with parity-check entries in <1 a/b> (a/b public); reconstruct such a parity-check matrix by linear algebra and decode the rank-6 error with the LRPC decoder: complexity <2^20 and failure prob 2^-29 for edonk128ref; Gligoroski disputed it the same day"
+   },
+   {
+    "row_index": 936,
+    "event_date": "2018-02-16",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "arxiv:1802.06157",
+    "authors": "Matthieu Lequesne, Jean-Pierre Tillich",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Full paper (arXiv v1 2018-02-16); Sage script posted to pqc-forum 2018-02-20 recovers the shared secret from the KAT public key/ciphertext within a minute for every KAT example of edonk128ref; Gligoroski withdrew Edon-K on 2018-02-20"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-emblem",
+  "name": "EMBLEM and R.EMBLEM",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "unstructured",
+  "assumption": "small-secret LWE (EMBLEM) and Ring-LWE (R.EMBLEM) with multi-bit error-blocking encoding",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 972,
+    "event_date": "2018-04-12",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/EMBLEM-and-R-EMBLEM-official-comment.pdf",
+    "authors": "Minhye Seo (EMBLEM team); estimates by Albrecht et al. Estimate-all-the-LWE-NTRU-schemes (eprint 2018/331)",
+    "sec_before_bits": "128",
+    "sec_after_bits": "76",
+    "notes": "EMBLEM team enlarged all parameter sets (EMBLEM n=770/611 -> n=1024/824/984/784; R.EMBLEM n=512 with larger q/sigma) after the SafeCrypto / Estimate-all-the-LWE-schemes estimates fell below the claimed 128 bits (Core-SVP 76 for the smallest set; Bernstein quotes estimates of 2^68.9 and 2^76 for EMBLEM-611 and in eprint 2023/1838 classifies round-1 EMBLEM as broken by about 7 bits even after generous overhead); category-drop because the estimator puts the smallest set below category 1 (no concrete attack run)"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-gemss",
+  "name": "GeMSS",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "hfe",
+  "assumption": "HFEv- (MQ + MinRank), Feistel-Patarin",
+  "final_status": "eliminated",
+  "status_date": "2022-07-05",
+  "n_parameter_sets_feature": "9",
+  "strong_rows": [
+   {
+    "row_index": 1069,
+    "event_date": "2021-12-21",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "eprint:2021/1677",
+    "authors": "John Baena, Pierre Briaud, Daniel Cabarcas, Ray Perlner, Daniel Smith-Tone, Javier Verbel",
+    "sec_before_bits": "128",
+    "sec_after_bits": "72",
+    "notes": "Support-minors attack on GeMSS128 estimated at 2^72; repairing by projection would slow signing by ~2^14 (IR 8413)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-giophantus",
+  "name": "Giophantus",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "multivariate",
+  "structure": "other",
+  "assumption": "smallest-solution problem of a non-linear indeterminate equation over R_q=Z_q[t]/(t^n-1) (indeterminate-equation cryptosystem; NTRU-like lattice structure in practice)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 986,
+    "event_date": "2018-06-11",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "pqc-forum:https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/4umpcStUJrQ/m/Ocq6xfeWAwAJ",
+    "authors": "Ward Beullens, Wouter Castryck, Frederik Vercauteren",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Sage experiments: IND-CPA distinguishing advantage 0.85-0.95 at level I (n=1201) 0.25-0.35 at level III 0.007-0.012 at level V for typical keys; for ~0.1/sqrt(n) of public keys advantage ~1 (weak keys); designers conceded 2018-07-31 that the q=2^31-1 (KAT) parameters are not IND-CPA and moved to q=467424413/973190461/1665292879 (n=1201 still key-dependent); Bernstein eprint 2023/1838 counts this as the round-1 break"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-guess-again",
+  "name": "Guess Again",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "other",
+  "structure": "na",
+  "assumption": "unknown (Shpilrain-Bessonov-Gribov-Grigoriev; security rested on statistical properties of ciphertexts)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "1",
+  "strong_rows": [
+   {
+    "row_index": 960,
+    "event_date": "2017-12-21",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/guess-again-official-comment.pdf",
+    "authors": "Lorenz Panny",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "0",
+    "notes": "Python script recovers the message from a ciphertext using only statistical properties of the ciphertext; needs neither the private nor the public key; verified on all KAT ciphertexts"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-hila5",
+  "name": "HILA5",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "lattice",
+  "structure": "ring",
+  "assumption": "Ring-LWE (n=1024; q=12289) with reconciliation and XE5 error-correcting code; IND-CPA KEM",
+  "final_status": "merged",
+  "status_date": "2018-08-04",
+  "n_parameter_sets_feature": "1",
+  "strong_rows": [
+   {
+    "row_index": 882,
+    "event_date": "2017-12-18",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2017/1214",
+    "authors": "Daniel J. Bernstein, Leon Groot Bruinderink, Tanja Lange, Lorenz Panny",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "HILA5 Pindakaas: active key-reuse (chosen-ciphertext reaction) attack extending Fluhrer's attack past HILA5's modified reconciliation and XE5 error correction; recovers the private key with <6000 queries and breaks the submission's IND-CCA KEM-DEM claim even with AES-GCM; IND-CPA untouched; posted to pqc-forum 2017-12-28; Saarinen withdrew the IND-CCA claim (spec v1.01 2018-03-22; v1.02 2018-03-31) and promised an FO variant; scheme later merged into Round5"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-himq3",
+  "name": "HiMQ-3",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "other",
+  "assumption": "MQ (layered UOV/Rainbow-like with 3 oil layers)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "2",
+  "strong_rows": [
+   {
+    "row_index": 1072,
+    "event_date": "2018-10-24",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/HiMQ-3-official-comment.pdf",
+    "authors": "Ward Beullens",
+    "sec_before_bits": "128",
+    "sec_after_bits": "110",
+    "notes": "Key-recovery via larger family of equivalent/good keys: 2^124.8 field ops for HiMQ-3(256,31,15,15,14) and 2^109.9 for HiMQ-3F(256,24,11,17,15), below level 1; designers independently found it, confirmed and proposed new parameters 2018-10-25. Bernstein 2023/1838: not clearly below AES-128 gate count."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-hk17",
+  "name": "HK17",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "other",
+  "structure": "na",
+  "assumption": "non-commutative polynomial-power key agreement over quaternions/octonions mod p (generalized symmetric decomposition)",
+  "final_status": "withdrawn",
+  "status_date": "2018-01-09",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 961,
+    "event_date": "2017-12-25",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/HK17-official-comment.pdf",
+    "authors": "Daniel J. Bernstein, Tanja Lange",
+    "sec_before_bits": "512",
+    "sec_after_bits": "64",
+    "notes": "Shared-key recovery in p+1 simple operations (about 2^8/2^16/2^32/2^64 for the four sets claimed at 2^64/2^128/2^256/2^512); exploits that F_p[oa] is a 2-dimensional commutative subalgebra so rA = x*ob*y has only 3 unknowns; Python script breaks the submitted HK17-O implementation"
+   },
+   {
+    "row_index": 963,
+    "event_date": "2017-12-27",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2017/1259",
+    "authors": "Haoyu Li, Renzhang Liu, Yanbin Pan, Tianyuan Xie",
+    "sec_before_bits": "512",
+    "sec_after_bits": "unknown",
+    "notes": "Passive attack: every octonion satisfies a quadratic so f(oA)^m = a*oA+b; solving a linear system over Z_p for a;b;c;d yields the shared key; sent as official comment 2017-12-27 (forwarded to the forum 2018-01-02); ePrint received 2017-12-31"
+   },
+   {
+    "row_index": 964,
+    "event_date": "2018-01-01",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/HK17-official-comment.pdf",
+    "authors": "Daniel J. Bernstein",
+    "sec_before_bits": "512",
+    "sec_after_bits": "0",
+    "notes": "Faster Sage script: linear algebra on monomials gives (log p)^(1+o(1)) bit operations; practically instantaneous for p around 2^64; designers withdrew 2018-01-08"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-ledacrypt",
+  "name": "LEDAcrypt (merged LEDAkem + LEDApkc)",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "qc-ldpc",
+  "assumption": "QC-LDPC code indistinguishability and decoding",
+  "final_status": "eliminated",
+  "status_date": "2020-07-22",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 889,
+    "event_date": "2020-04-20",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2020/455",
+    "authors": "Daniel Apon, Ray Perlner, Angela Robinson, Paolo Santini",
+    "sec_before_bits": "256",
+    "sec_after_bits": "97",
+    "notes": "Successor LEDAcrypt (round 2): product structure H*Q biases set positions so a modified ISD recovers weak keys; category-5 ephemeral/CPA keys: 1 in 2^47.72 keys recovered with 2^18.72 guesses = 2^49.22 AES-256 ops (multi-key effective 49.22+47.72 = 97 bits vs 256); category-5 CCA keys: 2^57.5 ops for 1 in 2^52.5 (110 bits); weak-key classes present in every parameter set (cat 1/3/5 CPA and CCA) and a continuum down to all keys; authors call it a major practical break but no end-to-end run reported in abstract; announced on pqc-forum 2020-04-21 (thread yOSfwa2BK2U); Crypto 2020. Bernstein eprint 2023/1838 counts LEDAkem as broken after round 1 on this basis. [re-pointed from nist1-ledakem to merged successor nist1-ledacrypt, 2026-12-07 review]"
+   },
+   {
+    "row_index": 893,
+    "event_date": "2020-04-20",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2020/455",
+    "authors": "Daniel Apon, Ray Perlner, Angela Robinson, Paolo Santini",
+    "sec_before_bits": "256",
+    "sec_after_bits": "110",
+    "notes": "Successor LEDAcrypt (round 2) PKC/long-term (IND-CCA) keys: 2^57.5 AES-256 ops recover 1 in 2^52.5 of category-5 keys (multi-key effective about 110 bits vs 256); CPA keys 97 bits; weak keys exist in every parameter set; see nist1-ledakem row. Bernstein eprint 2023/1838 counts LEDApkc as broken after round 1 on this basis. [re-pointed from nist1-ledapkc to merged successor nist1-ledacrypt, 2026-12-07 review]"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-ledapkc",
+  "name": "LEDApkc",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "qc-ldpc",
+  "assumption": "codeword decoding of QC-LDPC codes (McEliece form with Kobara-Imai gamma conversion)",
+  "final_status": "merged",
+  "status_date": "2018-11-15",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 891,
+    "event_date": "2018-02-07",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "eprint:2018/140",
+    "authors": "Tomas Fabsic, Viliam Hromada, Pavol Zajac",
+    "sec_before_bits": "128",
+    "sec_after_bits": "99",
+    "notes": "Reaction attack: decoding-failure statistics over about 10^4/DFR decryptions leak the secret masking matrix Q; candidates for G then Stern ISD recover H (full key); complexity below 2^99 for a 128-bit n0=2 parameter set; experiments only with DFR-inflated parameters; team (2018-02-09) disputes applicability to n0>2 and at design DFR; LEDA team later added DFR-bounded (<=2^-64) long-term-key parameters (official comment 2018-10-01; LEDAcrypt)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-lepton",
+  "name": "Lepton",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "other",
+  "assumption": "Ring-LPN (exact-weight variant Ring-CLPN) over F_2[x]/(irreducible trinomial); BCH+repetition ECC",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 947,
+    "event_date": "2017-12-29",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/Lepton-official-comment.pdf",
+    "authors": "Philippe Gaborit",
+    "sec_before_bits": "128",
+    "sec_after_bits": "63",
+    "notes": "Ring-CLPN instance rewritten as syndrome decoding H=(I 0 A;0 I B) with sublinear error weight t=mu*n: Canto Torres-Sendrier ISD costs 2^(1.75t) i.e. 2^35-2^70 for the proposed t=20..40 (claimed 128-262) or 2^(2t) attacking key/message directly (factor ~3 loss); mailed to pqc-forum 2017-12-29 and reposted as official comment 2018-02-10; Lepton team conceded 2018-01-03 (O(n^3)2^{1.75k}); adjusted table at NIST April 2018 workshop gives e.g. Light II 128->63 bits and proposes 2-4x larger n (Moderate I n=32767 for 128 bits)"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-mqdss",
+  "name": "MQDSS",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "other",
+  "assumption": "MQ (random quadratic systems), 5-pass ID scheme + Fiat-Shamir",
+  "final_status": "eliminated",
+  "status_date": "2020-07-22",
+  "n_parameter_sets_feature": "2",
+  "strong_rows": [
+   {
+    "row_index": 1070,
+    "event_date": "2019-08-05",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-2/official-comments/MQDSS-round2-official-comment.pdf",
+    "authors": "Daniel Kales, Greg Zaverucha",
+    "sec_before_bits": "128",
+    "sec_after_bits": "95",
+    "notes": "Forgery attacks on MQDSSv2.0: L1 forgery in ~2^95 hash calls (verified on 40-round reduced instance with 2^29 calls); proof not tight enough to exclude it. Team needed ~40% more rounds / 50% larger signatures, then eliminated 2020-07-22. Full paper eprint:2020/837 (2020-07-12). Round-1 MQDSS (double rounds) not broken (Bernstein 2023/1838)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-picnic",
+  "name": "Picnic",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "symmetric",
+  "structure": "na",
+  "assumption": "LowMC single-plaintext key recovery + ROM (MPC-in-the-head ZK proof)",
+  "final_status": "eliminated",
+  "status_date": "2022-07-05",
+  "n_parameter_sets_feature": "6",
+  "strong_rows": [
+   {
+    "row_index": 1085,
+    "event_date": "2018-12-05",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/Picnic-official-comment.pdf",
+    "authors": "Itai Dinur, Niv Nadler",
+    "sec_before_bits": "128",
+    "sec_after_bits": "64",
+    "notes": "Multi-target attack on Picnic/ZKB++: key recovery in ~2^(k-7)/S given S signatures (e.g. 2^64 work with 2^57 signatures, within NIST's 2^64-signature allowance). Reported to the team before 2018-12-05 (salt added in updated spec), ePrint eprint:2018/1212 on 2018-12-19. Bernstein 2023/1838 counts round-1 Picnic as broken (64)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-pqsigrm",
+  "name": "pqsigRM",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "code",
+  "structure": "other",
+  "assumption": "Decoding / key recovery for disguised punctured Reed-Muller codes (Sidelnikov-like hash-and-sign)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 1090,
+    "event_date": "2018-01-10",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/pqsigRM-official-comment.pdf",
+    "authors": "Ray Perlner, Jacob Alperin-Sheriff",
+    "sec_before_bits": "128",
+    "sec_after_bits": "70",
+    "notes": "Key-only reconstruction of the permuted Reed-Muller code (ISD for minimum-weight words then Minder-Shokrollahi / Chizhov-Borodin); crude estimates ~2^70 for the 128/192-bit sets and ~2^100 for the 256-bit set."
+   },
+   {
+    "row_index": 1091,
+    "event_date": "2018-03-09",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/pqsigRM-official-comment.pdf",
+    "authors": "Ray Perlner, Jacob Alperin-Sheriff, Dustin Moody",
+    "sec_before_bits": "192",
+    "sec_after_bits": "unknown",
+    "notes": "Equivalent private key recovered in seconds for the 192-bit set (Sage implementation attached), expected similarly for 128-bit; punctured columns located from the public code's intersection with its dual, then Chizhov-Borodin. Team modified the scheme (2018-04-11 / 2018-06-04); not selected for round 2. Bernstein 2023/1838: broken round 1 (demo)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-qtesla",
+  "name": "qTESLA",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "lattice",
+  "structure": "ring",
+  "assumption": "Ring-LWE (Fiat-Shamir with aborts; Bai-Galbraith)",
+  "final_status": "eliminated",
+  "status_date": "2020-07-22",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 1055,
+    "event_date": "2019-04-14",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-2/official-comments/qTESLA-round2-official-comment.pdf",
+    "authors": "Vadim Lyubashevsky, Peter Schwabe",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Complete break of the round-2 'hint' variants (qTESLA-*-s): signatures for arbitrary messages produced without the secret key, faster than honest signing; attack code released. Parameter sets retracted 2019-08-20. Round-1 qTESLA not affected (Bernstein 2023/1838). Scope changed from variant to some-params in v2.3 (recall census, notes/recall-audit-2026-12-25/CENSUS_RESULTS.md): NIST IR 8309 sec. 3.26 says the round-2 submission 'specified 12 different parameter sets (q-TESLA-*, q-TESLA-*-s, and q-TESLA-p-*)', so the five broken -s sets were submitted parameter sets; the team removed them from the package on 2019-04-26."
+   },
+   {
+    "row_index": 1056,
+    "event_date": "2019-08-20",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-2/official-comments/qTESLA-round2-official-comment.pdf",
+    "authors": "Vadim Lyubashevsky, Peter Schwabe",
+    "sec_before_bits": "95",
+    "sec_after_bits": "50",
+    "notes": "Heuristic round-2 sets (qTESLA-I/II/III/V/V-size) gave no justification of their SIS hardness; team confirmed a security gap and dropped all heuristic sets on 2019-08-20, keeping only qTESLA-p-I/p-III. Weaker class chosen: no concrete bit count published. Reclassified from structural-flaw and dated at the team's confirmation in v2.3 (recall census, notes/recall-audit-2026-12-25/CENSUS_RESULTS.md): a bit count was published. The team's slides at the second NIST conference (2019-08-23) say 'R-SIS hardness was too low for round 2 heuristic parameters' and give SIS hardness 50 / 71 / 95 for qTESLA-I / II / III against targets of 95 / 128 / 160. Not run."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-racoss",
+  "name": "RaCoSS",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "code",
+  "structure": "other",
+  "assumption": "Syndrome decoding over random linear codes (Fiat-Shamir-like)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "1",
+  "strong_rows": [
+   {
+    "row_index": 1100,
+    "event_date": "2017-12-23",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/RaCoSS-official-comment.pdf",
+    "authors": "Andreas Huelsing, Daniel J. Bernstein, Lorenz Panny, Tanja Lange",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Design-level forgery: the 2400-bit weight-3 challenge space has only ~2^31 elements (second-preimage on the internal hash) and valid signatures can be computed from the public key alone (Lange); Chernoff weight bound far too loose. Bernstein 2023/1838 reports one attack 'done overnight'; team announced larger parameters (RaCoSS-R, Jul 2018)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-rainbow",
+  "name": "Rainbow",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "multivariate",
+  "structure": "rainbow",
+  "assumption": "MQ + MinRank (layered UOV)",
+  "final_status": "eliminated",
+  "status_date": "2022-07-05",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 1061,
+    "event_date": "2020-06-11",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "eprint:2020/702",
+    "authors": "Ray Perlner, Daniel Smith-Tone",
+    "sec_before_bits": "128",
+    "sec_after_bits": "125",
+    "notes": "Rainbow Band Separation is better than we thought: tighter analysis shows level I/III/V sets fall 3/6/10 bits short of claimed levels; Rainbow team posted a parameter update 2020-06-22 (used for round 3)."
+   },
+   {
+    "row_index": 1064,
+    "event_date": "2022-02-25",
+    "event_class": "break-practical",
+    "scope": "some-params",
+    "source": "eprint:2022/214",
+    "authors": "Ward Beullens",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Breaking Rainbow takes a weekend on a laptop: private key of round-2 SL1 parameters recovered in 53 h on average on a laptop; round-3 SL1 only 2^8 costlier; NIST did not advance Rainbow (2022-07-05). Bernstein 2023/1838: broken later (demo)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-ranksign",
+  "name": "RankSign",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "Rank syndrome decoding with augmented LRPC codes",
+  "final_status": "withdrawn",
+  "status_date": "2018-04-03",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 1092,
+    "event_date": "2018-04-03",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2018/339",
+    "authors": "Thomas Debris-Alazard, Jean-Pierre Tillich",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Algebraic attack exploiting very-low-rank codewords in the augmented LRPC codes breaks every RankSign parameter set (core step 20.12 s for the smallest set per the paper's Table 1 as cited by Bernstein 2023/1838). First public: submitters' withdrawal mail 2018-04-03; ePrint received 2018-04-16 (arXiv 1804.02556)."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-rlce-kem",
+  "name": "RLCE-KEM",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rs-like",
+  "assumption": "random linear code encryption: GRS code with w randomly mixed-in columns (heuristic appeal to decoding random codes)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 944,
+    "event_date": "2018-04-10",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "arxiv:1805.11489",
+    "authors": "Alain Couvreur, Matthieu Lequesne, Jean-Pierre Tillich",
+    "sec_before_bits": "128",
+    "sec_after_bits": "42",
+    "notes": "Polynomial-time key recovery for all short-key sets with w<n-k (ID 1/3/5 = RLCE_KEM_128A/192A/256A) via a filtration / square-code distinguisher exploiting an inaccurate dimension formula (31) in the spec; O(w n^2 k^2) ~ 2^42 for the smallest set per Bernstein eprint 2023/1838; announced at the PQCrypto 2018 rump session and confirmed by Wang on pqc-forum 2018-04-10; arXiv v1 2018-05-29 (PQCrypto 2019); w=n-k sets (ID 0/2/4) unaffected; no parameter change posted"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-rollo",
+  "name": "ROLLO (merged LAKE + LOCKER + Ouroboros-R)",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "Ideal LRPC / rank syndrome decoding",
+  "final_status": "eliminated",
+  "status_date": "2020-07-22",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 898,
+    "event_date": "2019-10-02",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "arxiv:1910.00810",
+    "authors": "Magali Bardet, Pierre Briaud, Maxime Bros, Philippe Gaborit, Vincent Neiger, Olivier Ruatta, Jean-Pierre Tillich",
+    "sec_before_bits": "128",
+    "sec_after_bits": "117",
+    "notes": "Successor ROLLO-I (ex-LAKE) round-2 params: Groebner-basis algebraic attack on rank syndrome decoding (augmented Ourivski-Johansson modelling; solving degree r..r+2): ROLLO-I-128/192/256 -> 117/144/197 bits vs claimed 128/192/256 (combinatorial attack was the previous basis); teams posted on pqc-forum 2019-10-04 that impact was still being assessed (memory-heavy; no quantum speed-up); Eurocrypt 2020 (also eprint 2019/1446); superseded by arxiv:2002.08322. [re-pointed from nist1-lake to merged successor nist1-rollo, 2026-12-07 review]"
+   },
+   {
+    "row_index": 916,
+    "event_date": "2019-10-02",
+    "event_class": "break-theoretical",
+    "scope": "some-params",
+    "source": "arxiv:1910.00810",
+    "authors": "Magali Bardet, Pierre Briaud, Maxime Bros, Philippe Gaborit, Vincent Neiger, Olivier Ruatta, Jean-Pierre Tillich",
+    "sec_before_bits": "128",
+    "sec_after_bits": "119",
+    "notes": "Successor ROLLO-III (ex-Ouroboros-R) round-2 params: Groebner-basis algebraic attack gives ROLLO-III-128/192/256 -> 119/148/200 bits vs claimed 128/192/256; Eurocrypt 2020; superseded by arxiv:2002.08322. [re-pointed from nist1-ouroboros-r to merged successor nist1-rollo, 2026-12-07 review]"
+   },
+   {
+    "row_index": 900,
+    "event_date": "2020-02-14",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "arxiv:2002.08322",
+    "authors": "Magali Bardet, Maxime Bros, Daniel Cabarcas, Philippe Gaborit, Ray Perlner, Daniel Smith-Tone, Jean-Pierre Tillich, Javier Verbel",
+    "sec_before_bits": "128",
+    "sec_after_bits": "70",
+    "notes": "Successor ROLLO-I round-2 params: improved algebraic attack (MaxMinors modelling; overdetermined case solved by linear algebra without Groebner bases): ROLLO-I-128/192/256 -> 70/86/158 bits (previous 117/144/197); nist:IR8309: category-5 ROLLO-I reduced to category 1; teams announced parameter change on pqc-forum 2020-03-12; Asiacrypt 2020. Bernstein eprint 2023/1838 takes this (2^71 for ROLLO-I-128) as also breaking the smaller round-1 LAKE set. [re-pointed from nist1-lake to merged successor nist1-rollo, 2026-12-07 review]"
+   },
+   {
+    "row_index": 910,
+    "event_date": "2020-02-14",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "arxiv:2002.08322",
+    "authors": "Magali Bardet, Maxime Bros, Daniel Cabarcas, Philippe Gaborit, Ray Perlner, Daniel Smith-Tone, Jean-Pierre Tillich, Javier Verbel",
+    "sec_before_bits": "128",
+    "sec_after_bits": "93",
+    "notes": "Successor ROLLO-II round-2 params: improved algebraic attack: ROLLO-II-128/192/256 -> 93/111/170 bits (previous 134/164/217); nist:IR8309: all ROLLO-II levels below 128 bits; Asiacrypt 2020. Bernstein eprint 2023/1838 takes the 2^93 figure as also breaking the smaller round-1 LOCKER set. [re-pointed from nist1-locker to merged successor nist1-rollo, 2026-12-07 review]"
+   },
+   {
+    "row_index": 917,
+    "event_date": "2020-02-14",
+    "event_class": "category-drop",
+    "scope": "some-params",
+    "source": "arxiv:2002.08322",
+    "authors": "Magali Bardet, Maxime Bros, Daniel Cabarcas, Philippe Gaborit, Ray Perlner, Daniel Smith-Tone, Jean-Pierre Tillich, Javier Verbel",
+    "sec_before_bits": "128",
+    "sec_after_bits": "70",
+    "notes": "Successor ROLLO-III round-2 params: improved algebraic attack: ROLLO-III-128/192/256 -> 70/88/138 bits (previous 119/148/200); nist:IR8309: all ROLLO-III levels below 128 bits; ROLLO-III was then dropped rather than re-parameterised. Bernstein eprint 2023/1838 takes the 2^70 figure as also breaking the smaller round-1 Ouroboros-R set. [re-pointed from nist1-ouroboros-r to merged successor nist1-rollo, 2026-12-07 review]"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-rqc",
+  "name": "RQC",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "code",
+  "structure": "rank",
+  "assumption": "decisional ideal rank syndrome decoding (IRSD) with a public Gabidulin code; zero DFR",
+  "final_status": "eliminated",
+  "status_date": "2020-07-22",
+  "n_parameter_sets_feature": "3",
+  "strong_rows": [
+   {
+    "row_index": 922,
+    "event_date": "2019-10-02",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "arxiv:1910.00810",
+    "authors": "Magali Bardet, Pierre Briaud, Maxime Bros, Philippe Gaborit, Vincent Neiger, Olivier Ruatta, Jean-Pierre Tillich",
+    "sec_before_bits": "128",
+    "sec_after_bits": "123",
+    "notes": "Round-2 RQC params: Groebner-basis algebraic attack on rank syndrome decoding: RQC-I/II/III -> 123/156/213 bits vs claimed 128/192/256; teams posted 2019-10-04 that impact was being assessed; Eurocrypt 2020; superseded by arxiv:2002.08322."
+   },
+   {
+    "row_index": 923,
+    "event_date": "2020-02-14",
+    "event_class": "category-drop",
+    "scope": "all-params",
+    "source": "arxiv:2002.08322",
+    "authors": "Magali Bardet, Maxime Bros, Daniel Cabarcas, Philippe Gaborit, Ray Perlner, Daniel Smith-Tone, Jean-Pierre Tillich, Javier Verbel",
+    "sec_before_bits": "128",
+    "sec_after_bits": "77",
+    "notes": "Round-2 RQC params: improved algebraic attack (key attack on the [2n,n] code): RQC-I/II/III -> 77/101/144 bits (previous 123/156/214); nist:IR8309: all RQC levels below 128 bits (near-complete break); Asiacrypt 2020. Bernstein eprint 2023/1838 takes the 2^77 figure as also breaking the similar round-1 RQC-I set."
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-rvb",
+  "name": "RVB",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "other",
+  "structure": "na",
+  "assumption": "unknown (Roellgen-Brands real-number/chaotic-map construction; secret recoverable by LLL)",
+  "final_status": "withdrawn",
+  "status_date": "2018-01-08",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 965,
+    "event_date": "2017-12-25",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/RVB-official-comment.pdf",
+    "authors": "Lorenz Panny",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "0",
+    "notes": "Sage script computes the secret key from the public key for all KATs: algorithm of arXiv cs/0411030 plus LLL to find k with a+kb close to an integer; designers confirmed and withdrew 2018-01-05"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-sike",
+  "name": "SIKE",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "isogeny",
+  "structure": "sidh",
+  "assumption": "SIDH / computational supersingular isogeny (CSSI) with torsion-point images",
+  "final_status": "eliminated",
+  "status_date": "2025-03-11",
+  "n_parameter_sets_feature": "4",
+  "strong_rows": [
+   {
+    "row_index": 953,
+    "event_date": "2022-07-30",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2022/975",
+    "authors": "Wouter Castryck, Thomas Decru",
+    "sec_before_bits": "128",
+    "sec_after_bits": "0",
+    "notes": "Key recovery from the SIDH/SIKE public key via Kani's reducibility criterion on torsion-point images; heuristic polynomial time given known endomorphism ring of the starting curve; Magma code recovered a SIKEp434 (category 1) key in about 1 hour on one core (about 10 minutes in the revised paper); pqc-forum post 2022-07-31 reports about 20h37m single-core for SIKEp751; sec_before = category-1 claim of SIKEp434"
+   },
+   {
+    "row_index": 956,
+    "event_date": "2025-03-11",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "nist:IR8545",
+    "authors": "NIST PQC team",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "IR 8545 sec 3.4: 'SIKE is an insecure KEM and it has been eliminated from the NIST PQC project' citing Castryck-Decru; Maino et al.; Robert and the SIKE team's acknowledgement (foreword/postscript PDF created 2022-09-15)"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-srtpi",
+  "name": "SRTPI",
+  "competition": "NIST-PQC",
+  "type": "KEM",
+  "family": "multivariate",
+  "structure": "other",
+  "assumption": "public key equivalent to a set of MQ public keys but decryption is affine (Peretz-Granot)",
+  "final_status": "withdrawn",
+  "status_date": "2018-01-09",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 966,
+    "event_date": "2018-01-04",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/SRTPI-official-comment.pdf",
+    "authors": "Bo-Yin Yang, Daniel J. Bernstein, Tanja Lange",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "0",
+    "notes": "CPA break: decryption is affine so plaintext = M*ciphertext + v; 401 encryptions of zero plus encryptions of 192 unit vectors recover M and v by linear algebra; C code decrypts in 10 microseconds after 0.18 s key analysis; TPSig signature forged under KMA; designers withdrew 2018-01-08"
+   }
+  ]
+ },
+ {
+  "scheme_id": "nist1-walnutdsa",
+  "name": "WalnutDSA",
+  "competition": "NIST-PQC",
+  "type": "SIG",
+  "family": "braid",
+  "structure": "na",
+  "assumption": "E-Multiplication / cloaked conjugacy search in braid groups (REM problem)",
+  "final_status": "eliminated",
+  "status_date": "2019-01-30",
+  "n_parameter_sets_feature": "unknown",
+  "strong_rows": [
+   {
+    "row_index": 1096,
+    "event_date": "2018-02-01",
+    "event_class": "break-theoretical",
+    "scope": "all-params",
+    "source": "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/round-1/official-comments/WalnutDSA-official-comment.pdf",
+    "authors": "Ward Beullens",
+    "sec_before_bits": "128",
+    "sec_after_bits": "35",
+    "notes": "Matrix part of P(E(H(m))) spans only a 14-dimensional space, so collisions breaking EUF-CMA cost ~2^35 (128-bit set) and ~2^56 (256-bit set); confirmed by designers, who proposed new parameters (N=11, q=M31/M61 or N=10) on 2018-04-04."
+   },
+   {
+    "row_index": 1097,
+    "event_date": "2018-04-04",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2018/318",
+    "authors": "Ward Beullens, Simon R. Blackburn",
+    "sec_before_bits": "128",
+    "sec_after_bits": "unknown",
+    "notes": "Practical attacks against the Walnut digital signature scheme: forge signatures or compute equivalent secret keys in under a second (128-bit) / under a minute (256-bit) for the submitted parameters. Bernstein 2023/1838: broken round 1 (demo)."
+   },
+   {
+    "row_index": 1098,
+    "event_date": "2018-05-01",
+    "event_class": "break-practical",
+    "scope": "all-params",
+    "source": "eprint:2018/393",
+    "authors": "Matvei Kotov, Anton Menshov, Alexander Ushakov",
+    "sec_before_bits": "unknown",
+    "sec_after_bits": "unknown",
+    "notes": "Heuristic attack recovering a substitute private key by stripping cloaking elements and solving conjugacy equations; independent of the base field; announced to pqc-forum 2018-05-04. Designers responded 2018-05-23 by adding concealed cloaking elements; scheme not selected for round 2 (2019-01-30)."
+   }
+  ]
+ }
+]

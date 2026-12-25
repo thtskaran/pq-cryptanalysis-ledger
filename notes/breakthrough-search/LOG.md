@@ -45,7 +45,26 @@ included, in the order made.
 
 ## Attempts
 
-(none yet)
+### Attempt 1: level of the AI-era excess. INCONCLUSIVE (not a result)
+- Pre-registration: `PREREG_01_level_of_ai_era_excess.md`, commit cc6b9df, before any computation.
+- Run: `analysis/level_of_excess.py` on the v2.3 ledger (1e90b07); output `analysis/out/level_of_excess.md`.
+- Primary (design-level share of first severe events within 78 days, NGCC minus the three earlier processes,
+  attacker-cluster bootstrap, 20,000 replicates):
+  - coding C1: 36/54 against 16/32, difference +0.167, 95% [-0.116, +0.427], 99% [-0.205, +0.509];
+  - coding S: 34/54 against 10/32, difference +0.317, 95% [+0.033, +0.562], 99% [-0.052, +0.629].
+  - The rule needed the 99% interval above 0 under both codings. It is above 0 under neither. **Verdict:
+    inconclusive.** My recorded expectation (difference positive) matched in sign only.
+- Secondary, descriptive, and not confirmable on these data because I have now seen them:
+  - 78-day risk of any design-level severe row, NGCC against NIST 2017: 4.6x under C1 (clustered 2.0-13.4),
+    11.3x under S (39/84 against 3/73; clustered 4.1-39.6). Of any assumption-level row: 2.3x under C1
+    (0.8-7.0), 1.8x under S (25/84 against 12/73; 0.8-4.0).
+  - Practical breaks, coding S: assumption-level 7/84 against 8/73 (0.76x); design-level 15/84 against 2/73.
+  - Against the 2023 additional signatures the assumption-level ratio is about 1 under every definition.
+  - The pooled earlier group hid a difference between its parts: under S the design share is 3/15 in NIST 2017
+    and 6/15 in the 2023 signatures. Testing NGCC against NIST 2017 alone now would be choosing the comparison
+    after seeing it; it is not done.
+- What it leaves: a description worth one paragraph in the paper, labelled as having failed its pre-registered
+  test. No claim.
 
 ## Waiting for me (Karan)
 

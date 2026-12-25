@@ -100,7 +100,7 @@ proof predicts, split by the level of the break.
 - Pre-registration: `PREREG_04_top_parameter_set.md`, commit 34d0220; sheet and codebook committed before coding.
 - Two independent coding passes over 92 candidates; pass A started 2026-12-25.
 
-### Attempt 5: what does a claimed security proof predict? PASSES ITS PRE-REGISTERED TEST (tests 2 to 5 still open)
+### Attempt 5: what does a claimed security proof predict? Passed its pre-registered test, then FAILED the measurement check: NOT ESTABLISHED
 - Pre-registration: `PREREG_05_proof_claims_by_level.md`, commit 34d0220, before computation.
 - Run: `analysis/proof_by_level.py`; output `analysis/out/proof_by_level.md`.
 - Primary (hazard ratio of a claimed full proof for the first core event, stratified by process, with type;
@@ -138,8 +138,24 @@ proof predicts, split by the level of the break.
   cited-by list was not available. The search also turned up a competitor not in the project's notes: Potvin,
   "How Long Encryption Lasts", Zenodo, 14 December 2026, a pre-registered Kaplan-Meier analysis of 67 deployed
   primitives; it has no proof covariate, but it matters for any "first survival analysis" wording in the paper.
-- Still to do: pipeline reproduction (test 3); a blind re-coding of the proof feature and an adversarial check by
-  a fresh agent, both running (test 4); the importance paragraph (test 5).
+- **Blind re-coding of the proof feature (done 2026-12-26): the feature is not reliable.** Protocol
+  `data/ledger/proof_recode/PROTOCOL.md`, written and committed (8b97c24) before the re-coding, set the bar:
+  kappa below 0.6, or disagreement related to the outcome, and attempt 5 is not established. A fresh coder read
+  the submitted specifications of 64 sampled candidates without the ledger. Result
+  (`analysis/out/proof_recode_check.md`): agreement on yes against partial-or-no **0.72, Cohen's kappa 0.40**; on the
+  three codes 0.64, kappa 0.30. Disagreement is not related to having a core event (Fisher p = 1.0), and the
+  association is there under either coding (hazard ratio 0.34 with the feature file, 0.27 with the second coder's
+  values substituted for the 64; in the 64 alone 0.52 and 0.17). But the bar was on reliability, and it is not met.
+  **Attempt 5 is logged as not established.**
+- Why the two coders differ: the feature's definition mixes two things. One is whether the specification states a
+  security theorem for the full scheme. The other is whether the assumption the theorem rests on is a standard
+  problem or one the submission introduces ("partial" covers a new assumption of the submission's own). Ten of
+  the 18 disagreements turn on that second clause (HAWK, Biscuit, Lynxer, Facto-DSA, LoongKEM and others have full
+  theorems under assumptions of their own). The rest turn on how much of a cited or sketched proof counts. With
+  the second clause inside the exposure, "fewer core breaks among proof-claimers" is partly "fewer core breaks
+  among schemes on standard assumptions", which the paper already reports as assumption novelty.
+- The adversarial check (test 4) was started before the re-coding result came in and is still running; its report
+  will be recorded whatever it says. Tests 3 and 5 are not pursued for attempt 5.
 
 ## Waiting for me (Karan)
 

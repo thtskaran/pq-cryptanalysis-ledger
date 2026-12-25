@@ -102,9 +102,44 @@ def main():
             res[f"{name}|{c}"] = {"observed": round(obs, 4), "expected": round(exp, 4), "crude_ratio": round(crude, 3),
                                   "standardised_ratio": round(obs / exp, 3), "ci95": [round(float(lo), 3), round(float(hi), 3)],
                                   "undefined_draws": int(np.isnan(x).sum())}
-    md += ["", "Reading: the expected NGCC risk is at or below the earlier cohorts' own risk, because NGCC submissions claim "
-           "proofs more often and rest on novel assumptions no more often. The coded maturity features therefore do not account "
-           "for the NGCC excess; a claimed proof, which marked the survivors of earlier processes, does not mark them in NGCC.", ""]
+    md += ["", "Reading as of v2.2: the expected NGCC risk is at or below the earlier cohorts' own risk, because NGCC submissions "
+           "appear to claim proofs more often and rest on novel assumptions no more often.", "",
+           "**v2.4 caution.** A blind re-coding of the proof feature for 64 sampled candidates agreed with the feature file on "
+           "72% (Cohen's kappa 0.40; analysis/out/proof_recode_check.md), and in that sample the difference between cohorts in "
+           "proof claims did not appear. The proof half of the strata above is therefore not reliable. The table below "
+           "standardises on assumption novelty alone.", "",
+           "## Standardised on assumption novelty alone (added in v2.4)", "",
+           "| definition | against | NGCC observed | expected | crude ratio | standardised ratio [95% CI] | undefined draws |",
+           "|---|---|---:|---:|---:|---|---:|"]
+    rng2 = np.random.default_rng(SEED + 1)
+    for name, kw in DEFS:
+        T = sv.build_table(S, A, **kw).merge(F, on="scheme_id", how="left")
+        T = T[T["type"].isin(["KEM", "SIG"]) & T["assumption_novel"].isin(["yes", "no"])].copy()
+        T["ew"] = T["event"] & (T["T_days"] <= W)
+        T["stratum"] = T["assumption_novel"].map({"yes": "novel", "no": "established"})
+        T["cl"] = np.where(T["ew"], T["scheme_id"].map(cm).fillna(T["scheme_id"]), T["scheme_id"])
+        ng = T[T["competition"] == "NGCC"]
+        cls = T["cl"].unique()
+        idx = {c: np.where(T["cl"].values == c)[0] for c in cls}
+        draws = {c: [] for c, _ in COMPARE}
+        for _ in range(B):
+            d = T.iloc[np.concatenate([idx[c] for c in rng2.choice(cls, len(cls), replace=True)])]
+            dn = d[d["competition"] == "NGCC"]
+            for c, _ in COMPARE:
+                e = expected(dn, d[d["competition"] == c]) if len(dn) else np.nan
+                draws[c].append(dn["ew"].mean() / e if e and not np.isnan(e) and e > 0 else np.nan)
+        for c, label in COMPARE:
+            ref = T[T["competition"] == c]
+            obs, exp = float(ng["ew"].mean()), expected(ng, ref)
+            x = np.array(draws[c], dtype=float); ok = x[~np.isnan(x)]
+            lo, hi = np.percentile(ok, [2.5, 97.5])
+            crude = obs / float(ref["ew"].mean())
+            md.append(f"| {name} | {label} | {obs:.3f} | {exp:.3f} | {crude:.2f} | {obs / exp:.2f} [{lo:.2f}, {hi:.2f}] | {int(np.isnan(x).sum())} |")
+            res[f"novelty only|{name}|{c}"] = {"observed": round(obs, 4), "expected": round(exp, 4), "crude_ratio": round(crude, 3),
+                                               "standardised_ratio": round(obs / exp, 3), "ci95": [round(float(lo), 3), round(float(hi), 3)],
+                                               "undefined_draws": int(np.isnan(x).sum())}
+    nov = T.groupby("competition")["assumption_novel"].apply(lambda v: f"{int((v == 'yes').sum())}/{len(v)}").to_dict()
+    md += ["", "Novel-assumption candidates by process: " + ", ".join(f"{k} {v}" for k, v in nov.items()) + ".", ""]
     with open(os.path.join(OUT, "maturity_standardised_cohorts.md"), "w") as f:
         f.write("\n".join(md) + "\n")
     with open(os.path.join(OUT, "maturity_standardised_cohorts.json"), "w") as f:

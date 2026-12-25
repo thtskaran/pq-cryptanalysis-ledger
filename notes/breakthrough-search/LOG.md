@@ -176,7 +176,20 @@ proof predicts, split by the level of the break.
 - The adversarial check (test 4) was started before the re-coding result came in and is still running; its report
   will be recorded whatever it says. Tests 3 and 5 are not pursued for attempt 5.
 
+### State when the session's usage limit was reached (2026-12-26, about 00:25 IST)
+- Five attempts made, none established. v2.4 of the paper and article records them (Appendix J) and withdraws the
+  two v2.2 statements that used the proof feature.
+- NOT done: the full pipeline (`bash analysis/run_all.sh` through `capped.sh`) has not been re-run since the
+  search scripts were added to it; each script was run on its own and its output committed. The v2.4 numbers have
+  not had an independent check. The adversarial reviewer of attempt 5 was still running; its report, if it
+  finishes, is at /tmp/claude-1000/s/559030490202/scratchpad/adversary/REPORT.md and is not yet in the repo.
+- Ideas not yet tried are listed under "Candidate questions"; one more considered since: first-year attrition in
+  earlier open competitions (SHA-3, CAESAR, NIST lightweight) as an outside test of the 55% figure, which needs a
+  new ledger slice.
+
 ## Waiting for me (Karan)
 
 - Making anything public: posting the preprint, the obvix.io articles.
 - A human second coder for the ledger (packet in `data/ledger/human_validation/`).
+- The AI replay experiment (`experiments/ai_replay/`, harness built) that you withdrew on 7 December: not run, because you withdrew it.
+- Whether to keep searching after five failed attempts, and with which question.

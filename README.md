@@ -18,7 +18,7 @@ Research artifact for the paper and article by Karan Prasad (Obvix Labs Private 
 | `notes/breakthrough-search/` | Pre-registrations and the log of every further analysis attempted after v2.3, failures included. |
 | `notes/` | Running notes: landscape, study design, key results (`03-key-results-running.md`), adversarial review (`04-review-critique.md`), source summaries. |
 | `experiments/PREREGISTRATION.md` | Pre-registration of the common-mode (Section 8) and prediction (Section 9) experiments, with change log. |
-| `paper/` | `paper.md` (source, v2.3), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
+| `paper/` | `paper.md` (source, v2.4), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
 | `article/` | `article.md`, the companion long-form article. |
 
 ## Reproduce
@@ -32,7 +32,7 @@ python3 paper/build_pdf.py   # system python with reportlab + Pillow
 
 `analysis/run_all.sh` lists each step with a one-line description: tracker update, cost coding and audit corrections; ledger merge; eight survival variants; late life; 78-day ratios; the Monte Carlo scenarios; robustness; common mode; prediction; and the four v2.2 analyses (`standardized_contrast.py`, `strong_definition_sensitivity.py`, `extended_window.py`, `maturity_standardised_cohorts.py`).
 
-`paper/NUMBERS.md` maps every number in the paper to its output file. `notes/review-2026-12-07/TRIAGE.md` lists every objection from the simulated review of v1 and what was done about it; `data/ledger/CORRECTIONS.md` records data changes. v1 and v2.1 of the paper are kept in `paper/archive/`; what changed in v2.2 and v2.3 is in the paper's Appendix I.
+`paper/NUMBERS.md` maps every number in the paper to its output file. `notes/review-2026-12-07/TRIAGE.md` lists every objection from the simulated review of v1 and what was done about it; `data/ledger/CORRECTIONS.md` records data changes. v1 and v2.1 of the paper are kept in `paper/archive/`; what changed in v2.2, v2.3 and v2.4 is in the paper's Appendix I; the five pre-registered analyses tried after v2.3, none of which passed, are in Appendix J.
 
 ## Not part of the release
 `data/scans/`, `analysis/out/india_hosts.csv`, `analysis/out/india_mx.csv`, `.venv/` and any local working folder under `experiments/` other than `PREREGISTRATION.md` are excluded from the published artifact.

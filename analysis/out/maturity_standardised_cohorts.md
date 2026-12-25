@@ -24,5 +24,20 @@ Candidates with coded features: NGCC 84, NIST-PQC 69, NIST-ADDSIG 41, KpqC 17. N
 | practical breaks only | NIST 2017 | 0.238 | 0.045 | 1.64 | 5.29 [1.27, 26.19] | 678 |
 | practical breaks only | 2023 signatures | 0.238 | 0.179 | 1.22 | 1.33 [0.32, 19.47] | 274 |
 
-Reading: the expected NGCC risk is at or below the earlier cohorts' own risk, because NGCC submissions claim proofs more often and rest on novel assumptions no more often. The coded maturity features therefore do not account for the NGCC excess; a claimed proof, which marked the survivors of earlier processes, does not mark them in NGCC.
+Reading as of v2.2: the expected NGCC risk is at or below the earlier cohorts' own risk, because NGCC submissions appear to claim proofs more often and rest on novel assumptions no more often.
+
+**v2.4 caution.** A blind re-coding of the proof feature for 64 sampled candidates agreed with the feature file on 72% (Cohen's kappa 0.40; analysis/out/proof_recode_check.md), and in that sample the difference between cohorts in proof claims did not appear. The proof half of the strata above is therefore not reliable. The table below standardises on assumption novelty alone.
+
+## Standardised on assumption novelty alone (added in v2.4)
+
+| definition | against | NGCC observed | expected | crude ratio | standardised ratio [95% CI] | undefined draws |
+|---|---|---:|---:|---:|---|---:|
+| all severe | NIST 2017 | 0.643 | 0.208 | 2.96 | 3.09 [1.72, 5.74] | 0 |
+| all severe | 2023 signatures | 0.643 | 0.263 | 1.76 | 2.45 [1.33, 4.81] | 0 |
+| strong | NIST 2017 | 0.405 | 0.193 | 1.99 | 2.10 [0.90, 4.19] | 0 |
+| strong | 2023 signatures | 0.405 | 0.227 | 1.19 | 1.78 [0.75, 3.83] | 0 |
+| practical breaks only | NIST 2017 | 0.238 | 0.135 | 1.64 | 1.77 [0.52, 4.82] | 2 |
+| practical breaks only | 2023 signatures | 0.238 | 0.149 | 1.22 | 1.60 [0.43, 5.67] | 4 |
+
+Novel-assumption candidates by process: KpqC 4/17, NGCC 22/84, NIST-ADDSIG 20/41, NIST-PQC 20/69.
 

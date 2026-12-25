@@ -6,7 +6,7 @@ Research artifact for the paper and article by Karan Prasad (Obvix Labs Private 
 | path | contents |
 |---|---|
 | `data/ledger/human_validation/` | 60-row sample and protocol for an independent human cryptanalyst check of the ledger. |
-| `data/ledger/` | **PQ Cryptanalysis Ledger**: `schemes.csv` (250 candidates: NIST PQC 2017, NIST additional signatures 2023, KpqC 2022, China NGCC 2026) and `attacks.csv` (1,296 dated, sourced security events; the NGCC slice was completed to the 2026-12-07 cut-off in v2.2, see `NGCC_UPDATE.md`). Schema in `SCHEMA.md`; per-slice sources in `*_SOURCES.md`; independent second-coder check in `VERIFICATION.md`; applied corrections in `CORRECTIONS.md`. Attack-technique coding of the 332 severe rows in `attack_techniques.csv` (codebook `TECHNIQUES.md`, second coder `VERIFICATION_TECHNIQUES.md`); submission-time scheme features in `scheme_features.csv` (codebook `FEATURES.md`). |
+| `data/ledger/` | **PQ Cryptanalysis Ledger**: `schemes.csv` (250 candidates: NIST PQC 2017, NIST additional signatures 2023, KpqC 2022, China NGCC 2026) and `attacks.csv` (1,298 dated, sourced security events; the NGCC slice was completed to the 2026-12-07 cut-off in v2.2, see `NGCC_UPDATE.md`). Schema in `SCHEMA.md`; per-slice sources in `*_SOURCES.md`; independent second-coder check in `VERIFICATION.md`; applied corrections in `CORRECTIONS.md`. Attack-technique coding of the 339 severe rows in `attack_techniques.csv` (codebook `TECHNIQUES.md`, second coder `VERIFICATION_TECHNIQUES.md`); submission-time scheme features in `scheme_features.csv` (codebook `FEATURES.md`). |
 | `data/quantum/` | Quantum resource estimates for RSA-2048 / ECC-256 (37 rows, 2003–2026) and hardware milestones; `rsa2048_frontier.csv` is the curated comparable series. |
 | `data/estimator/` | Estimator-history experiment: historical versions of `lwe-estimator` / `lattice-estimator` run on frozen ML-KEM/ML-DSA parameters (runner in `analysis/estimator_history/`). |
 | `data/adoption/` | Published PQ adoption time series used for migration-curve fits. |
@@ -14,10 +14,11 @@ Research artifact for the paper and article by Karan Prasad (Obvix Labs Private 
 | `scanner/pqscan.py` | TLS/HTTP3/SMTP post-quantum probe (OpenSSL 3.5 + curl/ngtcp2). |
 | `analysis/` | `ledger_merge.py` → `survival.py` (Kaplan–Meier, Cox, cohort windows, sensitivity variants) → `late_life.py` → `migration_fit.py`, `quantum_fit.py` → `mosca_mc.py` (hazard-aware Mosca Monte Carlo) → `diversity.py` (common-mode ρ, Section 8) → `predict_breaks.py` (break prediction, Section 9) → `figures.py`. Outputs in `analysis/out/`, figures in `paper/figures/`. |
 | `data/ledger/ngcc_costs/` | v2.2: attack costs of the 119 severe NGCC tracker findings, coded twice (codebook, both coders' sheets, agreed values). |
-| `notes/recall-audit-2026-12-25/` | v2.2: recall audit of the ledger (protocol written before searching, seeded sample of 39 candidates, searcher reports, adjudication with the passages read). |
+| `notes/recall-audit-2026-12-25/` | v2.2: recall audit of the ledger (protocol written before searching, seeded sample of 39 candidates, searcher reports, adjudication with the passages read). v2.3: census of the other 49 no-event candidates (`CENSUS_PROTOCOL.md`, `CENSUS_RESULTS.md`), applied by `analysis/census_apply.py`. |
+| `notes/breakthrough-search/` | Pre-registrations and the log of every further analysis attempted after v2.3, failures included. |
 | `notes/` | Running notes: landscape, study design, key results (`03-key-results-running.md`), adversarial review (`04-review-critique.md`), source summaries. |
 | `experiments/PREREGISTRATION.md` | Pre-registration of the common-mode (Section 8) and prediction (Section 9) experiments, with change log. |
-| `paper/` | `paper.md` (source, v2.2), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
+| `paper/` | `paper.md` (source, v2.3), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
 | `article/` | `article.md`, the companion long-form article. |
 
 ## Reproduce
@@ -31,7 +32,7 @@ python3 paper/build_pdf.py   # system python with reportlab + Pillow
 
 `analysis/run_all.sh` lists each step with a one-line description: tracker update, cost coding and audit corrections; ledger merge; eight survival variants; late life; 78-day ratios; the Monte Carlo scenarios; robustness; common mode; prediction; and the four v2.2 analyses (`standardized_contrast.py`, `strong_definition_sensitivity.py`, `extended_window.py`, `maturity_standardised_cohorts.py`).
 
-`paper/NUMBERS.md` maps every number in the paper to its output file. `notes/review-2026-12-07/TRIAGE.md` lists every objection from the simulated review of v1 and what was done about it; `data/ledger/CORRECTIONS.md` records data changes. v1 and v2.1 of the paper are kept in `paper/archive/`; what changed in v2.2 is in the paper's Appendix I.
+`paper/NUMBERS.md` maps every number in the paper to its output file. `notes/review-2026-12-07/TRIAGE.md` lists every objection from the simulated review of v1 and what was done about it; `data/ledger/CORRECTIONS.md` records data changes. v1 and v2.1 of the paper are kept in `paper/archive/`; what changed in v2.2 and v2.3 is in the paper's Appendix I.
 
 ## Not part of the release
 `data/scans/`, `analysis/out/india_hosts.csv`, `analysis/out/india_mx.csv`, `.venv/` and any local working folder under `experiments/` other than `PREREGISTRATION.md` are excluded from the published artifact.

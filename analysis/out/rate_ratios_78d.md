@@ -7,58 +7,58 @@ Source: analysis/rate_ratios_78d.py on analysis/out/survival_table*.csv. Every s
 | competition   |   n |   events |   scheme_years |   rate |   ci_lo |   ci_hi |
 |:--------------|----:|---------:|---------------:|-------:|--------:|--------:|
 | KpqC          |  17 |        2 |           3.36 |   0.59 |    0.07 |    2.15 |
-| NGCC          |  84 |       50 |           8.68 |   5.76 |    4.28 |    7.6  |
+| NGCC          |  84 |       54 |           8.61 |   6.28 |    4.71 |    8.19 |
 | NIST-ADDSIG   |  41 |       15 |           5.82 |   2.58 |    1.44 |    4.25 |
 | NIST-PQC      |  73 |       15 |          13.04 |   1.15 |    0.64 |    1.9  |
 
 | comparison              |   rate ratio |   ci_lo |   ci_hi |
 |:------------------------|-------------:|--------:|--------:|
-| NGCC / NIST-ADDSIG      |         2.24 |    1.23 |    4.29 |
-| NGCC / NIST-PQC         |         5.01 |    2.77 |    9.61 |
-| NGCC / KpqC             |         9.69 |    2.55 |   82.2  |
-| NGCC / pooled 2017-2023 |         4    |    2.52 |    6.45 |
+| NGCC / NIST-ADDSIG      |         2.43 |    1.35 |    4.64 |
+| NGCC / NIST-PQC         |         5.46 |    3.03 |   10.41 |
+| NGCC / KpqC             |        10.55 |    2.78 |   89.33 |
+| NGCC / pooled 2017-2023 |         4.36 |    2.76 |    6.97 |
 
 78-day risk (cumulative incidence) ratios, with attacker-cluster bootstrap (5,000 replicates) on both scales:
 
 | comparison         | events / schemes       |   risk ratio | Katz 95% CI   | attacker-cluster 95% CI   |   rate ratio | attacker-cluster 95% CI (rate)   |
 |:-------------------|:-----------------------|-------------:|:--------------|:--------------------------|-------------:|:---------------------------------|
-| NGCC / NIST-ADDSIG | 50.0/84.0 vs 15.0/41.0 |         1.63 | [1.05, 2.53]  | [0.78, 2.98]              |         2.24 | [0.66, 5.90]                     |
-| NGCC / NIST-PQC    | 50.0/84.0 vs 15.0/73.0 |         2.9  | [1.78, 4.70]  | [1.37, 5.81]              |         5.01 | [1.54, 13.22]                    |
+| NGCC / NIST-ADDSIG | 54.0/84.0 vs 15.0/41.0 |         1.76 | [1.14, 2.71]  | [0.95, 3.22]              |         2.43 | [0.82, 6.39]                     |
+| NGCC / NIST-PQC    | 54.0/84.0 vs 15.0/73.0 |         3.13 | [1.94, 5.05]  | [1.63, 6.21]              |         5.46 | [1.87, 13.93]                    |
 
-Latest first-event day within the window, by cohort: KpqC 36, NGCC 42, NIST-ADDSIG 42, NIST-PQC 57
+Latest first-event day within the window, by cohort: KpqC 36, NGCC 74, NIST-ADDSIG 42, NIST-PQC 57
 
 ### 78-day-truncated Cox (all severe; reference: structured lattice, KEM, NIST-PQC; ridge 0.05)
 
 | covariate               |   exp(coef) |   exp(coef) lower 95% |   exp(coef) upper 95% |     p |
 |:------------------------|------------:|----------------------:|----------------------:|------:|
-| competition_KpqC        |       0.558 |                 0.179 |                 1.743 | 0.316 |
-| competition_NGCC        |       3.701 |                 2.244 |                 6.104 | 0     |
-| competition_NIST-ADDSIG |       1.423 |                 0.728 |                 2.779 | 0.302 |
+| competition_KpqC        |       0.557 |                 0.178 |                 1.738 | 0.313 |
+| competition_NGCC        |       4.036 |                 2.461 |                 6.619 | 0     |
+| competition_NIST-ADDSIG |       1.445 |                 0.741 |                 2.817 | 0.28  |
 
 ## Event set: harmonised (256-bit caps removed)
 
 | competition   |   n |   events |   scheme_years |   rate |   ci_lo |   ci_hi |
 |:--------------|----:|---------:|---------------:|-------:|--------:|--------:|
 | KpqC          |  17 |        2 |           3.36 |   0.59 |    0.07 |    2.15 |
-| NGCC          |  84 |       47 |           9.58 |   4.91 |    3.61 |    6.53 |
+| NGCC          |  84 |       51 |           9.51 |   5.37 |    3.99 |    7.05 |
 | NIST-ADDSIG   |  41 |       15 |           5.82 |   2.58 |    1.44 |    4.25 |
 | NIST-PQC      |  73 |       15 |          13.04 |   1.15 |    0.64 |    1.9  |
 
 | comparison              |   rate ratio |   ci_lo |   ci_hi |
 |:------------------------|-------------:|--------:|--------:|
-| NGCC / NIST-ADDSIG      |         1.9  |    1.05 |    3.67 |
-| NGCC / NIST-PQC         |         4.27 |    2.34 |    8.21 |
-| NGCC / KpqC             |         8.25 |    2.16 |   70.12 |
-| NGCC / pooled 2017-2023 |         3.41 |    2.13 |    5.52 |
+| NGCC / NIST-ADDSIG      |         2.08 |    1.15 |    3.98 |
+| NGCC / NIST-PQC         |         4.66 |    2.58 |    8.93 |
+| NGCC / KpqC             |         9.02 |    2.37 |   76.48 |
+| NGCC / pooled 2017-2023 |         3.73 |    2.35 |    5.99 |
 
 78-day risk (cumulative incidence) ratios, with attacker-cluster bootstrap (5,000 replicates) on both scales:
 
 | comparison         | events / schemes       |   risk ratio | Katz 95% CI   | attacker-cluster 95% CI   |   rate ratio | attacker-cluster 95% CI (rate)   |
 |:-------------------|:-----------------------|-------------:|:--------------|:--------------------------|-------------:|:---------------------------------|
-| NGCC / NIST-ADDSIG | 47.0/84.0 vs 15.0/41.0 |         1.53 | [0.98, 2.39]  | [0.73, 2.84]              |         1.9  | [0.61, 4.95]                     |
-| NGCC / NIST-PQC    | 47.0/84.0 vs 15.0/73.0 |         2.72 | [1.67, 4.44]  | [1.28, 5.46]              |         4.27 | [1.41, 10.86]                    |
+| NGCC / NIST-ADDSIG | 51.0/84.0 vs 15.0/41.0 |         1.66 | [1.07, 2.57]  | [0.89, 3.01]              |         2.08 | [0.73, 5.17]                     |
+| NGCC / NIST-PQC    | 51.0/84.0 vs 15.0/73.0 |         2.95 | [1.82, 4.79]  | [1.54, 5.76]              |         4.66 | [1.69, 11.57]                    |
 
-Latest first-event day within the window, by cohort: KpqC 36, NGCC 66, NIST-ADDSIG 42, NIST-PQC 57
+Latest first-event day within the window, by cohort: KpqC 36, NGCC 74, NIST-ADDSIG 42, NIST-PQC 57
 
 ## Event set: strong
 
@@ -115,47 +115,47 @@ Latest first-event day within the window, by cohort: KpqC 36, NGCC 36, NIST-ADDS
 | competition   |   n |   events |   scheme_years |   rate |   ci_lo |   ci_hi |
 |:--------------|----:|---------:|---------------:|-------:|--------:|--------:|
 | KpqC          |  17 |        2 |           3.36 |   0.59 |    0.07 |    2.15 |
-| NGCC          |  84 |       48 |           9.36 |   5.13 |    3.78 |    6.8  |
+| NGCC          |  84 |       50 |           9.31 |   5.37 |    3.98 |    7.08 |
 | NIST-ADDSIG   |  41 |       15 |           5.82 |   2.58 |    1.44 |    4.25 |
 | NIST-PQC      |  73 |       15 |          13.04 |   1.15 |    0.64 |    1.9  |
 
 | comparison              |   rate ratio |   ci_lo |   ci_hi |
 |:------------------------|-------------:|--------:|--------:|
-| NGCC / NIST-ADDSIG      |         1.99 |    1.09 |    3.82 |
-| NGCC / NIST-PQC         |         4.46 |    2.45 |    8.57 |
-| NGCC / KpqC             |         8.62 |    2.26 |   73.2  |
-| NGCC / pooled 2017-2023 |         3.56 |    2.23 |    5.75 |
+| NGCC / NIST-ADDSIG      |         2.08 |    1.15 |    3.99 |
+| NGCC / NIST-PQC         |         4.67 |    2.58 |    8.95 |
+| NGCC / KpqC             |         9.02 |    2.37 |   76.57 |
+| NGCC / pooled 2017-2023 |         3.73 |    2.35 |    6    |
 
 78-day risk (cumulative incidence) ratios, with attacker-cluster bootstrap (5,000 replicates) on both scales:
 
 | comparison         | events / schemes       |   risk ratio | Katz 95% CI   | attacker-cluster 95% CI   |   rate ratio | attacker-cluster 95% CI (rate)   |
 |:-------------------|:-----------------------|-------------:|:--------------|:--------------------------|-------------:|:---------------------------------|
-| NGCC / NIST-ADDSIG | 48.0/84.0 vs 15.0/41.0 |         1.56 | [1.00, 2.43]  | [0.75, 2.90]              |         1.99 | [0.61, 5.15]                     |
-| NGCC / NIST-PQC    | 48.0/84.0 vs 15.0/73.0 |         2.78 | [1.71, 4.53]  | [1.27, 5.42]              |         4.46 | [1.39, 11.09]                    |
+| NGCC / NIST-ADDSIG | 50.0/84.0 vs 15.0/41.0 |         1.63 | [1.05, 2.53]  | [0.82, 3.00]              |         2.08 | [0.68, 5.33]                     |
+| NGCC / NIST-PQC    | 50.0/84.0 vs 15.0/73.0 |         2.9  | [1.78, 4.70]  | [1.42, 5.66]              |         4.67 | [1.59, 11.47]                    |
 
-Latest first-event day within the window, by cohort: KpqC 36, NGCC 42, NIST-ADDSIG 42, NIST-PQC 57
+Latest first-event day within the window, by cohort: KpqC 36, NGCC 74, NIST-ADDSIG 42, NIST-PQC 57
 
 ## Event set: AI-credited removed
 
 | competition   |   n |   events |   scheme_years |   rate |   ci_lo |   ci_hi |
 |:--------------|----:|---------:|---------------:|-------:|--------:|--------:|
 | KpqC          |  17 |        2 |           3.36 |   0.59 |    0.07 |    2.15 |
-| NGCC          |  84 |       13 |          15.7  |   0.83 |    0.44 |    1.42 |
+| NGCC          |  84 |       16 |          15.58 |   1.03 |    0.59 |    1.67 |
 | NIST-ADDSIG   |  41 |       15 |           5.82 |   2.58 |    1.44 |    4.25 |
 | NIST-PQC      |  73 |       15 |          13.04 |   1.15 |    0.64 |    1.9  |
 
 | comparison              |   rate ratio |   ci_lo |   ci_hi |
 |:------------------------|-------------:|--------:|--------:|
-| NGCC / NIST-ADDSIG      |         0.32 |    0.14 |    0.72 |
-| NGCC / NIST-PQC         |         0.72 |    0.32 |    1.62 |
-| NGCC / KpqC             |         1.39 |    0.32 |   12.71 |
-| NGCC / pooled 2017-2023 |         0.58 |    0.28 |    1.13 |
+| NGCC / NIST-ADDSIG      |         0.4  |    0.18 |    0.86 |
+| NGCC / NIST-PQC         |         0.89 |    0.41 |    1.94 |
+| NGCC / KpqC             |         1.73 |    0.41 |   15.48 |
+| NGCC / pooled 2017-2023 |         0.71 |    0.37 |    1.34 |
 
 78-day risk (cumulative incidence) ratios, with attacker-cluster bootstrap (5,000 replicates) on both scales:
 
 | comparison         | events / schemes       |   risk ratio | Katz 95% CI   | attacker-cluster 95% CI   |   rate ratio | attacker-cluster 95% CI (rate)   |
 |:-------------------|:-----------------------|-------------:|:--------------|:--------------------------|-------------:|:---------------------------------|
-| NGCC / NIST-ADDSIG | 13.0/84.0 vs 15.0/41.0 |         0.42 | [0.22, 0.80]  | [0.18, 0.86]              |         0.32 | [0.11, 0.81]                     |
-| NGCC / NIST-PQC    | 13.0/84.0 vs 15.0/73.0 |         0.75 | [0.38, 1.48]  | [0.31, 1.64]              |         0.72 | [0.26, 1.78]                     |
+| NGCC / NIST-ADDSIG | 16.0/84.0 vs 15.0/41.0 |         0.52 | [0.29, 0.95]  | [0.23, 1.08]              |         0.4  | [0.15, 1.01]                     |
+| NGCC / NIST-PQC    | 16.0/84.0 vs 15.0/73.0 |         0.93 | [0.49, 1.74]  | [0.40, 2.06]              |         0.89 | [0.34, 2.23]                     |
 
-Latest first-event day within the window, by cohort: KpqC 36, NGCC 59, NIST-ADDSIG 42, NIST-PQC 57
+Latest first-event day within the window, by cohort: KpqC 36, NGCC 64, NIST-ADDSIG 42, NIST-PQC 57

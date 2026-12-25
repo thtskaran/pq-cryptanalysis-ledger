@@ -1,0 +1,692 @@
+{
+ "horizon_years": 1.0,
+ "bootstrap_replicates": 5000,
+ "endpoints": {
+  "severe": {
+   "n": 83,
+   "n_before_novelty_filter": 87,
+   "weights": {
+    "no": 0.686747,
+    "yes": 0.313253
+   },
+   "cells": {
+    "code": {
+     "no": 24,
+     "yes": 6
+    },
+    "multivariate": {
+     "no": 8,
+     "yes": 14
+    },
+    "lattice-structured": {
+     "no": 25,
+     "yes": 6
+    }
+   },
+   "events_within_horizon": {
+    "code": {
+     "no": 9,
+     "yes": 6
+    },
+    "multivariate": {
+     "no": 3,
+     "yes": 10
+    },
+    "lattice-structured": {
+     "no": 6,
+     "yes": 1
+    }
+   },
+   "attacker_clusters": 78,
+   "source_clusters": 82,
+   "families": {
+    "code": {
+     "unstandardised_km": 0.272849,
+     "unstandardised_aj": 0.274194,
+     "standardised_km": 0.352309,
+     "km_attacker_cluster": {
+      "ci95": [
+       0.127902,
+       0.56843
+      ],
+      "bonferroni": [
+       0.050069,
+       0.641756
+      ],
+      "undefined_draws": 23
+     },
+     "km_source_cluster": {
+      "ci95": [
+       0.126098,
+       0.556148
+      ],
+      "bonferroni": [
+       0.032447,
+       0.612815
+      ],
+      "undefined_draws": 16
+     },
+     "standardised_aj": 0.353755,
+     "aj_attacker_cluster": {
+      "ci95": [
+       0.128713,
+       0.568722
+      ],
+      "bonferroni": [
+       0.057003,
+       0.641756
+      ],
+      "undefined_draws": 23
+     },
+     "aj_source_cluster": {
+      "ci95": [
+       0.129061,
+       0.557871
+      ],
+      "bonferroni": [
+       0.036126,
+       0.613709
+      ],
+      "undefined_draws": 16
+     },
+     "novel_stratum_share_km": 0.741,
+     "target_all_established_km": {
+      "contrast": 0.132895,
+      "attacker_cluster": {
+       "ci95": [
+        -0.149367,
+        0.396166
+       ],
+       "undefined_draws": 0
+      },
+      "source_cluster": {
+       "ci95": [
+        -0.136105,
+        0.403124
+       ],
+       "undefined_draws": 0
+      }
+     },
+     "target_all_novel_km": {
+      "contrast": 0.833333,
+      "attacker_cluster": {
+       "ci95": [
+        0.5,
+        1.0
+       ],
+       "undefined_draws": 6
+      },
+      "source_cluster": {
+       "ci95": [
+        0.5,
+        1.0
+       ],
+       "undefined_draws": 1
+      }
+     },
+     "leave_one_process_out_km": {
+      "KpqC": 0.375833,
+      "NIST-ADDSIG": 0.407044,
+      "NIST-PQC": 0.27751
+     },
+     "positive_under_all_four_bonferroni": true
+    },
+    "multivariate": {
+     "unstandardised_km": 0.363759,
+     "unstandardised_aj": 0.365103,
+     "standardised_km": 0.262808,
+     "km_attacker_cluster": {
+      "ci95": [
+       -0.09407,
+       0.583309
+      ],
+      "bonferroni": [
+       -0.18923,
+       0.702099
+      ],
+      "undefined_draws": 16
+     },
+     "km_source_cluster": {
+      "ci95": [
+       -0.046585,
+       0.570014
+      ],
+      "bonferroni": [
+       -0.132385,
+       0.673162
+      ],
+      "undefined_draws": 12
+     },
+     "standardised_aj": 0.264254,
+     "aj_attacker_cluster": {
+      "ci95": [
+       -0.09159,
+       0.583555
+      ],
+      "bonferroni": [
+       -0.184883,
+       0.702508
+      ],
+      "undefined_draws": 16
+     },
+     "aj_source_cluster": {
+      "ci95": [
+       -0.044434,
+       0.571568
+      ],
+      "bonferroni": [
+       -0.132385,
+       0.674825
+      ],
+      "undefined_draws": 12
+     },
+     "novel_stratum_share_km": 0.6527,
+     "target_all_established_km": {
+      "contrast": 0.132895,
+      "attacker_cluster": {
+       "ci95": [
+        -0.346591,
+        0.557262
+       ],
+       "undefined_draws": 1
+      },
+      "source_cluster": {
+       "ci95": [
+        -0.235364,
+        0.560545
+       ],
+       "undefined_draws": 0
+      }
+     },
+     "target_all_novel_km": {
+      "contrast": 0.547619,
+      "attacker_cluster": {
+       "ci95": [
+        0.10989,
+        0.882353
+       ],
+       "undefined_draws": 5
+      },
+      "source_cluster": {
+       "ci95": [
+        0.115302,
+        0.9
+       ],
+       "undefined_draws": 2
+      }
+     },
+     "leave_one_process_out_km": {
+      "KpqC": 0.330953,
+      "NIST-ADDSIG": 0.309052,
+      "NIST-PQC": 0.173092
+     },
+     "positive_under_all_four_bonferroni": false
+    }
+   }
+  },
+  "strong": {
+   "n": 83,
+   "n_before_novelty_filter": 87,
+   "weights": {
+    "no": 0.686747,
+    "yes": 0.313253
+   },
+   "cells": {
+    "code": {
+     "no": 24,
+     "yes": 6
+    },
+    "multivariate": {
+     "no": 8,
+     "yes": 14
+    },
+    "lattice-structured": {
+     "no": 25,
+     "yes": 6
+    }
+   },
+   "events_within_horizon": {
+    "code": {
+     "no": 9,
+     "yes": 5
+    },
+    "multivariate": {
+     "no": 2,
+     "yes": 9
+    },
+    "lattice-structured": {
+     "no": 3,
+     "yes": 1
+    }
+   },
+   "attacker_clusters": 79,
+   "source_clusters": 82,
+   "families": {
+    "code": {
+     "unstandardised_km": 0.337634,
+     "unstandardised_aj": 0.337634,
+     "standardised_km": 0.383956,
+     "km_attacker_cluster": {
+      "ci95": [
+       0.142019,
+       0.587097
+      ],
+      "bonferroni": [
+       0.048824,
+       0.65204
+      ],
+      "undefined_draws": 18
+     },
+     "km_source_cluster": {
+      "ci95": [
+       0.150803,
+       0.59717
+      ],
+      "bonferroni": [
+       0.061112,
+       0.664929
+      ],
+      "undefined_draws": 13
+     },
+     "standardised_aj": 0.383956,
+     "aj_attacker_cluster": {
+      "ci95": [
+       0.142019,
+       0.587097
+      ],
+      "bonferroni": [
+       0.048824,
+       0.65204
+      ],
+      "undefined_draws": 18
+     },
+     "aj_source_cluster": {
+      "ci95": [
+       0.150803,
+       0.59717
+      ],
+      "bonferroni": [
+       0.061112,
+       0.664929
+      ],
+      "undefined_draws": 13
+     },
+     "novel_stratum_share_km": 0.5439,
+     "target_all_established_km": {
+      "contrast": 0.255,
+      "attacker_cluster": {
+       "ci95": [
+        0.015228,
+        0.493013
+       ],
+       "undefined_draws": 0
+      },
+      "source_cluster": {
+       "ci95": [
+        0.018144,
+        0.499215
+       ],
+       "undefined_draws": 0
+      }
+     },
+     "target_all_novel_km": {
+      "contrast": 0.666667,
+      "attacker_cluster": {
+       "ci95": [
+        0.166667,
+        1.0
+       ],
+       "undefined_draws": 6
+      },
+      "source_cluster": {
+       "ci95": [
+        0.166667,
+        1.0
+       ],
+       "undefined_draws": 4
+      }
+     },
+     "leave_one_process_out_km": {
+      "KpqC": 0.364021,
+      "NIST-ADDSIG": 0.420063,
+      "NIST-PQC": 0.414859
+     },
+     "positive_under_all_four_bonferroni": true
+    },
+    "multivariate": {
+     "unstandardised_km": 0.370968,
+     "unstandardised_aj": 0.370968,
+     "standardised_km": 0.238445,
+     "km_attacker_cluster": {
+      "ci95": [
+       -0.03707,
+       0.533961
+      ],
+      "bonferroni": [
+       -0.118393,
+       0.618521
+      ],
+      "undefined_draws": 7
+     },
+     "km_source_cluster": {
+      "ci95": [
+       -0.017785,
+       0.515585
+      ],
+      "bonferroni": [
+       -0.107882,
+       0.643054
+      ],
+      "undefined_draws": 7
+     },
+     "standardised_aj": 0.238445,
+     "aj_attacker_cluster": {
+      "ci95": [
+       -0.03707,
+       0.533961
+      ],
+      "bonferroni": [
+       -0.118393,
+       0.618521
+      ],
+      "undefined_draws": 7
+     },
+     "aj_source_cluster": {
+      "ci95": [
+       -0.017785,
+       0.515585
+      ],
+      "bonferroni": [
+       -0.107882,
+       0.643054
+      ],
+      "undefined_draws": 7
+     },
+     "novel_stratum_share_km": 0.6256,
+     "target_all_established_km": {
+      "contrast": 0.13,
+      "attacker_cluster": {
+       "ci95": [
+        -0.16681,
+        0.490857
+       ],
+       "undefined_draws": 0
+      },
+      "source_cluster": {
+       "ci95": [
+        -0.166667,
+        0.5
+       ],
+       "undefined_draws": 0
+      }
+     },
+     "target_all_novel_km": {
+      "contrast": 0.47619,
+      "attacker_cluster": {
+       "ci95": [
+        -0.001471,
+        0.833333
+       ],
+       "undefined_draws": 3
+      },
+      "source_cluster": {
+       "ci95": [
+        -0.017108,
+        0.846154
+       ],
+       "undefined_draws": 5
+      }
+     },
+     "leave_one_process_out_km": {
+      "KpqC": 0.26141,
+      "NIST-ADDSIG": 0.285926,
+      "NIST-PQC": 0.275636
+     },
+     "positive_under_all_four_bonferroni": false
+    }
+   }
+  },
+  "practical": {
+   "n": 83,
+   "n_before_novelty_filter": 87,
+   "weights": {
+    "no": 0.686747,
+    "yes": 0.313253
+   },
+   "cells": {
+    "code": {
+     "no": 24,
+     "yes": 6
+    },
+    "multivariate": {
+     "no": 8,
+     "yes": 14
+    },
+    "lattice-structured": {
+     "no": 25,
+     "yes": 6
+    }
+   },
+   "events_within_horizon": {
+    "code": {
+     "no": 7,
+     "yes": 3
+    },
+    "multivariate": {
+     "no": 2,
+     "yes": 7
+    },
+    "lattice-structured": {
+     "no": 2,
+     "yes": 1
+    }
+   },
+   "attacker_clusters": 81,
+   "source_clusters": 82,
+   "families": {
+    "code": {
+     "unstandardised_km": 0.236559,
+     "unstandardised_aj": 0.236559,
+     "standardised_km": 0.249779,
+     "km_attacker_cluster": {
+      "ci95": [
+       0.011639,
+       0.483357
+      ],
+      "bonferroni": [
+       -0.086802,
+       0.547266
+      ],
+      "undefined_draws": 19
+     },
+     "km_source_cluster": {
+      "ci95": [
+       0.008173,
+       0.47647
+      ],
+      "bonferroni": [
+       -0.086577,
+       0.548034
+      ],
+      "undefined_draws": 15
+     },
+     "standardised_aj": 0.249779,
+     "aj_attacker_cluster": {
+      "ci95": [
+       0.011639,
+       0.483357
+      ],
+      "bonferroni": [
+       -0.086802,
+       0.547266
+      ],
+      "undefined_draws": 19
+     },
+     "aj_source_cluster": {
+      "ci95": [
+       0.008173,
+       0.47647
+      ],
+      "bonferroni": [
+       -0.086577,
+       0.548034
+      ],
+      "undefined_draws": 15
+     },
+     "novel_stratum_share_km": 0.418,
+     "target_all_established_km": {
+      "contrast": 0.211667,
+      "attacker_cluster": {
+       "ci95": [
+        -0.020544,
+        0.44429
+       ],
+       "undefined_draws": 0
+      },
+      "source_cluster": {
+       "ci95": [
+        -0.014823,
+        0.44
+       ],
+       "undefined_draws": 0
+      }
+     },
+     "target_all_novel_km": {
+      "contrast": 0.333333,
+      "attacker_cluster": {
+       "ci95": [
+        -0.2,
+        0.857143
+       ],
+       "undefined_draws": 0
+      },
+      "source_cluster": {
+       "ci95": [
+        -0.25,
+        0.858929
+       ],
+       "undefined_draws": 3
+      }
+     },
+     "leave_one_process_out_km": {
+      "KpqC": 0.190928,
+      "NIST-ADDSIG": 0.302933,
+      "NIST-PQC": 0.326908
+     },
+     "positive_under_all_four_bonferroni": false
+    },
+    "multivariate": {
+     "unstandardised_km": 0.312317,
+     "unstandardised_aj": 0.312317,
+     "standardised_km": 0.221165,
+     "km_attacker_cluster": {
+      "ci95": [
+       -0.037607,
+       0.514579
+      ],
+      "bonferroni": [
+       -0.116934,
+       0.612382
+      ],
+      "undefined_draws": 6
+     },
+     "km_source_cluster": {
+      "ci95": [
+       -0.028815,
+       0.504514
+      ],
+      "bonferroni": [
+       -0.116316,
+       0.622342
+      ],
+      "undefined_draws": 9
+     },
+     "standardised_aj": 0.221165,
+     "aj_attacker_cluster": {
+      "ci95": [
+       -0.037607,
+       0.514579
+      ],
+      "bonferroni": [
+       -0.116934,
+       0.612382
+      ],
+      "undefined_draws": 6
+     },
+     "aj_source_cluster": {
+      "ci95": [
+       -0.028815,
+       0.504514
+      ],
+      "bonferroni": [
+       -0.116316,
+       0.622342
+      ],
+      "undefined_draws": 9
+     },
+     "novel_stratum_share_km": 0.4721,
+     "target_all_established_km": {
+      "contrast": 0.17,
+      "attacker_cluster": {
+       "ci95": [
+        -0.130507,
+        0.528761
+       ],
+       "undefined_draws": 0
+      },
+      "source_cluster": {
+       "ci95": [
+        -0.125101,
+        0.535714
+       ],
+       "undefined_draws": 0
+      }
+     },
+     "target_all_novel_km": {
+      "contrast": 0.333333,
+      "attacker_cluster": {
+       "ci95": [
+        -0.108403,
+        0.692308
+       ],
+       "undefined_draws": 0
+      },
+      "source_cluster": {
+       "ci95": [
+        -0.125,
+        0.692308
+       ],
+       "undefined_draws": 2
+      }
+     },
+     "leave_one_process_out_km": {
+      "KpqC": 0.213218,
+      "NIST-ADDSIG": 0.263576,
+      "NIST-PQC": 0.309505
+     },
+     "positive_under_all_four_bonferroni": false
+    }
+   }
+  }
+ },
+ "proof_support": {
+  "code": {
+   "yes": 11,
+   "partial": 14,
+   "no": 5,
+   "unknown": 0
+  },
+  "multivariate": {
+   "yes": 3,
+   "partial": 8,
+   "no": 11,
+   "unknown": 0
+  },
+  "lattice-structured": {
+   "yes": 21,
+   "partial": 10,
+   "no": 0,
+   "unknown": 0
+  }
+ }
+}

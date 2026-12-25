@@ -1,0 +1,8 @@
+finding_id,scheme_id,event_date,event_class,technique,technique_family_agnostic,attacker_group,confidence,note
+hash-21-6,ngcc-neulaser,2026-12-03,break-practical,hash-construction-flaw,yes,Louiso2026,medium,"[hash-21-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+kem-03-6,ngcc-bag-loong,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-03-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+kem-04-3,ngcc-bag-piglet,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-04-3] coded in v2.2 from the tracker record (single pass, no second coder)"
+kem-06-8,ngcc-bra,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-06-8] coded in v2.2 from the tracker record (single pass, no second coder)"
+kem-11-6,ngcc-compass-kem,2026-12-03,break-theoretical,dual-attack,yes,Louiso2026,medium,"[kem-11-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+kem-41-6,ngcc-zen,2026-12-03,break-theoretical,lattice-reduction,yes,Louiso2026,medium,"[kem-41-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+sign-03-5,ngcc-cedrus-plus-c,2026-12-03,break-theoretical,missing-validation,yes,Louiso2026,medium,"[sign-03-5] coded in v2.2 from the tracker record (single pass, no second coder)"

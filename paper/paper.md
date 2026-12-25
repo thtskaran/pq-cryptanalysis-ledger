@@ -2,11 +2,11 @@
 
 Karan Prasad · Obvix Labs Private Limited
 
-Preprint v2.1, 8 December 2026
+Preprint v2.2, 25 December 2026
 
 ## Abstract
 
-Migration guidance for post-quantum (PQ) cryptography treats the quantum computer as the only clock and the replacement algorithms as fixed. We measure the second clock. The PQ Cryptanalysis Ledger records 1,103 dated, sourced security events against 250 candidates from four public processes (NIST PQC 2017, NIST additional signatures 2023, Korea's KpqC 2022, China's NGCC 2026). Survival analysis of the 215 key-encapsulation and signature candidates shows that 53% suffer a severe cryptanalytic result within a year of public release (95% CI 40–63%, clustered by attacker), and 38% a strong one (practical, or below 2^128). Code-based and multivariate designs fail 2.3× and 2.7× faster than structured lattices. Late in life, structured lattices show one strong event (HAWK, first reported with AI assistance) in 35 scheme-years. In the AI-era NGCC cohort, candidates were 2.9× as likely as NIST-2017 candidates to suffer a severe result in their first 78 days (2.1× counting practical breaks only, an interval that includes 1 once attackers are clustered), and the difference is not detectable under the strong definition, which the NGCC tracker rarely records costs for. Submission-time features rank candidates by risk better than family alone (AUC 0.87 against 0.63; paired difference 0.24 [0.05–0.43]), but their probabilities do not transfer between processes. Apart from decryption-failure attacks and two broad technique labels, no attack on an underlying hard problem links lattices to another family. A scan of 3,399 hosts in India's banking, payments and government infrastructure finds PQ key exchange on 70.6% of CDN/cloud-hosted hosts but 2.4% in Indian data centres, and 6.2% for state governments. In a hazard-aware Mosca model, a lone PQ scheme is less exposed than classical cryptography on average but more exposed in 14–20% of plausible worlds; hybrids that keep a classical leg cannot be more exposed by construction, and their advantage shrinks to a few points for slow-migrating sectors, where migration delay dominates algorithm choice. Data and code are released.
+Migration guidance for post-quantum (PQ) cryptography treats the quantum computer as the only clock and the replacement algorithms as fixed. We measure the second clock. The PQ Cryptanalysis Ledger records 1,293 dated, sourced security events against 250 candidates from four public processes (NIST PQC 2017, NIST additional signatures 2023, Korea's KpqC 2022, China's NGCC 2026). Survival analysis of the 215 key-encapsulation and signature candidates shows that 54% suffer a severe cryptanalytic result within a year of public release (95% CI 42–63%, clustered by attacker), and 38% a strong one (practical, or below 2^128). Code-based and multivariate designs fail 2.3× and 2.6× faster than structured lattices; the code-based excess survives standardising for how new each design's assumption was, the multivariate one does not. Late in life, structured lattices show one strong event (HAWK, first reported with AI assistance) in 35 scheme-years. In the AI-era NGCC cohort, candidates were 3.1× as likely as NIST-2017 candidates to suffer a severe result in their first 78 days (2.1× counting practical breaks only, an interval that includes 1 once attackers are clustered), and the difference is not detectable under the strong definition, which the NGCC tracker rarely records costs for. Submission-time features rank candidates by risk better than family alone (AUC 0.87 against 0.63; paired difference 0.24 [0.05–0.43]), but their probabilities do not transfer between processes. Apart from decryption-failure attacks and two broad technique labels, no attack on an underlying hard problem links lattices to another family. A scan of 3,399 hosts in India's banking, payments and government infrastructure finds PQ key exchange on 70.6% of CDN/cloud-hosted hosts but 2.4% in Indian data centres, and 6.2% for state governments. In a hazard-aware Mosca model, a lone PQ scheme is less exposed than classical cryptography on average but more exposed in 14–20% of plausible worlds; hybrids that keep a classical leg cannot be more exposed by construction, and their advantage shrinks to a few points for slow-migrating sectors, where migration delay dominates algorithm choice. Data and code are released.
 
 **Keywords:** post-quantum cryptography, cryptanalysis, survival analysis, Mosca's inequality, hybrid key exchange, AI-assisted cryptanalysis, Internet measurement, India
 
@@ -57,7 +57,7 @@ Rules: elimination for performance adds no event, and the scheme is censored rat
 - *harmonised*, which also drops NGCC category drops that only cap above-256-bit claims at 256 bits, an event no NIST-era scheme could register;
 - *strong*, a Bernstein-like criterion: a practical break, or a theoretical break or category drop with a known post-attack cost below 2^128.
 
-**Sources.** Each slice of the ledger has a source note listing every document read, with per-scheme confidence. The sources are official process reports [NISTIR8240, NISTIR8309, NISTIR8413, NISTIR8528, NISTIR8610, TUe23, TUe24, NGCC-ICCS26], NIST's official-comment archives, pqc-forum and kpqc-bulletin threads, ePrint and arXiv histories, the NGCC trackers [NGCC-TR2, MechCrypto26, NGCC-XW26] and vendor disclosures. NGCC severity is mapped by rule from tracker labels (severity, layer, confirmation status). This is a different instrument from the hand-coded earlier slices, and only 7% of NGCC severe rows carry post-attack bits, against 53% for NIST 2017 and 44% for the additional signatures. That asymmetry is why the strong definition matters in Section 4.3.
+**Sources.** Each slice of the ledger has a source note listing every document read, with per-scheme confidence. The sources are official process reports [NISTIR8240, NISTIR8309, NISTIR8413, NISTIR8528, NISTIR8610, TUe23, TUe24, NGCC-ICCS26], NIST's official-comment archives, pqc-forum and kpqc-bulletin threads, ePrint and arXiv histories, the NGCC trackers [NGCC-TR2, MechCrypto26, NGCC-XW26] and vendor disclosures. The tracker report [NGCC-TR2] covers findings to 2026-11-20; those dated from then to the cutoff of 2026-12-07 are taken from a snapshot of the same tracker (190 rows, Appendix A). NGCC severity is mapped by rule from tracker labels (severity, layer, confirmation status). This is a different instrument from the hand-coded earlier slices, and only 7% of NGCC severe rows carry post-attack bits, against 53% for NIST 2017 and 44% for the additional signatures. That asymmetry is why the strong definition matters in Section 4.3.
 
 **Table 1.** Ledger summary (KEM and signature candidates; median days to the first severe event among candidates that had one).
 
@@ -66,12 +66,12 @@ Rules: elimination for performance adds no event, and the scheme is censored rat
 | NIST PQC 2017 | 73 | 297 | 89 | 0 | 112 |
 | KpqC 2022 | 17 | 37 | 20 | 0 | 226 |
 | NIST add. signatures 2023 | 41 | 110 | 50 | 2 | 8 |
-| NGCC 2026 | 84 | 659 | 98 | 82 | 7 |
-| **total** | **215** | **1,103** | **257** | **84** | **13** |
+| NGCC 2026 | 84 | 849 | 104 | 85 | 7 |
+| **total** | **215** | **1,293** | **263** | **87** | **14** |
 
 *Event rows include all classes and, for NGCC, the hash functions. NIST PQC counts the 69 round-1 submissions plus four merged successors; the additional signatures count 40 + Mirath and KpqC 16 + SMAUG-T. Severe rows exclude variant scope and retractions.*
 
-**What the ledger shows at a glance.** Every severe event before 2026 is human-credited. All 84 AI-credited severe rows date from 2026: 82 against NGCC candidates and 2 against HAWK (Figure 1). 509 of the 1,103 rows credit AI, mostly implementation and structural-flaw findings in NGCC, where the tracker records code defects one per row.
+**What the ledger shows at a glance.** Every severe event before 2026 is human-credited. All 87 AI-credited severe rows date from 2026: 85 against NGCC candidates and 2 against HAWK (Figure 1). 643 of the 1,293 rows credit AI, mostly implementation and structural-flaw findings in NGCC, where the tracker records code defects one per row.
 
 ![Figure 1. Severe cryptanalytic events against post-quantum candidates, 2017–2026, by family; red ticks are AI-credited. Dotted lines mark each process's public release.](figures/fig1_timeline.png)
 
@@ -95,32 +95,34 @@ The unit is a candidate in a public process. Its clock starts when the specifica
 - 2026-09-20 for NGCC;
 - the merge date for merged schemes.
 
-The event is the first severe event. A scheme is right-censored at elimination, withdrawal or merger without a prior event, on the argument that public scrutiny largely stops when a candidate leaves a process, or at the cutoff of 2026-12-07. We report Kaplan–Meier (KM) curves [KaplanMeier58], log-rank tests and a Cox model [Cox72] with group, type and process indicators (reference: structured lattice, KEM, NIST 2017; ridge penalty 0.05). Events cluster by attacker: three NGCC reviewer groups set 33 of the 50 NGCC first events, and the 122 first events come from 77 attacker groups, about 30 effective independent attackers. Intervals are therefore also computed with standard errors clustered on the attacker group of each scheme's first event. Censoring at elimination could be informative, so we also report Aalen–Johansen cumulative incidence with elimination as a competing event, and a worst-case bound that keeps every scheme at risk to the cutoff.
+The event is the first severe event. A scheme is right-censored at elimination, withdrawal or merger without a prior event, on the argument that public scrutiny largely stops when a candidate leaves a process, or at the cutoff of 2026-12-07. We report Kaplan–Meier (KM) curves [KaplanMeier58], log-rank tests and a Cox model [Cox72] with group, type and process indicators (reference: structured lattice, KEM, NIST 2017; ridge penalty 0.05). Events cluster by attacker: three NGCC reviewer groups set 33 of the 54 NGCC first events, and the 126 first events come from 79 attacker groups, about 32 effective independent attackers. Intervals are therefore also computed with standard errors clustered on the attacker group of each scheme's first event. Censoring at elimination could be informative, so we also report Aalen–Johansen cumulative incidence with elimination as a competing event, and a worst-case bound that keeps every scheme at risk to the cutoff.
 
 ### 4.2 Family, structure and age
 
-The KM probability of a first severe event within a year is **0.53** (attacker-cluster bootstrap 95% CI 0.40–0.63), and **0.38** under the strong definition. Code-based and multivariate candidates fare worst (Table 2, Figure 2; log-rank p = 0.004 across groups). Their Cox hazard ratios relative to structured lattices are 2.3 and 2.7. These hold with attacker-clustered standard errors (1.6–3.4 and 1.6–4.5), in a cohort-stratified model (2.3 and 3.1) and under the strong definition (2.2 and 2.3). Proportional hazards are rejected for code, multivariate, KpqC and the additional signatures (Schoenfeld p < 0.05), so these ratios are time-averaged descriptions. Signatures versus KEMs (1.47, p = 0.09) and unstructured versus structured lattices (1.64, p = 0.18) are not distinguishable from 1.
+The KM probability of a first severe event within a year is **0.54** (attacker-cluster bootstrap 95% CI 0.42–0.63), and **0.38** under the strong definition. Code-based and multivariate candidates fare worst (Table 2, Figure 2; log-rank p = 0.008 across groups). Their Cox hazard ratios relative to structured lattices are 2.3 and 2.6. These hold with attacker-clustered standard errors (1.6–3.3 and 1.5–4.4), in a cohort-stratified model (2.3 and 3.0) and under the strong definition (2.2 and 2.3). Proportional hazards are rejected for code, multivariate, KpqC and the additional signatures (Schoenfeld p < 0.05), so these ratios are time-averaged descriptions. Signatures versus KEMs (1.41, p = 0.12) and unstructured versus structured lattices (1.54, p = 0.23) are not distinguishable from 1.
 
 **Table 2.** First severe event by group: KM cumulative probability (all severe; strong definition in brackets) and Cox hazard ratio with attacker-clustered 95% CI.
 
 | group | n | events | 1 y | 5 y | HR [clustered CI] |
 |---|---:|---:|---|---|---|
-| structured lattice | 68 | 25 | 0.37 (0.19) | 0.47 (0.28) | 1 (ref.) |
-| unstructured lattice | 19 | 9 | 0.51 (0.47) | 0.51 (0.47) | 1.64 [0.86–3.13] |
-| code-based | 53 | 39 | 0.64 (0.48) | 0.92 (0.65) | 2.32 [1.59–3.39] |
-| multivariate | 28 | 24 | 0.66 (0.50) | 0.95 (1.00) | 2.66 [1.58–4.50] |
-| symmetric (MPCitH) | 17 | 8 | 0.48 (0.30) | 0.48 (0.30) | 1.11 [0.49–2.54] |
-| isogeny | 8 | 4 | 0.38 (0.38) | 1.00 (1.00) | 1.04 [0.45–2.40] |
-| hash-based | 8 | 3 | 0.34 (0) | 1.00 (0) | 0.78 [0.28–2.15] |
-| other | 13 | 9 | 0.69 (0.69) | 0.69 (0.69) | 3.82 [1.68–8.67] |
+| structured lattice | 68 | 27 | 0.39 (0.19) | 0.49 (0.28) | 1 (ref.) |
+| unstructured lattice | 19 | 9 | 0.51 (0.47) | 0.51 (0.47) | 1.54 [0.80–2.97] |
+| code-based | 53 | 40 | 0.65 (0.48) | 0.93 (0.65) | 2.26 [1.56–3.27] |
+| multivariate | 28 | 24 | 0.66 (0.50) | 0.95 (1.00) | 2.61 [1.54–4.42] |
+| symmetric (MPCitH) | 17 | 8 | 0.48 (0.30) | 0.48 (0.30) | 1.10 [0.48–2.50] |
+| isogeny | 8 | 4 | 0.38 (0.38) | 1.00 (1.00) | 0.99 [0.42–2.30] |
+| hash-based | 8 | 4 | 0.44 (0) | 1.00 (0) | 0.95 [0.40–2.25] |
+| other | 13 | 9 | 0.69 (0.69) | 0.69 (0.69) | 3.74 [1.65–8.50] |
 
 *One braid-group scheme omitted. KM values of 1.00 (isogeny, hash-based, multivariate strong) arise when the last scheme at risk fails (e.g. SIKE; the SPHINCS+ multi-target issue) and should not be read as certainty.*
 
 ![Figure 2. Cumulative probability of a first severe event by family and lattice structure (KEM and signature candidates, all four processes).](figures/fig3_km_family.png)
 
-**Competing risks.** Treating non-security elimination as a competing event leaves the one-year figure unchanged (0.525) but lowers the five-year cumulative incidence from 0.78 (1 − KM) to 0.63 [0.55–0.70]. Long-horizon KM values should therefore be read as "if no candidate were ever dropped". The worst-case bound counts events that occur after elimination and adds three first events (five under the strong definition), including Classic McEliece and LUOV. "Scrutiny stops at elimination" is approximately, not exactly, true.
+**Competing risks.** Treating non-security elimination as a competing event leaves the one-year figure unchanged (0.54) but lowers the five-year cumulative incidence from 0.79 (1 − KM) to 0.64 [0.57–0.71]. Long-horizon KM values should therefore be read as "if no candidate were ever dropped". The worst-case bound counts events that occur after elimination and adds three first events (five under the strong definition), including Classic McEliece and LUOV. "Scrutiny stops at elimination" is approximately, not exactly, true.
 
-**Age.** The probability of a first severe event in the next year is 0.53 at release and 0.20, 0.16 and 0.25 after one, two and five years (0.38, 0.13, 0.03 and 0.14 under the strong definition). The hazard falls sharply after year one and is roughly flat thereafter. The five-year row rests on few schemes. Survivorship and informative censoring both contribute to the drop.
+**Assumption novelty.** Families differ in how new their assumptions were at submission: 14 of 22 multivariate candidates rested on an assumption introduced within two years, against 6 of 30 code-based and 6 of 31 structured-lattice candidates. We therefore standardised the one-year risk to a common novelty mix (pre-NGCC KEM and signature candidates, n = 83; Appendix B, Table B1). **The code-based excess does not shrink.** Under the strong definition it is +0.34 unadjusted and **+0.38** standardised (attacker-cluster bootstrap 95% CI +0.14 to +0.59), and it stays above zero after a Bonferroni adjustment for the six contrasts, under source clustering, and with elimination as a competing risk. **The multivariate excess does shrink**, from +0.37 to +0.24, and its interval includes zero (−0.04 to +0.53) under every definition. Multivariate designs break more often, but this ledger cannot separate that from the newness of their assumptions. Two limits apply. The adjustment rests on thin cells: only six code-based and six structured-lattice candidates had novel assumptions, and those twelve supply 54% of the strong code-based contrast. And the same adjustment for security proofs cannot be made at all, because no structured-lattice candidate in this population lacks one.
+
+**Age.** The probability of a first severe event in the next year is 0.54 at release and 0.20, 0.16 and 0.25 after one, two and five years (0.38, 0.13, 0.03 and 0.14 under the strong definition). The hazard falls sharply after year one and is roughly flat thereafter. The five-year row rests on few schemes. Survivorship and informative censoring both contribute to the drop.
 
 **Late life.** The deployed standards are nine years old, so what the migration model needs is the rate of first severe events after age two (Table 3). Under the strong definition five schemes had a late first event in 80.4 scheme-years: SIKE, BIKE, Rainbow, GeMSS and HAWK. The only structured-lattice event is **HAWK at 3.03 years**. It was first reported with AI assistance on 2026-07-28; a human route to an attack in dimension 3n/4+1 followed on 2026-07-30. HAWK is a module-LIP signature, not an MLWE/MSIS scheme, and it decrypts no traffic. Module LWE/SIS/LWR schemes (the ML-KEM and ML-DSA designs and their relatives) show no late event in 19.1 scheme-years. Under a decryption-relevant definition (practical, or below 2^100), structured lattices show no late event in 36.1 scheme-years, upper limit 0.10 per year.
 
@@ -141,30 +143,30 @@ The estimator-history experiment (Appendix C) re-ran 55 historical commits of th
 
 ### 4.3 The AI-era cohort
 
-No NGCC candidate has more than 78 days of follow-up, so cohorts are compared over each scheme's first 78 days (Table 4; Figure 6 in Appendix B). Hazards are front-loaded: 28 of 50 NGCC first events fall within a week. A constant-rate model inflates ratios, because schemes that fail early contribute almost no person-time. We therefore lead with risk ratios: the share of candidates with a first event by day 78. No cohort has administrative censoring before day 78, so these are directly identified.
+No NGCC candidate has more than 78 days of follow-up, so cohorts are compared over each scheme's first 78 days (Table 4; Figure 6 in Appendix B). Hazards are front-loaded: 28 of 54 NGCC first events fall within a week. A constant-rate model inflates ratios, because schemes that fail early contribute almost no person-time. We therefore lead with risk ratios: the share of candidates with a first event by day 78. No cohort has administrative censoring before day 78, so these are directly identified.
 
 **Table 4.** Risk of a first severe event within 78 days of public release, NGCC relative to earlier cohorts; Katz and attacker-cluster bootstrap (5,000 replicates) 95% CIs.
 
 | definition | NGCC | 2023 signatures | NIST 2017 | NGCC / 2023 [cluster CI] | NGCC / 2017 [cluster CI] |
 |---|---:|---:|---:|---|---|
-| all severe | 50/84 | 15/41 | 15/73 | 1.63 [0.78–2.98] | 2.90 [1.37–5.81] |
-| harmonised | 47/84 | 15/41 | 15/73 | 1.53 [0.73–2.84] | 2.72 [1.28–5.46] |
+| all severe | 54/84 | 15/41 | 15/73 | 1.76 [0.95–3.22] | 3.13 [1.63–6.21] |
+| harmonised | 51/84 | 15/41 | 15/73 | 1.66 [0.89–3.01] | 2.95 [1.54–5.76] |
 | strong | 26/84 | 14/41 | 14/73 | 0.91 [0.25–2.01] | 1.61 [0.44–3.72] |
 | practical breaks only | 24/84 | 8/41 | 10/73 | 1.46 [0.35–4.43] | 2.09 [0.46–6.19] |
 
-The rate ratios behind the earlier "2–5× faster" headline (2.24 against the 2023 signatures, 5.0 against NIST 2017) are larger than these risk ratios for the reason above.
+The rate ratios behind the earlier "2–5× faster" headline (2.43 against the 2023 signatures, 5.5 against NIST 2017) are larger than these risk ratios for the reason above.
 
 What survives is narrower than the earlier version of this preprint claimed:
-- Under the broad definition NGCC candidates were **2.9× as likely as NIST-2017 candidates** to suffer a severe result in their first 78 days (2.7× harmonised), and the interval excludes 1 after clustering by attacker.
-- The contrast with the 2023 signatures (1.5–1.6×) does not survive clustering.
+- Under the broad definition NGCC candidates were **3.1× as likely as NIST-2017 candidates** to suffer a severe result in their first 78 days (3.0× harmonised), and the interval excludes 1 after clustering by attacker.
+- The contrast with the 2023 signatures (1.7–1.8×) does not survive clustering.
 - Under the strong definition the difference is not distinguishable from 1 (1.61 [0.44–3.72] against NIST 2017). That definition under-registers NGCC events: 93% of NGCC severe rows have no computed post-attack cost, against 47% for NIST 2017, so it is not a fair comparison either.
 - Counting only practical breaks, which every slice records, NGCC is 2.1× NIST 2017 (Katz 1.07–4.07), but the attacker-clustered interval (0.46–6.19) includes 1.
 
-Of NGCC's 50 first severe events, 42 are credited only to AI-assisted work. Removing them leaves 13, below both NIST cohorts. That is not a counterfactual: once AI-assisted findings were posted within days, there was little reason to publish a human duplicate. We cannot separate AI capability from four other factors:
+Of NGCC's 54 first severe events, 45 are credited only to AI-assisted work. Removing every AI-credited event leaves 16 candidates with a first event, below both NIST cohorts. That is not a counterfactual: once AI-assisted findings were posted within days, there was little reason to publish a human duplicate. We cannot separate AI capability from four other factors:
 - submission maturity;
 - the intensity and organisation of scrutiny (a dedicated tracker and campaigns in the first week);
 - prospective versus retrospective ascertainment;
-- source concentration: one compilation [NGCC-TR2] supplies 46 of the 57 rows that set an NGCC first event.
+- source concentration: one tracker (its report [NGCC-TR2] and later snapshot) supplies 50 of the 61 rows that set an NGCC first event.
 
 The defensible statement is: **AI-assisted scrutiny at scale produced more early severe findings per candidate; whether it produced more practical breaks is suggested (about 2×) but not established once findings by the same few attackers are treated as linked.**
 
@@ -176,7 +178,7 @@ Selection committees bet on which candidates will survive, but only submission-t
 
 All splits are temporal, and **a cohort enters a test window only if it has been observed for the whole window**. An earlier version violated this rule: it admitted NGCC's early breaks into a 365-day test set while its survivors were dropped (Appendix I).
 
-Trained on NIST 2017 and KpqC and tested on the 2023 signatures at one year (n = 39), the hard-feature logistic model reaches **AUC 0.87 [0.74–0.96]** against 0.63 for family alone; the paired bootstrap difference is 0.24 [0.05–0.43], and a permutation null gives p ≤ 0.0033 (the floor for 300 permutations). Trained on NIST 2017 alone, it reaches 0.81 [0.67–0.93] against 0.56. At 78 days, tested on the 2023 and NGCC cohorts together (n = 125), it reaches 0.73 [0.64–0.81] against 0.57. The pre-registered "useful" criterion (AUC ≥ 0.70, lower limit > 0.60, margin ≥ 0.05) is met. One deviation is logged: the pre-registration named the 2023 and 2026 cohorts as the primary test set, but NGCC has only 78 days of follow-up, so the 365-day primary test can use only the 2023 cohort. The high-risk profile is what cryptographers would guess: a short specification, no proof, no constant-time claim, an exotic structure and a single institution.
+Trained on NIST 2017 and KpqC and tested on the 2023 signatures at one year (n = 39), the hard-feature logistic model reaches **AUC 0.87 [0.74–0.96]** against 0.63 for family alone; the paired bootstrap difference is 0.24 [0.05–0.43], and a permutation null gives p ≤ 0.0033 (the floor for 300 permutations). Trained on NIST 2017 alone, it reaches 0.81 [0.67–0.93] against 0.56. At 78 days, tested on the 2023 and NGCC cohorts together (n = 125), it reaches 0.72 [0.63–0.81] against 0.56. The pre-registered "useful" criterion (AUC ≥ 0.70, lower limit > 0.60, margin ≥ 0.05) is met. One deviation is logged: the pre-registration named the 2023 and 2026 cohorts as the primary test set, but NGCC has only 78 days of follow-up, so the 365-day primary test can use only the 2023 cohort. The high-risk profile is what cryptographers would guess: a short specification, no proof, no constant-time claim, an exotic structure and a single institution.
 
 The pre-registered calibration gate requires every bin with at least 10 schemes to be within ±0.1. It passes at one year on the 2023 test, but with a single populated bin. It fails on the pre-AI split and on every split that includes NGCC, where predictions trained on 2017 are far too low. The gate is a necessary condition, so **no per-algorithm hazard index is published**. The usable result is a ranking for triage, not a probability. It is not evidence about ML-KEM, ML-DSA or SLH-DSA, which lie outside the training distribution. Details are in Appendix F.
 
@@ -193,13 +195,13 @@ The earlier version of this preprint reported lattice→code ρ ≈ 0.2–0.5 an
 With these corrected (Figure 3, Appendix E):
 
 - **Lattice → hash-based, isogeny, symmetric/MPCitH: 0.** No technique that broke a lattice scheme at assumption level has broken two or more schemes of these families (the single hash-based assumption-level event shares the generic meet-in-the-middle label with lattice attacks).
-- **Lattice → code: 0, or 0.18 [0–0.38] if decryption failures count as assumption-level.** The only shared mechanism is decryption-failure exploitation. It recurs in both families' early-round noisy KEMs (LAC on the lattice side; LEDApkc, McNie and BIKE on the code side), which makes it a parameter-selection weakness. No severe decryption-failure event exists against ML-KEM, Saber or FrodoKEM.
-- **Lattice → multivariate: 0.27–0.33 at any time, 0 within a year.** The link is a single label, "subfield/subring structure", that groups HAWK and two NGCC lattice KEMs with the LUOV and VOX subfield attacks. These are related ideas, not one transferable attack.
-- The lattice side has only 9–11 assumption-level scheme–technique pairs, so every interval is wide.
+- **Lattice → code: 0, or 0.15 [0–0.33] if decryption failures count as assumption-level.** The only shared mechanism is decryption-failure exploitation. It recurs in both families' early-round noisy KEMs (LAC on the lattice side; LEDApkc, McNie and BIKE on the code side), which makes it a parameter-selection weakness. No severe decryption-failure event exists against ML-KEM, Saber or FrodoKEM.
+- **Lattice → multivariate: 0.23–0.27 at any time, 0 within a year.** The link is a single label, "subfield/subring structure", that groups HAWK and two NGCC lattice KEMs with the LUOV and VOX subfield attacks. These are related ideas, not one transferable attack.
+- The lattice side has only 11–13 assumption-level scheme–technique pairs, so every interval is wide.
 
 ![Figure 3. Known-technique common mode between PQ families: share of A's assumption-level breaks whose technique also broke ≥ 2 schemes in B. Grey: decryption failures counted as attacks on the hard problem; blue: counted as parameter mistakes; diamonds: co-failure within ±1 year. Lines: 95% joint scheme-cluster bootstrap.](figures/fig9_diversity.png)
 
-**Reading.** Apart from decryption failures, one shared structural label (subfield structure) and generic meet-in-the-middle, whose transfer is a coding judgement, no assumption-level technique links lattices to another family; co-failure within a year is zero from the lattice side and 0.06 from the multivariate side. That is consistent with the "different math" argument for hybrids. It is not evidence of independence: it counts only techniques already found, on about ten lattice breaks, and says nothing about an attack that has not yet been discovered. The Monte Carlo's common-mode parameter ρ is therefore a scenario input, not a measurement. Section 7 reports ρ ∈ {0, 0.2, 0.5, 0.7}.
+**Reading.** Apart from decryption failures, one shared structural label (subfield structure) and generic meet-in-the-middle, whose transfer is a coding judgement, no assumption-level technique links lattices to another family; co-failure within a year is zero from the lattice side and 0.06 from the multivariate side. That is consistent with the "different math" argument for hybrids. It is not evidence of independence: it counts only techniques already found, on about a dozen lattice breaks, and says nothing about an attack that has not yet been discovered. The Monte Carlo's common-mode parameter ρ is therefore a scenario input, not a measurement. Section 7 reports ρ ∈ {0, 0.2, 0.5, 0.7}.
 
 ## 6 The Migration Clock: India's Financial and Government Infrastructure
 
@@ -323,9 +325,9 @@ The data add the magnitudes: how much a classical leg saves relative to PQ-only,
 
 ## 8 Limitations
 
-**Ledger.** Recall was not audited. The verification sample was drawn from rows already in the ledger, and all coding and verification passes were AI-assisted; the human validation packet is the remedy, and its results are pending. The NGCC slice is rule-mapped from tracker labels, cites the tracker more than primary sources, and has slice-wide issues (rediscoveries, scope wider than the tracker's "Affected" field) that were corrected only in sampled rows. Bit figures are mixed between gate counts and bit-security claims across slices. The severe-class boundaries are judgements, and Table 3 shows that one coding choice moves the lattice late-life rate by a factor of six under the broad definition.
+**Ledger.** Recall was not audited. The NGCC tracker published a further 204 findings between the cutoff and 2026-12-24, 14 of them severe under the rule used here; they are classified in the artifact but not analysed, because the three earlier processes were not re-searched past the cutoff. The verification sample was drawn from rows already in the ledger, and all coding and verification passes were AI-assisted; the human validation packet is the remedy, and its results are pending. The NGCC slice is rule-mapped from tracker labels, cites the tracker more than primary sources, and has slice-wide issues (rediscoveries, scope wider than the tracker's "Affected" field) that were corrected only in sampled rows. Bit figures are mixed between gate counts and bit-security claims across slices. The severe-class boundaries are judgements, and Table 3 shows that one coding choice moves the lattice late-life rate by a factor of six under the broad definition.
 
-**Survival analysis.** Schemes are not independent: attacker clustering is handled for the Cox model, the one-year KM figure and the cohort ratios, but not for every table, and the cohort-ratio clusters use the attacker of each scheme's first all-severe event for every definition. Proportional hazards fail for several covariates. Many contrasts were examined without multiplicity correction; only those that survive clustering and several definitions are stated as findings. The late-life estimates rest on one event and about three deployed lattice schemes.
+**Survival analysis.** The novelty adjustment of the family contrast uses one judgement-coded feature that is not independent of family, on cells as small as six candidates; it tests one confounder, not submission maturity in general. Schemes are not independent: attacker clustering is handled for the Cox model, the one-year KM figure and the cohort ratios, but not for every table, and the cohort-ratio clusters use the attacker of each scheme's first all-severe event for every definition. Proportional hazards fail for several covariates. Many contrasts were examined without multiplicity correction; only those that survive clustering and several definitions are stated as findings. The late-life estimates rest on one event and about three deployed lattice schemes.
 
 **AI attribution.** The discoverer field records credit lines, not necessity. Parallel human discovery occurred (HAWK), and a three-level recoding (AI-autonomous, human-led with AI tools, human) has not been done.
 
@@ -344,7 +346,7 @@ The data add the magnitudes: how much a classical leg saves relative to PQ-only,
 
 ## 9 Conclusion
 
-Across 215 public post-quantum candidates, about half suffered a severe cryptanalytic result within their first year. Code-based and multivariate designs failed fastest, and the hazard was roughly flat after year one. Structured lattices show a low late-life rate, but that rests on one event, 35 scheme-years and how NIST's 2022 re-estimates are coded. In the AI-era NGCC process, candidates were 2.9× as likely as NIST-2017 candidates to suffer a severe result in their first 78 days; for practical breaks alone the excess is about 2× but not established once attackers are clustered. Features knowable at submission rank which candidates will break, which a selection process could use to direct review, but they do not yield transferable probabilities. Apart from decryption failures and two broad technique labels, no attack on an underlying hard problem links lattices to another family.
+Across 215 public post-quantum candidates, about half suffered a severe cryptanalytic result within their first year. Code-based and multivariate designs failed fastest (for multivariate designs this cannot be separated from the newness of their assumptions), and the hazard was roughly flat after year one. Structured lattices show a low late-life rate, but that rests on one event, 35 scheme-years and how NIST's 2022 re-estimates are coded. In the AI-era NGCC process, candidates were 3.1× as likely as NIST-2017 candidates to suffer a severe result in their first 78 days; for practical breaks alone the excess is about 2× but not established once attackers are clustered. Features knowable at submission rank which candidates will break, which a selection process could use to direct review, but they do not yield transferable probabilities. Apart from decryption failures and two broad technique labels, no attack on an underlying hard problem links lattices to another family.
 
 Combined with measured deployment and quantum-timeline scenarios, the model says three things. A lone PQ scheme is less exposed than classical on average but more exposed in a minority of plausible worlds. Keeping a classical leg removes that risk at, in the model, no cost. And for sectors that take more than a few years to migrate, delay dominates algorithm choice and agility. In India's regulated sectors, the strongest correlate of PQ deployment is the hosting arrangement: 70.6% of CDN/cloud-hosted hosts negotiate PQ key exchange, against 2.4% in Indian data centres and 0 of 57 on NIC. The ledger, analysis code, model and scan aggregates are released so that each input can be replaced by better data.
 
@@ -398,28 +400,28 @@ Combined with measured deployment and quantum-timeline scenarios, the model says
 
 ## Appendix A: Ledger Details
 
-**Event classes by process.** Of the 1,103 rows, the classes are:
+**Event classes by process.** Of the 1,293 rows, the classes are:
 
 | class | rows |
 |---|---:|
-| implementation | 355 |
-| structural-flaw | 209 |
-| side-channel | 121 |
-| break-practical | 115 |
-| category-drop | 106 |
-| break-theoretical | 105 |
-| estimate-drop | 71 |
+| implementation | 504 |
+| structural-flaw | 236 |
+| side-channel | 127 |
+| break-practical | 116 |
+| category-drop | 109 |
+| break-theoretical | 108 |
+| estimate-drop | 72 |
 | claim-refuted | 21 |
 
-NGCC supplies 659 rows, 317 of them implementation findings, because its tracker records one row per finding including code defects. Earlier slices were reconstructed from forum threads, official comments and ePrint. Per-process counts are in `analysis/out/ledger_descriptives.md`.
+NGCC supplies 849 rows, 466 of them implementation findings, because its tracker records one row per finding including code defects. Earlier slices were reconstructed from forum threads, official comments and ePrint. Per-process counts are in `analysis/out/ledger_descriptives.md`.
 
-**NGCC rule mapping.** For each of the 569 finding records in the tracker report [NGCC-TR2], severity, layer, status and credit line were parsed:
+**NGCC rule mapping.** For each of the 569 finding records in the tracker report [NGCC-TR2], and for the 190 later records taken from the tracker itself (dated 2026-11-22 to 2026-12-07; `data/ledger/NGCC_UPDATE.md`), severity, layer, status and credit line were parsed:
 - side-channel and implementation layers map to those classes;
 - design-layer Critical findings that were independently confirmed map to `break-practical`, `category-drop` or `break-theoretical` by wording;
 - lower severities map to `estimate-drop` or `structural-flaw`;
 - withdrawn findings map to `claim-refuted`.
 
-Findings after the report's 2026-11-20 cutoff (about 170 records) are not ingested unless a preprint exists.
+Tracker findings dated after the analysis cutoff of 2026-12-07 (204 records to 2026-12-24) are classified in the artifact but not ingested.
 
 **Human validation packet.** `data/ledger/human_validation/` holds 60 severe rows drawn at random (seed 2027), stratified by process: 20 NIST PQC, 10 KpqC, 10 additional signatures and 20 NGCC. For each row a cryptanalyst records:
 - whether the date is right;
@@ -432,7 +434,7 @@ Findings after the report's 2026-11-20 cutoff (about 170 records) are not ingest
 ## Appendix B: Survival Details
 
 **Sensitivity variants.**
-- *Strict* keeps human-found or independently confirmed events. It removes only 2 of 50 NGCC first events, because most NGCC notes say "human-confirmed".
+- *Strict* keeps human-found or independently confirmed events. It removes only 4 of 54 NGCC first events, because most NGCC notes say "human-confirmed".
 - *Human-only* removes every AI-credited event. It is a lower bound on human discovery, not a counterfactual.
 - *Submission origin* clocks every scheme from the submission deadline.
 
@@ -443,16 +445,33 @@ Findings after the report's 2026-11-20 cutoff (about 170 records) are not ingest
 | NIST 2017 | 1.08 | 1.15 | 1.36 |
 | KpqC | 0.57 | 0.59 | 0.62 |
 | 2023 signatures | 2.13 | 2.58 | 2.68 |
-| NGCC | 3.91 | 5.76 | 10.80 |
+| NGCC | 3.91 | 6.28 | 11.84 |
 
 The "later" column is not meaningful for NGCC, whose events cluster in its first week. Under an origin 30 days earlier, NGCC still exceeds every earlier cohort.
 
 **Cox model, full follow-up** (all severe; reference structured lattice, KEM, NIST 2017):
-- NGCC 3.91 [2.45–6.26], attacker-clustered [2.23–6.88];
-- KpqC 1.70 [0.89–3.26], clustered [1.03–2.82];
-- additional signatures 1.07.
+- NGCC 4.29 [2.70–6.83], attacker-clustered [2.50–7.37];
+- KpqC 1.70 [0.89–3.25], clustered [1.03–2.81];
+- additional signatures 1.09.
 
 Because NGCC contributes only early risk sets, its hazard ratio is an early-window estimate.
+
+**Novelty-standardised family contrast.** Table B1 gives the one-year risk of a first event in each family minus that of structured lattices, before and after standardising to the observed mix of established and novel assumptions (57 and 26 of the 83 candidates with a coded `assumption_novel`; four have none). Cells (established / novel): code-based 24 / 6, multivariate 8 / 14, structured lattice 25 / 6. Intervals are percentile intervals from 5,000 bootstrap replicates that resample whole attacker groups, or whole sources, of each scheme's first event under that definition.
+
+**Table B1.** One-year risk difference against structured lattices, pre-NGCC KEM and signature candidates: unadjusted, standardised for assumption novelty, and the standardised value's attacker-cluster bootstrap intervals (95%, and Bonferroni for six contrasts).
+
+| contrast | unadj. | std. | 95% CI | Bonferroni |
+|---|---:|---:|---|---|
+| all severe, code | +0.27 | +0.35 | +0.13 to +0.57 | +0.05 to +0.64 |
+| all severe, multiv. | +0.36 | +0.26 | −0.09 to +0.58 | −0.19 to +0.70 |
+| strong, code | +0.34 | +0.38 | +0.14 to +0.59 | +0.05 to +0.65 |
+| strong, multiv. | +0.37 | +0.24 | −0.04 to +0.53 | −0.12 to +0.62 |
+| practical, code | +0.24 | +0.25 | +0.01 to +0.48 | −0.09 to +0.55 |
+| practical, multiv. | +0.31 | +0.22 | −0.04 to +0.51 | −0.12 to +0.61 |
+
+Aalen–Johansen estimates with non-security elimination as a competing event agree with these to within 0.002, because few candidates leave within a year. Leaving out one process at a time, the standardised code-based contrast ranges over +0.36 to +0.42 (strong) and +0.28 to +0.41 (all severe). Resampling whole sources in place of attacker groups gives Bonferroni intervals of +0.06 to +0.66 (strong, code-based) and +0.03 to +0.61 (all severe, code-based). Among candidates with established assumptions alone, the code-based contrast is +0.26 (+0.02 to +0.49) under the strong definition and +0.13 (−0.15 to +0.40) under all severe: it excludes zero under the strong definition only. An automated re-analysis of the v2.1 artifact (Argus Lab, December 2026) first ran this check with a different clustering, by the first-listed analyst of each first event; there the all-severe code-based interval reached zero (Bonferroni lower limit −0.04) while the strong one did not. We therefore treat the strong-definition code-based contrast as the robust result and the others as descriptive.
+
+The corresponding adjustment for security proofs is not identified. By `has_security_proof` (yes / partial / no) the population is: code-based 11 / 14 / 5, multivariate 3 / 8 / 11, structured lattice 21 / 10 / 0. With no structured-lattice candidate lacking a proof, the effect of a proof cannot be separated from family.
 
 ![Figure 6. Kaplan–Meier cumulative probability of a first severe event by process cohort, clocked from public release (left: first year; right: full window; shaded: 95% CI).](figures/fig2_km_cohorts.png)
 
@@ -487,12 +506,12 @@ A log-linear fit to the six comparable RSA-2048 estimates (2012–2026; surface 
 
 | pairing | n_A (C1/C2) | C1 any time | C2 any time | C3 any time | C2 within ±1 y |
 |---|---|---|---|---|---|
-| lattice → code | 11 / 9 | 0.18 [0–0.38] | 0 | 0 | 0 |
-| code → lattice | 22 / 15 | 0.32 [0–0.46] | 0 | 0 | 0 |
-| lattice → multivariate | 11 / 9 | 0.27 [0–0.50] | 0.33 [0–0.57] | 0.33 [0–0.57] | 0 |
+| lattice → code | 13 / 11 | 0.15 [0–0.33] | 0 | 0 | 0 |
+| code → lattice | 24 / 17 | 0.29 [0–0.42] | 0 | 0 | 0 |
+| lattice → multivariate | 13 / 11 | 0.23 [0–0.40] | 0.27 [0–0.47] | 0.27 [0–0.50] | 0 |
 | multivariate → lattice | 17 / 17 | 0.24 [0–0.38] | 0.24 [0–0.38] | 0.19 [0–0.33] | 0.06 |
-| lattice → hash, isogeny, symmetric | 11 / 9 | 0 | 0 | 0 | 0 |
-| code → multivariate | 22 / 15 | 0.05 | 0.07 [0–0.21] | 0.07 [0–0.20] | 0 |
+| lattice → hash, isogeny, symmetric | 13 / 11 | 0 | 0 | 0 | 0 |
+| code → multivariate | 24 / 17 | 0.04 | 0.06 [0–0.19] | 0.06 [0–0.18] | 0 |
 
 The original analysis (`analysis/out/diversity*.md`) is kept for provenance. It counted events rather than schemes, used a single-scheme link threshold, included retracted claims and coded FuLeeca by its cost metric. Its lattice→code 0.50 and lattice→multivariate 0.68 are superseded.
 
@@ -506,8 +525,8 @@ All splits test only cohorts observed for the whole window (Table F1).
 |---|---:|---:|---|---|---|
 | NIST 2017 + KpqC → 2023 signatures (365 d) | 39 | 0.49 | 0.63 | 0.87 [0.74–0.96] | pass (1 bin) |
 | NIST 2017 → 2023 signatures (365 d) | 39 | 0.49 | 0.56 | 0.81 [0.67–0.93] | fail |
-| NIST 2017 + KpqC → 2023 + NGCC (78 d) | 125 | 0.52 | 0.57 | 0.73 [0.64–0.81] | fail |
-| pre-NGCC → NGCC (78 d) | 84 | 0.60 | 0.63 | 0.74 [0.63–0.85] | fail |
+| NIST 2017 + KpqC → 2023 + NGCC (78 d) | 125 | 0.55 | 0.56 | 0.72 [0.63–0.81] | fail |
+| pre-NGCC → NGCC (78 d) | 84 | 0.64 | 0.61 | 0.71 [0.60–0.83] | fail |
 
 For the first row, the paired bootstrap difference against family-only is 0.24 [0.05–0.43] and the permutation null has its 99th percentile at 0.80 (p ≤ 0.0033). A Cox model on the same features reaches a concordance of only 0.59: features discriminate *whether* a candidate fails within a year far better than *when*. Gradient boosting did not improve on the penalised logistic model. Of the 246 schemes with coded features, 108 have low-confidence features, mostly NGCC schemes whose affiliations the specifications omit.
 
@@ -558,5 +577,11 @@ Before this version, three independent AI reviewers (a cryptanalyst, a statistic
 9. **Also fixed:** the MLWE population label; the provenance of the fresh-replacement curve; the migration fit, now on final scan levels with the slow-sector rate varied; references verified and completed.
 
 A second-round review of v2 then led to these further corrections: Mirath is clocked from its merge date; a practical-breaks-only cohort comparison was added and the strong-definition result reworded (the NGCC tracker rarely records costs); the common-mode and classical-leg statements were reworded (the latter holds by construction); attacker-clustering figures were recomputed on the v2 event set; Figure 1 now plots the same event set as Table 1; the prediction section reports a paired test against family-only and logs a deviation from the pre-registration; and a dozen numbers were corrected.
+
+**Changes in v2.2 (25 December 2026).**
+
+1. **NGCC window completed.** v2.1 took its tracker rows from a report whose period ends on 2026-11-20 but analysed every cohort to 2026-12-07, so the last 17 days of the 78-day NGCC window were under-recorded. The 190 tracker findings dated in that gap are now in the ledger (1,103 rows become 1,293). Seven are severe, and four candidates gain a first severe event (BRA, CEDRUS+C, COMPASS-KEM and ZEN; the last two on unconfirmed estimates a few bits below a 384- or 512-bit level). NGCC first events go from 50 to 54 of 84, and the all-severe risk ratio against NIST 2017 from 2.90 [1.37–5.81] to 3.13 [1.63–6.21]. The pooled one-year probability moves from 0.53 to 0.54 and the family hazard ratios from 2.32 and 2.66 to 2.26 and 2.61. **Nothing changes under the strong or practical-only definitions, in the late-life rates, or in the migration model.** All 569 earlier tracker rows were re-checked against the tracker: none was withdrawn or re-dated.
+2. **Family contrast standardised for assumption novelty** (Section 4.2, Table B1). The code-based excess survives; the multivariate excess cannot be separated from novelty; the same adjustment for security proofs is not identified. The check was first run by an automated re-analysis of the v2.1 artifact (Argus Lab) and is re-implemented here on the artifact's own survival code.
+3. The 2.7× multivariate figure of the v2.1 abstract is now 2.6× and carries that qualification.
 
 The pre-registration, the review triage (`notes/review-2026-12-07/TRIAGE.md`) and all superseded outputs are kept in the artifact.

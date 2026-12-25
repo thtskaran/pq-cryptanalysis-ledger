@@ -5,11 +5,11 @@ Schemes with features: 209 / 211 have n_authors; 208 have assumption_age.
 ## train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC), outcome = severe within 78 days
 | model                            |   n |   events |   AUC |   AUC_lo |   AUC_hi |   Brier |   prec@top20% |   base_rate | calib_gate          | test_cohorts     |
 |:---------------------------------|----:|---------:|------:|---------:|---------:|--------:|--------------:|------------:|:--------------------|:-----------------|
-| family-only baseline             | 125 |       65 | 0.57  |    0.461 |    0.676 |   0.262 |          0.76 |        0.52 | nan                 | nan              |
-| logistic, hard features only     | 125 |       65 | 0.725 |    0.638 |    0.812 |   0.308 |          0.88 |        0.52 | fail (3 bins n>=10) | NGCC+NIST-ADDSIG |
-| logistic, all features           | 125 |       65 | 0.719 |    0.635 |    0.812 |   0.261 |          0.84 |        0.52 | nan                 | nan              |
-| gradient boosting, hard features | 125 |       65 | 0.683 |    0.583 |    0.772 |   0.422 |          0.68 |        0.52 | nan                 | nan              |
-| gradient boosting, all features  | 125 |       65 | 0.649 |    0.565 |    0.739 |   0.415 |          0.56 |        0.52 | nan                 | nan              |
+| family-only baseline             | 125 |       69 | 0.56  |    0.454 |    0.663 |   0.269 |          0.76 |        0.55 | nan                 | nan              |
+| logistic, hard features only     | 125 |       69 | 0.718 |    0.631 |    0.809 |   0.332 |          0.88 |        0.55 | fail (3 bins n>=10) | NGCC+NIST-ADDSIG |
+| logistic, all features           | 125 |       69 | 0.718 |    0.62  |    0.806 |   0.278 |          0.84 |        0.55 | nan                 | nan              |
+| gradient boosting, hard features | 125 |       69 | 0.682 |    0.592 |    0.777 |   0.45  |          0.72 |        0.55 | nan                 | nan              |
+| gradient boosting, all features  | 125 |       69 | 0.657 |    0.561 |    0.759 |   0.436 |          0.64 |        0.55 | nan                 | nan              |
 
 ## train<2023 (NIST17+KpqC) -> test 2023+ (ADDSIG+NGCC), outcome = severe within 180 days
 | model                            |   n |   events |   AUC |   AUC_lo |   AUC_hi |   Brier |   prec@top20% |   base_rate | calib_gate          | test_cohorts   |
@@ -69,11 +69,11 @@ cat__structure_other                         0.58
 ## train pre-NGCC (NIST17+KpqC+ADDSIG) -> test NGCC, outcome = severe within 78 days
 | model                            |   n |   events |   AUC |   AUC_lo |   AUC_hi |   Brier |   prec@top20% |   base_rate | calib_gate          | test_cohorts   |
 |:---------------------------------|----:|---------:|------:|---------:|---------:|--------:|--------------:|------------:|:--------------------|:---------------|
-| family-only baseline             |  84 |       50 | 0.631 |    0.519 |    0.747 |   0.253 |          0.94 |         0.6 | nan                 | nan            |
-| logistic, hard features only     |  84 |       50 | 0.74  |    0.63  |    0.846 |   0.333 |          0.88 |         0.6 | fail (3 bins n>=10) | NGCC           |
-| logistic, all features           |  84 |       50 | 0.686 |    0.571 |    0.791 |   0.3   |          0.88 |         0.6 | nan                 | nan            |
-| gradient boosting, hard features |  84 |       50 | 0.618 |    0.493 |    0.729 |   0.466 |          0.56 |         0.6 | nan                 | nan            |
-| gradient boosting, all features  |  84 |       50 | 0.688 |    0.566 |    0.792 |   0.413 |          0.75 |         0.6 | nan                 | nan            |
+| family-only baseline             |  84 |       54 | 0.608 |    0.487 |    0.726 |   0.269 |          0.94 |        0.64 | nan                 | nan            |
+| logistic, hard features only     |  84 |       54 | 0.712 |    0.604 |    0.827 |   0.367 |          0.88 |        0.64 | fail (3 bins n>=10) | NGCC           |
+| logistic, all features           |  84 |       54 | 0.676 |    0.561 |    0.793 |   0.326 |          0.88 |        0.64 | nan                 | nan            |
+| gradient boosting, hard features |  84 |       54 | 0.606 |    0.48  |    0.716 |   0.506 |          0.62 |        0.64 | nan                 | nan            |
+| gradient boosting, all features  |  84 |       54 | 0.672 |    0.552 |    0.791 |   0.451 |          0.75 |        0.64 | nan                 | nan            |
 
 ## train pre-NGCC (NIST17+KpqC+ADDSIG) -> test NGCC, W=180: insufficient data (train 127, test 0)
 
@@ -149,7 +149,7 @@ difference 0.237, 95% CI [0.045, 0.425], share of replicates <= 0: 0.0050
 ## Permutation null (training labels shuffled 300x), primary 365-day cell, hard features
 observed AUC 0.866; null 95th percentile 0.724, 99th 0.800; permutation p <= 0.0033 (floor 1/301)
 
-## Cox with submission-time features: train NIST17+KpqC, test ADDSIG+NGCC concordance = 0.586
+## Cox with submission-time features: train NIST17+KpqC, test ADDSIG+NGCC concordance = 0.582
 ```
                                       exp(coef)      p
 covariate                                             

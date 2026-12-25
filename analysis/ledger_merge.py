@@ -22,13 +22,35 @@ SLICES = ["nist1_kem", "nist1_sig", "addsig", "kpqc", "ngcc"]
 
 def load(pattern):
     frames = []
-    for f in sorted(glob.glob(os.path.join(LED, pattern))):
+    # Update slices (*_update_*, added in v2.2) load last, so the row positions that attack_techniques.csv
+    # refers to (row_index) do not move when a slice is brought up to date.
+    for f in sorted(glob.glob(os.path.join(LED, pattern)), key=lambda p: ("_update_" in os.path.basename(p), p)):
         if not any(os.path.basename(f).startswith(sl + "_") for sl in SLICES):
             continue
         df = pd.read_csv(f, dtype=str, keep_default_na=False)
         df["_file"] = os.path.basename(f)
         frames.append(df)
     return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame()
+
+
+def append_update_techniques(A, rep):
+    """Technique codes for severe rows added by an update slice (ngcc_update_techniques.csv, written by
+    ngcc_tracker_update.py) are appended to attack_techniques.csv with the row position they got here."""
+    upd = os.path.join(LED, "ngcc_update_techniques.csv")
+    tech_path = os.path.join(LED, "attack_techniques.csv")
+    if not os.path.exists(upd):
+        return
+    U = pd.read_csv(upd, dtype=str, keep_default_na=False)
+    T = pd.read_csv(tech_path, dtype=str, keep_default_na=False)
+    T = T[~T["note"].str.contains("coded in v2.2 from the tracker record", regex=False)]   # idempotent
+    add = []
+    for r in U.to_dict("records"):
+        hit = A.index[(A["scheme_id"] == r["scheme_id"]) & A["notes"].str.startswith(f"[{r['finding_id']}]")]
+        if len(hit) != 1:
+            rep.append(f"update technique row {r['finding_id']}: {len(hit)} matching attack rows")
+            continue
+        add.append({"row_index": str(hit[0]), **{c: r[c] for c in T.columns if c != "row_index"}})
+    pd.concat([T, pd.DataFrame(add, columns=T.columns)], ignore_index=True).to_csv(tech_path, index=False)
 
 
 def main():
@@ -84,6 +106,7 @@ def main():
 
     S.to_csv(os.path.join(LED, "schemes.csv"), index=False)
     A.to_csv(os.path.join(LED, "attacks.csv"), index=False)
+    append_update_techniques(A, rep)
     with open(os.path.join(LED, "VALIDATION.md"), "w") as f:
         f.write(f"# Ledger validation ({pd.Timestamp.today().date()})\n\n")
         f.write(f"schemes: {len(S)}  attacks: {len(A)}\n\n")

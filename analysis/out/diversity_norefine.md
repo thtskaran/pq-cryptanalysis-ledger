@@ -1,13 +1,13 @@
-# Diversity / common-mode analysis (severe events: 263, schemes: 126)
+# Diversity / common-mode analysis (severe events: 269, schemes: 130)
 
-Events by level: {'design': 152, 'assumption': 111}; by family x level:
+Events by level: {'design': 153, 'assumption': 116}; by family x level:
 | family       |   assumption |   design |
 |:-------------|-------------:|---------:|
 | braid        |            3 |        2 |
-| code         |           30 |       36 |
-| hash         |            1 |        6 |
+| code         |           33 |       36 |
+| hash         |            1 |        7 |
 | isogeny      |            4 |        5 |
-| lattice      |           22 |       53 |
+| lattice      |           24 |       53 |
 | multivariate |           32 |       25 |
 | other        |           10 |       13 |
 | symmetric    |            9 |       12 |
@@ -17,13 +17,13 @@ Events by level: {'design': 152, 'assumption': 111}; by family x level:
 |:------------------------------|--------:|-------:|-------:|----------:|----------:|---------------:|--------:|------------:|---------------:|
 | generic-bound-cap             |       1 |      3 |      0 |         0 |        10 |              4 |       1 |           1 |              6 |
 | parameter-estimate-refinement |       0 |      2 |      1 |         1 |         1 |              1 |       0 |           1 |              6 |
-| missing-validation            |       0 |      1 |      1 |         1 |         2 |              1 |       0 |           0 |              5 |
+| missing-validation            |       0 |      1 |      2 |         1 |         2 |              1 |       0 |           0 |              5 |
 | signature-leakage-learning    |       0 |      4 |      0 |         0 |        12 |              1 |       1 |           0 |              4 |
 | proof-soundness-forgery       |       0 |      1 |      0 |         2 |         0 |              1 |       0 |           3 |              4 |
 | multi-target-attack           |       0 |      1 |      1 |         0 |         0 |              0 |       1 |           3 |              4 |
 | algebraic-groebner-xl         |       0 |      1 |      0 |         0 |         0 |              3 |       2 |           2 |              4 |
 | meet-in-the-middle            |       0 |      0 |      1 |         0 |         2 |              1 |       0 |           0 |              3 |
-| lattice-reduction             |       0 |      0 |      0 |         0 |         3 |              1 |       2 |           0 |              3 |
+| lattice-reduction             |       0 |      0 |      0 |         0 |         4 |              1 |       2 |           0 |              3 |
 | structural-key-recovery       |       0 |     10 |      0 |         0 |         2 |              6 |       0 |           0 |              3 |
 | trivial-trapdoor              |       0 |      0 |      0 |         0 |         2 |              2 |       4 |           0 |              3 |
 | cca-transform-flaw            |       0 |      3 |      0 |         0 |         3 |              1 |       0 |           0 |              3 |
@@ -36,11 +36,11 @@ Events by level: {'design': 152, 'assumption': 111}; by family x level:
 | quantum-algorithm             |       0 |      0 |      0 |         0 |         1 |              0 |       1 |           0 |              2 |
 | hash-construction-flaw        |       0 |      1 |      1 |         0 |         0 |              0 |       0 |           0 |              2 |
 | braid-conjugacy-cloaking      |       1 |      0 |      0 |         0 |         0 |              0 |       0 |           0 |              1 |
-| dual-attack                   |       0 |      0 |      0 |         0 |         1 |              0 |       0 |           0 |              1 |
+| dual-attack                   |       0 |      0 |      0 |         0 |         2 |              0 |       0 |           0 |              1 |
 | equivalence-problem-solver    |       0 |      1 |      0 |         0 |         0 |              0 |       0 |           0 |              1 |
 | minrank                       |       0 |      0 |      0 |         0 |         0 |              5 |       0 |           0 |              1 |
 | drbg-randomness               |       0 |      1 |      0 |         0 |         0 |              0 |       0 |           0 |              1 |
-| rank-decoding                 |       0 |      4 |      0 |         0 |         0 |              0 |       0 |           0 |              1 |
+| rank-decoding                 |       0 |      6 |      0 |         0 |         0 |              0 |       0 |           0 |              1 |
 | protocol-binding-flaw         |       0 |      0 |      0 |         0 |         2 |              0 |       0 |           0 |              1 |
 | symmetric-primitive-structure |       0 |      0 |      0 |         0 |         0 |              0 |       1 |           0 |              1 |
 | torsion-point-isogeny         |       0 |      0 |      0 |         1 |         0 |              0 |       0 |           0 |              1 |
@@ -51,7 +51,7 @@ Share of severe events whose technique is family-agnostic, by family:
 | family       |   technique_family_agnostic |
 |:-------------|----------------------------:|
 | braid        |                        0.2  |
-| code         |                        0.45 |
+| code         |                        0.43 |
 | hash         |                        1    |
 | isogeny      |                        0.67 |
 | lattice      |                        0.95 |
@@ -64,56 +64,56 @@ Techniques that broke schemes in >= 2 families: 20 of 31: algebraic-groebner-xl,
 ## 2. Pairwise family co-failure via shared techniques
 | family A     | family B     |   schemes broken A |   schemes broken B |   shared techniques | which                                                        |   P(B's technique also hit A) |   P(A's technique also hit B) |
 |:-------------|:-------------|-------------------:|-------------------:|--------------------:|:-------------------------------------------------------------|------------------------------:|------------------------------:|
-| braid        | code         |                  1 |                 38 |                   1 | generic-bound-cap                                            |                          0.08 |                          0.2  |
-| braid        | hash         |                  1 |                  3 |                   0 |                                                              |                          0    |                          0    |
+| braid        | code         |                  1 |                 39 |                   1 | generic-bound-cap                                            |                          0.07 |                          0.2  |
+| braid        | hash         |                  1 |                  4 |                   0 |                                                              |                          0    |                          0    |
 | braid        | isogeny      |                  1 |                  4 |                   0 |                                                              |                          0    |                          0    |
-| braid        | lattice      |                  1 |                 40 |                   2 | generic-bound-cap, other                                     |                          0.23 |                          0.4  |
+| braid        | lattice      |                  1 |                 42 |                   2 | generic-bound-cap, other                                     |                          0.22 |                          0.4  |
 | braid        | multivariate |                  1 |                 24 |                   1 | generic-bound-cap                                            |                          0.07 |                          0.2  |
 | braid        | other        |                  1 |                  9 |                   1 | generic-bound-cap                                            |                          0.04 |                          0.2  |
 | braid        | symmetric    |                  1 |                  7 |                   1 | generic-bound-cap                                            |                          0.05 |                          0.2  |
-| code         | hash         |                 38 |                  3 |                   4 | hash-construction-flaw, missing-validation, multi-target-att |                          0.86 |                          0.09 |
-| code         | isogeny      |                 38 |                  4 |                   3 | missing-validation, parameter-estimate-refinement, proof-sou |                          0.56 |                          0.06 |
-| code         | lattice      |                 38 |                 40 |                   8 | cca-transform-flaw, decryption-failure-reaction, generic-bou |                          0.69 |                          0.58 |
-| code         | multivariate |                 38 |                 24 |                   8 | algebraic-groebner-xl, cca-transform-flaw, generic-bound-cap |                          0.46 |                          0.48 |
-| code         | other        |                 38 |                  9 |                   4 | algebraic-groebner-xl, generic-bound-cap, multi-target-attac |                          0.26 |                          0.2  |
-| code         | symmetric    |                 38 |                  7 |                   6 | algebraic-groebner-xl, generic-bound-cap, isd-decoding, mult |                          1    |                          0.36 |
-| hash         | isogeny      |                  3 |                  4 |                   2 | missing-validation, parameter-estimate-refinement            |                          0.22 |                          0.29 |
-| hash         | lattice      |                  3 |                 40 |                   3 | meet-in-the-middle, missing-validation, parameter-estimate-r |                          0.07 |                          0.43 |
-| hash         | multivariate |                  3 |                 24 |                   3 | meet-in-the-middle, missing-validation, parameter-estimate-r |                          0.05 |                          0.43 |
-| hash         | other        |                  3 |                  9 |                   1 | multi-target-attack                                          |                          0.04 |                          0.14 |
-| hash         | symmetric    |                  3 |                  7 |                   2 | multi-target-attack, parameter-estimate-refinement           |                          0.29 |                          0.29 |
-| isogeny      | lattice      |                  4 |                 40 |                   2 | missing-validation, parameter-estimate-refinement            |                          0.04 |                          0.22 |
+| code         | hash         |                 39 |                  4 |                   4 | hash-construction-flaw, missing-validation, multi-target-att |                          0.88 |                          0.09 |
+| code         | isogeny      |                 39 |                  4 |                   3 | missing-validation, parameter-estimate-refinement, proof-sou |                          0.56 |                          0.06 |
+| code         | lattice      |                 39 |                 42 |                   8 | cca-transform-flaw, decryption-failure-reaction, generic-bou |                          0.68 |                          0.55 |
+| code         | multivariate |                 39 |                 24 |                   8 | algebraic-groebner-xl, cca-transform-flaw, generic-bound-cap |                          0.46 |                          0.46 |
+| code         | other        |                 39 |                  9 |                   4 | algebraic-groebner-xl, generic-bound-cap, multi-target-attac |                          0.26 |                          0.19 |
+| code         | symmetric    |                 39 |                  7 |                   6 | algebraic-groebner-xl, generic-bound-cap, isd-decoding, mult |                          1    |                          0.35 |
+| hash         | isogeny      |                  4 |                  4 |                   2 | missing-validation, parameter-estimate-refinement            |                          0.22 |                          0.38 |
+| hash         | lattice      |                  4 |                 42 |                   3 | meet-in-the-middle, missing-validation, parameter-estimate-r |                          0.06 |                          0.5  |
+| hash         | multivariate |                  4 |                 24 |                   3 | meet-in-the-middle, missing-validation, parameter-estimate-r |                          0.05 |                          0.5  |
+| hash         | other        |                  4 |                  9 |                   1 | multi-target-attack                                          |                          0.04 |                          0.12 |
+| hash         | symmetric    |                  4 |                  7 |                   2 | multi-target-attack, parameter-estimate-refinement           |                          0.29 |                          0.25 |
+| isogeny      | lattice      |                  4 |                 42 |                   2 | missing-validation, parameter-estimate-refinement            |                          0.04 |                          0.22 |
 | isogeny      | multivariate |                  4 |                 24 |                   3 | missing-validation, parameter-estimate-refinement, proof-sou |                          0.05 |                          0.56 |
 | isogeny      | other        |                  4 |                  9 |                   1 | statistical-distinguisher                                    |                          0.09 |                          0.11 |
 | isogeny      | symmetric    |                  4 |                  7 |                   2 | parameter-estimate-refinement, proof-soundness-forgery       |                          0.29 |                          0.44 |
-| lattice      | multivariate |                 40 |                 24 |                  10 | cca-transform-flaw, generic-bound-cap, lattice-reduction, me |                          0.54 |                          0.75 |
-| lattice      | other        |                 40 |                  9 |                   5 | generic-bound-cap, lattice-reduction, quantum-algorithm, sig |                          0.7  |                          0.53 |
-| lattice      | symmetric    |                 40 |                  7 |                   2 | generic-bound-cap, parameter-estimate-refinement             |                          0.1  |                          0.21 |
+| lattice      | multivariate |                 42 |                 24 |                  10 | cca-transform-flaw, generic-bound-cap, lattice-reduction, me |                          0.54 |                          0.74 |
+| lattice      | other        |                 42 |                  9 |                   5 | generic-bound-cap, lattice-reduction, quantum-algorithm, sig |                          0.7  |                          0.53 |
+| lattice      | symmetric    |                 42 |                  7 |                   2 | generic-bound-cap, parameter-estimate-refinement             |                          0.1  |                          0.21 |
 | multivariate | other        |                 24 |                  9 |                   5 | algebraic-groebner-xl, generic-bound-cap, lattice-reduction, |                          0.74 |                          0.26 |
 | multivariate | symmetric    |                 24 |                  7 |                   4 | algebraic-groebner-xl, generic-bound-cap, parameter-estimate |                          0.71 |                          0.18 |
 | other        | symmetric    |                  9 |                  7 |                   3 | algebraic-groebner-xl, generic-bound-cap, multi-target-attac |                          0.67 |                          0.17 |
 
 ## 3. Attacker clustering
-Distinct attacker groups: 151; schemes broken: 236 scheme-attacker pairs; effective number of independent attackers (1/sum p_i^2) = 42.2. Top groups:
+Distinct attacker groups: 152; schemes broken: 242 scheme-attacker pairs; effective number of independent attackers (1/sum p_i^2) = 43.6. Top groups:
 | attacker_group   |   scheme_id |
 |:-----------------|------------:|
 | Xiong2026        |          22 |
 | Saarinen2026     |          19 |
 | Feussner2026     |          14 |
 | Beullens2018     |           5 |
+| Louiso2026       |           4 |
+| WangY2026        |           4 |
 | Saarinen2023     |           4 |
 | MechCrypto2026   |           4 |
-| WangY2026        |           4 |
 | Briaud2023       |           3 |
+| WangT2026        |           3 |
 | LeeJ2023         |           2 |
-| Gaborit2017      |           2 |
-| Ding2019         |           2 |
-| Beullens2024     |           2 |
+| SunS2026         |           2 |
 
 Cluster-robust (attacker-group bootstrap) 78-day rate ratios:
 
-- NGCC/NIST-PQC: point 5.01, 95% CI [1.38, 12.65] (scheme-level CI in rate_ratios_78d.md)
-- NGCC/NIST-ADDSIG: point 2.24, 95% CI [0.60, 5.84] (scheme-level CI in rate_ratios_78d.md)
+- NGCC/NIST-PQC: point 5.46, 95% CI [2.18, 12.76] (scheme-level CI in rate_ratios_78d.md)
+- NGCC/NIST-ADDSIG: point 2.43, 95% CI [0.82, 6.00] (scheme-level CI in rate_ratios_78d.md)
 
 ## 4. Technique diffusion: first use per family (days after first appearance in the ledger)
 | technique                     | families in order of first hit (lag)                                                                   |
@@ -143,17 +143,17 @@ Cluster-robust (attacker-group bootstrap) 78-day rate ratios:
 rho(A->B) = share of A's ASSUMPTION-LEVEL severe events whose technique has also broken a scheme in B at the assumption level (bootstrap 95% CI over events). Design-level events (proof gaps, missing checks, undersized parameters, leaky signing) are scheme-specific and excluded; the last column repeats the statistic over all events for comparison. Use the larger direction as a conservative rho in the Monte Carlo.
 | pairing              |   n_A (assumption-level events) |   n_B | rho(A->B)         | rho(B->A)         | all-events rho A->B / B->A   |
 |:---------------------|--------------------------------:|------:|:------------------|:------------------|:-----------------------------|
-| lattice+code         |                              22 |    30 | 0.23 [0.05, 0.41] | 0.23 [0.10, 0.38] | 0.69 / 0.58                  |
-| lattice+multivariate |                              22 |    32 | 0.68 [0.50, 0.86] | 0.22 [0.09, 0.38] | 0.75 / 0.54                  |
-| lattice+hash         |                              22 |     1 | 0.09 [0.00, 0.23] | 1.00 [1.00, 1.00] | 0.07 / 0.43                  |
-| lattice+isogeny      |                              22 |     4 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 0.04 / 0.22                  |
-| lattice+symmetric    |                              22 |     9 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 0.21 / 0.10                  |
-| code+multivariate    |                              30 |    32 | 0.03 [0.00, 0.10] | 0.12 [0.03, 0.25] | 0.48 / 0.46                  |
-| code+hash            |                              30 |     1 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 0.09 / 0.86                  |
-| code+symmetric       |                              30 |     9 | 0.47 [0.30, 0.63] | 1.00 [1.00, 1.00] | 0.36 / 1.00                  |
+| lattice+code         |                              24 |    33 | 0.21 [0.08, 0.38] | 0.21 [0.09, 0.35] | 0.68 / 0.55                  |
+| lattice+multivariate |                              24 |    32 | 0.67 [0.46, 0.83] | 0.22 [0.09, 0.38] | 0.74 / 0.54                  |
+| lattice+hash         |                              24 |     1 | 0.08 [0.00, 0.21] | 1.00 [1.00, 1.00] | 0.06 / 0.50                  |
+| lattice+isogeny      |                              24 |     4 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 0.04 / 0.22                  |
+| lattice+symmetric    |                              24 |     9 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 0.21 / 0.10                  |
+| code+multivariate    |                              33 |    32 | 0.03 [0.00, 0.09] | 0.12 [0.03, 0.25] | 0.46 / 0.46                  |
+| code+hash            |                              33 |     1 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 0.09 / 0.88                  |
+| code+symmetric       |                              33 |     9 | 0.42 [0.27, 0.61] | 1.00 [1.00, 1.00] | 0.35 / 1.00                  |
 
-- sensitivity, FuLeeca excluded: rho(lattice->code) = 0.23 [0.05, 0.41] (n=22)
-- sensitivity, FuLeeca excluded: rho(code->lattice) = 0.23 [0.10, 0.40] (n=30)
+- sensitivity, FuLeeca excluded: rho(lattice->code) = 0.21 [0.04, 0.38] (n=24)
+- sensitivity, FuLeeca excluded: rho(code->lattice) = 0.21 [0.09, 0.35] (n=33)
 - lattice & code shared assumption-level techniques: decryption-failure-reaction
 - lattice & multivariate shared assumption-level techniques: lattice-reduction, meet-in-the-middle, subfield-subring-structure
 - lattice & hash shared assumption-level techniques: meet-in-the-middle

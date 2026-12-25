@@ -324,3 +324,10 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 1098,nist1-walnutdsa,2018-05-01,break-practical,braid-conjugacy-cloaking,no,Kotov2018,medium,Strip cloaking elements; conjugacy equations
 1100,nist1-racoss,2017-12-23,break-practical,generic-bound-cap,yes,Huelsing2017,medium,Challenge space only 2^31 plus public-key-only signatures
 1101,nist1-racoss,2018-09-06,break-practical,generic-bound-cap,yes,Xagawa2018,medium,Same forgery adapted to patched RaCoSS
+1117,ngcc-neulaser,2026-12-03,break-practical,hash-construction-flaw,yes,Louiso2026,medium,"[hash-21-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+1122,ngcc-bag-loong,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-03-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+1123,ngcc-bag-piglet,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-04-3] coded in v2.2 from the tracker record (single pass, no second coder)"
+1129,ngcc-bra,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-06-8] coded in v2.2 from the tracker record (single pass, no second coder)"
+1139,ngcc-compass-kem,2026-12-03,break-theoretical,dual-attack,yes,Louiso2026,medium,"[kem-11-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+1204,ngcc-zen,2026-12-03,break-theoretical,lattice-reduction,yes,Louiso2026,medium,"[kem-41-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+1240,ngcc-cedrus-plus-c,2026-12-03,break-theoretical,missing-validation,yes,Louiso2026,medium,"[sign-03-5] coded in v2.2 from the tracker record (single pass, no second coder)"

@@ -149,147 +149,147 @@
  },
  "competing_risks": {
   "0.5": {
-   "one_minus_km": 0.45,
-   "cif": 0.45
+   "one_minus_km": 0.467,
+   "cif": 0.467
   },
   "1": {
-   "one_minus_km": 0.526,
-   "cif": 0.525
+   "one_minus_km": 0.541,
+   "cif": 0.539
   },
   "2": {
-   "one_minus_km": 0.62,
-   "cif": 0.575
+   "one_minus_km": 0.631,
+   "cif": 0.588
   },
   "5": {
-   "one_minus_km": 0.782,
-   "cif": 0.632
+   "one_minus_km": 0.789,
+   "cif": 0.643
   }
  },
  "cluster_cox": [
   {
    "covariate": "group_braid",
-   "exp(coef)": 5.747,
-   "exp(coef) lower 95%": 0.724,
-   "exp(coef) upper 95%": 45.642,
-   "p": 0.098,
-   "robust lower": 3.254,
-   "robust upper": 10.152,
+   "exp(coef)": 6.088,
+   "exp(coef) lower 95%": 0.765,
+   "exp(coef) upper 95%": 48.483,
+   "p": 0.088,
+   "robust lower": 3.417,
+   "robust upper": 10.849,
    "robust p": 0.0
   },
   {
    "covariate": "group_code",
-   "exp(coef)": 2.319,
-   "exp(coef) lower 95%": 1.473,
-   "exp(coef) upper 95%": 3.65,
+   "exp(coef)": 2.261,
+   "exp(coef) lower 95%": 1.449,
+   "exp(coef) upper 95%": 3.528,
    "p": 0.0,
-   "robust lower": 1.588,
-   "robust upper": 3.386,
+   "robust lower": 1.563,
+   "robust upper": 3.271,
    "robust p": 0.0
   },
   {
    "covariate": "group_hash",
-   "exp(coef)": 0.78,
-   "exp(coef) lower 95%": 0.255,
-   "exp(coef) upper 95%": 2.381,
-   "p": 0.662,
-   "robust lower": 0.283,
-   "robust upper": 2.146,
-   "robust p": 0.63
+   "exp(coef)": 0.953,
+   "exp(coef) lower 95%": 0.347,
+   "exp(coef) upper 95%": 2.615,
+   "p": 0.925,
+   "robust lower": 0.404,
+   "robust upper": 2.248,
+   "robust p": 0.912
   },
   {
    "covariate": "group_isogeny",
-   "exp(coef)": 1.035,
-   "exp(coef) lower 95%": 0.385,
-   "exp(coef) upper 95%": 2.788,
-   "p": 0.945,
-   "robust lower": 0.446,
-   "robust upper": 2.402,
-   "robust p": 0.935
+   "exp(coef)": 0.985,
+   "exp(coef) lower 95%": 0.367,
+   "exp(coef) upper 95%": 2.641,
+   "p": 0.976,
+   "robust lower": 0.423,
+   "robust upper": 2.296,
+   "robust p": 0.972
   },
   {
    "covariate": "group_lattice-unstructured",
-   "exp(coef)": 1.642,
-   "exp(coef) lower 95%": 0.799,
-   "exp(coef) upper 95%": 3.376,
-   "p": 0.177,
-   "robust lower": 0.861,
-   "robust upper": 3.133,
-   "robust p": 0.132
+   "exp(coef)": 1.543,
+   "exp(coef) lower 95%": 0.755,
+   "exp(coef) upper 95%": 3.153,
+   "p": 0.234,
+   "robust lower": 0.801,
+   "robust upper": 2.973,
+   "robust p": 0.195
   },
   {
    "covariate": "group_multivariate",
-   "exp(coef)": 2.661,
-   "exp(coef) lower 95%": 1.512,
-   "exp(coef) upper 95%": 4.681,
+   "exp(coef)": 2.608,
+   "exp(coef) lower 95%": 1.488,
+   "exp(coef) upper 95%": 4.573,
    "p": 0.001,
-   "robust lower": 1.574,
-   "robust upper": 4.497,
+   "robust lower": 1.539,
+   "robust upper": 4.42,
    "robust p": 0.0
   },
   {
    "covariate": "group_other",
-   "exp(coef)": 3.82,
-   "exp(coef) lower 95%": 1.808,
-   "exp(coef) upper 95%": 8.074,
-   "p": 0.0,
-   "robust lower": 1.682,
-   "robust upper": 8.678,
-   "robust p": 0.001
+   "exp(coef)": 3.739,
+   "exp(coef) lower 95%": 1.775,
+   "exp(coef) upper 95%": 7.877,
+   "p": 0.001,
+   "robust lower": 1.645,
+   "robust upper": 8.498,
+   "robust p": 0.002
   },
   {
    "covariate": "group_symmetric",
-   "exp(coef)": 1.125,
-   "exp(coef) lower 95%": 0.514,
-   "exp(coef) upper 95%": 2.463,
-   "p": 0.769,
-   "robust lower": 0.495,
-   "robust upper": 2.558,
-   "robust p": 0.779
+   "exp(coef)": 1.097,
+   "exp(coef) lower 95%": 0.503,
+   "exp(coef) upper 95%": 2.395,
+   "p": 0.816,
+   "robust lower": 0.481,
+   "robust upper": 2.502,
+   "robust p": 0.826
   },
   {
    "covariate": "type_SIG",
-   "exp(coef)": 1.468,
-   "exp(coef) lower 95%": 0.948,
-   "exp(coef) upper 95%": 2.272,
-   "p": 0.085,
-   "robust lower": 0.938,
-   "robust upper": 2.295,
-   "robust p": 0.093
+   "exp(coef)": 1.414,
+   "exp(coef) lower 95%": 0.917,
+   "exp(coef) upper 95%": 2.18,
+   "p": 0.117,
+   "robust lower": 0.91,
+   "robust upper": 2.198,
+   "robust p": 0.124
   },
   {
    "covariate": "competition_KpqC",
-   "exp(coef)": 1.705,
+   "exp(coef)": 1.704,
    "exp(coef) lower 95%": 0.892,
-   "exp(coef) upper 95%": 3.259,
+   "exp(coef) upper 95%": 3.254,
    "p": 0.106,
-   "robust lower": 1.031,
-   "robust upper": 2.821,
-   "robust p": 0.038
+   "robust lower": 1.032,
+   "robust upper": 2.813,
+   "robust p": 0.037
   },
   {
    "covariate": "competition_NGCC",
-   "exp(coef)": 3.917,
-   "exp(coef) lower 95%": 2.45,
-   "exp(coef) upper 95%": 6.262,
+   "exp(coef)": 4.294,
+   "exp(coef) lower 95%": 2.7,
+   "exp(coef) upper 95%": 6.828,
    "p": 0.0,
-   "robust lower": 2.228,
-   "robust upper": 6.886,
+   "robust lower": 2.503,
+   "robust upper": 7.365,
    "robust p": 0.0
   },
   {
    "covariate": "competition_NIST-ADDSIG",
-   "exp(coef)": 1.069,
-   "exp(coef) lower 95%": 0.619,
-   "exp(coef) upper 95%": 1.844,
-   "p": 0.812,
-   "robust lower": 0.594,
-   "robust upper": 1.922,
-   "robust p": 0.825
+   "exp(coef)": 1.089,
+   "exp(coef) lower 95%": 0.632,
+   "exp(coef) upper 95%": 1.877,
+   "p": 0.759,
+   "robust lower": 0.606,
+   "robust upper": 1.956,
+   "robust p": 0.775
   }
  ],
  "km1y_cluster_ci": [
-  0.404,
-  0.627
+  0.416,
+  0.633
  ],
  "origin_sensitivity": [
   [
@@ -313,8 +313,8 @@
   [
    "NGCC",
    "3.91 (50)",
-   "5.76 (50)",
-   "10.80 (50)"
+   "6.28 (54)",
+   "11.84 (54)"
   ]
  ],
  "quantum_scenarios": [

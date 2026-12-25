@@ -32,37 +32,37 @@ First decryption-relevant events by cohort (any time): KpqC 7/17, NGCC 26/84, NI
 
 | age (y) | 1 - KM | Aalen-Johansen CIF | 95% CI |
 |---:|---:|---:|---|
-| 0.5 | 0.450 | 0.450 | [0.380, 0.518] |
-| 1 | 0.526 | 0.525 | [0.451, 0.594] |
-| 2 | 0.620 | 0.575 | [0.500, 0.643] |
-| 5 | 0.782 | 0.632 | [0.554, 0.699] |
+| 0.5 | 0.467 | 0.467 | [0.396, 0.534] |
+| 1 | 0.541 | 0.539 | [0.466, 0.607] |
+| 2 | 0.631 | 0.588 | [0.513, 0.655] |
+| 5 | 0.789 | 0.643 | [0.567, 0.709] |
 
-Non-security departures without a prior event: 51; events: 122.
+Non-security departures without a prior event: 51; events: 126.
 
-Worst-case bound (no censoring at departure, events after elimination counted): 3 extra first events (all-severe), 5 under the strong definition; P(event by 1 y) = 0.525, by 5 y = 0.652.
+Worst-case bound (no censoring at departure, events after elimination counted): 3 extra first events (all-severe), 5 under the strong definition; P(event by 1 y) = 0.539, by 5 y = 0.663.
 
 Strong first events that occur only after departure: nist1-round2 (lattice-structured, 2.2 y); nist1-big-quake (code, 2.2 y); nist1-classic-mceliece (code, 8.7 y); nist1-nts-kem (code, 3.0 y); nist1-luov (multivariate, 2.6 y)
 
 ## R4. Cox model with standard errors clustered on the attacker group of the first severe event
 
-122 events in 77 attacker clusters (schemes without an event are their own cluster).
+126 events in 78 attacker clusters (schemes without an event are their own cluster).
 
 | covariate                  |   exp(coef) |   exp(coef) lower 95% |   exp(coef) upper 95% |     p |   robust lower |   robust upper |   robust p |
 |:---------------------------|------------:|----------------------:|----------------------:|------:|---------------:|---------------:|-----------:|
-| group_braid                |       5.747 |                 0.724 |                45.642 | 0.098 |          3.254 |         10.152 |      0     |
-| group_code                 |       2.319 |                 1.473 |                 3.65  | 0     |          1.588 |          3.386 |      0     |
-| group_hash                 |       0.78  |                 0.255 |                 2.381 | 0.662 |          0.283 |          2.146 |      0.63  |
-| group_isogeny              |       1.035 |                 0.385 |                 2.788 | 0.945 |          0.446 |          2.402 |      0.935 |
-| group_lattice-unstructured |       1.642 |                 0.799 |                 3.376 | 0.177 |          0.861 |          3.133 |      0.132 |
-| group_multivariate         |       2.661 |                 1.512 |                 4.681 | 0.001 |          1.574 |          4.497 |      0     |
-| group_other                |       3.82  |                 1.808 |                 8.074 | 0     |          1.682 |          8.678 |      0.001 |
-| group_symmetric            |       1.125 |                 0.514 |                 2.463 | 0.769 |          0.495 |          2.558 |      0.779 |
-| type_SIG                   |       1.468 |                 0.948 |                 2.272 | 0.085 |          0.938 |          2.295 |      0.093 |
-| competition_KpqC           |       1.705 |                 0.892 |                 3.259 | 0.106 |          1.031 |          2.821 |      0.038 |
-| competition_NGCC           |       3.917 |                 2.45  |                 6.262 | 0     |          2.228 |          6.886 |      0     |
-| competition_NIST-ADDSIG    |       1.069 |                 0.619 |                 1.844 | 0.812 |          0.594 |          1.922 |      0.825 |
+| group_braid                |       6.088 |                 0.765 |                48.483 | 0.088 |          3.417 |         10.849 |      0     |
+| group_code                 |       2.261 |                 1.449 |                 3.528 | 0     |          1.563 |          3.271 |      0     |
+| group_hash                 |       0.953 |                 0.347 |                 2.615 | 0.925 |          0.404 |          2.248 |      0.912 |
+| group_isogeny              |       0.985 |                 0.367 |                 2.641 | 0.976 |          0.423 |          2.296 |      0.972 |
+| group_lattice-unstructured |       1.543 |                 0.755 |                 3.153 | 0.234 |          0.801 |          2.973 |      0.195 |
+| group_multivariate         |       2.608 |                 1.488 |                 4.573 | 0.001 |          1.539 |          4.42  |      0     |
+| group_other                |       3.739 |                 1.775 |                 7.877 | 0.001 |          1.645 |          8.498 |      0.002 |
+| group_symmetric            |       1.097 |                 0.503 |                 2.395 | 0.816 |          0.481 |          2.502 |      0.826 |
+| type_SIG                   |       1.414 |                 0.917 |                 2.18  | 0.117 |          0.91  |          2.198 |      0.124 |
+| competition_KpqC           |       1.704 |                 0.892 |                 3.254 | 0.106 |          1.032 |          2.813 |      0.037 |
+| competition_NGCC           |       4.294 |                 2.7   |                 6.828 | 0     |          2.503 |          7.365 |      0     |
+| competition_NIST-ADDSIG    |       1.089 |                 0.632 |                 1.877 | 0.759 |          0.606 |          1.956 |      0.775 |
 
-Pooled P(first severe event within 1 y) = 0.526; Greenwood 95% CI [0.457, 0.600]; attacker-cluster bootstrap 95% CI [0.404, 0.627].
+Pooled P(first severe event within 1 y) = 0.541; Greenwood 95% CI [0.471, 0.613]; attacker-cluster bootstrap 95% CI [0.416, 0.633].
 
 ## R5. Time-origin sensitivity: 78-day first-severe rates with each cohort's origin moved -30 / 0 / +30 days
 
@@ -71,7 +71,7 @@ Pooled P(first severe event within 1 y) = 0.526; Greenwood 95% CI [0.457, 0.600]
 | NIST-PQC | 1.08 (15) | 1.15 (15) | 1.36 (17) |
 | KpqC | 0.57 (2) | 0.59 (2) | 0.62 (2) |
 | NIST-ADDSIG | 2.13 (15) | 2.58 (15) | 2.68 (15) |
-| NGCC | 3.91 (50) | 5.76 (50) | 10.80 (50) |
+| NGCC | 3.91 (50) | 6.28 (54) | 11.84 (54) |
 
 Cells: events per scheme-year in the first 78 days (number of events). Moving the origin later drops events dated before the new origin to T = 0.5 d, so early events are kept, not lost.
 

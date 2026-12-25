@@ -24,3 +24,15 @@ Verification summary (n=52 attack rows, 15 scheme rows; seed 42): existence 52/5
 9. **Retraction rule (code, v2.2).** `survival.drop_refuted` treated a later `claim-refuted` row with the same source as retracting every earlier severe row of that scheme. Tracker rows all share one source, so a withdrawn tracker note could remove an unrelated severe row. A withdrawn tracker record now retracts only the finding whose id it carries. No v2.1 or v2.2 main result was affected (the same seven rows are dropped before and after); it mattered only once the held-back rows were added in the 95-day sensitivity.
 10. **E-mail address removed (v2.2).** One forum sender's e-mail address, copied from the tracker's credit lines into the `authors` field of six NGCC rows and two verification files, is replaced by "a forum sender (address withheld)".
 
+## Recall audit, v2.2 (2026-12-25)
+
+A pre-specified random sample of 39 candidates with no severe event was searched for missed events (`notes/recall-audit-2026-12-25/`): 4 confirmed misses (0.10, exact 95% CI 0.03 to 0.24), 2 borderline. The confirmed ones are corrected here; each was read at its primary source.
+
+11. **Dilithium, row added** (`nist1_sig_update_attacks.csv`): `category-drop`, 2021-02-08, one parameter set, 256 -> 192. The round-3 level-5 set met only category 4 through a 384-bit message digest (FIPS 204 Appendix D.1; pqc-forum official comment).
+12. **SQIsign, row reclassified** (`addsig_attacks.csv`, 2026-07-20): `estimate-drop` -> `category-drop`. The designers' specification v3.0 increases all parameter sizes "in reaction to" the attack.
+13. **MQOM, row added** (`addsig_update_attacks.csv`): `break-theoretical`, 2026-07-28, level-I sets; key recovery at the 2^64-signature limit (ePrint 2026/1542; fixed in MQOM v3.0).
+14. **HAETAE (KpqC), row added** (`kpqc_update_attacks.csv`): `category-drop`, 2024-02-29, level-3 and level-5 sets, 192 -> 128, through a 256-bit message hash.
+15. **HAETAE (additional signatures), row reclassified** (`addsig_attacks.csv`, 2024-02-28): `structural-flaw` -> `category-drop`, the same finding as item 14, now read at the primary source.
+
+Technique and attacker-group codes for these five rows are in `audit_update_techniques.csv` (one coder). None of the five is strong (no stated cost below 2^128), so strong-definition results do not change. First severe events go from 126 to 131 of 215. Borderline cases not applied: RYDE (ePrint 2024/2070, 147 -> 138 bits against a 143-bit floor) and Phoenix (a forum result of 2026-09-30 that the tracker filed on 2026-12-12).
+

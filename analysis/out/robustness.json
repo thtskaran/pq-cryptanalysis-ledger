@@ -4,78 +4,78 @@
    "posterior": "structured lattice (1 event)",
    "sector": "cdn_fronted_web",
    "classical": 0.579,
-   "pq_only": 0.401,
-   "hybrid_classical_pq": 0.272,
-   "hybrid_pq_pq": 0.239,
-   "hybrid_classical_pq_pq": 0.174,
-   "breakeven": 0.0664,
-   "P_worse": 0.199
+   "pq_only": 0.402,
+   "hybrid_classical_pq": 0.273,
+   "hybrid_pq_pq": 0.24,
+   "hybrid_classical_pq_pq": 0.175,
+   "breakeven": 0.0659,
+   "P_worse": 0.201
   },
   {
    "posterior": "structured lattice (1 event)",
    "sector": "india_private_bank",
    "classical": 0.579,
-   "pq_only": 0.422,
-   "hybrid_classical_pq": 0.319,
-   "hybrid_pq_pq": 0.287,
+   "pq_only": 0.423,
+   "hybrid_classical_pq": 0.32,
+   "hybrid_pq_pq": 0.289,
    "hybrid_classical_pq_pq": 0.235,
-   "breakeven": 0.0689,
-   "P_worse": 0.184
+   "breakeven": 0.0684,
+   "P_worse": 0.187
   },
   {
    "posterior": "structured lattice (1 event)",
    "sector": "india_psu_bank",
    "classical": 0.579,
-   "pq_only": 0.475,
-   "hybrid_classical_pq": 0.417,
+   "pq_only": 0.476,
+   "hybrid_classical_pq": 0.418,
    "hybrid_pq_pq": 0.394,
-   "hybrid_classical_pq_pq": 0.363,
-   "breakeven": 0.0743,
-   "P_worse": 0.157
+   "hybrid_classical_pq_pq": 0.364,
+   "breakeven": 0.0735,
+   "P_worse": 0.161
   },
   {
    "posterior": "structured lattice (1 event)",
    "sector": "india_gov_state",
    "classical": 0.579,
    "pq_only": 0.506,
-   "hybrid_classical_pq": 0.469,
-   "hybrid_pq_pq": 0.451,
+   "hybrid_classical_pq": 0.47,
+   "hybrid_pq_pq": 0.452,
    "hybrid_classical_pq_pq": 0.432,
-   "breakeven": 0.0779,
-   "P_worse": 0.141
+   "breakeven": 0.0769,
+   "P_worse": 0.145
   },
   {
    "posterior": "structured-lattice KEMs only (0 events)",
    "sector": "cdn_fronted_web",
    "classical": 0.579,
-   "pq_only": 0.282,
+   "pq_only": 0.283,
    "hybrid_classical_pq": 0.199,
-   "hybrid_pq_pq": 0.173,
-   "hybrid_classical_pq_pq": 0.132,
-   "breakeven": 0.0664,
-   "P_worse": 0.129
+   "hybrid_pq_pq": 0.174,
+   "hybrid_classical_pq_pq": 0.133,
+   "breakeven": 0.0659,
+   "P_worse": 0.13
   },
   {
    "posterior": "structured-lattice KEMs only (0 events)",
    "sector": "india_private_bank",
    "classical": 0.579,
    "pq_only": 0.324,
-   "hybrid_classical_pq": 0.256,
-   "hybrid_pq_pq": 0.232,
-   "hybrid_classical_pq_pq": 0.199,
-   "breakeven": 0.0689,
-   "P_worse": 0.122
+   "hybrid_classical_pq": 0.257,
+   "hybrid_pq_pq": 0.233,
+   "hybrid_classical_pq_pq": 0.2,
+   "breakeven": 0.0684,
+   "P_worse": 0.123
   },
   {
    "posterior": "structured-lattice KEMs only (0 events)",
    "sector": "india_psu_bank",
    "classical": 0.579,
-   "pq_only": 0.414,
-   "hybrid_classical_pq": 0.377,
+   "pq_only": 0.415,
+   "hybrid_classical_pq": 0.378,
    "hybrid_pq_pq": 0.359,
    "hybrid_classical_pq_pq": 0.34,
-   "breakeven": 0.0743,
-   "P_worse": 0.108
+   "breakeven": 0.0735,
+   "P_worse": 0.11
   },
   {
    "posterior": "structured-lattice KEMs only (0 events)",
@@ -83,54 +83,54 @@
    "classical": 0.579,
    "pq_only": 0.465,
    "hybrid_classical_pq": 0.441,
-   "hybrid_pq_pq": 0.427,
+   "hybrid_pq_pq": 0.428,
    "hybrid_classical_pq_pq": 0.415,
-   "breakeven": 0.0779,
-   "P_worse": 0.1
+   "breakeven": 0.0769,
+   "P_worse": 0.102
   },
   {
    "posterior": "all families pooled",
    "sector": "cdn_fronted_web",
    "classical": 0.579,
-   "pq_only": 0.561,
-   "hybrid_classical_pq": 0.37,
-   "hybrid_pq_pq": 0.375,
-   "hybrid_classical_pq_pq": 0.257,
-   "breakeven": 0.0664,
-   "P_worse": 0.48
+   "pq_only": 0.562,
+   "hybrid_classical_pq": 0.371,
+   "hybrid_pq_pq": 0.377,
+   "hybrid_classical_pq_pq": 0.259,
+   "breakeven": 0.0659,
+   "P_worse": 0.486
   },
   {
    "posterior": "all families pooled",
    "sector": "india_private_bank",
    "classical": 0.579,
-   "pq_only": 0.555,
-   "hybrid_classical_pq": 0.403,
-   "hybrid_pq_pq": 0.402,
-   "hybrid_classical_pq_pq": 0.307,
-   "breakeven": 0.0689,
-   "P_worse": 0.446
+   "pq_only": 0.557,
+   "hybrid_classical_pq": 0.404,
+   "hybrid_pq_pq": 0.404,
+   "hybrid_classical_pq_pq": 0.308,
+   "breakeven": 0.0684,
+   "P_worse": 0.453
   },
   {
    "posterior": "all families pooled",
    "sector": "india_psu_bank",
    "classical": 0.579,
-   "pq_only": 0.554,
-   "hybrid_classical_pq": 0.47,
-   "hybrid_pq_pq": 0.463,
-   "hybrid_classical_pq_pq": 0.41,
-   "breakeven": 0.0743,
-   "P_worse": 0.377
+   "pq_only": 0.556,
+   "hybrid_classical_pq": 0.471,
+   "hybrid_pq_pq": 0.465,
+   "hybrid_classical_pq_pq": 0.411,
+   "breakeven": 0.0735,
+   "P_worse": 0.387
   },
   {
    "posterior": "all families pooled",
    "sector": "india_gov_state",
    "classical": 0.579,
-   "pq_only": 0.559,
+   "pq_only": 0.56,
    "hybrid_classical_pq": 0.506,
-   "hybrid_pq_pq": 0.498,
-   "hybrid_classical_pq_pq": 0.464,
-   "breakeven": 0.0779,
-   "P_worse": 0.335
+   "hybrid_pq_pq": 0.499,
+   "hybrid_classical_pq_pq": 0.465,
+   "breakeven": 0.0769,
+   "P_worse": 0.345
   }
  ],
  "decryption_relevant": {
@@ -322,131 +322,131 @@
    "quantum": "slow CRQC (GRI optimistic)",
    "sector": "cdn_fronted_web",
    "classical": 0.332,
-   "pq_only": 0.366,
+   "pq_only": 0.367,
    "hybrid_classical_pq": 0.154,
-   "hybrid_pq_pq": 0.204,
-   "hybrid_classical_pq_pq": 0.095
+   "hybrid_pq_pq": 0.205,
+   "hybrid_classical_pq_pq": 0.096
   },
   {
    "quantum": "slow CRQC (GRI optimistic)",
    "sector": "india_psu_bank",
    "classical": 0.332,
-   "pq_only": 0.334,
+   "pq_only": 0.335,
    "hybrid_classical_pq": 0.233,
-   "hybrid_pq_pq": 0.253,
-   "hybrid_classical_pq_pq": 0.199
+   "hybrid_pq_pq": 0.254,
+   "hybrid_classical_pq_pq": 0.2
   },
   {
    "quantum": "slow CRQC (GRI optimistic)",
    "sector": "india_gov_state",
    "classical": 0.332,
-   "pq_only": 0.329,
+   "pq_only": 0.33,
    "hybrid_classical_pq": 0.263,
    "hybrid_pq_pq": 0.275,
-   "hybrid_classical_pq_pq": 0.239
+   "hybrid_classical_pq_pq": 0.24
   },
   {
    "quantum": "GRI-mid",
    "sector": "cdn_fronted_web",
    "classical": 0.579,
-   "pq_only": 0.401,
-   "hybrid_classical_pq": 0.272,
-   "hybrid_pq_pq": 0.239,
-   "hybrid_classical_pq_pq": 0.174
+   "pq_only": 0.402,
+   "hybrid_classical_pq": 0.273,
+   "hybrid_pq_pq": 0.24,
+   "hybrid_classical_pq_pq": 0.175
   },
   {
    "quantum": "GRI-mid",
    "sector": "india_psu_bank",
    "classical": 0.579,
-   "pq_only": 0.475,
-   "hybrid_classical_pq": 0.417,
+   "pq_only": 0.476,
+   "hybrid_classical_pq": 0.418,
    "hybrid_pq_pq": 0.394,
-   "hybrid_classical_pq_pq": 0.363
+   "hybrid_classical_pq_pq": 0.364
   },
   {
    "quantum": "GRI-mid",
    "sector": "india_gov_state",
    "classical": 0.579,
    "pq_only": 0.506,
-   "hybrid_classical_pq": 0.469,
-   "hybrid_pq_pq": 0.451,
+   "hybrid_classical_pq": 0.47,
+   "hybrid_pq_pq": 0.452,
    "hybrid_classical_pq_pq": 0.432
   },
   {
    "quantum": "fast CRQC (GRI pessimistic)",
    "sector": "cdn_fronted_web",
    "classical": 0.749,
-   "pq_only": 0.427,
-   "hybrid_classical_pq": 0.354,
-   "hybrid_pq_pq": 0.264,
-   "hybrid_classical_pq_pq": 0.228
+   "pq_only": 0.428,
+   "hybrid_classical_pq": 0.355,
+   "hybrid_pq_pq": 0.266,
+   "hybrid_classical_pq_pq": 0.229
   },
   {
    "quantum": "fast CRQC (GRI pessimistic)",
    "sector": "india_psu_bank",
    "classical": 0.749,
-   "pq_only": 0.574,
-   "hybrid_classical_pq": 0.545,
-   "hybrid_pq_pq": 0.493,
-   "hybrid_classical_pq_pq": 0.478
+   "pq_only": 0.575,
+   "hybrid_classical_pq": 0.546,
+   "hybrid_pq_pq": 0.494,
+   "hybrid_classical_pq_pq": 0.479
   },
   {
    "quantum": "fast CRQC (GRI pessimistic)",
    "sector": "india_gov_state",
    "classical": 0.749,
-   "pq_only": 0.629,
+   "pq_only": 0.63,
    "hybrid_classical_pq": 0.612,
-   "hybrid_pq_pq": 0.574,
-   "hybrid_classical_pq_pq": 0.565
+   "hybrid_pq_pq": 0.575,
+   "hybrid_classical_pq_pq": 0.566
   }
  ],
  "migration_uncertainty": [
   {
    "sector": "cdn_fronted_web",
    "classical": "0.579 (0.58-0.58)",
-   "pq_only": "0.404 (0.40-0.41)",
-   "hybrid_classical_pq": "0.278 (0.26-0.30)",
-   "hybrid_pq_pq": "0.245 (0.23-0.27)",
-   "hybrid_classical_pq_pq": "0.181 (0.16-0.21)"
+   "pq_only": "0.405 (0.40-0.42)",
+   "hybrid_classical_pq": "0.279 (0.26-0.30)",
+   "hybrid_pq_pq": "0.246 (0.23-0.27)",
+   "hybrid_classical_pq_pq": "0.182 (0.16-0.21)"
   },
   {
    "sector": "india_private_bank",
    "classical": "0.579 (0.58-0.58)",
-   "pq_only": "0.428 (0.41-0.45)",
-   "hybrid_classical_pq": "0.328 (0.29-0.38)",
-   "hybrid_pq_pq": "0.297 (0.25-0.35)",
-   "hybrid_classical_pq_pq": "0.246 (0.19-0.31)"
+   "pq_only": "0.429 (0.41-0.46)",
+   "hybrid_classical_pq": "0.329 (0.29-0.38)",
+   "hybrid_pq_pq": "0.298 (0.25-0.35)",
+   "hybrid_classical_pq_pq": "0.247 (0.19-0.31)"
   },
   {
    "sector": "india_gov_central",
    "classical": "0.579 (0.58-0.58)",
-   "pq_only": "0.471 (0.41-0.55)",
-   "hybrid_classical_pq": "0.407 (0.30-0.53)",
-   "hybrid_pq_pq": "0.383 (0.27-0.52)",
-   "hybrid_classical_pq_pq": "0.350 (0.21-0.51)"
+   "pq_only": "0.472 (0.41-0.55)",
+   "hybrid_classical_pq": "0.408 (0.30-0.53)",
+   "hybrid_pq_pq": "0.384 (0.27-0.52)",
+   "hybrid_classical_pq_pq": "0.351 (0.21-0.51)"
   },
   {
    "sector": "india_psu_bank",
    "classical": "0.579 (0.58-0.58)",
-   "pq_only": "0.483 (0.41-0.56)",
+   "pq_only": "0.484 (0.42-0.56)",
    "hybrid_classical_pq": "0.428 (0.31-0.55)",
-   "hybrid_pq_pq": "0.406 (0.28-0.55)",
-   "hybrid_classical_pq_pq": "0.377 (0.22-0.54)"
+   "hybrid_pq_pq": "0.407 (0.28-0.55)",
+   "hybrid_classical_pq_pq": "0.378 (0.22-0.54)"
   },
   {
    "sector": "india_self_hosted",
    "classical": "0.579 (0.58-0.58)",
-   "pq_only": "0.503 (0.42-0.57)",
-   "hybrid_classical_pq": "0.462 (0.33-0.57)",
+   "pq_only": "0.504 (0.42-0.57)",
+   "hybrid_classical_pq": "0.463 (0.33-0.57)",
    "hybrid_pq_pq": "0.445 (0.29-0.57)",
    "hybrid_classical_pq_pq": "0.423 (0.24-0.57)"
   },
   {
    "sector": "india_gov_state",
    "classical": "0.579 (0.58-0.58)",
-   "pq_only": "0.507 (0.42-0.58)",
+   "pq_only": "0.508 (0.43-0.58)",
    "hybrid_classical_pq": "0.469 (0.33-0.57)",
-   "hybrid_pq_pq": "0.452 (0.30-0.57)",
+   "hybrid_pq_pq": "0.453 (0.30-0.57)",
    "hybrid_classical_pq_pq": "0.432 (0.25-0.57)"
   }
  ]

@@ -10,6 +10,7 @@ step() { echo "== $*"; "$@" > /dev/null; }
 
 step $PY analysis/ngcc_tracker_update.py          # NGCC tracker findings after TR2's cut-off (from the saved snapshot)
 step $PY analysis/ngcc_costs_apply.py             # coded post-attack costs of NGCC severe findings
+step $PY analysis/recall_audit_apply.py            # four confirmed misses of the recall audit
 step $PY analysis/ledger_merge.py
 for v in "" --strict --human-only --strong --origin-submission --harmonised "--strong --harmonised" --practical; do
   step $PY analysis/survival.py $v

@@ -34,22 +34,26 @@ def load(pattern):
 
 
 def append_update_techniques(A, rep):
-    """Technique codes for severe rows added by an update slice (ngcc_update_techniques.csv, written by
-    ngcc_tracker_update.py) are appended to attack_techniques.csv with the row position they got here."""
-    upd = os.path.join(LED, "ngcc_update_techniques.csv")
+    """Technique codes for severe rows added or reclassified in v2.2 (*_update_techniques.csv, written by
+    ngcc_tracker_update.py and recall_audit_apply.py) are appended to attack_techniques.csv with the row position
+    the row has after this merge. A row is found by scheme, date and a note fragment (`match`, or `[finding_id]`)."""
     tech_path = os.path.join(LED, "attack_techniques.csv")
-    if not os.path.exists(upd):
+    files = sorted(glob.glob(os.path.join(LED, "*_update_techniques.csv")))
+    if not files:
         return
-    U = pd.read_csv(upd, dtype=str, keep_default_na=False)
     T = pd.read_csv(tech_path, dtype=str, keep_default_na=False)
-    T = T[~T["note"].str.contains("coded in v2.2 from the tracker record", regex=False)]   # idempotent
+    T = T[~T["note"].str.contains("coded in v2.2", regex=False)]   # idempotent
     add = []
-    for r in U.to_dict("records"):
-        hit = A.index[(A["scheme_id"] == r["scheme_id"]) & A["notes"].str.startswith(f"[{r['finding_id']}]")]
-        if len(hit) != 1:
-            rep.append(f"update technique row {r['finding_id']}: {len(hit)} matching attack rows")
-            continue
-        add.append({"row_index": str(hit[0]), **{c: r[c] for c in T.columns if c != "row_index"}})
+    for f in files:
+        U = pd.read_csv(f, dtype=str, keep_default_na=False)
+        for r in U.to_dict("records"):
+            frag = r.get("match") or f"[{r['finding_id']}]"
+            hit = A.index[(A["scheme_id"] == r["scheme_id"]) & (A["event_date"] == r["event_date"])
+                          & A["notes"].str.contains(frag, regex=False)]
+            if len(hit) != 1:
+                rep.append(f"update technique row {r['scheme_id']} {r['event_date']}: {len(hit)} matching attack rows")
+                continue
+            add.append({"row_index": str(hit[0]), **{c: r[c] for c in T.columns if c != "row_index"}})
     pd.concat([T, pd.DataFrame(add, columns=T.columns)], ignore_index=True).to_csv(tech_path, index=False)
 
 

@@ -1,0 +1,6 @@
+match,scheme_id,event_date,event_class,technique,technique_family_agnostic,attacker_group,confidence,note
+Round-3 specification hashed the message,nist1-dilithium,2021-02-08,category-drop,generic-bound-cap,yes,NIST2021,high,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
+Passive signing-key recovery on MQOM,addsig-mqom,2026-07-28,break-theoretical,multi-target-attack,yes,Delgado2026,medium,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
+The message hash mu is 256 bits at every level,kpqc-haetae,2024-02-29,category-drop,generic-bound-cap,yes,KimS2024,high,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
+Reclassified from structural-flaw in v2.2,addsig-haetae,2024-02-28,category-drop,generic-bound-cap,yes,KimS2024,high,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
+Reclassified from estimate-drop in v2.2,addsig-sqisign,2026-07-20,category-drop,other,no,Wesolowski2026,low,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"

@@ -173,8 +173,17 @@ proof predicts, split by the level of the break.
   theorems under assumptions of their own). The rest turn on how much of a cited or sketched proof counts. With
   the second clause inside the exposure, "fewer core breaks among proof-claimers" is partly "fewer core breaks
   among schemes on standard assumptions", which the paper already reports as assumption novelty.
-- The adversarial check (test 4) was started before the re-coding result came in and is still running; its report
-  will be recorded whatever it says. Tests 3 and 5 are not pursued for attempt 5.
+- **Adversarial check (test 4), finished 2026-12-26: verdict WEAKENED.** Full report: `ADVERSARY_05_report.md`. A
+  fresh reviewer, given the raw ledger files and the claim and told to break it, reproduced the primary estimate
+  (0.338; 99% 0.15 to 0.60) and every stated qualification, and found: (a) the result is carried by the 28
+  candidates coded "no proof", 24 of them core-broken; yes against partial alone is 0.55 (99% 0.25 to 1.23) and 0.94
+  with family adjusted; (b) stratified by family instead of process the ratio is 0.74 (0.45 to 1.24); (c) nine
+  re-codings out of 200 would bring the 99% bound to 1; (d) reading all 79 specifications coded partial or none,
+  it would re-code 29 to 40 as stating a full reduction, among them schemes coded "no" (pqsigRM, HiMQ-3, RaCoSS);
+  applied to both arms the estimate holds (0.31), but the NGCC comparison group shrinks to between one and five
+  candidates. Its words: "The primary result reproduces ... But it is not a contrast between full and partial
+  proofs." It also confirmed from git that the pre-registration preceded the analysis script by 16 minutes.
+  This agrees with the re-coding check. Attempt 5 stays not established. Tests 3 and 5 are not pursued for it.
 
 ### State when the session's usage limit was reached (2026-12-26, about 00:25 IST)
 - Five attempts made, none established. v2.4 of the paper and article records them (Appendix J) and withdraws the

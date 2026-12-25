@@ -1,0 +1,65 @@
+scheme_id,name,competition,type
+kpqc-gcksign,GCKSign,KpqC,SIG
+kpqc-layered-rollo-i,Layered ROLLO-I,KpqC,KEM
+kpqc-ntru-plus,NTRU+,KpqC,KEM
+kpqc-paloma,PALOMA,KpqC,KEM
+kpqc-tiger,TiGER,KpqC,KEM
+ngcc-aigis-sig-plus,Aigis-Sig+,NGCC,SIG
+ngcc-bag-piglet,BAG-Piglet,NGCC,KEM
+ngcc-bike-mlthre,BIKE-MLThre,NGCC,KEM
+ngcc-cedrus-alpha,CEDRUSα,NGCC,SIG
+ngcc-compass-kem,COMPASS-KEM,NGCC,KEM
+ngcc-cs,CS,NGCC,SIG
+ngcc-dkem,DKEM (Ding Key Encapsulation),NGCC,KEM
+ngcc-facto-dsa,Facto-DSA,NGCC,SIG
+ngcc-galas,Galas Signature Scheme,NGCC,SIG
+ngcc-loongkem,LoongKEM,NGCC,KEM
+ngcc-lynxer,Lynxer,NGCC,SIG
+ngcc-mamba-nike,MAMBA-NIKE,NGCC,KEM
+ngcc-mithril,Mithril,NGCC,KEM
+ngcc-morning-atlas,MORNING-ATLAS,NGCC,SIG
+ngcc-nev,NEV,NGCC,KEM
+ngcc-octarine,Octarine,NGCC,SIG
+ngcc-ops,OPS Digital Signature Algorithm,NGCC,SIG
+ngcc-scloud-plus,Scloud+,NGCC,KEM
+ngcc-sigurd,Sigurd,NGCC,SIG
+ngcc-sqisign2d-push-half,SQIsign2D-push1/2,NGCC,SIG
+ngcc-sqisign2d2,SQIsign2D2,NGCC,SIG
+ngcc-trike,TRIKE,NGCC,KEM
+ngcc-tsuov,TSUOV,NGCC,SIG
+ngcc-weaver,Weaver,NGCC,KEM
+addsig-biscuit,Biscuit,NIST-ADDSIG,SIG
+addsig-dme-sign,DME-Sign,NIST-ADDSIG,SIG
+addsig-eaglesign,EagleSign,NIST-ADDSIG,SIG
+addsig-enhanced-pqsigrm,Enhanced pqsigRM,NIST-ADDSIG,SIG
+addsig-hawk,HAWK,NIST-ADDSIG,SIG
+addsig-hufu,HuFu,NIST-ADDSIG,SIG
+addsig-less,LESS,NIST-ADDSIG,SIG
+addsig-meds,MEDS,NIST-ADDSIG,SIG
+addsig-mirath,Mirath (MIRA + MiRitH merger),NIST-ADDSIG,SIG
+addsig-qr-uov,QR-UOV,NIST-ADDSIG,SIG
+addsig-sphincs-alpha,SPHINCS-alpha,NIST-ADDSIG,SIG
+addsig-squirrels,SQUIRRELS,NIST-ADDSIG,SIG
+addsig-tuov,TUOV,NIST-ADDSIG,SIG
+nist1-cfpkm,CFPKM,NIST-PQC,KEM
+nist1-ding-key-exchange,Ding Key Exchange,NIST-PQC,KEM
+nist1-edon-k,Edon-K,NIST-PQC,KEM
+nist1-gemss,GeMSS,NIST-PQC,SIG
+nist1-giophantus,Giophantus,NIST-PQC,KEM
+nist1-gravity-sphincs,Gravity-SPHINCS,NIST-PQC,SIG
+nist1-hqc,HQC,NIST-PQC,KEM
+nist1-lac,LAC,NIST-PQC,KEM
+nist1-lake,LAKE,NIST-PQC,KEM
+nist1-ledakem,LEDAkem,NIST-PQC,KEM
+nist1-lepton,Lepton,NIST-PQC,KEM
+nist1-locker,LOCKER,NIST-PQC,KEM
+nist1-mqdss,MQDSS,NIST-PQC,SIG
+nist1-picnic,Picnic,NIST-PQC,SIG
+nist1-qtesla,qTESLA,NIST-PQC,SIG
+nist1-racoss,RaCoSS,NIST-PQC,SIG
+nist1-rainbow,Rainbow,NIST-PQC,SIG
+nist1-rvb,RVB,NIST-PQC,KEM
+nist1-sike,SIKE,NIST-PQC,KEM
+nist1-sphincsplus,SPHINCS+,NIST-PQC,SIG
+nist1-srtpi,SRTPI,NIST-PQC,KEM
+nist1-three-bears,Three Bears,NIST-PQC,KEM

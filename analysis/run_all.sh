@@ -34,6 +34,7 @@ step $PY analysis/maturity_standardised_cohorts.py
 step $PY analysis/level_of_excess.py              # attempt 1: level of the AI-era excess
 step $PY analysis/second_strike.py                # attempts 2 and 3: recurrence of severe results
 step $PY analysis/proof_by_level.py               # attempt 5: what a claimed security proof predicts
+step $PY analysis/proof_recode_check.py           # blind re-coding of the proof feature
 step $PY analysis/top_set.py                      # attempt 4: fate of the largest parameter set
 step $PY analysis/figures.py
 echo "done; build the PDF with: python3 paper/build_pdf.py"

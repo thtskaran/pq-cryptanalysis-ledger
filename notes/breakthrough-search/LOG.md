@@ -126,9 +126,20 @@ proof predicts, split by the level of the break.
   earlier processes and (less surely) in NGCC, and about half of that marker is shared with design family. It
   shows no association with glue findings, but the interval there is wide and the two cohorts point in different
   directions. Nothing here says that proving makes a scheme safe.
-- Still to do before this can be called anything: novelty search (test 2), pipeline reproduction (test 3), a
-  blind re-coding of the proof feature and an adversarial check by a fresh agent (test 4), the importance
-  paragraph (test 5).
+- **Test 2, novelty (done 2026-12-25): no earlier report found.** `NOVELTY_05_proof_result.md` is the searcher's
+  report. Nothing found relates a proof claim to later breaks with counts, rates or a model, for any competition.
+  Closest: Bernstein, ePrint 2023/1838, which says the comparison has not been made (Damgard gives anecdotes,
+  Koblitz and Menezes collect failures of "provably secure" systems with no baseline); Peikert's 2021 pqc-forum
+  argument that tight reductions have not hidden a real gap (examples for lattices, no denominators); Bernstein,
+  ePrint 2019/691, a taxonomy of how proof-based arguments fail. Damgard's 2007 position paper expects
+  reductions to remove design-level shortcuts, the opposite of what is seen here. Gaps: ePrint PDFs could not be
+  opened by automated readers, so the two TU/e evaluation reports on KpqC (2023/1853, 2024/2077), which discuss
+  each candidate's proof claims, were not read (I tried the university portal as well: refused); Google Scholar's
+  cited-by list was not available. The search also turned up a competitor not in the project's notes: Potvin,
+  "How Long Encryption Lasts", Zenodo, 14 December 2026, a pre-registered Kaplan-Meier analysis of 67 deployed
+  primitives; it has no proof covariate, but it matters for any "first survival analysis" wording in the paper.
+- Still to do: pipeline reproduction (test 3); a blind re-coding of the proof feature and an adversarial check by
+  a fresh agent, both running (test 4); the importance paragraph (test 5).
 
 ## Waiting for me (Karan)
 

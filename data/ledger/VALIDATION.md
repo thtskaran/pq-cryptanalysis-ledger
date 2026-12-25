@@ -1,6 +1,6 @@
 # Ledger validation (2026-12-25)
 
-schemes: 250  attacks: 1296
+schemes: 250  attacks: 1298
 
 ## by competition
 competition  type
@@ -20,7 +20,7 @@ braid             0      1
 code             11     42
 hash              4      4
 isogeny           3      5
-lattice          42     45
+lattice          41     46
 multivariate      4     24
 other             4      9
 symmetric        30     22
@@ -28,9 +28,9 @@ symmetric        30     22
 ## attacks by event_class x discoverer
 discoverer         human  llm-assisted
 event_class                           
-break-practical       79            30
-break-theoretical     69            47
-category-drop         80            33
+break-practical       78            28
+break-theoretical     71            49
+category-drop         81            33
 claim-refuted         19             2
 estimate-drop         65             6
 implementation       162           342

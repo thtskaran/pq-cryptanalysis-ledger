@@ -122,3 +122,9 @@ tracker dates can lag first disclosure (73 days here); the other held-back rows 
 Both passes were AI-assisted, like the ledger; ePrint PDFs could not be read by the searchers (abstract pages,
 specifications, official reports and forum threads were). The audit shows the ledger is incomplete at roughly
 this rate; it cannot show that nothing else is missing.
+
+## Follow-up (same day)
+
+The candidates this sample did not draw were then searched in full, and the two borderline cases above were
+decided: see `CENSUS_PROTOCOL.md` and `CENSUS_RESULTS.md`. The census found 2 misses among the 49 unsampled
+candidates, not the "about five" that this sample's rate suggested.

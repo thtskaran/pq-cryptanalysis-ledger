@@ -1,0 +1,3 @@
+match,scheme_id,event_date,event_class,technique,technique_family_agnostic,attacker_group,confidence,note
+Decryption-failure key recovery on ss-ntru-pke,nist1-ntruencrypt,2019-01-18,break-theoretical,decryption-failure-reaction,yes,Guo2019,high,"coded in v2.2 style for a row added or reclassified by the recall census of v2.3 (single pass, no second coder)"
+Heuristic round-2 sets (qTESLA-I/II/III/V/V-size),nist1-qtesla,2019-08-20,category-drop,lattice-reduction,yes,Lyubashevsky2019,medium,"coded in v2.2 style for a row added or reclassified by the recall census of v2.3 (single pass, no second coder)"

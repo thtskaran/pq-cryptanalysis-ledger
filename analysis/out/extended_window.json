@@ -13,9 +13,9 @@
    73
   ],
   "rr_addsig": 1.76,
-  "rr_addsig_cluster": "[0.93, 3.24]",
+  "rr_addsig_cluster": "[0.97, 3.14]",
   "rr_nist": 3.13,
-  "rr_nist_cluster": "[1.62, 6.21]"
+  "rr_nist_cluster": "[1.67, 6.08]"
  },
  "all severe|95": {
   "ngcc": [
@@ -31,9 +31,9 @@
    73
   ],
   "rr_addsig": 1.85,
-  "rr_addsig_cluster": "[1.04, 3.31]",
+  "rr_addsig_cluster": "[1.03, 3.35]",
   "rr_nist": 3.3,
-  "rr_nist_cluster": "[1.76, 6.12]"
+  "rr_nist_cluster": "[1.78, 6.36]"
  },
  "harmonised|78": {
   "ngcc": [
@@ -49,9 +49,9 @@
    73
   ],
   "rr_addsig": 1.43,
-  "rr_addsig_cluster": "[0.69, 2.75]",
+  "rr_addsig_cluster": "[0.73, 2.71]",
   "rr_nist": 2.55,
-  "rr_nist_cluster": "[1.20, 5.11]"
+  "rr_nist_cluster": "[1.22, 5.14]"
  },
  "harmonised|95": {
   "ngcc": [
@@ -67,9 +67,9 @@
    73
   ],
   "rr_addsig": 1.53,
-  "rr_addsig_cluster": "[0.75, 2.89]",
+  "rr_addsig_cluster": "[0.78, 2.79]",
   "rr_nist": 2.72,
-  "rr_nist_cluster": "[1.32, 5.34]"
+  "rr_nist_cluster": "[1.36, 5.55]"
  },
  "strong|78": {
   "ngcc": [
@@ -85,9 +85,9 @@
    73
   ],
   "rr_addsig": 1.19,
-  "rr_addsig_cluster": "[0.50, 2.42]",
+  "rr_addsig_cluster": "[0.52, 2.41]",
   "rr_nist": 2.11,
-  "rr_nist_cluster": "[0.84, 4.46]"
+  "rr_nist_cluster": "[0.88, 4.52]"
  },
  "strong|95": {
   "ngcc": [
@@ -103,13 +103,13 @@
    73
   ],
   "rr_addsig": 1.29,
-  "rr_addsig_cluster": "[0.56, 2.62]",
+  "rr_addsig_cluster": "[0.59, 2.59]",
   "rr_nist": 2.3,
-  "rr_nist_cluster": "[0.96, 4.94]"
+  "rr_nist_cluster": "[1.02, 4.83]"
  },
  "practical breaks only|78": {
   "ngcc": [
-   21,
+   20,
    84
   ],
   "addsig": [
@@ -120,14 +120,14 @@
    10,
    73
   ],
-  "rr_addsig": 1.28,
-  "rr_addsig_cluster": "[0.38, 3.91]",
-  "rr_nist": 1.83,
-  "rr_nist_cluster": "[0.53, 5.13]"
+  "rr_addsig": 1.22,
+  "rr_addsig_cluster": "[0.36, 3.85]",
+  "rr_nist": 1.74,
+  "rr_nist_cluster": "[0.49, 5.01]"
  },
  "practical breaks only|95": {
   "ngcc": [
-   21,
+   20,
    84
   ],
   "addsig": [
@@ -138,10 +138,10 @@
    10,
    73
   ],
-  "rr_addsig": 1.28,
-  "rr_addsig_cluster": "[0.38, 3.91]",
-  "rr_nist": 1.83,
-  "rr_nist_cluster": "[0.53, 5.13]"
+  "rr_addsig": 1.22,
+  "rr_addsig_cluster": "[0.36, 3.85]",
+  "rr_nist": 1.74,
+  "rr_nist_cluster": "[0.49, 5.01]"
  },
  "gained_all_severe": [
   "ngcc-galas",

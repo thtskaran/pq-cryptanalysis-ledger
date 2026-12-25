@@ -149,22 +149,22 @@ difference 0.243, 95% CI [0.053, 0.430], share of replicates <= 0: 0.0050
 ## Permutation null (training labels shuffled 300x), primary 365-day cell, hard features
 observed AUC 0.826; null 95th percentile 0.732, 99th 0.800; permutation p <= 0.0066 (floor 1/301)
 
-## Cox with submission-time features: train NIST17+KpqC, test ADDSIG+NGCC concordance = 0.593
+## Cox with submission-time features: train NIST17+KpqC, test ADDSIG+NGCC concordance = 0.592
 ```
                                       exp(coef)      p
 covariate                                             
-has_constant_time_impl_claim_yes          0.634  0.056
-structure_other                           1.678  0.103
-has_constant_time_impl_claim_unknown      2.638  0.112
-proof_model_none                          1.594  0.125
-has_security_proof_yes                    0.751  0.265
-n_institutions                            0.953  0.293
-structure_ntru                            0.658  0.307
-family_lattice                            0.766  0.316
-family_symmetric                          2.036  0.341
-structure_hfe                             0.598  0.369
-structure_qc-mdpc                         0.540  0.383
-structure_module                          0.734  0.427
+has_constant_time_impl_claim_yes          0.595  0.031
+has_constant_time_impl_claim_unknown      2.648  0.110
+structure_other                           1.657  0.111
+proof_model_none                          1.597  0.124
+structure_ntru                            0.652  0.297
+has_security_proof_yes                    0.770  0.308
+structure_hfe                             0.573  0.330
+n_institutions                            0.958  0.351
+family_lattice                            0.786  0.366
+family_symmetric                          1.946  0.371
+spec_pages                                0.994  0.382
+structure_qc-mdpc                         0.539  0.382
 ```
 
 

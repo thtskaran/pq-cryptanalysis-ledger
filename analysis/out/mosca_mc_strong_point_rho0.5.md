@@ -1,249 +1,249 @@
-# Hazard-aware Mosca: expected P(exposure) of data recorded 2027–2037 (Z_c scenario: strong_point_rho0.5 = 0.0285/yr)
+# Hazard-aware Mosca: expected P(exposure) of data recorded 2027–2037 (Z_c scenario: strong_point_rho0.5 = 0.029/yr)
 
-Params: {"zq_p10": 0.35, "zq_p20": 0.75, "zc_hazard_per_year": 0.0285, "zc_scenarios": {"strong_point": 0.0285, "strong_upper95": 0.1588, "all_point": 0.0812, "all_upper95": 0.2933, "pooled_all_families": 0.2579, "strong_jeffreys": {"shape": 1.5, "exposure": 35.08, "mean": 0.0428}, "all_jeffreys": {"shape": 2.5, "exposure": 24.637, "mean": 0.1015}, "all_harmonised_point": 0.075, "all_harmonised_upper95": 0.2711, "all_harmonised_jeffreys": {"shape": 2.5, "exposure": 26.653, "mean": 0.0938}, "strong_harmonised_point": 0.0285, "strong_harmonised_upper95": 0.1588, "strong_harmonised_jeffreys": {"shape": 1.5, "exposure": 35.08, "mean": 0.0428}, "reestimate_sensitivity": {"as coded (lattice re-estimates minor, McEliece/SIKE severe) | structured lattice": 0.0812, "as coded (lattice re-estimates minor, McEliece/SIKE severe) | all families": 0.2579, "all re-estimates severe (lattice MATZOV rows -> category-drop) | structured lattice": 0.203, "all re-estimates severe (lattice MATZOV rows -> category-drop) | all families": 0.3366, "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | structured lattice": 0.0812, "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | all families": 0.2232}}, "zc_age0": 9.0, "ai_multiplier": {"none": 1.0, "moderate": 2.0, "measured_early_life": 6.0}, "rho_common_mode": 0.0, "Y_agile": [1.0, 0.5], "Y_not_agile": [4.0, 0.5], "x_lifetimes": [2, 5, 10, 25], "scenarios": {"expert_GRI2025_mid": {"zq_p10": 0.35, "zq_p20": 0.75}, "expert_optimistic": {"zq_p10": 0.15, "zq_p20": 0.5}, "expert_pessimistic": {"zq_p10": 0.5, "zq_p20": 0.9}, "trend_cap_double_2y_req_trend": {"zq_p10": 0.720165536401238, "zq_p20": 0.9999551091235074, "crossing_year": 2035.2499999999916}, "trend_cap_double_2y_req_frozen": {"zq_p10": 9.920763885875473e-06, "zq_p20": 0.17532394485409158, "crossing_year": 2049.7999999999784}, "trend_cap_double_1y_req_trend": {"zq_p10": 0.9192433407665377, "zq_p20": 0.9999988956883555, "crossing_year": 2032.7999999999938}, "trend_cap_double_1y_req_frozen": {"zq_p10": 0.3820885778124233, "zq_p20": 0.9987906586333501, "crossing_year": 2037.8999999999892}, "trend_cap_double_3y_req_trend": {"zq_p10": 0.2524925375481819, "zq_p20": 0.9961696194324552, "crossing_year": 2038.9999999999882}, "trend_cap_double_3y_req_frozen": {"zq_p10": 9.103731870452389e-17, "zq_p20": 4.791832766167157e-07, "crossing_year": 2061.6999999999675}}, "zc_cumhaz_source": "lattice-structured", "logistic_fits": {"cloudflare_clients": [1.1555635286359918, -1.2504812785892743], "domcop_top1m_panel": [1.1033786380881132, -0.8571655443747278]}, "k_web": 1.1294710833620525, "fresh_cumhaz": {"ages": [0.0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0, 2.25, 2.5, 2.75, 3.0, 3.25, 3.5, 3.75, 4.0, 4.25, 4.5, 4.75, 5.0, 5.25, 5.5, 5.75, 6.0, 6.25, 6.5, 6.75, 7.0, 7.25, 7.5, 7.75, 8.0, 8.25, 8.5, 8.75, 9.0], "cumhaz": [0.0, 0.3523743664519978, 0.43447100696366725, 0.4784403265203929, 0.525584350582438, 0.539668857624692, 0.5634783814342157, 0.6128686253366551, 0.6655366780047078, 0.6655366780047078, 0.6958397083077381, 0.6958397083077381, 0.6958397083077381, 0.7393179691773035, 0.7393179691773035, 0.7393179691773035, 0.8059846358439704, 0.8059846358439704, 0.8059846358439704, 0.9309846358439704, 0.9309846358439704, 0.9309846358439704, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132, 1.0738417787011132]}, "zc_scenario_name": "strong_point"}
+Params: {"zq_p10": 0.35, "zq_p20": 0.75, "zc_hazard_per_year": 0.029, "zc_scenarios": {"strong_point": 0.029, "strong_upper95": 0.1615, "all_point": 0.0832, "all_upper95": 0.3004, "pooled_all_families": 0.2612, "strong_jeffreys": {"shape": 1.5, "exposure": 34.496, "mean": 0.0435}, "all_jeffreys": {"shape": 2.5, "exposure": 24.052, "mean": 0.1039}, "all_harmonised_point": 0.0767, "all_harmonised_upper95": 0.2771, "all_harmonised_jeffreys": {"shape": 2.5, "exposure": 26.068, "mean": 0.0959}, "strong_harmonised_point": 0.029, "strong_harmonised_upper95": 0.1615, "strong_harmonised_jeffreys": {"shape": 1.5, "exposure": 34.496, "mean": 0.0435}, "reestimate_sensitivity": {"as coded (lattice re-estimates minor, McEliece/SIKE severe) | structured lattice": 0.0832, "as coded (lattice re-estimates minor, McEliece/SIKE severe) | all families": 0.2612, "all re-estimates severe (lattice MATZOV rows -> category-drop) | structured lattice": 0.2092, "all re-estimates severe (lattice MATZOV rows -> category-drop) | all families": 0.3414, "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | structured lattice": 0.0832, "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | all families": 0.2259}}, "zc_age0": 9.0, "ai_multiplier": {"none": 1.0, "moderate": 2.0, "measured_early_life": 6.0}, "rho_common_mode": 0.0, "Y_agile": [1.0, 0.5], "Y_not_agile": [4.0, 0.5], "x_lifetimes": [2, 5, 10, 25], "scenarios": {"expert_GRI2025_mid": {"zq_p10": 0.35, "zq_p20": 0.75}, "expert_optimistic": {"zq_p10": 0.15, "zq_p20": 0.5}, "expert_pessimistic": {"zq_p10": 0.5, "zq_p20": 0.9}, "trend_cap_double_2y_req_trend": {"zq_p10": 0.720165536401238, "zq_p20": 0.9999551091235074, "crossing_year": 2035.2499999999916}, "trend_cap_double_2y_req_frozen": {"zq_p10": 9.920763885875473e-06, "zq_p20": 0.17532394485409158, "crossing_year": 2049.7999999999784}, "trend_cap_double_1y_req_trend": {"zq_p10": 0.9192433407665377, "zq_p20": 0.9999988956883555, "crossing_year": 2032.7999999999938}, "trend_cap_double_1y_req_frozen": {"zq_p10": 0.3820885778124233, "zq_p20": 0.9987906586333501, "crossing_year": 2037.8999999999892}, "trend_cap_double_3y_req_trend": {"zq_p10": 0.2524925375481819, "zq_p20": 0.9961696194324552, "crossing_year": 2038.9999999999882}, "trend_cap_double_3y_req_frozen": {"zq_p10": 9.103731870452389e-17, "zq_p20": 4.791832766167157e-07, "crossing_year": 2061.6999999999675}}, "zc_cumhaz_source": "lattice-structured", "logistic_fits": {"cloudflare_clients": [1.1555635286359918, -1.2504812785892743], "domcop_top1m_panel": [1.1033786380881132, -0.8571655443747278]}, "k_web": 1.1294710833620525, "fresh_cumhaz": {"ages": [0.0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0, 2.25, 2.5, 2.75, 3.0, 3.25, 3.5, 3.75, 4.0, 4.25, 4.5, 4.75, 5.0, 5.25, 5.5, 5.75, 6.0, 6.25, 6.5, 6.75, 7.0, 7.25, 7.5, 7.75, 8.0, 8.25, 8.5, 8.75, 9.0], "cumhaz": [0.0, 0.3523743664519978, 0.43447100696366725, 0.4784403265203929, 0.525584350582438, 0.539668857624692, 0.5878686253366547, 0.6385096509776806, 0.6926032182291424, 0.6926032182291424, 0.7238532182291424, 0.7238532182291424, 0.7238532182291424, 0.7673314790987078, 0.7673314790987078, 0.7673314790987078, 0.8339981457653747, 0.8339981457653747, 0.8339981457653747, 0.9589981457653747, 0.9589981457653747, 0.9589981457653747, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175, 1.1018552886225175]}, "zc_scenario_name": "strong_point"}
 Y_sector (median years, sigma): {'cdn_fronted_web': [0.71, 1.21], 'india_fintech_pa': [1.7, 1.08], 'india_private_bank': [1.95, 1.02], 'global_bank': [1.65, 1.09], 'india_gov_central': [4.46, 0.81], 'india_psu_bank': [5.37, 0.72], 'india_self_hosted': [7.1, 0.58], 'india_gov_state': [7.48, 0.56]}
-Z_c: constant late-life hazard 0.0285/yr for the deployed scheme; fresh replacements use the pooled early-life cumulative hazard table (yes); common-mode rho=0.5
+Z_c: constant late-life hazard 0.029/yr for the deployed scheme; fresh replacements use the pooled early-life cumulative hazard table (yes); common-mode rho=0.5
 
 ## AI multiplier = none (1.0x), not agile
 |                            |   classical |   pq_only |   hybrid_classical_pq |   hybrid_pq_pq |   hybrid_classical_pq_pq |
 |:---------------------------|------------:|----------:|----------------------:|---------------:|-------------------------:|
-| ('cdn_fronted_web', 2)     |       0.195 |     0.15  |                 0.045 |          0.086 |                    0.028 |
-| ('cdn_fronted_web', 5)     |       0.344 |     0.228 |                 0.108 |          0.146 |                    0.075 |
-| ('cdn_fronted_web', 10)    |       0.579 |     0.357 |                 0.247 |          0.257 |                    0.185 |
-| ('cdn_fronted_web', 25)    |       0.9   |     0.619 |                 0.574 |          0.511 |                    0.475 |
-| ('global_bank', 2)         |       0.195 |     0.149 |                 0.057 |          0.091 |                    0.04  |
-| ('global_bank', 5)         |       0.344 |     0.235 |                 0.132 |          0.163 |                    0.101 |
-| ('global_bank', 10)        |       0.579 |     0.381 |                 0.289 |          0.294 |                    0.234 |
-| ('global_bank', 25)        |       0.9   |     0.658 |                 0.621 |          0.565 |                    0.535 |
-| ('india_fintech_pa', 2)    |       0.195 |     0.149 |                 0.057 |          0.091 |                    0.041 |
-| ('india_fintech_pa', 5)    |       0.344 |     0.235 |                 0.133 |          0.163 |                    0.102 |
-| ('india_fintech_pa', 10)   |       0.579 |     0.382 |                 0.291 |          0.296 |                    0.236 |
-| ('india_fintech_pa', 25)   |       0.9   |     0.66  |                 0.622 |          0.567 |                    0.538 |
-| ('india_gov_central', 2)   |       0.195 |     0.151 |                 0.088 |          0.11  |                    0.075 |
-| ('india_gov_central', 5)   |       0.344 |     0.257 |                 0.189 |          0.207 |                    0.166 |
-| ('india_gov_central', 10)  |       0.579 |     0.439 |                 0.38  |          0.379 |                    0.341 |
-| ('india_gov_central', 25)  |       0.9   |     0.74  |                 0.716 |          0.677 |                    0.658 |
-| ('india_gov_state', 2)     |       0.195 |     0.16  |                 0.124 |          0.135 |                    0.115 |
-| ('india_gov_state', 5)     |       0.344 |     0.285 |                 0.247 |          0.255 |                    0.232 |
-| ('india_gov_state', 10)    |       0.579 |     0.493 |                 0.461 |          0.458 |                    0.437 |
-| ('india_gov_state', 25)    |       0.9   |     0.808 |                 0.795 |          0.771 |                    0.761 |
-| ('india_private_bank', 2)  |       0.195 |     0.148 |                 0.059 |          0.092 |                    0.043 |
-| ('india_private_bank', 5)  |       0.344 |     0.236 |                 0.137 |          0.166 |                    0.107 |
-| ('india_private_bank', 10) |       0.579 |     0.387 |                 0.298 |          0.303 |                    0.245 |
-| ('india_private_bank', 25) |       0.9   |     0.667 |                 0.631 |          0.578 |                    0.549 |
-| ('india_psu_bank', 2)      |       0.195 |     0.153 |                 0.098 |          0.116 |                    0.086 |
-| ('india_psu_bank', 5)      |       0.344 |     0.265 |                 0.206 |          0.22  |                    0.185 |
-| ('india_psu_bank', 10)     |       0.579 |     0.455 |                 0.405 |          0.403 |                    0.37  |
-| ('india_psu_bank', 25)     |       0.9   |     0.761 |                 0.741 |          0.707 |                    0.691 |
-| ('india_self_hosted', 2)   |       0.195 |     0.159 |                 0.119 |          0.131 |                    0.109 |
-| ('india_self_hosted', 5)   |       0.344 |     0.281 |                 0.24  |          0.248 |                    0.223 |
-| ('india_self_hosted', 10)  |       0.579 |     0.487 |                 0.451 |          0.448 |                    0.425 |
-| ('india_self_hosted', 25)  |       0.9   |     0.8   |                 0.786 |          0.76  |                    0.749 |
+| ('cdn_fronted_web', 2)     |       0.195 |     0.153 |                 0.046 |          0.088 |                    0.028 |
+| ('cdn_fronted_web', 5)     |       0.344 |     0.232 |                 0.11  |          0.149 |                    0.076 |
+| ('cdn_fronted_web', 10)    |       0.579 |     0.361 |                 0.25  |          0.26  |                    0.188 |
+| ('cdn_fronted_web', 25)    |       0.9   |     0.624 |                 0.578 |          0.517 |                    0.481 |
+| ('global_bank', 2)         |       0.195 |     0.151 |                 0.057 |          0.093 |                    0.041 |
+| ('global_bank', 5)         |       0.344 |     0.238 |                 0.133 |          0.165 |                    0.102 |
+| ('global_bank', 10)        |       0.579 |     0.385 |                 0.291 |          0.298 |                    0.236 |
+| ('global_bank', 25)        |       0.9   |     0.663 |                 0.625 |          0.57  |                    0.54  |
+| ('india_fintech_pa', 2)    |       0.195 |     0.151 |                 0.058 |          0.093 |                    0.041 |
+| ('india_fintech_pa', 5)    |       0.344 |     0.238 |                 0.134 |          0.165 |                    0.103 |
+| ('india_fintech_pa', 10)   |       0.579 |     0.386 |                 0.293 |          0.299 |                    0.238 |
+| ('india_fintech_pa', 25)   |       0.9   |     0.665 |                 0.627 |          0.572 |                    0.542 |
+| ('india_gov_central', 2)   |       0.195 |     0.153 |                 0.089 |          0.111 |                    0.075 |
+| ('india_gov_central', 5)   |       0.344 |     0.259 |                 0.19  |          0.208 |                    0.167 |
+| ('india_gov_central', 10)  |       0.579 |     0.441 |                 0.381 |          0.382 |                    0.342 |
+| ('india_gov_central', 25)  |       0.9   |     0.743 |                 0.719 |          0.68  |                    0.662 |
+| ('india_gov_state', 2)     |       0.195 |     0.162 |                 0.124 |          0.136 |                    0.115 |
+| ('india_gov_state', 5)     |       0.344 |     0.287 |                 0.248 |          0.256 |                    0.232 |
+| ('india_gov_state', 10)    |       0.579 |     0.495 |                 0.462 |          0.459 |                    0.437 |
+| ('india_gov_state', 25)    |       0.9   |     0.81  |                 0.797 |          0.773 |                    0.763 |
+| ('india_private_bank', 2)  |       0.195 |     0.15  |                 0.06  |          0.093 |                    0.043 |
+| ('india_private_bank', 5)  |       0.344 |     0.239 |                 0.138 |          0.168 |                    0.108 |
+| ('india_private_bank', 10) |       0.579 |     0.391 |                 0.301 |          0.306 |                    0.247 |
+| ('india_private_bank', 25) |       0.9   |     0.672 |                 0.635 |          0.582 |                    0.554 |
+| ('india_psu_bank', 2)      |       0.195 |     0.154 |                 0.098 |          0.117 |                    0.086 |
+| ('india_psu_bank', 5)      |       0.344 |     0.267 |                 0.207 |          0.222 |                    0.186 |
+| ('india_psu_bank', 10)     |       0.579 |     0.458 |                 0.406 |          0.405 |                    0.371 |
+| ('india_psu_bank', 25)     |       0.9   |     0.764 |                 0.744 |          0.71  |                    0.694 |
+| ('india_self_hosted', 2)   |       0.195 |     0.16  |                 0.119 |          0.132 |                    0.109 |
+| ('india_self_hosted', 5)   |       0.344 |     0.283 |                 0.24  |          0.249 |                    0.224 |
+| ('india_self_hosted', 10)  |       0.579 |     0.488 |                 0.452 |          0.45  |                    0.426 |
+| ('india_self_hosted', 25)  |       0.9   |     0.802 |                 0.788 |          0.763 |                    0.751 |
 
 ## AI multiplier = moderate (2.0x), not agile
 |                            |   classical |   pq_only |   hybrid_classical_pq |   hybrid_pq_pq |   hybrid_classical_pq_pq |
 |:---------------------------|------------:|----------:|----------------------:|---------------:|-------------------------:|
-| ('cdn_fronted_web', 2)     |       0.195 |     0.283 |                 0.08  |          0.187 |                    0.056 |
-| ('cdn_fronted_web', 5)     |       0.344 |     0.395 |                 0.175 |          0.289 |                    0.134 |
-| ('cdn_fronted_web', 10)    |       0.579 |     0.555 |                 0.369 |          0.449 |                    0.305 |
-| ('cdn_fronted_web', 25)    |       0.9   |     0.828 |                 0.763 |          0.763 |                    0.704 |
-| ('global_bank', 2)         |       0.195 |     0.267 |                 0.089 |          0.182 |                    0.067 |
-| ('global_bank', 5)         |       0.344 |     0.382 |                 0.193 |          0.289 |                    0.155 |
-| ('global_bank', 10)        |       0.579 |     0.554 |                 0.397 |          0.462 |                    0.34  |
-| ('global_bank', 25)        |       0.9   |     0.838 |                 0.784 |          0.783 |                    0.734 |
-| ('india_fintech_pa', 2)    |       0.195 |     0.267 |                 0.09  |          0.182 |                    0.067 |
-| ('india_fintech_pa', 5)    |       0.344 |     0.381 |                 0.194 |          0.289 |                    0.156 |
-| ('india_fintech_pa', 10)   |       0.579 |     0.554 |                 0.398 |          0.462 |                    0.341 |
-| ('india_fintech_pa', 25)   |       0.9   |     0.839 |                 0.785 |          0.784 |                    0.735 |
-| ('india_gov_central', 2)   |       0.195 |     0.236 |                 0.114 |          0.176 |                    0.096 |
-| ('india_gov_central', 5)   |       0.344 |     0.36  |                 0.236 |          0.297 |                    0.207 |
-| ('india_gov_central', 10)  |       0.579 |     0.556 |                 0.456 |          0.495 |                    0.416 |
-| ('india_gov_central', 25)  |       0.9   |     0.86  |                 0.826 |          0.824 |                    0.793 |
-| ('india_gov_state', 2)     |       0.195 |     0.214 |                 0.142 |          0.177 |                    0.129 |
-| ('india_gov_state', 5)     |       0.344 |     0.348 |                 0.277 |          0.31  |                    0.259 |
-| ('india_gov_state', 10)    |       0.579 |     0.563 |                 0.508 |          0.527 |                    0.484 |
-| ('india_gov_state', 25)    |       0.9   |     0.877 |                 0.859 |          0.857 |                    0.84  |
-| ('india_private_bank', 2)  |       0.195 |     0.263 |                 0.091 |          0.18  |                    0.069 |
-| ('india_private_bank', 5)  |       0.344 |     0.379 |                 0.197 |          0.289 |                    0.16  |
-| ('india_private_bank', 10) |       0.579 |     0.554 |                 0.403 |          0.465 |                    0.348 |
-| ('india_private_bank', 25) |       0.9   |     0.841 |                 0.789 |          0.788 |                    0.741 |
-| ('india_psu_bank', 2)      |       0.195 |     0.229 |                 0.122 |          0.176 |                    0.105 |
-| ('india_psu_bank', 5)      |       0.344 |     0.355 |                 0.248 |          0.3   |                    0.223 |
-| ('india_psu_bank', 10)     |       0.579 |     0.558 |                 0.473 |          0.504 |                    0.437 |
-| ('india_psu_bank', 25)     |       0.9   |     0.865 |                 0.836 |          0.835 |                    0.808 |
-| ('india_self_hosted', 2)   |       0.195 |     0.216 |                 0.138 |          0.177 |                    0.125 |
-| ('india_self_hosted', 5)   |       0.344 |     0.348 |                 0.272 |          0.308 |                    0.253 |
-| ('india_self_hosted', 10)  |       0.579 |     0.562 |                 0.502 |          0.523 |                    0.476 |
-| ('india_self_hosted', 25)  |       0.9   |     0.875 |                 0.855 |          0.853 |                    0.835 |
+| ('cdn_fronted_web', 2)     |       0.195 |     0.288 |                 0.082 |          0.191 |                    0.057 |
+| ('cdn_fronted_web', 5)     |       0.344 |     0.4   |                 0.178 |          0.294 |                    0.136 |
+| ('cdn_fronted_web', 10)    |       0.579 |     0.561 |                 0.373 |          0.455 |                    0.308 |
+| ('cdn_fronted_web', 25)    |       0.9   |     0.833 |                 0.767 |          0.77  |                    0.71  |
+| ('global_bank', 2)         |       0.195 |     0.271 |                 0.09  |          0.185 |                    0.068 |
+| ('global_bank', 5)         |       0.344 |     0.386 |                 0.195 |          0.294 |                    0.157 |
+| ('global_bank', 10)        |       0.579 |     0.559 |                 0.4   |          0.467 |                    0.343 |
+| ('global_bank', 25)        |       0.9   |     0.842 |                 0.788 |          0.789 |                    0.739 |
+| ('india_fintech_pa', 2)    |       0.195 |     0.271 |                 0.091 |          0.185 |                    0.068 |
+| ('india_fintech_pa', 5)    |       0.344 |     0.386 |                 0.196 |          0.294 |                    0.158 |
+| ('india_fintech_pa', 10)   |       0.579 |     0.559 |                 0.401 |          0.468 |                    0.345 |
+| ('india_fintech_pa', 25)   |       0.9   |     0.843 |                 0.788 |          0.789 |                    0.74  |
+| ('india_gov_central', 2)   |       0.195 |     0.239 |                 0.115 |          0.179 |                    0.097 |
+| ('india_gov_central', 5)   |       0.344 |     0.363 |                 0.237 |          0.3   |                    0.209 |
+| ('india_gov_central', 10)  |       0.579 |     0.559 |                 0.459 |          0.498 |                    0.419 |
+| ('india_gov_central', 25)  |       0.9   |     0.862 |                 0.828 |          0.827 |                    0.796 |
+| ('india_gov_state', 2)     |       0.195 |     0.216 |                 0.142 |          0.179 |                    0.13  |
+| ('india_gov_state', 5)     |       0.344 |     0.349 |                 0.278 |          0.312 |                    0.26  |
+| ('india_gov_state', 10)    |       0.579 |     0.565 |                 0.509 |          0.529 |                    0.485 |
+| ('india_gov_state', 25)    |       0.9   |     0.879 |                 0.86  |          0.859 |                    0.842 |
+| ('india_private_bank', 2)  |       0.195 |     0.268 |                 0.092 |          0.184 |                    0.07  |
+| ('india_private_bank', 5)  |       0.344 |     0.383 |                 0.199 |          0.293 |                    0.162 |
+| ('india_private_bank', 10) |       0.579 |     0.558 |                 0.406 |          0.47  |                    0.351 |
+| ('india_private_bank', 25) |       0.9   |     0.844 |                 0.792 |          0.793 |                    0.745 |
+| ('india_psu_bank', 2)      |       0.195 |     0.231 |                 0.123 |          0.178 |                    0.106 |
+| ('india_psu_bank', 5)      |       0.344 |     0.358 |                 0.249 |          0.303 |                    0.224 |
+| ('india_psu_bank', 10)     |       0.579 |     0.56  |                 0.474 |          0.507 |                    0.44  |
+| ('india_psu_bank', 25)     |       0.9   |     0.867 |                 0.838 |          0.838 |                    0.811 |
+| ('india_self_hosted', 2)   |       0.195 |     0.218 |                 0.139 |          0.178 |                    0.126 |
+| ('india_self_hosted', 5)   |       0.344 |     0.351 |                 0.273 |          0.31  |                    0.254 |
+| ('india_self_hosted', 10)  |       0.579 |     0.564 |                 0.504 |          0.525 |                    0.477 |
+| ('india_self_hosted', 25)  |       0.9   |     0.877 |                 0.857 |          0.856 |                    0.837 |
 
 ## AI multiplier = measured_early_life (6.0x), not agile
 |                            |   classical |   pq_only |   hybrid_classical_pq |   hybrid_pq_pq |   hybrid_classical_pq_pq |
 |:---------------------------|------------:|----------:|----------------------:|---------------:|-------------------------:|
-| ('cdn_fronted_web', 2)     |       0.195 |     0.596 |                 0.155 |          0.513 |                    0.139 |
-| ('cdn_fronted_web', 5)     |       0.344 |     0.716 |                 0.297 |          0.656 |                    0.277 |
-| ('cdn_fronted_web', 10)    |       0.579 |     0.847 |                 0.544 |          0.817 |                    0.527 |
-| ('cdn_fronted_web', 25)    |       0.9   |     0.974 |                 0.895 |          0.972 |                    0.893 |
-| ('global_bank', 2)         |       0.195 |     0.541 |                 0.159 |          0.472 |                    0.144 |
-| ('global_bank', 5)         |       0.344 |     0.659 |                 0.303 |          0.609 |                    0.286 |
-| ('global_bank', 10)        |       0.579 |     0.803 |                 0.55  |          0.779 |                    0.536 |
-| ('global_bank', 25)        |       0.9   |     0.962 |                 0.896 |          0.96  |                    0.895 |
-| ('india_fintech_pa', 2)    |       0.195 |     0.539 |                 0.159 |          0.47  |                    0.144 |
-| ('india_fintech_pa', 5)    |       0.344 |     0.657 |                 0.303 |          0.607 |                    0.286 |
-| ('india_fintech_pa', 10)   |       0.579 |     0.801 |                 0.55  |          0.777 |                    0.536 |
-| ('india_fintech_pa', 25)   |       0.9   |     0.961 |                 0.896 |          0.96  |                    0.895 |
-| ('india_gov_central', 2)   |       0.195 |     0.426 |                 0.168 |          0.382 |                    0.157 |
-| ('india_gov_central', 5)   |       0.344 |     0.545 |                 0.317 |          0.515 |                    0.305 |
-| ('india_gov_central', 10)  |       0.579 |     0.718 |                 0.561 |          0.705 |                    0.553 |
-| ('india_gov_central', 25)  |       0.9   |     0.938 |                 0.898 |          0.937 |                    0.897 |
-| ('india_gov_state', 2)     |       0.195 |     0.326 |                 0.179 |          0.303 |                    0.172 |
-| ('india_gov_state', 5)     |       0.344 |     0.454 |                 0.329 |          0.44  |                    0.322 |
-| ('india_gov_state', 10)    |       0.579 |     0.654 |                 0.57  |          0.648 |                    0.565 |
-| ('india_gov_state', 25)    |       0.9   |     0.921 |                 0.899 |          0.92  |                    0.898 |
-| ('india_private_bank', 2)  |       0.195 |     0.529 |                 0.159 |          0.462 |                    0.145 |
-| ('india_private_bank', 5)  |       0.344 |     0.646 |                 0.304 |          0.599 |                    0.288 |
-| ('india_private_bank', 10) |       0.579 |     0.792 |                 0.551 |          0.77  |                    0.538 |
-| ('india_private_bank', 25) |       0.9   |     0.959 |                 0.897 |          0.957 |                    0.895 |
-| ('india_psu_bank', 2)      |       0.195 |     0.394 |                 0.171 |          0.358 |                    0.162 |
-| ('india_psu_bank', 5)      |       0.344 |     0.516 |                 0.32  |          0.491 |                    0.31  |
-| ('india_psu_bank', 10)     |       0.579 |     0.697 |                 0.564 |          0.686 |                    0.557 |
-| ('india_psu_bank', 25)     |       0.9   |     0.933 |                 0.898 |          0.932 |                    0.897 |
-| ('india_self_hosted', 2)   |       0.195 |     0.338 |                 0.177 |          0.313 |                    0.17  |
-| ('india_self_hosted', 5)   |       0.344 |     0.464 |                 0.327 |          0.448 |                    0.32  |
-| ('india_self_hosted', 10)  |       0.579 |     0.661 |                 0.569 |          0.654 |                    0.564 |
+| ('cdn_fronted_web', 2)     |       0.195 |     0.601 |                 0.156 |          0.519 |                    0.14  |
+| ('cdn_fronted_web', 5)     |       0.344 |     0.72  |                 0.298 |          0.661 |                    0.279 |
+| ('cdn_fronted_web', 10)    |       0.579 |     0.85  |                 0.545 |          0.821 |                    0.529 |
+| ('cdn_fronted_web', 25)    |       0.9   |     0.975 |                 0.896 |          0.973 |                    0.894 |
+| ('global_bank', 2)         |       0.195 |     0.546 |                 0.16  |          0.477 |                    0.145 |
+| ('global_bank', 5)         |       0.344 |     0.663 |                 0.304 |          0.614 |                    0.288 |
+| ('global_bank', 10)        |       0.579 |     0.805 |                 0.551 |          0.782 |                    0.538 |
+| ('global_bank', 25)        |       0.9   |     0.962 |                 0.897 |          0.961 |                    0.895 |
+| ('india_fintech_pa', 2)    |       0.195 |     0.543 |                 0.16  |          0.475 |                    0.145 |
+| ('india_fintech_pa', 5)    |       0.344 |     0.66  |                 0.305 |          0.612 |                    0.288 |
+| ('india_fintech_pa', 10)   |       0.579 |     0.803 |                 0.551 |          0.78  |                    0.538 |
+| ('india_fintech_pa', 25)   |       0.9   |     0.962 |                 0.897 |          0.96  |                    0.895 |
+| ('india_gov_central', 2)   |       0.195 |     0.428 |                 0.169 |          0.386 |                    0.158 |
+| ('india_gov_central', 5)   |       0.344 |     0.547 |                 0.318 |          0.518 |                    0.306 |
+| ('india_gov_central', 10)  |       0.579 |     0.72  |                 0.562 |          0.707 |                    0.554 |
+| ('india_gov_central', 25)  |       0.9   |     0.939 |                 0.898 |          0.938 |                    0.897 |
+| ('india_gov_state', 2)     |       0.195 |     0.328 |                 0.179 |          0.306 |                    0.172 |
+| ('india_gov_state', 5)     |       0.344 |     0.456 |                 0.329 |          0.441 |                    0.323 |
+| ('india_gov_state', 10)    |       0.579 |     0.655 |                 0.57  |          0.649 |                    0.566 |
+| ('india_gov_state', 25)    |       0.9   |     0.921 |                 0.899 |          0.92  |                    0.899 |
+| ('india_private_bank', 2)  |       0.195 |     0.533 |                 0.16  |          0.468 |                    0.146 |
+| ('india_private_bank', 5)  |       0.344 |     0.649 |                 0.306 |          0.603 |                    0.29  |
+| ('india_private_bank', 10) |       0.579 |     0.795 |                 0.552 |          0.773 |                    0.54  |
+| ('india_private_bank', 25) |       0.9   |     0.959 |                 0.897 |          0.958 |                    0.895 |
+| ('india_psu_bank', 2)      |       0.195 |     0.397 |                 0.172 |          0.361 |                    0.163 |
+| ('india_psu_bank', 5)      |       0.344 |     0.517 |                 0.321 |          0.494 |                    0.311 |
+| ('india_psu_bank', 10)     |       0.579 |     0.698 |                 0.565 |          0.688 |                    0.558 |
+| ('india_psu_bank', 25)     |       0.9   |     0.933 |                 0.898 |          0.932 |                    0.898 |
+| ('india_self_hosted', 2)   |       0.195 |     0.339 |                 0.178 |          0.315 |                    0.171 |
+| ('india_self_hosted', 5)   |       0.344 |     0.466 |                 0.328 |          0.45  |                    0.321 |
+| ('india_self_hosted', 10)  |       0.579 |     0.662 |                 0.57  |          0.655 |                    0.565 |
 | ('india_self_hosted', 25)  |       0.9   |     0.923 |                 0.899 |          0.922 |                    0.898 |
 
 ## Value of agility: pq_only, P_exposed not-agile -> agile
 |                                                   |   False |   True |
 |:--------------------------------------------------|--------:|-------:|
-| ('cdn_fronted_web', 2, 'measured_early_life')     |   0.596 |  0.595 |
-| ('cdn_fronted_web', 2, 'moderate')                |   0.283 |  0.269 |
-| ('cdn_fronted_web', 2, 'none')                    |   0.15  |  0.13  |
-| ('cdn_fronted_web', 5, 'measured_early_life')     |   0.716 |  0.716 |
-| ('cdn_fronted_web', 5, 'moderate')                |   0.395 |  0.384 |
-| ('cdn_fronted_web', 5, 'none')                    |   0.228 |  0.211 |
-| ('cdn_fronted_web', 10, 'measured_early_life')    |   0.847 |  0.847 |
-| ('cdn_fronted_web', 10, 'moderate')               |   0.555 |  0.547 |
-| ('cdn_fronted_web', 10, 'none')                   |   0.357 |  0.341 |
-| ('cdn_fronted_web', 25, 'measured_early_life')    |   0.974 |  0.974 |
-| ('cdn_fronted_web', 25, 'moderate')               |   0.828 |  0.824 |
-| ('cdn_fronted_web', 25, 'none')                   |   0.619 |  0.609 |
-| ('global_bank', 2, 'measured_early_life')         |   0.541 |  0.541 |
-| ('global_bank', 2, 'moderate')                    |   0.267 |  0.254 |
-| ('global_bank', 2, 'none')                        |   0.149 |  0.13  |
-| ('global_bank', 5, 'measured_early_life')         |   0.659 |  0.659 |
-| ('global_bank', 5, 'moderate')                    |   0.382 |  0.372 |
-| ('global_bank', 5, 'none')                        |   0.235 |  0.219 |
-| ('global_bank', 10, 'measured_early_life')        |   0.803 |  0.803 |
-| ('global_bank', 10, 'moderate')                   |   0.554 |  0.546 |
-| ('global_bank', 10, 'none')                       |   0.381 |  0.367 |
+| ('cdn_fronted_web', 2, 'measured_early_life')     |   0.601 |  0.6   |
+| ('cdn_fronted_web', 2, 'moderate')                |   0.288 |  0.274 |
+| ('cdn_fronted_web', 2, 'none')                    |   0.153 |  0.133 |
+| ('cdn_fronted_web', 5, 'measured_early_life')     |   0.72  |  0.72  |
+| ('cdn_fronted_web', 5, 'moderate')                |   0.4   |  0.39  |
+| ('cdn_fronted_web', 5, 'none')                    |   0.232 |  0.215 |
+| ('cdn_fronted_web', 10, 'measured_early_life')    |   0.85  |  0.85  |
+| ('cdn_fronted_web', 10, 'moderate')               |   0.561 |  0.553 |
+| ('cdn_fronted_web', 10, 'none')                   |   0.361 |  0.346 |
+| ('cdn_fronted_web', 25, 'measured_early_life')    |   0.975 |  0.975 |
+| ('cdn_fronted_web', 25, 'moderate')               |   0.833 |  0.829 |
+| ('cdn_fronted_web', 25, 'none')                   |   0.624 |  0.614 |
+| ('global_bank', 2, 'measured_early_life')         |   0.546 |  0.545 |
+| ('global_bank', 2, 'moderate')                    |   0.271 |  0.259 |
+| ('global_bank', 2, 'none')                        |   0.151 |  0.133 |
+| ('global_bank', 5, 'measured_early_life')         |   0.663 |  0.662 |
+| ('global_bank', 5, 'moderate')                    |   0.386 |  0.377 |
+| ('global_bank', 5, 'none')                        |   0.238 |  0.222 |
+| ('global_bank', 10, 'measured_early_life')        |   0.805 |  0.805 |
+| ('global_bank', 10, 'moderate')                   |   0.559 |  0.552 |
+| ('global_bank', 10, 'none')                       |   0.385 |  0.371 |
 | ('global_bank', 25, 'measured_early_life')        |   0.962 |  0.962 |
-| ('global_bank', 25, 'moderate')                   |   0.838 |  0.835 |
-| ('global_bank', 25, 'none')                       |   0.658 |  0.649 |
-| ('india_fintech_pa', 2, 'measured_early_life')    |   0.539 |  0.538 |
-| ('india_fintech_pa', 2, 'moderate')               |   0.267 |  0.254 |
-| ('india_fintech_pa', 2, 'none')                   |   0.149 |  0.13  |
-| ('india_fintech_pa', 5, 'measured_early_life')    |   0.657 |  0.656 |
-| ('india_fintech_pa', 5, 'moderate')               |   0.381 |  0.372 |
-| ('india_fintech_pa', 5, 'none')                   |   0.235 |  0.219 |
-| ('india_fintech_pa', 10, 'measured_early_life')   |   0.801 |  0.801 |
-| ('india_fintech_pa', 10, 'moderate')              |   0.554 |  0.546 |
-| ('india_fintech_pa', 10, 'none')                  |   0.382 |  0.368 |
-| ('india_fintech_pa', 25, 'measured_early_life')   |   0.961 |  0.961 |
-| ('india_fintech_pa', 25, 'moderate')              |   0.839 |  0.835 |
-| ('india_fintech_pa', 25, 'none')                  |   0.66  |  0.651 |
-| ('india_gov_central', 2, 'measured_early_life')   |   0.426 |  0.425 |
-| ('india_gov_central', 2, 'moderate')              |   0.236 |  0.227 |
-| ('india_gov_central', 2, 'none')                  |   0.151 |  0.138 |
-| ('india_gov_central', 5, 'measured_early_life')   |   0.545 |  0.545 |
-| ('india_gov_central', 5, 'moderate')              |   0.36  |  0.353 |
-| ('india_gov_central', 5, 'none')                  |   0.257 |  0.246 |
-| ('india_gov_central', 10, 'measured_early_life')  |   0.718 |  0.718 |
-| ('india_gov_central', 10, 'moderate')             |   0.556 |  0.551 |
-| ('india_gov_central', 10, 'none')                 |   0.439 |  0.429 |
-| ('india_gov_central', 25, 'measured_early_life')  |   0.938 |  0.938 |
-| ('india_gov_central', 25, 'moderate')             |   0.86  |  0.857 |
-| ('india_gov_central', 25, 'none')                 |   0.74  |  0.733 |
-| ('india_gov_state', 2, 'measured_early_life')     |   0.326 |  0.326 |
-| ('india_gov_state', 2, 'moderate')                |   0.214 |  0.209 |
-| ('india_gov_state', 2, 'none')                    |   0.16  |  0.153 |
-| ('india_gov_state', 5, 'measured_early_life')     |   0.454 |  0.454 |
-| ('india_gov_state', 5, 'moderate')                |   0.348 |  0.343 |
-| ('india_gov_state', 5, 'none')                    |   0.285 |  0.278 |
-| ('india_gov_state', 10, 'measured_early_life')    |   0.654 |  0.654 |
-| ('india_gov_state', 10, 'moderate')               |   0.563 |  0.56  |
-| ('india_gov_state', 10, 'none')                   |   0.493 |  0.487 |
+| ('global_bank', 25, 'moderate')                   |   0.842 |  0.839 |
+| ('global_bank', 25, 'none')                       |   0.663 |  0.654 |
+| ('india_fintech_pa', 2, 'measured_early_life')    |   0.543 |  0.543 |
+| ('india_fintech_pa', 2, 'moderate')               |   0.271 |  0.258 |
+| ('india_fintech_pa', 2, 'none')                   |   0.151 |  0.133 |
+| ('india_fintech_pa', 5, 'measured_early_life')    |   0.66  |  0.66  |
+| ('india_fintech_pa', 5, 'moderate')               |   0.386 |  0.377 |
+| ('india_fintech_pa', 5, 'none')                   |   0.238 |  0.223 |
+| ('india_fintech_pa', 10, 'measured_early_life')   |   0.803 |  0.803 |
+| ('india_fintech_pa', 10, 'moderate')              |   0.559 |  0.551 |
+| ('india_fintech_pa', 10, 'none')                  |   0.386 |  0.372 |
+| ('india_fintech_pa', 25, 'measured_early_life')   |   0.962 |  0.962 |
+| ('india_fintech_pa', 25, 'moderate')              |   0.843 |  0.84  |
+| ('india_fintech_pa', 25, 'none')                  |   0.665 |  0.656 |
+| ('india_gov_central', 2, 'measured_early_life')   |   0.428 |  0.428 |
+| ('india_gov_central', 2, 'moderate')              |   0.239 |  0.231 |
+| ('india_gov_central', 2, 'none')                  |   0.153 |  0.14  |
+| ('india_gov_central', 5, 'measured_early_life')   |   0.547 |  0.547 |
+| ('india_gov_central', 5, 'moderate')              |   0.363 |  0.356 |
+| ('india_gov_central', 5, 'none')                  |   0.259 |  0.248 |
+| ('india_gov_central', 10, 'measured_early_life')  |   0.72  |  0.72  |
+| ('india_gov_central', 10, 'moderate')             |   0.559 |  0.554 |
+| ('india_gov_central', 10, 'none')                 |   0.441 |  0.432 |
+| ('india_gov_central', 25, 'measured_early_life')  |   0.939 |  0.939 |
+| ('india_gov_central', 25, 'moderate')             |   0.862 |  0.86  |
+| ('india_gov_central', 25, 'none')                 |   0.743 |  0.736 |
+| ('india_gov_state', 2, 'measured_early_life')     |   0.328 |  0.328 |
+| ('india_gov_state', 2, 'moderate')                |   0.216 |  0.211 |
+| ('india_gov_state', 2, 'none')                    |   0.162 |  0.154 |
+| ('india_gov_state', 5, 'measured_early_life')     |   0.456 |  0.456 |
+| ('india_gov_state', 5, 'moderate')                |   0.349 |  0.346 |
+| ('india_gov_state', 5, 'none')                    |   0.287 |  0.28  |
+| ('india_gov_state', 10, 'measured_early_life')    |   0.655 |  0.655 |
+| ('india_gov_state', 10, 'moderate')               |   0.565 |  0.562 |
+| ('india_gov_state', 10, 'none')                   |   0.495 |  0.489 |
 | ('india_gov_state', 25, 'measured_early_life')    |   0.921 |  0.921 |
-| ('india_gov_state', 25, 'moderate')               |   0.877 |  0.876 |
-| ('india_gov_state', 25, 'none')                   |   0.808 |  0.804 |
-| ('india_private_bank', 2, 'measured_early_life')  |   0.529 |  0.528 |
-| ('india_private_bank', 2, 'moderate')             |   0.263 |  0.251 |
-| ('india_private_bank', 2, 'none')                 |   0.148 |  0.13  |
-| ('india_private_bank', 5, 'measured_early_life')  |   0.646 |  0.645 |
-| ('india_private_bank', 5, 'moderate')             |   0.379 |  0.369 |
-| ('india_private_bank', 5, 'none')                 |   0.236 |  0.221 |
-| ('india_private_bank', 10, 'measured_early_life') |   0.792 |  0.792 |
-| ('india_private_bank', 10, 'moderate')            |   0.554 |  0.546 |
-| ('india_private_bank', 10, 'none')                |   0.387 |  0.373 |
+| ('india_gov_state', 25, 'moderate')               |   0.879 |  0.877 |
+| ('india_gov_state', 25, 'none')                   |   0.81  |  0.806 |
+| ('india_private_bank', 2, 'measured_early_life')  |   0.533 |  0.532 |
+| ('india_private_bank', 2, 'moderate')             |   0.268 |  0.255 |
+| ('india_private_bank', 2, 'none')                 |   0.15  |  0.132 |
+| ('india_private_bank', 5, 'measured_early_life')  |   0.649 |  0.649 |
+| ('india_private_bank', 5, 'moderate')             |   0.383 |  0.374 |
+| ('india_private_bank', 5, 'none')                 |   0.239 |  0.224 |
+| ('india_private_bank', 10, 'measured_early_life') |   0.795 |  0.795 |
+| ('india_private_bank', 10, 'moderate')            |   0.558 |  0.551 |
+| ('india_private_bank', 10, 'none')                |   0.391 |  0.377 |
 | ('india_private_bank', 25, 'measured_early_life') |   0.959 |  0.959 |
-| ('india_private_bank', 25, 'moderate')            |   0.841 |  0.838 |
-| ('india_private_bank', 25, 'none')                |   0.667 |  0.658 |
-| ('india_psu_bank', 2, 'measured_early_life')      |   0.394 |  0.394 |
-| ('india_psu_bank', 2, 'moderate')                 |   0.229 |  0.221 |
-| ('india_psu_bank', 2, 'none')                     |   0.153 |  0.141 |
-| ('india_psu_bank', 5, 'measured_early_life')      |   0.516 |  0.515 |
-| ('india_psu_bank', 5, 'moderate')                 |   0.355 |  0.349 |
-| ('india_psu_bank', 5, 'none')                     |   0.265 |  0.255 |
-| ('india_psu_bank', 10, 'measured_early_life')     |   0.697 |  0.697 |
-| ('india_psu_bank', 10, 'moderate')                |   0.558 |  0.553 |
-| ('india_psu_bank', 10, 'none')                    |   0.455 |  0.446 |
-| ('india_psu_bank', 25, 'measured_early_life')     |   0.933 |  0.932 |
-| ('india_psu_bank', 25, 'moderate')                |   0.865 |  0.863 |
-| ('india_psu_bank', 25, 'none')                    |   0.761 |  0.755 |
-| ('india_self_hosted', 2, 'measured_early_life')   |   0.338 |  0.338 |
-| ('india_self_hosted', 2, 'moderate')              |   0.216 |  0.211 |
-| ('india_self_hosted', 2, 'none')                  |   0.159 |  0.15  |
-| ('india_self_hosted', 5, 'measured_early_life')   |   0.464 |  0.464 |
-| ('india_self_hosted', 5, 'moderate')              |   0.348 |  0.344 |
-| ('india_self_hosted', 5, 'none')                  |   0.281 |  0.274 |
-| ('india_self_hosted', 10, 'measured_early_life')  |   0.661 |  0.661 |
-| ('india_self_hosted', 10, 'moderate')             |   0.562 |  0.558 |
-| ('india_self_hosted', 10, 'none')                 |   0.487 |  0.48  |
+| ('india_private_bank', 25, 'moderate')            |   0.844 |  0.842 |
+| ('india_private_bank', 25, 'none')                |   0.672 |  0.663 |
+| ('india_psu_bank', 2, 'measured_early_life')      |   0.397 |  0.397 |
+| ('india_psu_bank', 2, 'moderate')                 |   0.231 |  0.224 |
+| ('india_psu_bank', 2, 'none')                     |   0.154 |  0.143 |
+| ('india_psu_bank', 5, 'measured_early_life')      |   0.517 |  0.517 |
+| ('india_psu_bank', 5, 'moderate')                 |   0.358 |  0.352 |
+| ('india_psu_bank', 5, 'none')                     |   0.267 |  0.257 |
+| ('india_psu_bank', 10, 'measured_early_life')     |   0.698 |  0.698 |
+| ('india_psu_bank', 10, 'moderate')                |   0.56  |  0.556 |
+| ('india_psu_bank', 10, 'none')                    |   0.458 |  0.449 |
+| ('india_psu_bank', 25, 'measured_early_life')     |   0.933 |  0.933 |
+| ('india_psu_bank', 25, 'moderate')                |   0.867 |  0.865 |
+| ('india_psu_bank', 25, 'none')                    |   0.764 |  0.758 |
+| ('india_self_hosted', 2, 'measured_early_life')   |   0.339 |  0.339 |
+| ('india_self_hosted', 2, 'moderate')              |   0.218 |  0.213 |
+| ('india_self_hosted', 2, 'none')                  |   0.16  |  0.152 |
+| ('india_self_hosted', 5, 'measured_early_life')   |   0.466 |  0.466 |
+| ('india_self_hosted', 5, 'moderate')              |   0.351 |  0.346 |
+| ('india_self_hosted', 5, 'none')                  |   0.283 |  0.275 |
+| ('india_self_hosted', 10, 'measured_early_life')  |   0.662 |  0.662 |
+| ('india_self_hosted', 10, 'moderate')             |   0.564 |  0.56  |
+| ('india_self_hosted', 10, 'none')                 |   0.488 |  0.482 |
 | ('india_self_hosted', 25, 'measured_early_life')  |   0.923 |  0.923 |
-| ('india_self_hosted', 25, 'moderate')             |   0.875 |  0.874 |
-| ('india_self_hosted', 25, 'none')                 |   0.8   |  0.796 |
+| ('india_self_hosted', 25, 'moderate')             |   0.877 |  0.875 |
+| ('india_self_hosted', 25, 'none')                 |   0.802 |  0.798 |
 
 ## Value of hybrids relative to pq_only (ratio of P_exposed), ai=none, not agile
 |                            |   hybrid_classical_pq |   hybrid_pq_pq |
 |:---------------------------|----------------------:|---------------:|
-| ('cdn_fronted_web', 2)     |                 0.3   |          0.571 |
-| ('cdn_fronted_web', 5)     |                 0.474 |          0.64  |
-| ('cdn_fronted_web', 10)    |                 0.693 |          0.72  |
-| ('cdn_fronted_web', 25)    |                 0.927 |          0.825 |
-| ('global_bank', 2)         |                 0.38  |          0.612 |
-| ('global_bank', 5)         |                 0.561 |          0.692 |
-| ('global_bank', 10)        |                 0.757 |          0.772 |
-| ('global_bank', 25)        |                 0.942 |          0.858 |
-| ('india_fintech_pa', 2)    |                 0.384 |          0.614 |
-| ('india_fintech_pa', 5)    |                 0.565 |          0.694 |
-| ('india_fintech_pa', 10)   |                 0.76  |          0.774 |
-| ('india_fintech_pa', 25)   |                 0.943 |          0.86  |
-| ('india_gov_central', 2)   |                 0.583 |          0.727 |
-| ('india_gov_central', 5)   |                 0.736 |          0.803 |
-| ('india_gov_central', 10)  |                 0.865 |          0.864 |
-| ('india_gov_central', 25)  |                 0.968 |          0.915 |
-| ('india_gov_state', 2)     |                 0.77  |          0.84  |
-| ('india_gov_state', 5)     |                 0.865 |          0.892 |
-| ('india_gov_state', 10)    |                 0.934 |          0.928 |
+| ('cdn_fronted_web', 2)     |                 0.3   |          0.572 |
+| ('cdn_fronted_web', 5)     |                 0.473 |          0.641 |
+| ('cdn_fronted_web', 10)    |                 0.692 |          0.721 |
+| ('cdn_fronted_web', 25)    |                 0.926 |          0.828 |
+| ('global_bank', 2)         |                 0.379 |          0.613 |
+| ('global_bank', 5)         |                 0.559 |          0.692 |
+| ('global_bank', 10)        |                 0.756 |          0.772 |
+| ('global_bank', 25)        |                 0.942 |          0.86  |
+| ('india_fintech_pa', 2)    |                 0.382 |          0.615 |
+| ('india_fintech_pa', 5)    |                 0.563 |          0.694 |
+| ('india_fintech_pa', 10)   |                 0.759 |          0.774 |
+| ('india_fintech_pa', 25)   |                 0.943 |          0.861 |
+| ('india_gov_central', 2)   |                 0.58  |          0.726 |
+| ('india_gov_central', 5)   |                 0.734 |          0.803 |
+| ('india_gov_central', 10)  |                 0.864 |          0.864 |
+| ('india_gov_central', 25)  |                 0.968 |          0.916 |
+| ('india_gov_state', 2)     |                 0.767 |          0.839 |
+| ('india_gov_state', 5)     |                 0.863 |          0.892 |
+| ('india_gov_state', 10)    |                 0.933 |          0.928 |
 | ('india_gov_state', 25)    |                 0.984 |          0.955 |
-| ('india_private_bank', 2)  |                 0.398 |          0.621 |
-| ('india_private_bank', 5)  |                 0.58  |          0.703 |
-| ('india_private_bank', 10) |                 0.771 |          0.783 |
-| ('india_private_bank', 25) |                 0.946 |          0.865 |
-| ('india_psu_bank', 2)      |                 0.641 |          0.76  |
-| ('india_psu_bank', 5)      |                 0.779 |          0.832 |
-| ('india_psu_bank', 10)     |                 0.889 |          0.886 |
-| ('india_psu_bank', 25)     |                 0.974 |          0.928 |
-| ('india_self_hosted', 2)   |                 0.748 |          0.826 |
-| ('india_self_hosted', 5)   |                 0.851 |          0.882 |
-| ('india_self_hosted', 10)  |                 0.927 |          0.921 |
-| ('india_self_hosted', 25)  |                 0.982 |          0.95  |
+| ('india_private_bank', 2)  |                 0.397 |          0.622 |
+| ('india_private_bank', 5)  |                 0.578 |          0.703 |
+| ('india_private_bank', 10) |                 0.77  |          0.783 |
+| ('india_private_bank', 25) |                 0.946 |          0.867 |
+| ('india_psu_bank', 2)      |                 0.638 |          0.759 |
+| ('india_psu_bank', 5)      |                 0.776 |          0.831 |
+| ('india_psu_bank', 10)     |                 0.888 |          0.886 |
+| ('india_psu_bank', 25)     |                 0.973 |          0.929 |
+| ('india_self_hosted', 2)   |                 0.745 |          0.825 |
+| ('india_self_hosted', 5)   |                 0.849 |          0.882 |
+| ('india_self_hosted', 10)  |                 0.926 |          0.921 |
+| ('india_self_hosted', 25)  |                 0.982 |          0.951 |

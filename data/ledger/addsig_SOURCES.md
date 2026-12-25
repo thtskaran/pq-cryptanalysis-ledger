@@ -87,5 +87,5 @@ Method note: ePrint abstract/metadata pages were read (received dates are from t
 ## Known gaps
 - Per-parameter bit tables inside bot-blocked ePrint PDFs (2024/368 MEDS, 2025/127 CROSS, 2025/227 LESS per-set, 2024/110/096 SNOVA, 2026/298, 2025/1788) — rows carry `unknown` or an explicitly approximate figure.
 - Whether UOV/MAYO/SNOVA/SQIsign changed parameters in their round-3 tweaks (deadline 2026-08-14) is not public in the sources read; outcomes marked `unknown` where appropriate.
-- LESS round-1 invertibility/salt fix: referenced by others but no dated LESS post located.
+- LESS round-1 monomial-check fix: located in the v2.3 recall census. The LESS official comment of 2023-07-21 is in `LESS-sign-round1-dig-sig-official-comment.pdf` (the file exists; an earlier note here said it did not) and is now a `structural-flaw` row.
 - PROV's reply to the 128-bit seed issue not seen.

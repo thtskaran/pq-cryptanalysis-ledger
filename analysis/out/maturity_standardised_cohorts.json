@@ -27,10 +27,10 @@
   "crude_ratio": 2.957,
   "standardised_ratio": 6.392,
   "ci95": [
-   2.871,
-   15.772
+   2.945,
+   15.118
   ],
-  "undefined_draws": 671
+  "undefined_draws": 689
  },
  "all severe|NIST-ADDSIG": {
   "observed": 0.6429,
@@ -38,10 +38,10 @@
   "crude_ratio": 1.757,
   "standardised_ratio": 1.983,
   "ci95": [
-   1.031,
-   5.988
+   1.015,
+   6.078
   ],
-  "undefined_draws": 258
+  "undefined_draws": 249
  },
  "strong|NIST-PQC": {
   "observed": 0.4048,
@@ -49,10 +49,10 @@
   "crude_ratio": 1.995,
   "standardised_ratio": 4.857,
   "ci95": [
-   1.827,
-   13.486
+   1.837,
+   12.586
   ],
-  "undefined_draws": 704
+  "undefined_draws": 651
  },
  "strong|NIST-ADDSIG": {
   "observed": 0.4048,
@@ -60,31 +60,31 @@
   "crude_ratio": 1.185,
   "standardised_ratio": 1.365,
   "ci95": [
-   0.583,
-   5.082
+   0.546,
+   5.08
   ],
-  "undefined_draws": 262
+  "undefined_draws": 270
  },
  "practical breaks only|NIST-PQC": {
-  "observed": 0.25,
+  "observed": 0.2381,
   "expected": 0.045,
-  "crude_ratio": 1.725,
-  "standardised_ratio": 5.559,
+  "crude_ratio": 1.643,
+  "standardised_ratio": 5.294,
   "ci95": [
-   1.417,
-   27.997
+   1.273,
+   26.193
   ],
   "undefined_draws": 678
  },
  "practical breaks only|NIST-ADDSIG": {
-  "observed": 0.25,
+  "observed": 0.2381,
   "expected": 0.1791,
-  "crude_ratio": 1.281,
-  "standardised_ratio": 1.396,
+  "crude_ratio": 1.22,
+  "standardised_ratio": 1.329,
   "ci95": [
-   0.353,
-   21.0
+   0.32,
+   19.469
   ],
-  "undefined_draws": 271
+  "undefined_draws": 274
  }
 }

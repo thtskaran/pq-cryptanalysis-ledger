@@ -1,39 +1,39 @@
 {
- "strong_point": 0.0285,
- "strong_upper95": 0.1588,
+ "strong_point": 0.029,
+ "strong_upper95": 0.1615,
  "strong_jeffreys": {
   "shape": 1.5,
-  "exposure": 35.08,
-  "mean": 0.0428
+  "exposure": 34.496,
+  "mean": 0.0435
  },
- "pooled_all_families": 0.2579,
- "all_point": 0.0812,
- "all_upper95": 0.2933,
+ "pooled_all_families": 0.2612,
+ "all_point": 0.0832,
+ "all_upper95": 0.3004,
  "all_jeffreys": {
   "shape": 2.5,
-  "exposure": 24.637,
-  "mean": 0.1015
+  "exposure": 24.052,
+  "mean": 0.1039
  },
- "all_harmonised_point": 0.075,
- "all_harmonised_upper95": 0.2711,
+ "all_harmonised_point": 0.0767,
+ "all_harmonised_upper95": 0.2771,
  "all_harmonised_jeffreys": {
   "shape": 2.5,
-  "exposure": 26.653,
-  "mean": 0.0938
+  "exposure": 26.068,
+  "mean": 0.0959
  },
- "strong_harmonised_point": 0.0285,
- "strong_harmonised_upper95": 0.1588,
+ "strong_harmonised_point": 0.029,
+ "strong_harmonised_upper95": 0.1615,
  "strong_harmonised_jeffreys": {
   "shape": 1.5,
-  "exposure": 35.08,
-  "mean": 0.0428
+  "exposure": 34.496,
+  "mean": 0.0435
  },
  "reestimate_sensitivity": {
-  "as coded (lattice re-estimates minor, McEliece/SIKE severe) | structured lattice": 0.0812,
-  "as coded (lattice re-estimates minor, McEliece/SIKE severe) | all families": 0.2579,
-  "all re-estimates severe (lattice MATZOV rows -> category-drop) | structured lattice": 0.203,
-  "all re-estimates severe (lattice MATZOV rows -> category-drop) | all families": 0.3366,
-  "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | structured lattice": 0.0812,
-  "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | all families": 0.2232
+  "as coded (lattice re-estimates minor, McEliece/SIKE severe) | structured lattice": 0.0832,
+  "as coded (lattice re-estimates minor, McEliece/SIKE severe) | all families": 0.2612,
+  "all re-estimates severe (lattice MATZOV rows -> category-drop) | structured lattice": 0.2092,
+  "all re-estimates severe (lattice MATZOV rows -> category-drop) | all families": 0.3414,
+  "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | structured lattice": 0.0832,
+  "all re-estimates minor (McEliece/SIKE rows -> estimate-drop) | all families": 0.2259
  }
 }

@@ -100,7 +100,7 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 257,ngcc-champ,2026-09-22,category-drop,symmetric-primitive-structure,no,Yuan2026,medium,CHAMP collision below birthday via structure
 259,ngcc-champ,2026-10-28,break-practical,symmetric-primitive-structure,no,WangS2026,medium,Explicit CHAMP-512 collisions
 260,ngcc-champ,2026-11-01,category-drop,symmetric-primitive-structure,no,Slaughter2026,medium,Palindromic commuting-product collisions on Cayley hash
-261,ngcc-champ,2026-11-05,break-practical,symmetric-primitive-structure,no,Slaughter2026,medium,Short commuting palindromes: sqrt collision search
+261,ngcc-champ,2026-11-05,break-theoretical,symmetric-primitive-structure,no,Slaughter2026,medium,Short commuting palindromes: sqrt collision search
 262,ngcc-champ,2026-11-25,break-practical,symmetric-primitive-structure,no,MechCrypto2026,medium,LLM-agent explicit collision witness for CHAMP; not independently verified
 266,ngcc-cheetahkem,2026-09-27,break-theoretical,subfield-subring-structure,yes,Xiong2026,high,Sub-ring projection IND-CPA break on reducible ring
 269,ngcc-cheetahkem,2026-10-31,break-theoretical,decryption-failure-reaction,yes,Saarinen2026,medium,Natural decryption failures recover key; unverified
@@ -163,7 +163,7 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 536,ngcc-nss-hqc,2026-11-01,break-theoretical,isd-decoding,no,WangY2026,high,Static-key decoding below targets
 542,ngcc-oaep-ntru,2026-09-25,break-theoretical,cca-transform-flaw,yes,Meijers2026,high,Noncanonical ciphertext encoding defeats IND-CCA
 549,ngcc-ops,2026-09-27,break-theoretical,generic-bound-cap,yes,Xiong2026,medium,Specified sampler gives small effective challenge space; toy-only
-550,ngcc-ops,2026-09-30,break-practical,generic-bound-cap,yes,Xiong2026,high,Fixed-support challenge permits 2^39 forgery
+550,ngcc-ops,2026-09-30,break-theoretical,generic-bound-cap,yes,Xiong2026,high,Fixed-support challenge permits 2^39 forgery
 553,ngcc-origami,2026-09-21,category-drop,generic-bound-cap,yes,Saarinen2026,high,512-bit prehash caps forgery at 2^256
 557,ngcc-origami,2026-09-24,break-practical,structural-key-recovery,no,Louiso2026,high,Public variable permutation permits forgery (Rainbow-type exposed structure)
 558,ngcc-origami,2026-09-27,break-practical,structural-key-recovery,no,Xiong2026,high,Public-key-only universal forgery; also found by Louiso et al.
@@ -200,7 +200,7 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 706,ngcc-triq-kem,2026-11-01,category-drop,isd-decoding,no,WangY2026,high,Same-key multi-instance decoding
 712,ngcc-tsuov,2026-09-21,category-drop,generic-bound-cap,yes,Saarinen2026,high,512-bit prehash caps forgery
 721,ngcc-uhash,2026-09-26,category-drop,hash-construction-flaw,yes,Saarinen2026,high,Narrow-pipe iteration limits second preimage on long messages
-726,ngcc-uhash,2026-11-25,break-practical,hash-construction-flaw,yes,MechCrypto2026,medium,Second preimage on overlong message
+726,ngcc-uhash,2026-11-25,break-theoretical,hash-construction-flaw,yes,MechCrypto2026,medium,Second preimage on overlong message
 731,ngcc-uvw-kem,2026-09-27,break-theoretical,decryption-failure-reaction,yes,Xiong2026,high,Failure-only reaction attack
 735,ngcc-uvw-kem,2026-10-26,break-practical,structural-key-recovery,no,WangL2026,high,Cubic-jet syzygies recover secret structure from public key
 736,ngcc-uvw-kem,2026-10-31,break-practical,structural-key-recovery,no,WangY2026,high,DUP-OF:735 Cubic-jet hidden-curve structural key recovery
@@ -324,15 +324,17 @@ row_index,scheme_id,event_date,event_class,technique,technique_family_agnostic,a
 1098,nist1-walnutdsa,2018-05-01,break-practical,braid-conjugacy-cloaking,no,Kotov2018,medium,Strip cloaking elements; conjugacy equations
 1100,nist1-racoss,2017-12-23,break-practical,generic-bound-cap,yes,Huelsing2017,medium,Challenge space only 2^31 plus public-key-only signatures
 1101,nist1-racoss,2018-09-06,break-practical,generic-bound-cap,yes,Xagawa2018,medium,Same forgery adapted to patched RaCoSS
-1295,nist1-dilithium,2021-02-08,category-drop,generic-bound-cap,yes,NIST2021,high,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
+1297,nist1-dilithium,2021-02-08,category-drop,generic-bound-cap,yes,NIST2021,high,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
 1103,addsig-mqom,2026-07-28,break-theoretical,multi-target-attack,yes,Delgado2026,medium,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
-1104,kpqc-haetae,2024-02-29,category-drop,generic-bound-cap,yes,KimS2024,high,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
+1105,kpqc-haetae,2024-02-29,category-drop,generic-bound-cap,yes,KimS2024,high,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
 41,addsig-haetae,2024-02-28,category-drop,generic-bound-cap,yes,KimS2024,high,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
 98,addsig-sqisign,2026-07-20,category-drop,other,no,Wesolowski2026,low,"coded in v2.2 for a row added or reclassified by the recall audit (single pass, no second coder)"
-1119,ngcc-neulaser,2026-12-03,break-practical,hash-construction-flaw,yes,Louiso2026,medium,"[hash-21-6] coded in v2.2 from the tracker record (single pass, no second coder)"
-1124,ngcc-bag-loong,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-03-6] coded in v2.2 from the tracker record (single pass, no second coder)"
-1125,ngcc-bag-piglet,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-04-3] coded in v2.2 from the tracker record (single pass, no second coder)"
-1131,ngcc-bra,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-06-8] coded in v2.2 from the tracker record (single pass, no second coder)"
-1141,ngcc-compass-kem,2026-12-03,break-theoretical,dual-attack,yes,Louiso2026,medium,"[kem-11-6] coded in v2.2 from the tracker record (single pass, no second coder)"
-1206,ngcc-zen,2026-12-03,break-theoretical,lattice-reduction,yes,Louiso2026,medium,"[kem-41-6] coded in v2.2 from the tracker record (single pass, no second coder)"
-1242,ngcc-cedrus-plus-c,2026-12-03,break-theoretical,missing-validation,yes,Louiso2026,medium,"[sign-03-5] coded in v2.2 from the tracker record (single pass, no second coder)"
+1296,nist1-ntruencrypt,2019-01-18,break-theoretical,decryption-failure-reaction,yes,Guo2019,high,"coded in v2.2 style for a row added or reclassified by the recall census of v2.3 (single pass, no second coder)"
+1056,nist1-qtesla,2019-08-20,category-drop,lattice-reduction,yes,Lyubashevsky2019,medium,"coded in v2.2 style for a row added or reclassified by the recall census of v2.3 (single pass, no second coder)"
+1120,ngcc-neulaser,2026-12-03,break-practical,hash-construction-flaw,yes,Louiso2026,medium,"[hash-21-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+1125,ngcc-bag-loong,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-03-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+1126,ngcc-bag-piglet,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-04-3] coded in v2.2 from the tracker record (single pass, no second coder)"
+1132,ngcc-bra,2026-11-23,category-drop,rank-decoding,no,WangT2026,medium,"[kem-06-8] coded in v2.2 from the tracker record (single pass, no second coder)"
+1142,ngcc-compass-kem,2026-12-03,break-theoretical,dual-attack,yes,Louiso2026,medium,"[kem-11-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+1207,ngcc-zen,2026-12-03,break-theoretical,lattice-reduction,yes,Louiso2026,medium,"[kem-41-6] coded in v2.2 from the tracker record (single pass, no second coder)"
+1243,ngcc-cedrus-plus-c,2026-12-03,break-theoretical,missing-validation,yes,Louiso2026,medium,"[sign-03-5] coded in v2.2 from the tracker record (single pass, no second coder)"

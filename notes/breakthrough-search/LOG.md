@@ -429,6 +429,15 @@ proof predicts, split by the level of the break.
   against not, is below 0.6 on the sample, the result is logged as not established whatever the primary test
   says; the share of known in the sample under that coder's own codes is reported beside the main figure.
 
+- 2026-12-27 02:35: **the different-model check could not be run.** The coder started on Opus 5.6 was stopped at
+  once by that model's cryptanalysis safeguards (the request was refused before any work; the notice says the
+  safeguards in this area are conservative and may block unrelated-seeming work). I did not retry on another
+  model and did not do that coder's work myself: a refusal is not something to route around. Consequence, fixed
+  now and before the outcome is computed: the stricter bar I added cannot be met or failed; the reliability
+  evidence for attempt 9 is the two same-model passes and the third reading only, and whatever the primary test
+  says, the write-up must state that agreement between two instances of one model is not an independent check
+  and that a human second coder, or a coder on another model, is still missing. Listed under "Waiting for me".
+
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the
 test could not come out as a result. Recorded so they are not tried again.
@@ -511,7 +520,11 @@ paper.
 - Scratch downloads (specifications and competition records the coders fetched, about 4 GB) are in
   `/home/karan/.cache/two-clocks-scratch/`; they were moved there from the memory-backed `/tmp` when the machine
   ran out of swap. Nothing in the repository depends on them; delete the folder whenever you like.
-- Whether to keep searching after eight attempts. My assessment (section "After attempt 7" above): the questions
+- Attempt 9's coding has been checked only by two instances of the same model. I tried to add a coder on a
+  different model (Opus 5.6); its cryptanalysis safeguards refused the task outright, and I did not look for a
+  way around that. A human reader, or your decision on how else to get an independent coding of the 132 first
+  events (`data/ledger/known_technique/`), is needed before that result can be called independently checked.
+- Whether to keep searching after nine attempts. My assessment (section "After attempt 7" above): the questions
   this ledger can answer at the required confidence are used up. The two things that could still give a
   decision-changing result are yours to start (eight attempts now, same assessment): the AI replay experiment, now with a published design to follow
   (CryptanalysisBench: security games, two-hour budgets, a post-cut-off control), and a human second coder.

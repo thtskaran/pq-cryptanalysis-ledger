@@ -406,7 +406,7 @@ proof predicts, split by the level of the break.
   wrong helper name (`run` for `step`). Fixed before the run above (`run_all10.log`, EXIT 0, on the state before
   attempt 8).
 
-### Attempt 9: were most first severe results obtained with techniques already published at release? PASSED ITS TEST (narrowly); checks in progress
+### Attempt 9: were most first severe results obtained with techniques already published at release? PASSED ITS TEST narrowly; adversarial review: BROKEN as worded. NOT ESTABLISHED, not a breakthrough
 - Started 2026-12-27 after the stop check asked for the search to continue. The question is one the paper does not
   ask and I have not computed: whether a candidate's first severe result needed anything that was not already in
   the literature when the candidate was released. A clear majority would mean most early breaks were preventable
@@ -458,6 +458,39 @@ proof predicts, split by the level of the break.
     reproduction through `run_all.sh`, adversarial review, importance paragraph. Weak points I can already see:
     the margin over 0.5 is two points, so three or four re-coded candidates would undo it; the human-era
     processes alone do not clear 0.5; "known" is a judgement made by two instances of one model.
+
+- Prior-art search (`NOVELTY_09_known_technique.md`): no earlier count found.
+- **Adversarial review** (`ADVERSARY_09_report.md`; a fresh reviewer with the data, the loaders, the coders'
+  saved sources and the claim). Its verdict, quoted: "**Verdict: BROKEN.** Broken as worded, in three places."
+  1. "Most". Everything reproduces (93 of 132; 0.525 to 0.83 at 99.44%), and no analysis choice fixed in advance
+     overturns it. But the margin is 0.025 and does not survive the reviewer's re-coding of four flagged lines
+     from the sources (Rhyme, SNOVA, Classic McEliece, REDOG: 89 of 132, lower limit 0.49), nor leaving out first
+     events that are only a length cap or a parameter shortfall (70 of 109; 0.46), nor first events that were run
+     or cut security below 128 bits (48 of 77; 0.42), nor first events aimed at the hardness problem (45 of 72;
+     0.42), nor NGCC (47 of 78; 0.43). A random sample of 32 unflagged lines was confirmed 32 of 32, and every
+     quotation checked is real; the weakness is in the 33 lines where the coders hesitated or named the prior work
+     from memory.
+  2. The 12 against 144 days. Built in: half the known candidates are NGCC, where nothing can be later than 78
+     days. Within processes it holds in NIST 2017 (44.5 against 349) and the additional signatures (10 against
+     388.5) and is reversed in NGCC (9 against 6.5) and KpqC; and it is confounded with the kind of document
+     (papers describe themselves as new and arrive later; forum messages do not).
+  3. "A check would have removed about seven in ten first severe results." Unsupported: 47 of the 93 candidates
+     have a later severe row, 30 from a different attacker group with a different technique, none of them coded.
+  On the reliability figure: the two coders hesitate on the same 31 lines and resolve 27 of them the same way,
+  and supply the same references from memory, so kappa 0.93 is the repeatability of one reader, not a check of
+  the coding; for 15 of the 93 known candidates neither coder opened the source in full.
+- **Outcome under the five tests.** 1 fixed in advance and survives multiplicity: yes, by 0.025. 2 new: yes.
+  3 reproduced through `run_all.sh`: run in progress when this was written, see below. 4 independent check fails
+  to break it: **no; broken as worded.** 5 changes what someone should do: not on this evidence. Not a
+  breakthrough. What goes into the paper is the reviewer's narrowed description: on this coding about two thirds
+  to seven tenths of first severe results used a technique or pitfall already published at release (coding
+  uncertainty roughly 0.61 to 0.73 on top of the sampling interval), "most" is not established, and nothing is
+  shown about what a check would have removed.
+- Ledger points the reviewer raised, to be read at their sources before anything is changed: GCKSign's first
+  severe event is dated at a report of 2 December 2023 while the result it rests on appears to be a bulletin post
+  of 26 December 2022 (day 25 instead of 366); ALTEQ's forgery of 18 July 2023 is filed as an implementation
+  finding while the MEDS result that reuses it is severe; three NGCC first-day rows carry the tracker's
+  "implementation" scope.
 
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the

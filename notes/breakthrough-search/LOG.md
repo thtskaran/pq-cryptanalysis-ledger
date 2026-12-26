@@ -307,6 +307,50 @@ proof predicts, split by the level of the break.
   includes the one-wayness of the submission's own trapdoor). The paper's novelty-standardised results should be
   re-checked against it; logged as a robustness task, not an attempt.
 
+### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
+Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the
+test could not come out as a result. Recorded so they are not tried again.
+- **Has AI raised the hazard for candidates that were already vetted?** (the gap Section 7.2 names: "nothing in
+  the ledger measures AI acceleration for mature schemes"). Not identifiable from the ledger. Within a process
+  every candidate has the same release date, so calendar year is a function of age; the only contrast is between
+  processes at the same age (the 2023 signatures in 2026 against NIST 2017 in 2020 to 2021), which is the cohort
+  comparison again with different cohorts. Seen while checking: outside NGCC the ledger has 36 event rows dated
+  2026 (26 to 66 a year in 2019 to 2025), four of them AI-assisted (HAWK twice, KINDI, the module-lattice papers).
+- **Is NGCC outside the range of human-era competitions, with competitions as the unit?** Adding eSTREAM 2005,
+  PHC 2014 and AES 1998 would give nine human-era cohorts. With the six in hand (0.12 to 0.39) and NGCC as a
+  whole at 67 of 119 (0.56), a prediction-interval test gives t about 2.1 on the logit scale and about 2.8 on the
+  raw scale; at the level an eighth attempt must meet (0.00625) it would need about 4. Three more cohorts cannot
+  change that unless they are nearly identical to each other. Chance of passing: a few percent. Not worth sixty
+  specifications' worth of new coding; the two extra baselines would be a small descriptive gain.
+- **Do the hash-function findings differ in kind (design-level against core) between NGCC and SHA-3?** 13
+  against 20 events; and the AEAD competitions show that human reviewers found mode-level flaws within days in
+  2014 and 2019, so "design-level" is not an AI signature in symmetric cryptography. Underpowered and not
+  interpretable.
+- **Post-selection failure, PQ against symmetric competitions.** From what I already know of the round-2 records
+  the contrast is about 35% against about 20% on 48 and 75 candidates, which is p about 0.04; and I know too much
+  of the outcome for it to be fixed in advance.
+- **Core-break incidence by family** (structured lattices 10 of 68, code 31 of 53, multivariate 21 of 28). A much
+  starker contrast than the paper's hazard ratios of 2.0 and 2.1 for all severe events, but I saw it in a
+  cross-tabulation while verifying the reviewer's family rule, so it can only be reported as description.
+
+**Where this leaves the search.** Seven attempts; the ledger settles large contrasts between cohorts and families
+and nothing finer, for two reasons that more attempts do not remove: there is one AI-era competition, and three
+attacker groups set 35 of its 54 first events. Every remaining question I can pose either is not identifiable
+(calendar time), needs an effect larger than exists (competition-level tests), or has been seen. What could still
+produce a decision-changing result needs things I may not start on my own: the AI replay experiment (withdrawn
+by Karan on 7 December), or a human second coder.
+
+**What the search did turn up that is worth having, outside the test protocol.** CryptanalysisBench (arXiv
+2607.18538v2; Section 4.2 and Appendix F read verbatim by two fetch agents, independently) is a third-party AI
+replay on 63 NIST 2017 candidates. Of the 45 with no published practical attack, its agents (two hours each) won
+the security game against ten: KINDI by a design flaw (the chosen-ciphertext lemma), LIMA and DAGS by
+specification gaps, seven by reference-code bugs; none by an attack on a hard problem. Put beside the ledger
+(design-level severe findings: NIST 2017 3 of 73 within 78 days and 10 while under observation; NGCC 39 of 84;
+core within 78 days: NGCC 25 of 84, 2023 signatures 12 of 41, ratio 1.02) it is independent support for the
+reading that attempt 1 could not establish: what AI-assisted review has added so far is detection of design-level
+flaws, and the rate of core breaks is where the latest human-era cohort left it. Written into Section 4.3 of
+v2.6 as outside evidence, single-source and unconfirmed, not as a result of ours.
+
 ### Reproduction of v2.5 and the independent number check (2026-12-26)
 - `bash analysis/run_all.sh` through capped.sh (log `run_all8.log`), with the attempt-6 steps: EXIT 0, every
   data and output file byte-identical to the committed v2.5 state.
@@ -338,4 +382,8 @@ paper.
 - Making anything public: posting the preprint, the obvix.io articles.
 - A human second coder for the ledger (packet in `data/ledger/human_validation/`).
 - The AI replay experiment (`experiments/ai_replay/`, harness built) that you withdrew on 7 December: not run, because you withdrew it.
-- Whether to keep searching after five failed attempts, and with which question.
+- Whether to keep searching after seven attempts. My assessment (section "After attempt 7" above): the questions
+  this ledger can answer at the required confidence are used up. The two things that could still give a
+  decision-changing result are yours to start: the AI replay experiment, now with a published design to follow
+  (CryptanalysisBench: security games, two-hour budgets, a post-cut-off control), and a human second coder.
+- If you want the two extra human-era baselines (eSTREAM 2005, PHC 2014) coded for description only, say so.

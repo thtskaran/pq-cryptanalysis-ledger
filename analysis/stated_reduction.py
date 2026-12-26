@@ -322,6 +322,21 @@ def main():
            f"{int((~flag).sum())} candidates with a full statement and {int(gl[flag].sum())} of {int(flag.sum())} without. "
            f"Assumption codes on which the two readers differ, counted as the submission's own in the three-level model: "
            f"{int((F['assumption'] == 'disputed').sum())}.", ""]
+    # ---- added in v2.6 for Section 4.3: candidates with a severe finding of each level, by process (coding S)
+    md += ["", "## Candidates with a severe finding of each level, by process (coding S; added in v2.6)", "",
+           "| process | candidates | design-level within 78 days | design-level while under observation | core within 78 days | core while under observation |",
+           "|---|---:|---:|---:|---:|---:|"]
+    res["levels_by_process"] = {}
+    for cn in ["NIST-PQC", "NIST-ADDSIG", "KpqC", "NGCC"]:
+        ii = [i for i in S.index if S.loc[i, "competition"] == cn]
+        row = {}
+        for lv in ("glue", "core"):
+            d0 = a[a["level"] == lv].groupby("scheme_id")["day"].min()
+            row[lv + "_78"] = int(sum(1 for i in ii if i in d0.index and d0[i] <= 78))
+            row[lv + "_ever"] = int(sum(1 for i in ii if i in d0.index))
+        res["levels_by_process"][cn] = {"n": len(ii), **row}
+        md.append(f"| {cn} | {len(ii)} | {row['glue_78']} | {row['glue_ever']} | {row['core_78']} | {row['core_ever']} |")
+    md.append("")
     open(os.path.join(OUT, "stated_reduction.md"), "w").write("\n".join(md) + "\n")
     json.dump(res, open(os.path.join(OUT, "stated_reduction.json"), "w"), indent=1)
     print("\n".join(md))

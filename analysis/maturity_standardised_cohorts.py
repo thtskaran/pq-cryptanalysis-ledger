@@ -140,6 +140,56 @@ def main():
                                                "undefined_draws": int(np.isnan(x).sum())}
     nov = T.groupby("competition")["assumption_novel"].apply(lambda v: f"{int((v == 'yes').sum())}/{len(v)}").to_dict()
     md += ["", "Novel-assumption candidates by process: " + ", ".join(f"{k} {v}" for k, v in nov.items()) + ".", ""]
+    # ---- added in v2.6, after the result of pre-registration 07 was seen: the same standardisation on the two
+    # blind-coded features of data/ledger/proof_statement/final.csv (full statement, kappa 0.92; own assumption, 0.88)
+    fpath = os.path.join(LED, "proof_statement", "final.csv")
+    if os.path.exists(fpath):
+        P = pd.read_csv(fpath, dtype=str, keep_default_na=False)[["scheme_id", "theorem", "assumption"]]
+        P["stratum"] = np.where(P["theorem"] != "full", "no full statement",
+                                np.where(P["assumption"] == "standard", "full statement, earlier assumption", "full statement, own assumption"))
+        md += ["## Standardised on the blind-coded statement (added in v2.6, not pre-registered)", "",
+               "Strata from two blind readings of every specification (`data/ledger/proof_statement/final.csv`): no full-scheme "
+               "security statement; a full statement resting on assumptions studied before the submission; a full statement "
+               "resting on an assumption of the submission's own (13 candidates whose two readers differ on the assumption are "
+               "counted here).", ""]
+        rng3 = np.random.default_rng(SEED + 2)
+        firstb = True
+        rowsb = []
+        for name, kw in DEFS:
+            T = sv.build_table(S, A, **kw).merge(P[["scheme_id", "stratum"]], on="scheme_id", how="left")
+            T = T[T["type"].isin(["KEM", "SIG"]) & T["stratum"].notna()].copy()
+            T["ew"] = T["event"] & (T["T_days"] <= W)
+            T["cl"] = np.where(T["ew"], T["scheme_id"].map(cm).fillna(T["scheme_id"]), T["scheme_id"])
+            if firstb:
+                tab = T.groupby(["competition", "stratum"])["ew"].agg(["sum", "size"])
+                cell = lambda c, s: (f"{int(tab.loc[(c, s), 'sum'])}/{int(tab.loc[(c, s), 'size'])}" if (c, s) in tab.index else "0/0")
+                md += ["| stratum (all severe, first events within 78 days / candidates) | NIST 2017 | 2023 signatures | KpqC | NGCC |", "|---|---:|---:|---:|---:|"]
+                md += [f"| {s} | {cell('NIST-PQC', s)} | {cell('NIST-ADDSIG', s)} | {cell('KpqC', s)} | {cell('NGCC', s)} |" for s in sorted(T["stratum"].unique())]
+                res["blind strata"] = {s: {c: cell(c, s) for c in ("NIST-PQC", "NIST-ADDSIG", "KpqC", "NGCC")} for s in sorted(T["stratum"].unique())}
+                md += ["", "| definition | against | NGCC observed | expected | crude ratio | standardised ratio [95% CI] | undefined draws |",
+                       "|---|---|---:|---:|---:|---|---:|"]
+                firstb = False
+            ng = T[T["competition"] == "NGCC"]
+            cls = T["cl"].unique()
+            idx = {c: np.where(T["cl"].values == c)[0] for c in cls}
+            draws = {c: [] for c, _ in COMPARE}
+            for _ in range(B):
+                d = T.iloc[np.concatenate([idx[c] for c in rng3.choice(cls, len(cls), replace=True)])]
+                dn = d[d["competition"] == "NGCC"]
+                for c, _ in COMPARE:
+                    e = expected(dn, d[d["competition"] == c]) if len(dn) else np.nan
+                    draws[c].append(dn["ew"].mean() / e if e and not np.isnan(e) and e > 0 else np.nan)
+            for c, label in COMPARE:
+                ref = T[T["competition"] == c]
+                obs, exp = float(ng["ew"].mean()), expected(ng, ref)
+                x = np.array(draws[c], dtype=float); ok = x[~np.isnan(x)]
+                lo, hi = np.percentile(ok, [2.5, 97.5])
+                crude = obs / float(ref["ew"].mean())
+                md.append(f"| {name} | {label} | {obs:.3f} | {exp:.3f} | {crude:.2f} | {obs / exp:.2f} [{lo:.2f}, {hi:.2f}] | {int(np.isnan(x).sum())} |")
+                res[f"blind statement|{name}|{c}"] = {"observed": round(obs, 4), "expected": round(exp, 4), "crude_ratio": round(crude, 3),
+                                                      "standardised_ratio": round(obs / exp, 3), "ci95": [round(float(lo), 3), round(float(hi), 3)],
+                                                      "undefined_draws": int(np.isnan(x).sum())}
+        md.append("")
     with open(os.path.join(OUT, "maturity_standardised_cohorts.md"), "w") as f:
         f.write("\n".join(md) + "\n")
     with open(os.path.join(OUT, "maturity_standardised_cohorts.json"), "w") as f:

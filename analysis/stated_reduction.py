@@ -63,7 +63,7 @@ def build_final(A, B):
         elif (ta == "full") == (tb == "full"):
             same = a["assumption"] == b["assumption"]
             rows.append({"scheme_id": sid, "theorem": ta if ta == tb else "component", "assumption": a["assumption"] if same else "disputed",
-                         "decided_by": "both passes agree"})
+                         "decided_by": "both passes agree" if ta == tb else "passes agree it is not full (component against none, not adjudicated)"})
         else:
             pending.append(sid)
     return pd.DataFrame(rows), pending
@@ -263,6 +263,65 @@ def main():
            f"{poo:.2f}, kappa {ko:.2f}.", "",
            "Full theorem by process: " + ", ".join(f"{cn} {int(X.loc[[i for i in X.index if S.loc[i, 'competition'] == cn], 'x'].sum())}/"
                                                    f"{sum(1 for i in X.index if S.loc[i, 'competition'] == cn)}" for cn in ["NIST-PQC", "KpqC", "NIST-ADDSIG", "NGCC"]) + ".", ""]
+    # ---- added after the adversarial review (notes/breakthrough-search/ADVERSARY_07_report.md); not pre-registered
+    from scipy.stats import norm
+    from level_of_excess import CODINGS
+    zq = norm.ppf(1 - (1 - LEVEL) / 2)
+
+    def both_levels(df, covs=("x", "type_SIG"), strata="competition", var="x"):
+        r = fit(df, covs, strata).summary.loc[var]
+        b_, se = float(r["coef"]), float(r["se(coef)"])
+        return {"hr": float(np.exp(b_)), "ci95": [float(np.exp(b_ - 1.959964 * se)), float(np.exp(b_ + 1.959964 * se))],
+                "ci_adj": [float(np.exp(b_ - zq * se)), float(np.exp(b_ + zq * se))]}
+
+    tt = tabs["core"].copy()
+    for g in GROUPS:
+        tt["g_" + g] = (tt["group"] == g).astype(int)
+    tt["pf"] = tt["competition"] + "|" + tt["group"]
+    tt["comp"] = tt["id"].map((X["theorem"] == "component").astype(int))
+    tt["none"] = tt["id"].map((X["theorem"] == "none").astype(int))
+    a1 = a.copy()
+    a1["level"] = np.where(a1["technique"].isin(CODINGS["C1"]), "core", "glue")
+    post = {"process strata (the pre-registered model)": both_levels(tt),
+            "family group added as a covariate": both_levels(tt, covs=("x", "type_SIG") + tuple("g_" + g for g in GROUPS)),
+            "stratified by family group": both_levels(tt, strata="group"),
+            "stratified by process and family group": both_levels(tt, strata="pf"),
+            "NIST 2017 alone": both_levels(tt[tt["competition"] == "NIST-PQC"], strata=None),
+            "within family strata: component statement against full": both_levels(tt, covs=("comp", "none", "type_SIG"), strata="group", var="comp"),
+            "within family strata: no statement against full": both_levels(tt, covs=("comp", "none", "type_SIG"), strata="group", var="none"),
+            "design-level events, coding S (as registered)": both_levels(tabs["glue"]),
+            "design-level events, coding C1": both_levels(table(S, a1, X, "glue")),
+            "core events, coding C1": both_levels(table(S, a1, X, "core"))}
+    res["after_review"] = post
+    md += ["## Added after the adversarial review (not pre-registered)", "",
+           f"Wald intervals at 95% and at the level the test was held to ({100 * LEVEL:.2f}%). Hazard ratios are for a full statement "
+           "unless the row says otherwise.", "",
+           f"| model | hazard ratio | 95% | {100 * LEVEL:.2f}% |", "|---|---:|---|---|"]
+    md += [f"| {k} | {v['hr']:.2f} | {f2(v['ci95'])} | {f2(v['ci_adj'])} |" for k, v in post.items()]
+    flag = (X["theorem"] != "full")
+    broken = pd.Series({i: int(tabs["core"].set_index("id").loc[i, "event"]) for i in X.index})
+    tp, fp = int((flag & (broken == 1)).sum()), int((flag & (broken == 0)).sum())
+    fn, tn = int((~flag & (broken == 1)).sum()), int((~flag & (broken == 0)).sum())
+    gl = pd.Series({i: int(tabs["glue"].set_index("id").loc[i, "event"]) for i in X.index})
+    res["flag"] = {"flagged": tp + fp, "core_broken_flagged": tp, "core_broken_all": tp + fn, "sensitivity": tp / (tp + fn),
+                   "specificity": tn / (tn + fp), "ppv": tp / (tp + fp), "base_rate": (tp + fn) / len(X),
+                   "glue_full": [int(gl[~flag].sum()), int((~flag).sum())], "glue_not_full": [int(gl[flag].sum()), int(flag.sum())],
+                   "disputed_assumption_codes": int((F["assumption"] == "disputed").sum())}
+    fam = pd.Series({i: S.loc[i, "group"] in ("multivariate", "other", "braid") for i in X.index})
+    ftp, ffp = int((fam & (broken == 1)).sum()), int((fam & (broken == 0)).sum())
+    res["family_rule"] = {"flagged": ftp + ffp, "caught": ftp, "sensitivity": ftp / (tp + fn), "specificity": 1 - ffp / (tn + fp),
+                          "inside_not_full": [int((fam & flag & (broken == 1)).sum()), int((fam & flag).sum())],
+                          "inside_full": [int((fam & ~flag & (broken == 1)).sum()), int((fam & ~flag).sum())]}
+    md += ["", f"For comparison, a rule that reads no specification (family group is multivariate, braid or other) marks {ftp + ffp} candidates and "
+           f"catches {ftp} of the {tp + fn} core-broken ones (sensitivity {ftp / (tp + fn):.2f}, specificity {1 - ffp / (tn + fp):.2f}). Inside those "
+           f"families {int((fam & flag & (broken == 1)).sum())} of {int((fam & flag).sum())} candidates without a full statement were core-broken and "
+           f"{int((fam & ~flag & (broken == 1)).sum())} of {int((fam & ~flag).sum())} with one."]
+    md += ["", f"As a flag at submission, \"no full statement\" marks {tp + fp} of {len(X)} candidates and catches {tp} of the {tp + fn} that had a "
+           f"core break (sensitivity {tp / (tp + fn):.2f}, specificity {tn / (tn + fp):.2f}; {tp} of {tp + fp} flagged candidates were core-broken, "
+           f"against a base rate of {(tp + fn) / len(X):.2f}). A design-level severe finding was recorded for {int(gl[~flag].sum())} of "
+           f"{int((~flag).sum())} candidates with a full statement and {int(gl[flag].sum())} of {int(flag.sum())} without. "
+           f"Assumption codes on which the two readers differ, counted as the submission's own in the three-level model: "
+           f"{int((F['assumption'] == 'disputed').sum())}.", ""]
     open(os.path.join(OUT, "stated_reduction.md"), "w").write("\n".join(md) + "\n")
     json.dump(res, open(os.path.join(OUT, "stated_reduction.json"), "w"), indent=1)
     print("\n".join(md))

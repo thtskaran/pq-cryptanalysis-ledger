@@ -37,7 +37,7 @@ def cluster_map():
     """Attacker group of each scheme's first severe event (schemes without an event are their own cluster)."""
     T = pd.read_csv(os.path.join(ROOT, "data", "ledger", "attack_techniques.csv"), dtype=str, keep_default_na=False)
     T["d"] = pd.to_datetime(T["event_date"], errors="coerce")
-    return T.sort_values("d").groupby("scheme_id")["attacker_group"].first()
+    return T.sort_values("d", kind="stable").groupby("scheme_id")["attacker_group"].first()   # stable: ties on the first day keep ledger order
 
 
 def risk_and_cluster(S, B=5000, seed=3):

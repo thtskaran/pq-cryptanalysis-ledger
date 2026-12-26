@@ -143,7 +143,7 @@ def add_clusters(D, A, T):
     T["d"] = pd.to_datetime(T["event_date"], errors="coerce")
     A = A.copy()
     A["d"] = pd.to_datetime(A["event_date"], errors="coerce")
-    first_any = T.sort_values("d").groupby("scheme_id")["attacker_group"].first()
+    first_any = T.sort_values("d", kind="stable").groupby("scheme_id")["attacker_group"].first()
     att, src = [], []
     for sid, ev, when in zip(D["scheme_id"], D["event"], D["sev"]):
         if not ev:

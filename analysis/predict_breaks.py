@@ -209,7 +209,7 @@ def main():
         X = Xc
         cph = CoxPHFitter(penalizer=0.5).fit(X[tr], "T_years", "event", fit_options={"step_size": 0.3})
         ci = concordance_index(X.loc[te, "T_years"], -cph.predict_partial_hazard(X[te]), X.loc[te, "event"])
-        top = cph.summary.sort_values("p")[["exp(coef)", "p"]].head(12).round(3)
+        top = cph.summary.sort_values("p", kind="stable")[["exp(coef)", "p"]].head(12).round(3)
         md.append(f"## Cox with submission-time features: train NIST17+KpqC, test ADDSIG+NGCC concordance = {ci:.3f}\n```\n{top.to_string()}\n```\n")
     except Exception as e:
         md.append(f"Cox step failed: {e}\n")

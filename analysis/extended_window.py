@@ -63,7 +63,7 @@ def main():
         extra.append({"scheme_id": r["scheme_id"], "event_date": r["event_date"], "attacker_group": grp})
     tech = pd.concat([tech, pd.DataFrame(extra)], ignore_index=True)
     tech["d"] = pd.to_datetime(tech["event_date"], errors="coerce")
-    cmap = tech.sort_values("d").groupby("scheme_id")["attacker_group"].first()
+    cmap = tech.sort_values("d", kind="stable").groupby("scheme_id")["attacker_group"].first()
     rr.cluster_map = lambda: cmap
 
     md = ["# NGCC at 95 days (sensitivity beyond the 2026-12-07 cut-off)", "",

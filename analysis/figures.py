@@ -216,7 +216,7 @@ def fig_india():
     axes[0].grid(axis="y", alpha=.3)
     # right: sub-category ranking
     g2 = R.groupby("category")["pq"].agg(["mean", "size"])
-    g2 = g2[g2["size"] >= 20].sort_values("mean")
+    g2 = g2[g2["size"] >= 20].sort_values("mean", kind="stable")
     axes[1].barh(g2.index, g2["mean"], color="#444")
     for i, (m, n) in enumerate(zip(g2["mean"], g2["size"])):
         axes[1].text(m + 0.01, i, f"n={n}", va="center", fontsize=6.5)

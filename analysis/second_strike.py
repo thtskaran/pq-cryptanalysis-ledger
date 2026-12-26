@@ -56,7 +56,7 @@ def load():
 
 
 def cluster_of(S, a):
-    first = a.sort_values(["date"]).groupby("scheme_id")["group"].first()
+    first = a.sort_values(["date"], kind="stable").groupby("scheme_id")["group"].first()   # stable: ties on the first day keep ledger order
     return pd.Series([first.get(s, "scheme:" + s) for s in S.index], index=S.index)
 
 

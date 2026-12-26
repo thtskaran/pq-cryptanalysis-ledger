@@ -66,7 +66,7 @@ def coded(T, coding):
         T.loc[T["name"].str.contains("Giophantus", case=False, na=False), "family"] = "other"
     T = T[T["technique"].isin(assum)]
     # scheme-level: one row per (scheme, technique), earliest date
-    return T.sort_values("date").groupby(["scheme_id", "technique"], as_index=False).first()
+    return T.sort_values("date", kind="stable").groupby(["scheme_id", "technique"], as_index=False).first()
 
 
 def prep(U):

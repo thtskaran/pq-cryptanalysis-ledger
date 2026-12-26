@@ -226,7 +226,7 @@ def main():
            f"- **{len(after)} dated after {CUTOFF}** (to {after['event_date'].max()}): classified and kept in "
            f"`ngcc_tracker_after_cutoff.csv`, not merged, because the other three cohorts have not been re-searched past {CUTOFF} "
            f"({breakdown(after)}).", ""]
-    sev = rows[rows["event_class"].isin(SEVERE)].sort_values("event_date")
+    sev = rows[rows["event_class"].isin(SEVERE)].sort_values("event_date", kind="stable")
     md += ["## New severe rows, and how each was classified", "",
            "| finding | date | scheme | status | class | merged | basis |", "|---|---|---|---|---|---|---|"]
     for r in sev.to_dict("records"):

@@ -193,7 +193,7 @@ def r4_cluster(S, A):
     T = kemsig(sv.build_table(S, A))
     tech = pd.read_csv(os.path.join(ROOT, "data", "ledger", "attack_techniques.csv"))
     tech["event_date"] = pd.to_datetime(tech["event_date"], errors="coerce")
-    first = tech.sort_values("event_date").groupby("scheme_id").first()["attacker_group"]
+    first = tech.sort_values("event_date", kind="stable").groupby("scheme_id").first()["attacker_group"]
     T["cluster"] = np.where(T["event"], T["scheme_id"].map(first).fillna(T["scheme_id"]), T["scheme_id"])
     X = T[["T_years", "event", "group", "type", "competition", "cluster"]].copy()
     X = pd.get_dummies(X, columns=["group", "type", "competition"], drop_first=False)

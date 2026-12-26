@@ -87,7 +87,7 @@ def main():
     D["top_eff"] = np.where(D["basis_kind"] == "secondary", "unknown", D["top"])
     D["competition"] = S["competition"].reindex(D.index)
     D["group"] = S["group"].reindex(D.index)
-    st = a[a["strong"]].sort_values("date")
+    st = a[a["strong"]].sort_values("date", kind="stable")
     first = st.groupby("scheme_id").first()
     D["cluster"] = [first["group"].get(i, "scheme:" + i) for i in D.index]
     D["first_class"] = ["practical break" if first["event_class"].get(i) == "break-practical" else "costed below 2^128" for i in D.index]

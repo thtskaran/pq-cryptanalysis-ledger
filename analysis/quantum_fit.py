@@ -34,7 +34,7 @@ def main():
         from scipy.stats import norm
         R = pd.read_csv(p)
         R["year"] = pd.to_datetime(R["date"]).dt.year + pd.to_datetime(R["date"]).dt.dayofyear / 365.25
-        comp = R[R["comparable"] == "yes"].sort_values("year")
+        comp = R[R["comparable"] == "yes"].sort_values("year", kind="stable")
         comp["frontier"] = comp["physical_qubits"].cummin()
         md.append("## RSA-2048 physical-qubit requirement (comparable: surface/QLDPC, p=1e-3, 1 us, <= ~1 week)\n" +
                   comp[["date", "authors", "physical_qubits", "frontier", "runtime"]].to_markdown(index=False) + "\n")

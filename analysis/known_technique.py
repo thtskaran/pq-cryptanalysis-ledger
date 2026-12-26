@@ -168,7 +168,7 @@ def main():
     for c in ["NIST-PQC", "NIST-ADDSIG", "KpqC", "NGCC"]:
         add(c, x.index[comp == c])
     add("three earlier processes", x.index[comp != "NGCC"])
-    first = a.sort_values("date").groupby("scheme_id").first()
+    first = a.sort_values("date", kind="stable").groupby("scheme_id").first()
     lvl = first["level"].reindex(x.index)
     add("first event is a core result", x.index[lvl == "core"])
     add("first event is design-level", x.index[lvl == "glue"])

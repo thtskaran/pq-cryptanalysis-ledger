@@ -233,7 +233,7 @@ def main():
     tab = pd.crosstab(X["tech"], X["era"])
     tab["level_C1"] = ["assumption" if t in CODINGS["C1"] else "design" for t in tab.index]
     tab["level_S"] = ["assumption" if t in CODINGS["S"] else "design" for t in tab.index]
-    md += [tab.sort_values(["level_S", "NGCC"], ascending=[True, False]).to_markdown(), "",
+    md += [tab.sort_values(["level_S", "NGCC"], ascending=[True, False], kind="stable").to_markdown(), "",
            "(A first event with rows of two techniques on the same date appears under both.)", ""]
     res["techniques"] = {t: {c: int(tab.loc[t, c]) for c in ("NGCC", "earlier") if c in tab.columns} for t in tab.index}
 

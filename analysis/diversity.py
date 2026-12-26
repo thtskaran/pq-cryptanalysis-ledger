@@ -79,7 +79,7 @@ def main():
     # cluster-robust 78-day cohort rates: resample attacker groups (and unattacked schemes) rather than schemes
     SV = pd.read_csv(os.path.join(OUT, "survival_table_all.csv"))
     SV = SV[SV["type"].isin(["KEM", "SIG"])]
-    first = T.sort_values("date").groupby("scheme_id").first()[["attacker_group"]]
+    first = T.sort_values("date", kind="stable").groupby("scheme_id").first()[["attacker_group"]]
     SV = SV.merge(first, left_on="scheme_id", right_index=True, how="left")
     SV["cluster"] = np.where(SV["event"] & (SV["T_days"] <= 78), SV["attacker_group"].fillna("unk"), "scheme:" + SV["scheme_id"])
     def rates(d):
@@ -108,7 +108,7 @@ def main():
     # 4. technique diffusion across families
     rows = []
     for tech in cross:
-        d = T[T["technique"] == tech].sort_values("date")
+        d = T[T["technique"] == tech].sort_values("date", kind="stable")
         firsts = d.groupby("family")["date"].min().sort_values()
         lags = (firsts - firsts.iloc[0]).dt.days.tolist()
         rows.append([tech, ", ".join(f"{f} ({l} d)" for f, l in zip(firsts.index, lags))])

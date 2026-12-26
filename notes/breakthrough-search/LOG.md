@@ -221,7 +221,7 @@ proof predicts, split by the level of the break.
   functions, the only like-for-like comparison, there is no excess at all. NGCC's rate is still the highest of
   seven cohorts. This goes into the paper as a qualification of the headline, not as a result.
 
-### Attempt 7: does a stated security reduction predict fewer core breaks? Re-measurement. PASSED ITS TEST; checks in progress
+### Attempt 7: does a stated security reduction predict fewer core breaks? Re-measurement. PASSED ITS TEST; adversarial review: WEAKENED. An established association, NOT a breakthrough
 - Pre-registration: `PREREG_07_stated_reduction.md`, commit 27f0335, with units and codebook; analysis script
   `analysis/stated_reduction.py` committed (13f4507) before any coding came back.
 - Two blind passes over all 215 specifications started 2026-12-26, five coders each.
@@ -264,6 +264,48 @@ proof predicts, split by the level of the break.
     fresh adversarial reviewer with only the data and the claim; top-up of the novelty search of attempt 5; the
     importance paragraph. The limit I registered in advance stands: with the model stratified by family the
     estimate is 0.77 and its interval includes 1.
+
+- Checks after the test (2026-12-26):
+  - Quotes: of 436 coder and adjudicator quotes, 377 are found whole in the specification texts and 46 in part;
+    the 13 not found are theorem statements whose formulas the text extraction breaks. None looks invented.
+  - Novelty top-up (`NOVELTY_07_topup.md`): no earlier report found.
+  - **Adversarial review** (`ADVERSARY_07_report.md`; a fresh reviewer given the data, the loaders and the claim,
+    not the analysis script, the notes or the paper). Its verdict, quoted: "**Verdict: WEAKENED.** Claim 1
+    reproduces exactly and I could not break the process-stratified association. What fails is what is built on
+    it: the family-adjusted result does not hold at the claim's own 99.29% level, claim 2 is an inconclusive
+    result worded as a null, and the 'three times the hazard' warning sign adds almost nothing once family is
+    known."
+    What it could not break: HR 0.35 reproduces; it holds under codings C1 and C2 (0.28, 0.26), with follow-up cut
+    anywhere from 30 to 730 days (0.25 to 0.37), leaving out any one family (0.30 to 0.40), any one process (0.22
+    to 0.44), any one candidate, the five largest attacker clusters (0.38), and under the reviewer's own
+    re-reading of 47 specifications (0.27 to 0.43). Not-full candidates leave observation sooner, which works
+    against the claim.
+    What it did establish (the family-adjusted figures re-computed by me, same numbers):
+    1. Family. With family dummies 0.58 (99.29% 0.28 to 1.19); family strata 0.77 (0.38 to 1.55); process by
+       family strata 0.60 (0.27 to 1.34). No family-adjusted estimate excludes 1 at the pre-declared level.
+       Within family, component against full is 1.14 (0.65 to 2.01); what is left sits in the 14 specifications
+       with no reduction-style statement (2.02, 0.91 to 4.49). NIST 2017 alone: 0.68 (0.31 to 1.48). For strong or
+       run core breaks with family strata: 0.91 and 0.93.
+    2. Use. As a flag, "no full statement" catches 29 of 85 core-broken candidates (sensitivity 0.34,
+       specificity 0.85); "family is multivariate, other or braid" does better with no reading at all (0.36,
+       0.92); adding the flag to type and family moves concordance from 0.734 to 0.739.
+    3. Wording. The glue result is inconclusive, not null (1.17 under coding S, 0.74 under C1; the core-against-
+       glue contrast itself holds, ratio 0.30, 0.14 to 0.64). The "own assumption" figure of 0.55 depends on
+       counting 13 disputed assumption codes as own. LUOV (component against none) was not adjudicated, by the
+       pre-registered rule, but `final.csv` labels it as agreed.
+- **Outcome under the five tests.** 1 fixed in advance and survives multiplicity: yes. 2 new: yes (no earlier
+  measurement found). 3 reproduced through `run_all.sh`: run in progress when this was written, see below.
+  4 independent check fails to break it: **no; narrowed.** 5 changes what someone should do: **no.** The honest
+  statement is the one I registered as the limit beforehand, now with numbers: specifications that state
+  full-scheme security belong to design families that are core-broken less often, and within a family the
+  statement is not shown to tell a selection body anything. Not a breakthrough. It goes into the paper as a
+  measured association with that limit, and the search continues.
+- By-product worth keeping: the first reliable coding of what 215 specifications claim (kappa 0.92), which
+  replaces the feature that failed in attempt 5; and a second, blind coding of whether the assumption is the
+  submission's own (kappa 0.88), which agrees with the feature file's `assumption_novel` on only 0.69 of 197
+  candidates (kappa 0.32; the two definitions differ: "novel" includes variants up to two years old, "own"
+  includes the one-wayness of the submission's own trapdoor). The paper's novelty-standardised results should be
+  re-checked against it; logged as a robustness task, not an attempt.
 
 ### Reproduction of v2.5 and the independent number check (2026-12-26)
 - `bash analysis/run_all.sh` through capped.sh (log `run_all8.log`), with the attempt-6 steps: EXIT 0, every

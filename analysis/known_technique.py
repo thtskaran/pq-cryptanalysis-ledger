@@ -129,11 +129,28 @@ def main():
     prim = boot_share(x, cl)
     if kap >= 0.6:
         verdict = "YES, MOST" if prim["ci_adj"][0] > 0.5 else "NO, A MINORITY" if prim["ci_adj"][1] < 0.5 else "INCONCLUSIVE"
+    # ---- stricter bar added on 2026-12-27 before the outcome was computed (LOG.md): a coder on a different model
+    # codes a seeded sample of 40 candidates; kappa below 0.6 against the adjudicated coding voids the result.
+    C = read("coder_c")
+    cnote = []
+    if C is not None:
+        Us = U[U["scheme_id"].isin(set(C.index.get_level_values(0)))]
+        cc = cand(C, Us)
+        ref = x.reindex(cc.index)
+        poc, kc = kappa(cc.values, ref.values)
+        res["different_model_check"] = {"candidates": int(len(cc)), "agreement": poc, "kappa": kc, "known_under_c": int(cc.sum()),
+                                        "known_under_adjudicated": int(ref.sum()), "disagree": [s for s in cc.index if cc[s] != ref[s]]}
+        cnote = [f"Different-model check (added before the outcome was computed): a third coder on another model coded a seeded sample of {len(cc)} "
+                 f"candidates. Agreement with the adjudicated coding, known against not: {poc:.2f}, kappa **{kc:.2f}** (bar 0.60). Known in the sample: "
+                 f"{int(cc.sum())} of {len(cc)} under that coder, {int(ref.sum())} of {len(cc)} under the adjudicated coding. Candidates on which they differ: "
+                 + (", ".join(res["different_model_check"]["disagree"]) or "none") + ".", ""]
+        if kc < 0.6 and not verdict.startswith("NOT MEASURABLE"):
+            verdict = "NOT ESTABLISHED (" + verdict.lower() + " on the two passes, but the different-model check is below 0.6)"
     res["primary"] = {**prim, "verdict": verdict, "level": LEVEL}
     md += [f"Adjudicated: row codes " + ", ".join(f"{u} {v}" for u, v in F.loc[keys, "technique_status"].value_counts().items()) + ".", "",
            f"## Primary", "", f"First severe event obtained with a technique or pitfall already published at release: **{prim['known']} of {prim['n']} candidates "
            f"({prim['share']:.2f})**; attacker-cluster bootstrap 95% {f2(prim['ci95'])}, {100 * LEVEL:.2f}% {f2(prim['ci_adj'])}.", "",
-           f"**Pre-registered verdict: {verdict}** (yes needs the {100 * LEVEL:.2f}% lower limit above 0.5).", "", "## Secondary (descriptive)", "",
+           f"**Pre-registered verdict: {verdict}** (yes needs the {100 * LEVEL:.2f}% lower limit above 0.5).", ""] + cnote + ["## Secondary (descriptive)", "",
            "| group | candidates | known | share | cluster 95% |", "|---|---:|---:|---:|---|"]
     info = U.drop_duplicates("scheme_id").set_index("scheme_id")
     comp = info["competition"].reindex(x.index)

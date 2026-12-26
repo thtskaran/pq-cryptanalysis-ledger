@@ -516,6 +516,25 @@ proof predicts, split by the level of the break.
   check. Disputed, so the weaker class stands, as the ledger's rule has it. MEDS's own team reported its
   specification as affected, which is why that row is severe.
 
+### v2.7: ledger correction, determinism fix, reproduction (2026-12-27 03:20 to 05:11)
+- `review_apply.py` added to the pipeline; full run on the corrected ledger (`run_all14.log`): EXIT 0, 44 steps.
+  The ledger has 1,299 event rows and 272 severe rows for key-encapsulation and signature candidates; first
+  severe events stay at 132, strong first events go from 92 to 93. No verdict line of any attempt changed.
+  Largest movements: KpqC 78-day count 2 to 3 of 17; attempt 7's hazard ratio 0.35 to 0.37; the exploratory
+  family ratios for core results 5.2 and 13.6 to 4.6 and 11.6 (GCKSign is a structured-lattice candidate whose
+  first severe event is now a core result); the prediction model's one-year AUC 0.83 to 0.80 with the calibration
+  gate now failing on the primary cell (it trains on KpqC).
+- **A reproducibility flaw in my own code, found by the number synchronisation.** The attacker cluster of a
+  candidate was taken as the first row after a sort by date, with pandas' default sort, which is not stable. Ten
+  candidates have two attacker groups on their first-event day, so adding one unrelated row reassigned eight of
+  them and moved clustered intervals that had nothing to do with the correction. Every such sort is now stable
+  (commit de3c933; ties keep ledger order). Full run again (`run_all15.log`): EXIT 0, 44 steps; 17 output files
+  moved in clustered intervals; no verdict changed. The outputs committed at 6377fe4 are the ones v2.7 reports.
+  This does not change any earlier conclusion, but every clustered interval printed before v2.7 was computed
+  with an arbitrary tie-break for those ten candidates.
+- Attempt 4's coding covers the 92 candidates with a strong first event before the correction; GCKSign, the 93rd,
+  is not coded (its largest set was put at 2^120.6, which would count as fallen).
+
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the
 test could not come out as a result. Recorded so they are not tried again.

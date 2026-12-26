@@ -41,3 +41,22 @@ Reading as of v2.2: the expected NGCC risk is at or below the earlier cohorts' o
 
 Novel-assumption candidates by process: KpqC 4/17, NGCC 22/84, NIST-ADDSIG 20/41, NIST-PQC 20/69.
 
+## Standardised on the blind-coded statement (added in v2.6, not pre-registered)
+
+Strata from two blind readings of every specification (`data/ledger/proof_statement/final.csv`): no full-scheme security statement; a full statement resting on assumptions studied before the submission; a full statement resting on an assumption of the submission's own (13 candidates whose two readers differ on the assumption are counted here).
+
+| stratum (all severe, first events within 78 days / candidates) | NIST 2017 | 2023 signatures | KpqC | NGCC |
+|---|---:|---:|---:|---:|
+| full statement, earlier assumption | 4/37 | 3/16 | 0/7 | 28/45 |
+| full statement, own assumption | 4/14 | 3/11 | 0/5 | 20/31 |
+| no full statement | 7/22 | 9/14 | 2/5 | 6/8 |
+
+| definition | against | NGCC observed | expected | crude ratio | standardised ratio [95% CI] | undefined draws |
+|---|---|---:|---:|---:|---|---:|
+| all severe | NIST 2017 | 0.643 | 0.194 | 3.13 | 3.32 [1.64, 7.95] | 0 |
+| all severe | 2023 signatures | 0.643 | 0.262 | 1.76 | 2.45 [1.24, 5.38] | 0 |
+| strong | NIST 2017 | 0.405 | 0.179 | 2.11 | 2.26 [0.93, 5.78] | 0 |
+| strong | 2023 signatures | 0.405 | 0.229 | 1.19 | 1.77 [0.71, 4.50] | 0 |
+| practical breaks only | NIST 2017 | 0.238 | 0.140 | 1.74 | 1.70 [0.46, 6.02] | 1 |
+| practical breaks only | 2023 signatures | 0.238 | 0.108 | 1.22 | 2.21 [0.53, 12.83] | 5 |
+

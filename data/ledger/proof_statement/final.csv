@@ -178,7 +178,7 @@ nist1-lima,full,standard,both passes agree
 nist1-lizard,full,standard,both passes agree
 nist1-locker,full,own,both passes agree
 nist1-lotus,full,standard,both passes agree
-nist1-luov,component,disputed,both passes agree
+nist1-luov,component,disputed,"passes agree it is not full (component against none, not adjudicated)"
 nist1-mcnie,component,standard,both passes agree
 nist1-mersenne-756839,full,own,both passes agree
 nist1-mqdss,full,standard,both passes agree

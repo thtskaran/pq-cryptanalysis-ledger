@@ -152,5 +152,91 @@
    5.671
   ],
   "undefined_draws": 4
+ },
+ "blind strata": {
+  "full statement, earlier assumption": {
+   "NIST-PQC": "4/37",
+   "NIST-ADDSIG": "3/16",
+   "KpqC": "0/7",
+   "NGCC": "28/45"
+  },
+  "full statement, own assumption": {
+   "NIST-PQC": "4/14",
+   "NIST-ADDSIG": "3/11",
+   "KpqC": "0/5",
+   "NGCC": "20/31"
+  },
+  "no full statement": {
+   "NIST-PQC": "7/22",
+   "NIST-ADDSIG": "9/14",
+   "KpqC": "2/5",
+   "NGCC": "6/8"
+  }
+ },
+ "blind statement|all severe|NIST-PQC": {
+  "observed": 0.6429,
+  "expected": 0.1937,
+  "crude_ratio": 3.129,
+  "standardised_ratio": 3.32,
+  "ci95": [
+   1.644,
+   7.952
+  ],
+  "undefined_draws": 0
+ },
+ "blind statement|all severe|NIST-ADDSIG": {
+  "observed": 0.6429,
+  "expected": 0.2623,
+  "crude_ratio": 1.757,
+  "standardised_ratio": 2.451,
+  "ci95": [
+   1.235,
+   5.382
+  ],
+  "undefined_draws": 0
+ },
+ "blind statement|strong|NIST-PQC": {
+  "observed": 0.4048,
+  "expected": 0.1792,
+  "crude_ratio": 2.111,
+  "standardised_ratio": 2.259,
+  "ci95": [
+   0.926,
+   5.781
+  ],
+  "undefined_draws": 0
+ },
+ "blind statement|strong|NIST-ADDSIG": {
+  "observed": 0.4048,
+  "expected": 0.2288,
+  "crude_ratio": 1.185,
+  "standardised_ratio": 1.769,
+  "ci95": [
+   0.71,
+   4.503
+  ],
+  "undefined_draws": 0
+ },
+ "blind statement|practical breaks only|NIST-PQC": {
+  "observed": 0.2381,
+  "expected": 0.1398,
+  "crude_ratio": 1.738,
+  "standardised_ratio": 1.703,
+  "ci95": [
+   0.463,
+   6.021
+  ],
+  "undefined_draws": 1
+ },
+ "blind statement|practical breaks only|NIST-ADDSIG": {
+  "observed": 0.2381,
+  "expected": 0.1078,
+  "crude_ratio": 1.22,
+  "standardised_ratio": 2.208,
+  "ci95": [
+   0.526,
+   12.833
+  ],
+  "undefined_draws": 5
  }
 }

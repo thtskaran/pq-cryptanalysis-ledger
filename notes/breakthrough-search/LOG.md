@@ -406,7 +406,7 @@ proof predicts, split by the level of the break.
   wrong helper name (`run` for `step`). Fixed before the run above (`run_all10.log`, EXIT 0, on the state before
   attempt 8).
 
-### Attempt 9: were most first severe results obtained with techniques already published at release? (coding in progress)
+### Attempt 9: were most first severe results obtained with techniques already published at release? PASSED ITS TEST (narrowly); checks in progress
 - Started 2026-12-27 after the stop check asked for the search to continue. The question is one the paper does not
   ask and I have not computed: whether a candidate's first severe result needed anything that was not already in
   the literature when the candidate was released. A clear majority would mean most early breaks were preventable
@@ -437,6 +437,27 @@ proof predicts, split by the level of the break.
   evidence for attempt 9 is the two same-model passes and the third reading only, and whatever the primary test
   says, the write-up must state that agreement between two instances of one model is not an independent check
   and that a human second coder, or a coder on another model, is still missing. Listed under "Waiting for me".
+
+- Third reading (fresh reader, committed before the outcome): CS new, DARTS new, Picnic new (the authors present
+  the attack as devised in the paper), HK17 known-applied (the equivalent-key search of Shpilrain 2008 on a
+  Stickel-type exchange).
+- **Result (2026-12-27 02:40, `analysis/out/known_technique.md`). Pre-registered verdict: YES, MOST.**
+  - Primary: 93 of 132 candidates (0.70) had a first severe event obtained with a technique or pitfall already
+    published at release; attacker-cluster bootstrap 95% [0.58, 0.80], 99.44% [0.52, 0.83]. The lower limit
+    clears 0.5 by 0.02. My recorded expectation (0.55 to 0.75; kappa 0.5 to 0.7) held for the share and was far
+    too low for agreement.
+  - Rows: known-pitfall 52, known-applied 50, new 42, unclear 1.
+  - Secondary: NGCC 46 of 54 (0.85); the three earlier processes 47 of 78 (0.60, 95% 0.48 to 0.72: not
+    established on their own); difference +0.25 (0.02 to 0.40). NIST 2017 22 of 39, additional signatures 16 of
+    26, KpqC 9 of 13. Design-level first events 48 of 60 (0.80), core 45 of 72 (0.62). Structured lattice 26 of
+    31, code-based 27 of 40, multivariate 13 of 24. First events within 78 days 70 of 86 (0.81, 0.69 to 0.89);
+    strong first events 48 of 77. Laxer rule 94; each coder alone 94. Median days from release to the first
+    event: 12 when the technique was known, 144 when it was not.
+  - **Not yet a result.** Passed: fixed in advance; multiplicity (ninth attempt, 99.44%); the two-pass
+    reliability bar. Not available: the different-model check (refused). Still to do: novelty record,
+    reproduction through `run_all.sh`, adversarial review, importance paragraph. Weak points I can already see:
+    the margin over 0.5 is two points, so three or four re-coded candidates would undo it; the human-era
+    processes alone do not clear 0.5; "known" is a judgement made by two instances of one model.
 
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the

@@ -39,8 +39,8 @@ def read(prefix):
 def kappa(x, y):
     x, y = np.array(x), np.array(y)
     po = float((x == y).mean())
-    pe = sum((x == c).mean() * (y == c).mean() for c in set(x) | set(y))
-    return po, ((po - pe) / (1 - pe) if pe < 1 else float("nan"))
+    pe = sum((x == c).mean() * (y == c).mean() for c in sorted(set(x) | set(y)))   # sorted: the sum must not depend on set order
+    return round(po, 10), (round((po - pe) / (1 - pe), 10) if pe < 1 else float("nan"))
 
 
 def build_final(A, B):

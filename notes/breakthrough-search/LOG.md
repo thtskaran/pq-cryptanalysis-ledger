@@ -341,6 +341,17 @@ proof predicts, split by the level of the break.
   candidates severely hit within 78 days), and the statement "NIST 2017 was a low baseline" has to be corrected
   to "NIST 2017 was a middling one" (fifth of nine).
 
+### Reproduction of v2.6 (2026-12-26 22:25 to 2026-12-27 about 00:30)
+- `bash analysis/run_all.sh` through capped.sh, pinned to the two low-power cores with a guard that pauses only
+  this job above 93 °C (log `run_all11.log`): **EXIT 0**, 42 steps, with `stated_reduction.py` (attempt 7),
+  `competition_range.py` (attempt 8) and the exploratory `core_by_family.py` as steps. Every data and output file
+  byte-identical to the committed state, except one value in `stated_reduction.json` (kappa of the assumption
+  code) that differed in its sixteenth decimal: a sum over a set whose order varies between runs. The function
+  now sorts and rounds to ten decimals, and the script was re-run on its own.
+- An earlier run on 26 December (`run_all9.log`) had exited 127 at the attempt-7 step: I had added it with the
+  wrong helper name (`run` for `step`). Fixed before the run above (`run_all10.log`, EXIT 0, on the state before
+  attempt 8).
+
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the
 test could not come out as a result. Recorded so they are not tried again.

@@ -700,7 +700,7 @@ A second-round review of v2 then led to these further corrections: Mirath is clo
 3. **The cohort comparison standardised on the new coding** (Section 4.3), in place of the feature withdrawn in v2.4. With the two blind-coded features the standardised 78-day ratio is 3.3 (1.6–8.0) against NIST 2017 and 2.5 (1.2–5.4) against the 2023 signatures; the 6.4 of v2.2 is not recovered.
 4. **Three more human-era baselines** (`data/ledger/competitions2/`; Section 4.3; Appendix J, attempt 8): AES 1998, eSTREAM 2005 and the Password Hashing Competition 2014. With nine competitions NIST 2017 sits at the human-era mean; the statement of v2.5 that it was a low baseline is corrected in the abstract, Section 4.3 and the conclusion. The pre-registered competition-level test did not pass (p = 0.17).
 5. **An independent replay** (Section 4.3): what CryptanalysisBench's agents found in 45 unbroken candidates of 2017, and what that implies for the comparison of cohorts.
-6. **Reproduction.** REPRODUCTION_SENTENCE
+6. **Reproduction.** The full pipeline (`bash analysis/run_all.sh`, 42 steps including the eight search analyses, run through the memory cap) was re-run after the last analysis was added. It exits 0 and reproduces every data and output file of this version, the pre-registered tables of attempts 7 and 8 included.
 
 The pre-registration, the review triage (`notes/review-2026-12-07/TRIAGE.md`) and all superseded outputs are kept in the artifact.
 

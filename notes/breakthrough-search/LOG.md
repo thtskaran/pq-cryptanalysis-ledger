@@ -388,6 +388,13 @@ proof predicts, split by the level of the break.
   "break a codebase, not the primitive" (Section 4.2 of arXiv 2607.18538v2), DAGS's three random oracles sharing
   one hash (same section), and the benchmark's home institution (its repository is `ethz-spylab`).
 
+### Final reproduction of v2.6 (2026-12-27 01:14 to 01:58)
+- After the last change to any analysis script (`core_by_family.py`, commit 93d110d): `bash analysis/run_all.sh`
+  through capped.sh on the low-power cores with the heat guard (log `run_all12.log`). **EXIT 0**, 42 steps.
+  Every data and output file is byte-identical to the committed state; the only difference is the date line of
+  `data/ledger/VALIDATION.md`. `stated_reduction.md` prints the pre-registered verdict YES with the primary row
+  unchanged (0.35; 0.20 to 0.57; 0.16 to 0.74); `competition_range.md` prints INCONCLUSIVE.
+
 ### Reproduction of v2.6 (2026-12-26 22:25 to 2026-12-27 about 00:30)
 - `bash analysis/run_all.sh` through capped.sh, pinned to the two low-power cores with a guard that pauses only
   this job above 93 °C (log `run_all11.log`): **EXIT 0**, 42 steps, with `stated_reduction.py` (attempt 7),
@@ -474,8 +481,15 @@ paper.
 - Making anything public: posting the preprint, the obvix.io articles.
 - A human second coder for the ledger (packet in `data/ledger/human_validation/`).
 - The AI replay experiment (`experiments/ai_replay/`, harness built) that you withdrew on 7 December: not run, because you withdrew it.
-- Whether to keep searching after seven attempts. My assessment (section "After attempt 7" above): the questions
+- You wrote "go as further with it as possible" on 26 December. I took that as leave to do everything on the
+  ledger side (attempt 8 with three more competitions, the family split and its review, the replay paragraph,
+  v2.6) and **not** as lifting your withdrawal of the AI replay experiment, which you made explicitly on 7
+  December; say so if you want it run.
+- Scratch downloads (specifications and competition records the coders fetched, about 4 GB) are in
+  `/home/karan/.cache/two-clocks-scratch/`; they were moved there from the memory-backed `/tmp` when the machine
+  ran out of swap. Nothing in the repository depends on them; delete the folder whenever you like.
+- Whether to keep searching after eight attempts. My assessment (section "After attempt 7" above): the questions
   this ledger can answer at the required confidence are used up. The two things that could still give a
-  decision-changing result are yours to start: the AI replay experiment, now with a published design to follow
+  decision-changing result are yours to start (eight attempts now, same assessment): the AI replay experiment, now with a published design to follow
   (CryptanalysisBench: security games, two-hour budgets, a post-cut-off control), and a human second coder.
 - If you want the two extra human-era baselines (eSTREAM 2005, PHC 2014) coded for description only, say so.

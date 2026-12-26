@@ -364,6 +364,30 @@ proof predicts, split by the level of the break.
   and 21 of 28 multivariate candidates; ratios about 3 to 5 and 6 to 15; run core breaks 1 of 68, 7 of 53, 11
   of 28.
 
+### Independent number check of v2.6 (2026-12-27 01:25)
+- A fresh read-only agent checked every number in the text changed since v2.5 against the outputs (375 numbers):
+  369 match, 1 mismatch, 2 rounded the wrong way, 3 not traceable inside the repository; plus 8 overstated
+  statements, 7 inconsistencies, 6 stale references. Report kept at
+  `/home/karan/.cache/two-clocks-scratch/check26/REPORT.md` (outside the repository). All fixed in the text.
+  The ones that changed meaning:
+  - the assumption code differs between the readers for 14 candidates, not 13 (13 remain disputed after the
+    third reading);
+  - the family ranges had dropped their low end ("3 to 5 and 6 to 15" is now "2 to 5 and 5 to 17", stated as
+    hazard ratios, with the share ratios of about four and five beside them); the reviewer's even-handed
+    re-count was quoted on a different penalty from the paper's main figure (now 2.5 and 5.8, like for like);
+    "the ledger is not even-handed" overstated what the reviewer showed (two matched pairs, no one-way bias);
+  - the core-against-design-level contrast of attempt 7 (0.30) was given with its 95% interval only; at the
+    99.29% level it is 0.09 to 1.16;
+  - "NIST 2017 sits at their mean" followed the pooled 24%; the mean meant is that of the nine rates (21%);
+  - five merged schemes were read from a later-round specification, and one coder's note calls a candidate
+    withdrawn: two exceptions to "blind to what happened later", now stated;
+  - DAGS, one of the benchmark's 45 "no published practical attack" candidates, has a practical break in the
+    ledger; said so.
+- Three items in the replay paragraph are traceable only to the external paper, which was read verbatim by two
+  fetch agents on 26 December (their reports are in this session's record, not in the repository): the phrase
+  "break a codebase, not the primitive" (Section 4.2 of arXiv 2607.18538v2), DAGS's three random oracles sharing
+  one hash (same section), and the benchmark's home institution (its repository is `ethz-spylab`).
+
 ### Reproduction of v2.6 (2026-12-26 22:25 to 2026-12-27 about 00:30)
 - `bash analysis/run_all.sh` through capped.sh, pinned to the two low-power cores with a guard that pauses only
   this job above 93 °C (log `run_all11.log`): **EXIT 0**, 42 steps, with `stated_reduction.py` (attempt 7),

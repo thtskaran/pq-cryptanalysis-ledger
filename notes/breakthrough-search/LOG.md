@@ -221,7 +221,7 @@ proof predicts, split by the level of the break.
   functions, the only like-for-like comparison, there is no excess at all. NGCC's rate is still the highest of
   seven cohorts. This goes into the paper as a qualification of the headline, not as a result.
 
-### Attempt 7: does a stated security reduction predict fewer core breaks? Re-measurement (coding in progress)
+### Attempt 7: does a stated security reduction predict fewer core breaks? Re-measurement. PASSED ITS TEST; checks in progress
 - Pre-registration: `PREREG_07_stated_reduction.md`, commit 27f0335, with units and codebook; analysis script
   `analysis/stated_reduction.py` committed (13f4507) before any coding came back.
 - Two blind passes over all 215 specifications started 2026-12-26, five coders each.
@@ -242,6 +242,28 @@ proof predicts, split by the level of the break.
   differ.
   Seen at this point and declared: the dry run on synthetic codes printed real event totals (85 candidates with a
   core event, 68 with a design-level one), which are properties of the outcome, not of the exposure.
+
+- Third reading (blind, fresh reader, committed before the outcome model ran): Gui full, NTRU Prime full, RVB
+  full, Preon full, Polar-KEM full (the official package holds a specification PDF with a labelled theorem that
+  the GitHub mirror lacks), LoongKEM component (its theorems assume uncompressed keys; the submitted scheme
+  compresses them). The reader applied the codebook literally: a specification that asserts the notion as proved
+  counts as `full` however thin the argument (RVB is the weakest case).
+- **Result (2026-12-26 08:46, `analysis/out/stated_reduction.md`). Pre-registered verdict: YES.**
+  - Exposure: full 166, component 35, none 14; nothing left out.
+  - Primary, first core event: 56 events among 166 with a full statement, 29 among 49 without. Hazard ratio
+    0.35; Wald 95% [0.21, 0.57]; attacker-cluster bootstrap 95% [0.20, 0.57], 99.29% [0.16, 0.74]; no failed
+    replicates. My recorded expectation (0.3 to 0.5) held; kappa came out far above my expected 0.55 to 0.75.
+  - First glue event: 1.17 (bootstrap 95% [0.55, 2.38]). Ratio core / glue 0.30 [0.12, 0.75].
+  - Secondary, as registered: family group as a covariate 0.58 [0.34, 0.98]; stratified by family group 0.77
+    [0.46, 1.28]; earlier processes alone 0.39 [0.23, 0.67]; NGCC alone 0.23 [0.08, 0.64] (8 candidates without
+    a full statement); lattices left out 0.44 [0.26, 0.73]; pass A alone 0.38, pass B alone 0.33. Three levels
+    against no full statement: full under a standard assumption 0.26 [0.15, 0.46], full under an assumption of
+    the submission's own 0.55 [0.31, 0.97]. Agreement with the old feature file: 0.76, kappa 0.46.
+  - **Not yet a result.** Passed: fixed in advance, multiplicity (7 attempts, 99.29%), reliability. Still to
+    do: reproduction through `run_all.sh`; check of the coders' quotes against the specification texts; a
+    fresh adversarial reviewer with only the data and the claim; top-up of the novelty search of attempt 5; the
+    importance paragraph. The limit I registered in advance stands: with the model stratified by family the
+    estimate is 0.77 and its interval includes 1.
 
 ### Reproduction of v2.5 and the independent number check (2026-12-26)
 - `bash analysis/run_all.sh` through capped.sh (log `run_all8.log`), with the attempt-6 steps: EXIT 0, every

@@ -1,12 +1,12 @@
 {
  "reliability": {
   "coded_by_both": 215,
-  "agreement_full": 0.9720930232558139,
-  "kappa_full": 0.9228930065750148,
-  "agreement3": 0.9674418604651163,
-  "kappa3": 0.9154019111860595,
-  "agreement_assumption": 0.9348837209302325,
-  "kappa_assumption": 0.8753365085939118
+  "agreement_full": 0.9720930233,
+  "kappa_full": 0.9228930066,
+  "agreement3": 0.9674418605,
+  "kappa3": 0.9154019112,
+  "agreement_assumption": 0.9348837209,
+  "kappa_assumption": 0.8753365086
  },
  "primary": {
   "core": {
@@ -196,7 +196,7 @@
  "agreement_with_old_feature": {
   "n": 200,
   "agreement": 0.76,
-  "kappa": 0.4624258035614291
+  "kappa": 0.4624258036
  },
  "after_review": {
   "process strata (the pre-registered model)": {

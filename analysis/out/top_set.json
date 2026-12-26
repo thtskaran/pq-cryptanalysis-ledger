@@ -16,9 +16,9 @@
   "S_upper": 0.5,
   "S_lower": 0.2976190476190476,
   "S_upper_exact99_upper": 0.6302057662951668,
-  "S_upper_boot99_upper": 0.6436797354747281,
+  "S_upper_boot99_upper": 0.6400044943820218,
   "S_lower_exact99_lower": 0.18774998846685279,
-  "S_lower_boot99_lower": 0.16494845360824742,
+  "S_lower_boot99_lower": 0.16216216216216217,
   "S_upper_exact95": [
    0.3888504697415508,
    0.6111495302584492

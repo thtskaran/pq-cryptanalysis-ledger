@@ -1,10 +1,10 @@
 # Recurrence of severe results (pre-registrations 02 and 03)
 
-Candidates: 215; severe rows inside observation: 257; attacker clusters: 166.
+Candidates: 215; severe rows inside observation: 257; attacker clusters: 167.
 
 ## 02. Does a first severe result predict an independent second one?
 
-Primary: hazard ratio of Z = **0.73**; attacker-cluster bootstrap 95% [0.47, 1.05], 99% [0.40, 1.21]; bootstrap p = 0.0860; failed replicates 0.000. First events: 132; independent second events: 37, among 131 candidates observed after a first event.
+Primary: hazard ratio of Z = **0.73**; attacker-cluster bootstrap 95% [0.47, 1.06], 99% [0.41, 1.22]; bootstrap p = 0.0810; failed replicates 0.000. First events: 132; independent second events: 37, among 131 candidates observed after a first event.
 
 **Pre-registered verdict: INCONCLUSIVE** (yes needs the 99% interval above 1).
 
@@ -34,7 +34,7 @@ By process (candidates observed at least 30 days after a first event: with an in
 
 ## 03. Do glue findings predict a later break of the core mathematics?
 
-Primary: hazard ratio of Z = **1.15**; attacker-cluster bootstrap 95% [0.48, 2.62], 99% [0.34, 3.35]; bootstrap p = 0.7510; failed replicates 0.000. First core events: 86, of which 13 followed a glue finding; 59 candidates were observed after a glue finding and before any core event.
+Primary: hazard ratio of Z = **1.15**; attacker-cluster bootstrap 95% [0.47, 2.58], 99% [0.30, 3.49]; bootstrap p = 0.7720; failed replicates 0.000. First core events: 86, of which 13 followed a glue finding; 59 candidates were observed after a glue finding and before any core event.
 
 **Pre-registered verdict: INCONCLUSIVE** (yes needs the 99% interval above 1; no association needs the 95% interval inside 0.5 to 2.0).
 

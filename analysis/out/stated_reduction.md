@@ -14,11 +14,11 @@ Adjudicated coding: full 166, component 35, none 14; left out (no specification)
 
 | outcome | events, full theorem | events, not | hazard ratio of a full theorem | Wald 95% | cluster bootstrap 95% | cluster bootstrap 99.29% | bootstrap p |
 |---|---:|---:|---:|---|---|---|---:|
-| first core event (primary) | 57 | 29 | 0.37 | [0.22, 0.60] | [0.21, 0.61] | [0.17, 0.75] | 0.0000 |
-| first glue event | 55 | 13 | 1.17 | [0.63, 2.18] | [0.56, 2.50] | [0.44, 3.23] | 0.6680 |
-| first severe event of either level | 98 | 34 | 0.64 | [0.42, 0.97] | [0.37, 1.01] | [0.30, 1.23] | 0.0550 |
+| first core event (primary) | 57 | 29 | 0.37 | [0.22, 0.60] | [0.21, 0.61] | [0.18, 0.77] | 0.0000 |
+| first glue event | 55 | 13 | 1.17 | [0.63, 2.18] | [0.57, 2.52] | [0.42, 3.55] | 0.6560 |
+| first severe event of either level | 98 | 34 | 0.64 | [0.42, 0.97] | [0.36, 1.03] | [0.30, 1.23] | 0.0800 |
 
-Ratio of the hazard ratios (core / glue): 0.31, bootstrap 95% [0.13, 0.77]. Failed replicates: 0.000.
+Ratio of the hazard ratios (core / glue): 0.31, bootstrap 95% [0.13, 0.76]. Failed replicates: 0.000.
 
 **Pre-registered verdict: YES** (yes needs kappa at least 0.6 and the 99.29% interval for the core hazard ratio below 1).
 

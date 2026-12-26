@@ -23,10 +23,9 @@ Snapshot of https://ngcc.dev/reports/ taken 2026-12-25 (site footer: updated 202
 | kem-04-3 | 2026-11-23 | ngcc-bag-piglet | Confirmed | category-drop | yes | maximal-minors key recovery estimated at 2^118.4 against the 128-bit target; no attack run |
 | kem-06-8 | 2026-11-23 | ngcc-bra | Confirmed | category-drop | yes | maximal-minors key recovery estimated below the BRA targets in the specification's cost model; no attack run |
 | hash-21-6 | 2026-12-03 | ngcc-neulaser | Confirmed | break-practical | yes | second preimages in 2^17 work, run in about 50 ms per word |
+| kem-11-6 | 2026-12-03 | ngcc-compass-kem | Lead | break-theoretical | yes | rule: Critical design finding with status Lead |
 | kem-41-6 | 2026-12-03 | ngcc-zen | Lead | break-theoretical | yes | rule: Critical design finding with status Lead |
 | sign-03-5 | 2026-12-03 | ngcc-cedrus-plus-c | Confirmed | break-theoretical | yes | the specified verifier omits two checks (the submitted verifier is unaffected); same wording class as the v2.1 row 'The specified OTS verifier omits its encoding checks' |
-| kem-11-6 | 2026-12-03 | ngcc-compass-kem | Lead | break-theoretical | yes | rule: Critical design finding with status Lead |
-| sign-24-8 | 2026-12-11 | ngcc-sigurd | Confirmed | category-drop | no | key-free forgery costs 2^253.4 / 2^509.4, below the 256- and 512-bit targets |
 | sign-05-9 | 2026-12-11 | ngcc-chinith | Confirmed | category-drop | no | key-free forgery at 2^(lambda - log2 d) hash calls, below target; not run at full size |
 | sign-12-8 | 2026-12-11 | ngcc-galas | Confirmed | category-drop | no | two fixed key bits leave exhaustive search at 2^(lambda-2) |
 | sign-12-9 | 2026-12-11 | ngcc-galas | Confirmed | category-drop | no | key-free forgery at 2^(lambda-1.58) hash calls, below target; full-size search not run |
@@ -34,6 +33,7 @@ Snapshot of https://ngcc.dev/reports/ taken 2026-12-25 (site footer: updated 202
 | sign-14-9 | 2026-12-11 | ngcc-lynxer | Confirmed | category-drop | no | key-free forgery at 2^(lambda-1) hash calls, below target; full-size search not run |
 | sign-14-10 | 2026-12-11 | ngcc-lynxer | Confirmed | break-practical | no | fresh-message forgery from the public key for 61% of keys; 100 of 100 accepted by the reference verifier |
 | sign-21-9 | 2026-12-11 | ngcc-resolved-alpha | Confirmed | category-drop | no | key-free forgery at 2^(lambda-1) hash calls, below target; full-size search not run |
+| sign-24-8 | 2026-12-11 | ngcc-sigurd | Confirmed | category-drop | no | key-free forgery costs 2^253.4 / 2^509.4, below the 256- and 512-bit targets |
 | sign-24-9 | 2026-12-11 | ngcc-sigurd | Confirmed | break-theoretical | no | a few signatures reveal the witness when the encoder is the specified single code, not the submitted one; same wording class as the v2.1 row 'One signature reveals the complete signing witness' |
 | kex-03-19 | 2026-12-12 | ngcc-cretake | Probable | break-theoretical | no | rule: Critical design finding with status Probable |
 | kex-03-20 | 2026-12-12 | ngcc-cretake | Lead | break-theoretical | no | rule: Critical design finding with status Lead |

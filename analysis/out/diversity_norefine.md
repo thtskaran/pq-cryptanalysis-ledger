@@ -112,8 +112,8 @@ Distinct attacker groups: 158; schemes broken: 249 scheme-attacker pairs; effect
 
 Cluster-robust (attacker-group bootstrap) 78-day rate ratios:
 
-- NGCC/NIST-PQC: point 5.46, 95% CI [1.85, 12.55] (scheme-level CI in rate_ratios_78d.md)
-- NGCC/NIST-ADDSIG: point 2.43, 95% CI [0.71, 6.67] (scheme-level CI in rate_ratios_78d.md)
+- NGCC/NIST-PQC: point 5.46, 95% CI [2.18, 12.76] (scheme-level CI in rate_ratios_78d.md)
+- NGCC/NIST-ADDSIG: point 2.43, 95% CI [0.82, 6.00] (scheme-level CI in rate_ratios_78d.md)
 
 ## 4. Technique diffusion: first use per family (days after first appearance in the ledger)
 | technique                     | families in order of first hit (lag)                                                                   |
@@ -143,17 +143,17 @@ Cluster-robust (attacker-group bootstrap) 78-day rate ratios:
 rho(A->B) = share of A's ASSUMPTION-LEVEL severe events whose technique has also broken a scheme in B at the assumption level (bootstrap 95% CI over events). Design-level events (proof gaps, missing checks, undersized parameters, leaky signing) are scheme-specific and excluded; the last column repeats the statistic over all events for comparison. Use the larger direction as a conservative rho in the Monte Carlo.
 | pairing              |   n_A (assumption-level events) |   n_B | rho(A->B)         | rho(B->A)         | all-events rho A->B / B->A   |
 |:---------------------|--------------------------------:|------:|:------------------|:------------------|:-----------------------------|
-| lattice+code         |                              27 |    33 | 0.22 [0.07, 0.41] | 0.21 [0.09, 0.33] | 0.67 / 0.55                  |
-| lattice+multivariate |                              27 |    32 | 0.67 [0.48, 0.85] | 0.22 [0.09, 0.38] | 0.75 / 0.54                  |
+| lattice+code         |                              27 |    33 | 0.22 [0.07, 0.37] | 0.21 [0.09, 0.36] | 0.67 / 0.55                  |
+| lattice+multivariate |                              27 |    32 | 0.67 [0.48, 0.85] | 0.22 [0.06, 0.38] | 0.75 / 0.54                  |
 | lattice+hash         |                              27 |     1 | 0.07 [0.00, 0.19] | 1.00 [1.00, 1.00] | 0.06 / 0.50                  |
 | lattice+isogeny      |                              27 |     4 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 0.06 / 0.30                  |
 | lattice+symmetric    |                              27 |     9 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 0.23 / 0.09                  |
-| code+multivariate    |                              33 |    32 | 0.03 [0.00, 0.09] | 0.12 [0.03, 0.25] | 0.46 / 0.46                  |
+| code+multivariate    |                              33 |    32 | 0.03 [0.00, 0.12] | 0.12 [0.03, 0.25] | 0.46 / 0.46                  |
 | code+hash            |                              33 |     1 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 0.09 / 0.88                  |
 | code+symmetric       |                              33 |     9 | 0.42 [0.27, 0.58] | 1.00 [1.00, 1.00] | 0.35 / 1.00                  |
 
 - sensitivity, FuLeeca excluded: rho(lattice->code) = 0.22 [0.07, 0.37] (n=27)
-- sensitivity, FuLeeca excluded: rho(code->lattice) = 0.21 [0.09, 0.36] (n=33)
+- sensitivity, FuLeeca excluded: rho(code->lattice) = 0.21 [0.09, 0.33] (n=33)
 - lattice & code shared assumption-level techniques: decryption-failure-reaction
 - lattice & multivariate shared assumption-level techniques: lattice-reduction, meet-in-the-middle, subfield-subring-structure
 - lattice & hash shared assumption-level techniques: meet-in-the-middle

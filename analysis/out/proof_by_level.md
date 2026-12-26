@@ -4,11 +4,11 @@ Candidates with a coded proof feature: 200 of 215 (15 left out); full proof clai
 
 | outcome | events, proof claimed | events, partial or none | hazard ratio of a claimed proof | Wald 95% | cluster bootstrap 95% | cluster bootstrap 99% | bootstrap p |
 |---|---:|---:|---:|---|---|---|---:|
-| first core event (primary) | 35 | 47 | 0.33 | [0.21, 0.53] | [0.18, 0.50] | [0.14, 0.57] | 0.0000 |
-| first glue event | 40 | 21 | 0.94 | [0.53, 1.64] | [0.46, 1.75] | [0.35, 2.13] | 0.8250 |
-| first severe event of either level | 65 | 57 | 0.54 | [0.37, 0.79] | [0.31, 0.81] | [0.25, 0.92] | 0.0030 |
+| first core event (primary) | 35 | 47 | 0.33 | [0.21, 0.53] | [0.19, 0.50] | [0.17, 0.59] | 0.0000 |
+| first glue event | 40 | 21 | 0.94 | [0.53, 1.64] | [0.45, 1.73] | [0.37, 2.09] | 0.8370 |
+| first severe event of either level | 65 | 57 | 0.54 | [0.37, 0.79] | [0.31, 0.81] | [0.26, 0.94] | 0.0040 |
 
-Ratio of the two hazard ratios (core / glue): 0.36, bootstrap 95% [0.15, 0.77], 99% [0.12, 1.05]. Failed replicates: 0.000.
+Ratio of the two hazard ratios (core / glue): 0.36, bootstrap 95% [0.15, 0.78], 99% [0.12, 1.02]. Failed replicates: 0.000.
 
 **Pre-registered verdict: YES** (yes needs the 99% interval for the core hazard ratio below 1).
 

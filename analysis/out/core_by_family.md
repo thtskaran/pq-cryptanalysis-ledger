@@ -19,7 +19,7 @@ Candidates whose only core events are margin findings: lattice-structured: COMPA
 
 ## Hazard ratio against structured lattices (Cox, stratified by process, with type)
 
-First core event, no penalty: code-based 4.63 [2.31, 9.29], attacker-cluster bootstrap 95% [2.41, 12.28]; multivariate 11.58 [4.85, 27.69], bootstrap [5.05, 41.28] (944 of 1000 replicates converged). Wald intervals below.
+First core event, no penalty: code-based 4.63 [2.31, 9.29], attacker-cluster bootstrap 95% [2.58, 11.70]; multivariate 11.58 [4.85, 27.69], bootstrap [5.01, 41.01] (949 of 1000 replicates converged). Wald intervals below.
 
 | outcome or model | structured lattice | code-based | hazard ratio | multivariate | hazard ratio |
 |---|---|---|---|---|---|

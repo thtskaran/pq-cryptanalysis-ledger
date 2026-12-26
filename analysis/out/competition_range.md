@@ -56,6 +56,6 @@ With the clock started at the submission deadline: SHA-3 2008 19/51, eSTREAM 200
 
 | comparison | A | B | risk ratio A/B | Katz 95% | cluster 95% | Katz 99.17% | cluster 99.17% |
 |---|---|---|---:|---|---|---|---|
-| NGCC, all 119 / all human-era candidates | 67/119 (0.56) | 90/368 (0.24) | 2.30 | [1.81, 2.92] | [1.36, 3.22] | [1.67, 3.18] | [1.06, 3.61] |
-| NGCC, 84 / all human-era candidates | 54/84 (0.64) | 90/368 (0.24) | 2.63 | [2.07, 3.34] | [1.57, 3.58] | [1.90, 3.63] | [1.19, 3.98] |
+| NGCC, all 119 / all human-era candidates | 67/119 (0.56) | 90/368 (0.24) | 2.30 | [1.81, 2.92] | [1.36, 3.22] | [1.67, 3.18] | [1.07, 3.63] |
+| NGCC, 84 / all human-era candidates | 54/84 (0.64) | 90/368 (0.24) | 2.63 | [2.07, 3.34] | [1.57, 3.59] | [1.90, 3.63] | [1.21, 4.03] |
 

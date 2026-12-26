@@ -41,5 +41,7 @@ step $PY analysis/outside_baseline.py             # attempt 6: NGCC against SHA-
 step $PY analysis/stated_reduction.py             # attempt 7: stated full-scheme reduction against core breaks (2,000 bootstrap fits, about 15 min)
 step $PY analysis/competition_range.py          # attempt 8: NGCC against nine human-era competitions, competition as the unit
 step $PY analysis/core_by_family.py             # exploratory (v2.6): core breaks by design family (1,000 bootstrap fits)
+step $PY analysis/known_technique_units.py      # attempt 9: the coding sheet of first severe events (from the ledger)
+step $PY analysis/known_technique.py            # attempt 9: were most first severe results obtained with known techniques?
 step $PY analysis/figures.py
 echo "done; build the PDF with: python3 paper/build_pdf.py"

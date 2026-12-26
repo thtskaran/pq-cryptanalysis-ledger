@@ -41,3 +41,23 @@ First severe event obtained with a technique or pitfall already published at rel
 
 NGCC minus the three earlier processes: +0.25, cluster 95% [0.02, 0.40]. Rows coded known-applied: 50; known-pitfall: 52; new: 42; unclear: 1. Median days from release to the first event: known 12, not known 144.
 
+## Added after the adversarial review (not pre-registered)
+
+The margin of the primary test over 0.5 is 0.022. Subsets on which the reviewer showed it is not kept:
+
+| subset | candidates | known | share | cluster 95% | 99.44% lower limit |
+|---|---:|---:|---:|---|---:|
+| all (the pre-registered test) | 132 | 93 | 0.70 | [0.58, 0.80] | 0.52 |
+| without NGCC | 78 | 47 | 0.60 | [0.48, 0.72] | 0.44 |
+| NGCC alone | 54 | 46 | 0.85 | [0.66, 0.93] | 0.50 |
+| without candidates whose first-day rows are all a length cap or a parameter shortfall | 109 | 70 | 0.64 | [0.52, 0.74] | 0.46 |
+| first event run, or below 128 bits | 77 | 48 | 0.62 | [0.48, 0.73] | 0.42 |
+| first event aimed at the hardness problem | 72 | 45 | 0.62 | [0.48, 0.74] | 0.42 |
+| without the largest attacker cluster | 120 | 81 | 0.68 | [0.56, 0.77] | 0.50 |
+
+Candidates whose first-day rows are all a length cap or a parameter shortfall: 23 (known: 23). Largest attacker cluster: Saarinen2026 (12 candidates). Of the 93 candidates with a known first event, 47 have a later severe row in the ledger; those rows are not coded.
+
+Median days from release to the first event, by process (known / not known; candidates): NIST-PQC 44.5 / 349.0 (22 / 17); NIST-ADDSIG 10.0 / 388.5 (16 / 10); KpqC 246.0 / 142.5 (9 / 4); NGCC 9.0 / 6.5 (46 / 8); three earlier processes 57.0 / 256.0.
+
+The reviewer's own re-coding of four flagged lines gives 89 of 132 and a lower limit of 0.49; its range over the doubtful lines is 80 to 96 of 132 (0.61 to 0.73). The two coders are instances of one model; a coder on another model could not be run.
+

@@ -12,6 +12,7 @@ step $PY analysis/ngcc_tracker_update.py          # NGCC tracker findings after 
 step $PY analysis/ngcc_costs_apply.py             # coded post-attack costs of NGCC severe findings
 step $PY analysis/recall_audit_apply.py            # four confirmed misses of the recall audit
 step $PY analysis/census_apply.py                  # recall census and practical-break re-read (v2.3)
+step $PY analysis/review_apply.py                  # GCKSign's first severe event re-dated (v2.7, from the adversarial reviews)
 step $PY analysis/ledger_merge.py
 for v in "" --strict --human-only --strong --origin-submission --harmonised "--strong --harmonised" --practical; do
   step $PY analysis/survival.py $v
@@ -41,7 +42,8 @@ step $PY analysis/outside_baseline.py             # attempt 6: NGCC against SHA-
 step $PY analysis/stated_reduction.py             # attempt 7: stated full-scheme reduction against core breaks (2,000 bootstrap fits, about 15 min)
 step $PY analysis/competition_range.py          # attempt 8: NGCC against nine human-era competitions, competition as the unit
 step $PY analysis/core_by_family.py             # exploratory (v2.6): core breaks by design family (1,000 bootstrap fits)
-step $PY analysis/known_technique_units.py      # attempt 9: the coding sheet of first severe events (from the ledger)
+# analysis/known_technique_units.py wrote data/ledger/known_technique/units.csv once, at registration (commit 449f977);
+# it is not re-run, because the coding of attempt 9 is tied to the first events of the ledger as it stood then.
 step $PY analysis/known_technique.py            # attempt 9: were most first severe results obtained with known techniques?
 step $PY analysis/figures.py
 echo "done; build the PDF with: python3 paper/build_pdf.py"

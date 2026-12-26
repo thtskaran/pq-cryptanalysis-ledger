@@ -192,6 +192,45 @@ def main():
            f"known-pitfall: {int((kk == 'known-pitfall').sum())}; new: {int((kk == 'new').sum())}; unclear: {int((kk == 'unclear').sum())}. "
            f"Median days from release to the first event: known {days[x == 1].median():.0f}, not known {days[x == 0].median():.0f}.", ""]
     res["median_days"] = {"known": float(days[x == 1].median()), "not_known": float(days[x == 0].median())}
+    # ---- added after the adversarial review (notes/breakthrough-search/ADVERSARY_09_report.md); not pre-registered
+    T = pd.read_csv(os.path.join(LED, "attack_techniques.csv"), dtype=str, keep_default_na=False)
+    T["row_index"] = T["row_index"].astype(int)
+    tech = T.drop_duplicates("row_index").set_index("row_index")["technique"]
+    U2 = U.copy()
+    U2["technique"] = [tech.get(r, "") for r in U2["ledger_row"]]
+    soft = {s for s, g in U2.groupby("scheme_id") if g["technique"].isin(["generic-bound-cap", "parameter-estimate-refinement"]).all()}
+    big = cl.value_counts().index[0]
+    post = {}
+
+    def addp(name, idx):
+        idx = [i for i in idx if i in x.index]
+        r = boot_share(x[idx], cl[idx])
+        post[name] = r
+        md.append(f"| {name} | {r['n']} | {r['known']} | {r['share']:.2f} | {f2(r['ci95'])} | {r['ci_adj'][0]:.2f} |")
+
+    md += ["## Added after the adversarial review (not pre-registered)", "",
+           f"The margin of the primary test over 0.5 is {prim['ci_adj'][0] - 0.5:.3f}. Subsets on which the reviewer showed it is not kept:", "",
+           f"| subset | candidates | known | share | cluster 95% | {100 * LEVEL:.2f}% lower limit |", "|---|---:|---:|---:|---|---:|"]
+    addp("all (the pre-registered test)", x.index)
+    addp("without NGCC", x.index[comp != "NGCC"])
+    addp("NGCC alone", x.index[comp == "NGCC"])
+    addp("without candidates whose first-day rows are all a length cap or a parameter shortfall", [i for i in x.index if i not in soft])
+    addp("first event run, or below 128 bits", [i for i in x.index if i in strong.index and strong[i] <= first["day"].get(i, np.inf)])
+    addp("first event aimed at the hardness problem", x.index[lvl == "core"])
+    addp("without the largest attacker cluster", x.index[cl != big])
+    res["after_review"] = post
+    later = {s: int(((a["scheme_id"] == s) & (a["date"] > a.loc[a["scheme_id"] == s, "date"].min())).sum()) for s in x.index}
+    kl = [s for s in x.index if x[s] == 1 and later[s] > 0]
+    md += ["", f"Candidates whose first-day rows are all a length cap or a parameter shortfall: {len(soft)} (known: {int(x[list(soft)].sum())}). "
+           f"Largest attacker cluster: {big} ({int((cl == big).sum())} candidates). "
+           f"Of the {int(x.sum())} candidates with a known first event, {len(kl)} have a later severe row in the ledger; those rows are not coded.", "",
+           "Median days from release to the first event, by process (known / not known; candidates): " + "; ".join(
+               f"{c} {days[(x == 1) & (comp == c)].median():.1f} / {days[(x == 0) & (comp == c)].median():.1f} "
+               f"({int(((x == 1) & (comp == c)).sum())} / {int(((x == 0) & (comp == c)).sum())})" for c in ["NIST-PQC", "NIST-ADDSIG", "KpqC", "NGCC"])
+           + f"; three earlier processes {days[(x == 1) & (comp != 'NGCC')].median():.1f} / {days[(x == 0) & (comp != 'NGCC')].median():.1f}.", "",
+           "The reviewer's own re-coding of four flagged lines gives 89 of 132 and a lower limit of 0.49; its range over the doubtful lines is 80 to 96 "
+           "of 132 (0.61 to 0.73). The two coders are instances of one model; a coder on another model could not be run.", ""]
+    res["later_severe_among_known"] = len(kl)
     done()
 
 

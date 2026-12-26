@@ -59,3 +59,12 @@ The 49 no-event candidates the sample audit did not draw were searched under the
 All 41 NGCC rows classed `break-practical` in v2.2 were re-read: the 22 tracker findings in the tracker's full report text, the other 19 in the ledger's notes of their sources. These three were the only ones whose record does not report a run on a submitted parameter set. Two are flagged and kept: NIIKE kex-08-1 (a run distinguisher on the raw shared key, not a key recovery; the unit has another run break) and Rhyme sign-22-4 (a run recovery and forgery against a signer written from the specification, not the submitted signer).
 
 Technique codes for items 20 and 21 are in `census_update_techniques.csv` (one coder). First severe events go from 131 to 132 of 215. Decided and not applied: RYDE and Phoenix (the sample audit's two borderline cases), Round5, KINDI, LIMA, Kyber ePrint 2022/1750; reasons in `CENSUS_RESULTS.md`.
+
+## v2.7 (27 December 2026): from the adversarial reviews of the pre-registered search
+
+Applied by `analysis/review_apply.py`.
+
+25. **GCKSign (KpqC), first severe event re-dated by a row of its own** (`kpqc_update_review_attacks.csv`): `category-drop`, 2022-12-26, kpqc-bulletin thread "Analysis of GCKSign" (Minkyu Kim, Han Sol Ryu, Ho Chang Lee): key recovery in the core-SVP model at 2^65.12 / 2^55.77 / 2^120.60 for Parameter II / III / V against claimed 2^125 / 2^183 / 2^267; accepted by the designers on 2023-01-14. The ledger had only a placeholder row dated at the TU/e round-1 report (2023-12-02), whose body could not be opened; that row stays, with a pointer. GCKSign's first severe event moves from day 366 to day 25 after public release, and KpqC's 78-day count from 2 to 3 of 17. Found by the adversarial reviewer of pre-registration 09 (it noticed that both coders had coded the 2022 post, not the report) and read at the source. Technique code in `review_update_techniques.csv` (one coder). This is a dating error of the kind the recall audit could not see, because GCKSign was not among the candidates recorded as unbroken.
+
+Checked in the same review and not changed: ALTEQ's forgery of 2023-07-18 stays `implementation` (the designers say the specification required the missing check; disputed, weaker class kept).
+

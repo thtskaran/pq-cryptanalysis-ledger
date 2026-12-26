@@ -16,10 +16,12 @@ Research artifact for the paper and article by Karan Prasad (Obvix Labs Private 
 | `data/ledger/ngcc_costs/` | v2.2: attack costs of the 119 severe NGCC tracker findings, coded twice (codebook, both coders' sheets, agreed values). |
 | `notes/recall-audit-2026-12-25/` | v2.2: recall audit of the ledger (protocol written before searching, seeded sample of 39 candidates, searcher reports, adjudication with the passages read). v2.3: census of the other 49 no-event candidates (`CENSUS_PROTOCOL.md`, `CENSUS_RESULTS.md`), applied by `analysis/census_apply.py`. |
 | `data/ledger/competitions/` | v2.5: first severe result against every first-round candidate of SHA-3 2008, CAESAR 2014 and NIST lightweight 2019, coded twice and adjudicated (an outside baseline for the 78-day comparison). |
+| `data/ledger/proof_statement/` | v2.6: what each of the 215 specifications states about its security (full-scheme statement or not; assumption studied before or the submission's own), coded by two blind readers (kappa 0.92 and 0.88), with the third reading of their six disagreements. |
+| `data/ledger/competitions2/` | v2.6: the same first-severe-result coding for AES 1998, eSTREAM 2005 and the Password Hashing Competition 2014 (two passes that agree on every 78-day code), giving nine human-era baselines in all. |
 | `notes/breakthrough-search/` | Pre-registrations and the log of every further analysis attempted after v2.3, failures included. |
 | `notes/` | Running notes: landscape, study design, key results (`03-key-results-running.md`), adversarial review (`04-review-critique.md`), source summaries. |
 | `experiments/PREREGISTRATION.md` | Pre-registration of the common-mode (Section 8) and prediction (Section 9) experiments, with change log. |
-| `paper/` | `paper.md` (source, v2.5), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
+| `paper/` | `paper.md` (source, v2.6), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
 | `article/` | `article.md`, the companion long-form article. |
 
 ## Reproduce

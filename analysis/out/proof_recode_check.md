@@ -12,19 +12,19 @@ Agreement on yes against partial-or-no: **0.72**, Cohen's kappa **0.40**. On the
 
 By process (agree / coded): KpqC 3/5, NGCC 18/24, NIST-ADDSIG 8/13, NIST-PQC 17/22.
 
-Disagreements on yes against not: 18. Among candidates with a core event: feature file yes and second coder not, 4; feature file not and second coder yes, 3. Among candidates without: 3 and 8. Disagreement against having a core event, Fisher exact p = 1.000.
+Disagreements on yes against not: 18. Among candidates with a core event: feature file yes and second coder not, 4; feature file not and second coder yes, 4. Among candidates without: 3 and 7. Disagreement against having a core event, Fisher exact p = 0.780.
 
 Hazard ratio of a claimed proof for the first core event (Wald 95%):
 
-- all 200 candidates, feature file as it is: 0.34 [0.21, 0.54];
-- all 200, with the second coder's value substituted for the 64 re-coded candidates: 0.27 [0.17, 0.43];
-- the re-coded candidates alone, feature file: 0.52 [0.22, 1.20]; second coder: 0.17 [0.06, 0.44].
+- all 200 candidates, feature file as it is: 0.33 [0.21, 0.53];
+- all 200, with the second coder's value substituted for the 64 re-coded candidates: 0.29 [0.18, 0.45];
+- the re-coded candidates alone, feature file: 0.48 [0.21, 1.10]; second coder: 0.21 [0.09, 0.52].
 
 Disagreements:
 
 | candidate | feature file | second coder | core event | second coder's confidence |
 |---|---|---|---|---|
-| kpqc-gcksign | partial | yes | no | medium |
+| kpqc-gcksign | partial | yes | yes | medium |
 | kpqc-paloma | partial | yes | no | medium |
 | ngcc-facto-dsa | yes | partial | yes | medium |
 | ngcc-loongkem | yes | partial | yes | low |

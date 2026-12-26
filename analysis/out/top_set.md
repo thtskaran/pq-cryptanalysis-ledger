@@ -42,7 +42,7 @@ Among the 84 multi-level candidates the highest-security set **fell** in 42, **s
 
 Single-level submissions: 8 (addsig-enhanced-pqsigrm, addsig-xifrat1-sign.i, nist1-compact-lwe, nist1-emblem, nist1-guess-again, nist1-hila5, nist1-himq3, nist1-racoss); no larger set existed to choose.
 
-Complement: 40 candidates had a severe event inside observation but no strong one (category-drops and theoretical breaks at or above 2^128, or of unknown cost): there the lowest set keeps what is known, and a larger set was not needed.
+Complement: 39 candidates had a severe event inside observation but no strong one (category-drops and theoretical breaks at or above 2^128, or of unknown cost): there the lowest set keeps what is known, and a larger set was not needed.
 
 Post-attack cost of the highest set where it survived and a source states one (21 candidates): median 2^215, range 2^128 to 2^568; within 2^128 to 2^136: 5.
 

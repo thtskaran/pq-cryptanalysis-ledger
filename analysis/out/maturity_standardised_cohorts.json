@@ -27,10 +27,10 @@
   "crude_ratio": 2.957,
   "standardised_ratio": 6.392,
   "ci95": [
-   2.945,
-   15.118
+   2.935,
+   15.645
   ],
-  "undefined_draws": 689
+  "undefined_draws": 693
  },
  "all severe|NIST-ADDSIG": {
   "observed": 0.6429,
@@ -38,10 +38,10 @@
   "crude_ratio": 1.757,
   "standardised_ratio": 1.983,
   "ci95": [
-   1.015,
-   6.078
+   1.054,
+   6.553
   ],
-  "undefined_draws": 249
+  "undefined_draws": 284
  },
  "strong|NIST-PQC": {
   "observed": 0.4048,
@@ -49,10 +49,10 @@
   "crude_ratio": 1.995,
   "standardised_ratio": 4.857,
   "ci95": [
-   1.837,
-   12.586
+   1.894,
+   12.829
   ],
-  "undefined_draws": 651
+  "undefined_draws": 662
  },
  "strong|NIST-ADDSIG": {
   "observed": 0.4048,
@@ -60,10 +60,10 @@
   "crude_ratio": 1.185,
   "standardised_ratio": 1.365,
   "ci95": [
-   0.546,
-   5.08
+   0.583,
+   5.317
   ],
-  "undefined_draws": 270
+  "undefined_draws": 255
  },
  "practical breaks only|NIST-PQC": {
   "observed": 0.2381,
@@ -71,10 +71,10 @@
   "crude_ratio": 1.643,
   "standardised_ratio": 5.294,
   "ci95": [
-   1.273,
-   26.193
+   1.356,
+   27.503
   ],
-  "undefined_draws": 678
+  "undefined_draws": 680
  },
  "practical breaks only|NIST-ADDSIG": {
   "observed": 0.2381,
@@ -82,10 +82,10 @@
   "crude_ratio": 1.22,
   "standardised_ratio": 1.329,
   "ci95": [
-   0.32,
-   19.469
+   0.369,
+   19.319
   ],
-  "undefined_draws": 274
+  "undefined_draws": 267
  },
  "novelty only|all severe|NIST-PQC": {
   "observed": 0.6429,
@@ -93,8 +93,8 @@
   "crude_ratio": 2.957,
   "standardised_ratio": 3.087,
   "ci95": [
-   1.715,
-   5.737
+   1.797,
+   5.81
   ],
   "undefined_draws": 0
  },
@@ -104,8 +104,8 @@
   "crude_ratio": 1.757,
   "standardised_ratio": 2.448,
   "ci95": [
-   1.333,
-   4.805
+   1.378,
+   4.889
   ],
   "undefined_draws": 0
  },
@@ -115,8 +115,8 @@
   "crude_ratio": 1.995,
   "standardised_ratio": 2.095,
   "ci95": [
-   0.896,
-   4.19
+   0.965,
+   4.24
   ],
   "undefined_draws": 0
  },
@@ -126,8 +126,8 @@
   "crude_ratio": 1.185,
   "standardised_ratio": 1.78,
   "ci95": [
-   0.745,
-   3.834
+   0.806,
+   3.778
   ],
   "undefined_draws": 0
  },
@@ -137,10 +137,10 @@
   "crude_ratio": 1.643,
   "standardised_ratio": 1.765,
   "ci95": [
-   0.516,
-   4.815
+   0.545,
+   4.722
   ],
-  "undefined_draws": 2
+  "undefined_draws": 4
  },
  "novelty only|practical breaks only|NIST-ADDSIG": {
   "observed": 0.2381,
@@ -148,10 +148,10 @@
   "crude_ratio": 1.22,
   "standardised_ratio": 1.599,
   "ci95": [
-   0.43,
-   5.671
+   0.47,
+   5.611
   ],
-  "undefined_draws": 4
+  "undefined_draws": 8
  },
  "blind strata": {
   "full statement, earlier assumption": {
@@ -163,7 +163,7 @@
   "full statement, own assumption": {
    "NIST-PQC": "4/14",
    "NIST-ADDSIG": "3/11",
-   "KpqC": "0/5",
+   "KpqC": "1/5",
    "NGCC": "20/31"
   },
   "no full statement": {
@@ -179,8 +179,8 @@
   "crude_ratio": 3.129,
   "standardised_ratio": 3.32,
   "ci95": [
-   1.644,
-   7.952
+   1.661,
+   7.871
   ],
   "undefined_draws": 0
  },
@@ -190,8 +190,8 @@
   "crude_ratio": 1.757,
   "standardised_ratio": 2.451,
   "ci95": [
-   1.235,
-   5.382
+   1.239,
+   5.792
   ],
   "undefined_draws": 0
  },
@@ -201,8 +201,8 @@
   "crude_ratio": 2.111,
   "standardised_ratio": 2.259,
   "ci95": [
-   0.926,
-   5.781
+   0.961,
+   5.979
   ],
   "undefined_draws": 0
  },
@@ -212,10 +212,10 @@
   "crude_ratio": 1.185,
   "standardised_ratio": 1.769,
   "ci95": [
-   0.71,
-   4.503
+   0.744,
+   4.481
   ],
-  "undefined_draws": 0
+  "undefined_draws": 1
  },
  "blind statement|practical breaks only|NIST-PQC": {
   "observed": 0.2381,
@@ -223,10 +223,10 @@
   "crude_ratio": 1.738,
   "standardised_ratio": 1.703,
   "ci95": [
-   0.463,
-   6.021
+   0.498,
+   6.053
   ],
-  "undefined_draws": 1
+  "undefined_draws": 2
  },
  "blind statement|practical breaks only|NIST-ADDSIG": {
   "observed": 0.2381,
@@ -234,9 +234,9 @@
   "crude_ratio": 1.22,
   "standardised_ratio": 2.208,
   "ci95": [
-   0.526,
-   12.833
+   0.58,
+   11.378
   ],
-  "undefined_draws": 5
+  "undefined_draws": 3
  }
 }

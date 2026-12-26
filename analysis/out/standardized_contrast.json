@@ -33,7 +33,7 @@
      "yes": 10
     },
     "lattice-structured": {
-     "no": 7,
+     "no": 8,
      "yes": 1
     }
    },
@@ -41,68 +41,68 @@
    "source_clusters": 82,
    "families": {
     "code": {
-     "unstandardised_km": 0.240533,
-     "unstandardised_aj": 0.241935,
-     "standardised_km": 0.324759,
+     "unstandardised_km": 0.208211,
+     "unstandardised_aj": 0.209677,
+     "standardised_km": 0.297199,
      "km_attacker_cluster": {
       "ci95": [
-       0.103841,
-       0.537947
+       0.076817,
+       0.509348
       ],
       "bonferroni": [
-       0.02444,
-       0.600839
+       -0.003758,
+       0.573347
       ],
-      "undefined_draws": 32
+      "undefined_draws": 30
      },
      "km_source_cluster": {
       "ci95": [
-       0.102185,
-       0.532807
+       0.075591,
+       0.505971
       ],
       "bonferroni": [
-       0.010908,
-       0.606224
+       -0.013266,
+       0.570862
       ],
-      "undefined_draws": 13
+      "undefined_draws": 19
      },
-     "standardised_aj": 0.326285,
+     "standardised_aj": 0.298815,
      "aj_attacker_cluster": {
       "ci95": [
-       0.105393,
-       0.538854
+       0.078758,
+       0.50988
       ],
       "bonferroni": [
-       0.027607,
-       0.602564
+       -0.000879,
+       0.573347
       ],
-      "undefined_draws": 32
+      "undefined_draws": 30
      },
      "aj_source_cluster": {
       "ci95": [
-       0.104651,
-       0.534323
+       0.07818,
+       0.506444
       ],
       "bonferroni": [
-       0.01496,
-       0.606224
+       -0.010884,
+       0.571884
       ],
-      "undefined_draws": 13
+      "undefined_draws": 19
      },
-     "novel_stratum_share_km": 0.8038,
+     "novel_stratum_share_km": 0.8783,
      "target_all_established_km": {
-      "contrast": 0.092778,
+      "contrast": 0.052647,
       "attacker_cluster": {
        "ci95": [
-        -0.184784,
-        0.367371
+        -0.233396,
+        0.335424
        ],
        "undefined_draws": 0
       },
       "source_cluster": {
        "ci95": [
-        -0.183431,
-        0.368592
+        -0.242946,
+        0.335673
        ],
        "undefined_draws": 0
       }
@@ -126,74 +126,74 @@
      },
      "leave_one_process_out_km": {
       "KpqC": 0.335436,
-      "NIST-ADDSIG": 0.407044,
-      "NIST-PQC": 0.208835
+      "NIST-ADDSIG": 0.377076,
+      "NIST-PQC": 0.140161
      },
-     "positive_under_all_four_bonferroni": true
+     "positive_under_all_four_bonferroni": false
     },
     "multivariate": {
-     "unstandardised_km": 0.331442,
-     "unstandardised_aj": 0.332845,
-     "standardised_km": 0.235258,
+     "unstandardised_km": 0.29912,
+     "unstandardised_aj": 0.300587,
+     "standardised_km": 0.207699,
      "km_attacker_cluster": {
       "ci95": [
-       -0.114944,
-       0.565546
+       -0.147606,
+       0.542052
       ],
       "bonferroni": [
-       -0.231121,
-       0.673994
+       -0.243236,
+       0.650449
       ],
       "undefined_draws": 21
      },
      "km_source_cluster": {
       "ci95": [
-       -0.073506,
-       0.552159
+       -0.097993,
+       0.528175
       ],
       "bonferroni": [
-       -0.166426,
-       0.663725
+       -0.211462,
+       0.664569
       ],
-      "undefined_draws": 4
+      "undefined_draws": 3
      },
-     "standardised_aj": 0.236784,
+     "standardised_aj": 0.209314,
      "aj_attacker_cluster": {
       "ci95": [
-       -0.112719,
-       0.56605
+       -0.146068,
+       0.544062
       ],
       "bonferroni": [
-       -0.231121,
-       0.675284
+       -0.241194,
+       0.650625
       ],
       "undefined_draws": 21
      },
      "aj_source_cluster": {
       "ci95": [
-       -0.069248,
-       0.552599
+       -0.096106,
+       0.529157
       ],
       "bonferroni": [
-       -0.161219,
-       0.664739
+       -0.208207,
+       0.665188
       ],
-      "undefined_draws": 4
+      "undefined_draws": 3
      },
-     "novel_stratum_share_km": 0.7292,
+     "novel_stratum_share_km": 0.8259,
      "target_all_established_km": {
-      "contrast": 0.092778,
+      "contrast": 0.052647,
       "attacker_cluster": {
        "ci95": [
-        -0.369731,
-        0.521548
+        -0.409404,
+        0.5
        ],
-       "undefined_draws": 1
+       "undefined_draws": 0
       },
       "source_cluster": {
        "ci95": [
-        -0.304369,
-        0.488901
+        -0.358634,
+        0.494837
        ],
        "undefined_draws": 1
       }
@@ -217,8 +217,8 @@
      },
      "leave_one_process_out_km": {
       "KpqC": 0.290556,
-      "NIST-ADDSIG": 0.309052,
-      "NIST-PQC": 0.104418
+      "NIST-ADDSIG": 0.279084,
+      "NIST-PQC": 0.035743
      },
      "positive_under_all_four_bonferroni": false
     }
@@ -255,7 +255,7 @@
      "yes": 9
     },
     "lattice-structured": {
-     "no": 3,
+     "no": 4,
      "yes": 1
     }
    },
@@ -263,68 +263,68 @@
    "source_clusters": 82,
    "families": {
     "code": {
-     "unstandardised_km": 0.337634,
-     "unstandardised_aj": 0.337634,
-     "standardised_km": 0.383956,
+     "unstandardised_km": 0.305376,
+     "unstandardised_aj": 0.305376,
+     "standardised_km": 0.356486,
      "km_attacker_cluster": {
       "ci95": [
-       0.142577,
-       0.586587
+       0.11054,
+       0.57071
       ],
       "bonferroni": [
-       0.050285,
-       0.650345
+       0.002979,
+       0.633212
       ],
-      "undefined_draws": 17
+      "undefined_draws": 13
      },
      "km_source_cluster": {
       "ci95": [
-       0.142619,
-       0.599025
+       0.111237,
+       0.576029
       ],
       "bonferroni": [
-       0.037969,
-       0.659511
+       0.011632,
+       0.637161
       ],
       "undefined_draws": 27
      },
-     "standardised_aj": 0.383956,
+     "standardised_aj": 0.356486,
      "aj_attacker_cluster": {
       "ci95": [
-       0.142577,
-       0.586587
+       0.11054,
+       0.57071
       ],
       "bonferroni": [
-       0.050285,
-       0.650345
+       0.002979,
+       0.633212
       ],
-      "undefined_draws": 17
+      "undefined_draws": 13
      },
      "aj_source_cluster": {
       "ci95": [
-       0.142619,
-       0.599025
+       0.111237,
+       0.576029
       ],
       "bonferroni": [
-       0.037969,
-       0.659511
+       0.011632,
+       0.637161
       ],
       "undefined_draws": 27
      },
-     "novel_stratum_share_km": 0.5439,
+     "novel_stratum_share_km": 0.5858,
      "target_all_established_km": {
-      "contrast": 0.255,
+      "contrast": 0.215,
       "attacker_cluster": {
        "ci95": [
-        0.004597,
-        0.511909
+        -0.042877,
+        0.461538
        ],
        "undefined_draws": 0
       },
       "source_cluster": {
        "ci95": [
-        0.007117,
-        0.489227
+        -0.042337,
+        0.454545
        ],
        "undefined_draws": 0
       }
@@ -348,74 +348,74 @@
      },
      "leave_one_process_out_km": {
       "KpqC": 0.364021,
-      "NIST-ADDSIG": 0.420063,
-      "NIST-PQC": 0.414859
+      "NIST-ADDSIG": 0.390204,
+      "NIST-PQC": 0.346185
      },
      "positive_under_all_four_bonferroni": true
     },
     "multivariate": {
-     "unstandardised_km": 0.370968,
-     "unstandardised_aj": 0.370968,
-     "standardised_km": 0.238445,
+     "unstandardised_km": 0.33871,
+     "unstandardised_aj": 0.33871,
+     "standardised_km": 0.210975,
      "km_attacker_cluster": {
       "ci95": [
-       -0.041623,
-       0.526423
+       -0.074754,
+       0.518359
       ],
       "bonferroni": [
-       -0.133699,
-       0.669321
+       -0.165489,
+       0.621426
       ],
-      "undefined_draws": 10
+      "undefined_draws": 8
      },
      "km_source_cluster": {
       "ci95": [
-       -0.019317,
-       0.520206
+       -0.056639,
+       0.494134
       ],
       "bonferroni": [
-       -0.11096,
-       0.628036
+       -0.145286,
+       0.604015
       ],
-      "undefined_draws": 15
+      "undefined_draws": 16
      },
-     "standardised_aj": 0.238445,
+     "standardised_aj": 0.210975,
      "aj_attacker_cluster": {
       "ci95": [
-       -0.041623,
-       0.526423
+       -0.074754,
+       0.518359
       ],
       "bonferroni": [
-       -0.133699,
-       0.669321
+       -0.165489,
+       0.621426
       ],
-      "undefined_draws": 10
+      "undefined_draws": 8
      },
      "aj_source_cluster": {
       "ci95": [
-       -0.019317,
-       0.520206
+       -0.056639,
+       0.494134
       ],
       "bonferroni": [
-       -0.11096,
-       0.628036
+       -0.145286,
+       0.604015
       ],
-      "undefined_draws": 15
+      "undefined_draws": 16
      },
-     "novel_stratum_share_km": 0.6256,
+     "novel_stratum_share_km": 0.707,
      "target_all_established_km": {
-      "contrast": 0.13,
+      "contrast": 0.09,
       "attacker_cluster": {
        "ci95": [
-        -0.166667,
-        0.534517
+        -0.225806,
+        0.480019
        ],
        "undefined_draws": 0
       },
       "source_cluster": {
        "ci95": [
-        -0.185759,
-        0.500081
+        -0.218777,
+        0.454595
        ],
        "undefined_draws": 0
       }
@@ -439,8 +439,8 @@
      },
      "leave_one_process_out_km": {
       "KpqC": 0.26141,
-      "NIST-ADDSIG": 0.285926,
-      "NIST-PQC": 0.275636
+      "NIST-ADDSIG": 0.256068,
+      "NIST-PQC": 0.206961
      },
      "positive_under_all_four_bonferroni": false
     }

@@ -31,9 +31,9 @@
    73
   ],
   "rr_addsig": 1.85,
-  "rr_addsig_cluster": "[1.03, 3.35]",
+  "rr_addsig_cluster": "[1.04, 3.38]",
   "rr_nist": 3.3,
-  "rr_nist_cluster": "[1.78, 6.36]"
+  "rr_nist_cluster": "[1.86, 6.39]"
  },
  "harmonised|78": {
   "ngcc": [
@@ -67,9 +67,9 @@
    73
   ],
   "rr_addsig": 1.53,
-  "rr_addsig_cluster": "[0.78, 2.79]",
+  "rr_addsig_cluster": "[0.80, 2.76]",
   "rr_nist": 2.72,
-  "rr_nist_cluster": "[1.36, 5.55]"
+  "rr_nist_cluster": "[1.38, 5.38]"
  },
  "strong|78": {
   "ngcc": [

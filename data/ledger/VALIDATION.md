@@ -1,6 +1,6 @@
 # Ledger validation (2026-12-27)
 
-schemes: 250  attacks: 1298
+schemes: 250  attacks: 1299
 
 ## by competition
 competition  type
@@ -30,7 +30,7 @@ discoverer         human  llm-assisted
 event_class                           
 break-practical       78            28
 break-theoretical     71            49
-category-drop         81            33
+category-drop         82            33
 claim-refuted         19             2
 estimate-drop         65             6
 implementation       162           342

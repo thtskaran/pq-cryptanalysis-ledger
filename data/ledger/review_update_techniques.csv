@@ -1,0 +1,2 @@
+match,scheme_id,event_date,event_class,technique,technique_family_agnostic,attacker_group,confidence,note
+'Analysis of GCKSign': the submission estimated key recovery,kpqc-gcksign,2022-12-26,category-drop,lattice-reduction,yes,KimM2022,high,"coded in v2.2 style for a row added after the adversarial reviews of v2.7 (single pass, no second coder)"

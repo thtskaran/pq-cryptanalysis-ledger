@@ -1,13 +1,13 @@
 # Level of the AI-era excess (pre-registration 01)
 
-Candidates: 215 (NGCC 84, earlier 131); with a first severe event within 78 days: 86. Severe rows in the window without a technique code: 0.
+Candidates: 215 (NGCC 84, earlier 131); with a first severe event within 78 days: 87. Severe rows in the window without a technique code: 0.
 
 ## Primary: design-level share of first severe events within 78 days, NGCC minus earlier processes
 
 | coding | NGCC design / events | earlier design / events | difference | 95% interval | 99% interval | bootstrap p | dropped |
 |---|---|---|---:|---|---|---:|---:|
-| C1 | 36/54 | 16/32 | +0.167 | [-0.116, 0.427] | [-0.205, 0.509] | 0.2460 | 0.000 |
-| S | 34/54 | 10/32 | +0.317 | [0.033, 0.562] | [-0.052, 0.629] | 0.0309 | 0.000 |
+| C1 | 36/54 | 16/33 | +0.182 | [-0.094, 0.440] | [-0.180, 0.512] | 0.2020 | 0.000 |
+| S | 34/54 | 10/33 | +0.327 | [0.047, 0.569] | [-0.051, 0.640] | 0.0245 | 0.000 |
 
 **Pre-registered verdict: INCONCLUSIVE** (yes needs the 99% interval above 0 under both codings).
 
@@ -16,7 +16,7 @@ By process (first events within 78 days, design / all):
 | process | C1 | S |
 |---|---|---|
 | NIST-PQC | 8/15 | 3/15 |
-| KpqC | 1/2 | 1/2 |
+| KpqC | 1/3 | 1/3 |
 | NIST-ADDSIG | 7/15 | 6/15 |
 | NGCC | 36/54 | 34/54 |
 
@@ -57,8 +57,8 @@ By process (first events within 78 days, design / all):
 
 | coding | NGCC design / events | earlier design / events | difference | 95% interval | 99% interval |
 |---|---|---|---:|---|---|
-| C1 | 31/48 | 16/32 | +0.146 | [-0.181, 0.424] | [-0.286, 0.507] |
-| S | 29/48 | 10/32 | +0.292 | [-0.048, 0.558] | [-0.142, 0.640] |
+| C1 | 31/48 | 16/33 | +0.161 | [-0.165, 0.440] | [-0.256, 0.520] |
+| S | 29/48 | 10/33 | +0.301 | [-0.033, 0.566] | [-0.139, 0.642] |
 
 | coding | level | reference | NGCC | reference | risk ratio | Katz 95% | attacker-cluster 95% |
 |---|---|---|---|---|---:|---|---|
@@ -87,7 +87,7 @@ By process (first events within 78 days, design / all):
 | structural-key-recovery       |      2 |         2 | design     | assumption |
 | subfield-subring-structure    |      2 |         0 | assumption | assumption |
 | dual-attack                   |      1 |         0 | assumption | assumption |
-| lattice-reduction             |      1 |         4 | assumption | assumption |
+| lattice-reduction             |      1 |         5 | assumption | assumption |
 | statistical-distinguisher     |      1 |         2 | assumption | assumption |
 | trivial-trapdoor              |      1 |         5 | design     | assumption |
 | uov-oil-space                 |      1 |         0 | assumption | assumption |

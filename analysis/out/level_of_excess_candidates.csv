@@ -51,7 +51,7 @@ kpqc-smaug-t,KpqC,,,,,,,,,,,,False,scheme:kpqc-smaug-t,earlier
 kpqc-aimer,KpqC,,,,,,,,,,,,False,scheme:kpqc-aimer,earlier
 kpqc-enhanced-pqsigrm,KpqC,,,,,,,,,,,,False,scheme:kpqc-enhanced-pqsigrm,earlier
 kpqc-fibs,KpqC,,,,,,,,,,,,False,scheme:kpqc-fibs,earlier
-kpqc-gcksign,KpqC,,,,,,,,,,,,False,scheme:kpqc-gcksign,earlier
+kpqc-gcksign,KpqC,KimM2022,lattice-reduction,assumption,True,False,assumption,True,False,assumption,True,False,True,KimM2022,earlier
 kpqc-haetae,KpqC,,,,,,,,,,,,False,scheme:kpqc-haetae,earlier
 kpqc-mq-sign,KpqC,,,,,,,,,,,,False,scheme:kpqc-mq-sign,earlier
 kpqc-ncc-sign,KpqC,,,,,,,,,,,,False,scheme:kpqc-ncc-sign,earlier

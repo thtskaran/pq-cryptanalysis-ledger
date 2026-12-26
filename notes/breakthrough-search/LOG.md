@@ -418,6 +418,17 @@ proof predicts, split by the level of the break.
 - Two independent passes started, four coders each (NIST 2017; additional signatures with KpqC; NGCC in two
   halves).
 
+- 2026-12-27 02:25: all eight coder files in and committed before agreement was computed. Agreement, known against
+  not, at candidate level: 128 of 132 (0.97), kappa 0.93; four codes at row level: 140 of 145, kappa 0.95. Four
+  candidates (CS, DARTS, HK17, Picnic) sent to a fresh third reader. The outcome has not been computed.
+- **Added before the outcome is computed, as a stricter bar.** The two coders are instances of the same model
+  with the same brief, and their lists of hesitations read alike, so their agreement may measure consistency of
+  one reader more than reliability of the coding. A third coder running on a different model (Opus) codes a
+  seeded random sample of 40 candidates (`sample_c_units.csv`, seed 20270110) under the same codebook, without
+  seeing any other coding. Fixed now: if Cohen's kappa between that coder and the adjudicated coding, known
+  against not, is below 0.6 on the sample, the result is logged as not established whatever the primary test
+  says; the share of known in the sample under that coder's own codes is reported beside the main figure.
+
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the
 test could not come out as a result. Recorded so they are not tried again.

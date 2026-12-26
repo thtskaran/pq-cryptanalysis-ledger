@@ -406,6 +406,18 @@ proof predicts, split by the level of the break.
   wrong helper name (`run` for `step`). Fixed before the run above (`run_all10.log`, EXIT 0, on the state before
   attempt 8).
 
+### Attempt 9: were most first severe results obtained with techniques already published at release? (coding in progress)
+- Started 2026-12-27 after the stop check asked for the search to continue. The question is one the paper does not
+  ask and I have not computed: whether a candidate's first severe result needed anything that was not already in
+  the literature when the candidate was released. A clear majority would mean most early breaks were preventable
+  by a check against what was known, which bears on how submissions are vetted.
+- Pre-registration `PREREG_09_known_technique.md`, codebook, unit list (132 candidates, 145 first-day severe rows,
+  from `analysis/known_technique_units.py`) and analysis script `analysis/known_technique.py`: commit 449f977,
+  before any coding. The script was dry-run on synthetic codes outside the repository (it runs; at a share of
+  0.60 the 99.44% interval is about 0.48 to 0.71, so a true share of about 0.64 or more is needed to pass).
+- Two independent passes started, four coders each (NIST 2017; additional signatures with KpqC; NGCC in two
+  halves).
+
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the
 test could not come out as a result. Recorded so they are not tried again.

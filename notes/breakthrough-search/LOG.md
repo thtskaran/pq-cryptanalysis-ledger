@@ -307,6 +307,18 @@ proof predicts, split by the level of the break.
   includes the one-wayness of the submission's own trapdoor). The paper's novelty-standardised results should be
   re-checked against it; logged as a robustness task, not an attempt.
 
+### Attempt 8: with competitions as the unit, is NGCC out of the human-era range? (coding in progress)
+- Started 2026-12-26 evening after Karan's instruction "go as further with it as possible". I had set this
+  question aside (see below) because the test is unlikely to pass; I run it after all because the three extra
+  baselines are worth having in the paper whatever the test says, and the pre-registration states the expected
+  failure so that it cannot be dressed up afterwards.
+- Pre-registration: `PREREG_08_competition_range.md`, commit fc416cc, with `data/ledger/competitions2/` (units
+  and codebook addendum). Analysis script `analysis/competition_range.py` committed (39ef4c9) before any coding
+  came back, dry-run only on synthetic codes outside the repository.
+- Two independent passes over AES 1998 (15), eSTREAM 2005 (34) and PHC 2014 (24) started, three coders each.
+- Also written, not yet run: `analysis/core_by_family.py`, an exploratory table (not an attempt) of core breaks
+  by design family.
+
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the
 test could not come out as a result. Recorded so they are not tried again.

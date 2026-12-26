@@ -233,6 +233,16 @@ proof predicts, split by the level of the break.
   runs end to end (it does; random codes give a hazard ratio near 1). No real coding was read. The script was
   added to `run_all.sh` after `outside_baseline.py`.
 
+- 2026-12-26 08:22: both passes complete, 215 of 215 specifications obtained by each (none unobtainable). Raw
+  coder files committed before any outcome model was run. Agreement on `theorem = full` against not: 209 of 215
+  (0.97), Cohen's kappa 0.92 (bar 0.60: met). Three codes: 208 of 215. Full by process: NIST 2017 49 and 50 of 73,
+  additional signatures 26 and 27 of 41, KpqC 12 and 12 of 17, NGCC 76 and 76 of 84. Six disagreements (Gui, NTRU
+  Prime, RVB, Preon, LoongKEM, Polar-KEM) sent to a fresh blind third reader; I do not adjudicate them myself
+  because I know what happened to these schemes. Assumption code among candidates both call full: 8 of 161
+  differ.
+  Seen at this point and declared: the dry run on synthetic codes printed real event totals (85 candidates with a
+  core event, 68 with a design-level one), which are properties of the outcome, not of the exposure.
+
 ### Reproduction of v2.5 and the independent number check (2026-12-26)
 - `bash analysis/run_all.sh` through capped.sh (log `run_all8.log`), with the attempt-6 steps: EXIT 0, every
   data and output file byte-identical to the committed v2.5 state.

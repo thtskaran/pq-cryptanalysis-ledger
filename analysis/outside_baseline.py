@@ -232,6 +232,40 @@ def main():
     und = D[D["first_severe_date"].isin(["unknown", ""])]
     md += [f"Candidates with a severe result whose date could not be fixed to the day (counted as no event within 78 days): {len(und)}"
            + (": " + ", ".join(und["candidate"]) if len(und) else "") + ".", ""]
+    # ---- added after the result was seen (v2.6): descriptions only, no test and no change to the verdict above
+    md += ["## Added after the result was seen: who set the first events, and the SHA-3 time origin", "",
+           "Nothing in this section was pre-registered; it describes the data behind the tables above.", ""]
+    gn = ngcc[ngcc.ew]["cl"].value_counts()
+    gp = pooled[pooled.ew]["cl"].value_counts()
+    res["attacker_groups"] = {"ngcc_events": int(gn.sum()), "ngcc_groups": int(len(gn)), "ngcc_top3": [int(x) for x in gn.head(3)],
+                              "pooled_events": int(gp.sum()), "pooled_groups": int(len(gp)), "pooled_top3": [int(x) for x in gp.head(3)]}
+    md += [f"Attacker groups, as the cluster bootstrap counts them: NGCC's {int(gn.sum())} first events within {W} days come from {len(gn)} groups, "
+           f"the three largest setting {', '.join(str(int(x)) for x in gn.head(3))} ({int(gn.head(3).sum())} together); the three earlier competitions' "
+           f"{int(gp.sum())} come from {len(gp)} groups, the three largest setting {', '.join(str(int(x)) for x in gp.head(3))}.", ""]
+    s = D[(D["competition"] == "SHA-3 2008") & D.ew].copy()
+    s["d"] = (pd.to_datetime(s["first_severe_date"], format="%Y-%m-%d", errors="coerce") - pd.to_datetime(s["t0"], format="%Y-%m-%d")).dt.days
+    n3 = int((D["competition"] == "SHA-3 2008").sum())
+    pre = int((s["d"] < 0).sum())
+    lead = (pd.Timestamp(s["t0"].iloc[0]) - pd.Timestamp("2008-10-31")).days
+    s3all = D[D["competition"] == "SHA-3 2008"].copy()
+    d_all = (pd.to_datetime(s3all["first_severe_date"], format="%Y-%m-%d", errors="coerce") - pd.Timestamp("2008-10-31")).dt.days
+    from_deadline = int((d_all <= W).sum())
+    post = len(s) - pre
+    nr = float(ngcc.ew.mean())
+    hr_ = float(ngcc_hash.ew.mean())
+    res["sha3_time_origin"] = {"events_78d": int(len(s)), "dated_before_t0": pre, "days_deadline_to_t0": int(lead),
+                               "within_78d_of_submission_deadline": from_deadline, "after_t0_only": post, "not_hit_at_t0": n3 - pre}
+    md += [f"SHA-3 time origin. The pre-registered origin is NIST's posting of the accepted candidates ({s['t0'].iloc[0]}), {lead} days after the "
+           f"submission deadline of 2008-10-31, and many submitters published their designs themselves in between. **{pre} of SHA-3's {len(s)} "
+           f"results within {W} days are dated before the origin** and count as day 0 under the codebook's rule. No CAESAR or lightweight result "
+           "is dated before its origin.", "",
+           "| reading of SHA-3 | hit | of | risk | NGCC KEM and signature / SHA-3 | NGCC hash track / SHA-3 |", "|---|---:|---:|---:|---:|---:|",
+           f"| pre-registered: within {W} days of NIST's posting, earlier results at day 0 | {len(s)} | {n3} | {len(s) / n3:.2f} | {nr / (len(s) / n3):.2f} | {hr_ / (len(s) / n3):.2f} |",
+           f"| clock started at the submission deadline for every candidate | {from_deadline} | {n3} | {from_deadline / n3:.2f} | {nr / (from_deadline / n3):.2f} | {hr_ / (from_deadline / n3):.2f} |",
+           f"| results after NIST's posting only, all candidates | {post} | {n3} | {post / n3:.2f} | {nr / (post / n3):.2f} | {hr_ / (post / n3):.2f} |",
+           f"| results after NIST's posting only, candidates not already hit | {post} | {n3 - pre} | {post / (n3 - pre):.2f} | {nr / (post / (n3 - pre)):.2f} | {hr_ / (post / (n3 - pre)):.2f} |",
+           "", "The second row gives every candidate at most 78 days of public exposure (less for those not published before NIST's posting), so it "
+           "cannot overstate SHA-3's rate; the last two rows discard the results of the first 40 days and so understate it.", ""]
     with open(os.path.join(OUT, "outside_baseline.md"), "w") as f:
         f.write("\n".join(md) + "\n")
     with open(os.path.join(OUT, "outside_baseline.json"), "w") as f:

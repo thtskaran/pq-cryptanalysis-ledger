@@ -22,8 +22,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from second_strike import load, cluster_of, OUT, LED  # noqa: E402
 
 warnings.filterwarnings("ignore")
-DIR = os.path.join(LED, "proof_statement")
-BOOT, SEED = 2000, 20270107
+DIR = os.environ.get("PROOF_STATEMENT_DIR") or os.path.join(LED, "proof_statement")
+OUT = os.environ.get("PROOF_STATEMENT_OUT") or OUT  # both overridable only for the mechanical dry run on synthetic codes
+BOOT, SEED = int(os.environ.get("PROOF_STATEMENT_BOOT") or 2000), 20270107
 LEVEL = 1 - 0.05 / 7
 GROUPS = ["lattice-structured", "lattice-unstructured", "code", "multivariate", "symmetric", "isogeny", "hash"]
 

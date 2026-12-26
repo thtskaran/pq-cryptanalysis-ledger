@@ -62,3 +62,20 @@ CAESAR 2014: 23/57 = 0.40; NIST PQC 2017: 26/73 = 0.36. SHA-3's first round ende
 
 Candidates with a severe result whose date could not be fixed to the day (counted as no event within 78 days): 0.
 
+## Added after the result was seen: who set the first events, and the SHA-3 time origin
+
+Nothing in this section was pre-registered; it describes the data behind the tables above.
+
+Attacker groups, as the cluster bootstrap counts them: NGCC's 54 first events within 78 days come from 17 groups, the three largest setting 12, 12, 11 (35 together); the three earlier competitions' 49 come from 34 groups, the three largest setting 4, 3, 2.
+
+SHA-3 time origin. The pre-registered origin is NIST's posting of the accepted candidates (2008-12-10), 40 days after the submission deadline of 2008-10-31, and many submitters published their designs themselves in between. **10 of SHA-3's 20 results within 78 days are dated before the origin** and count as day 0 under the codebook's rule. No CAESAR or lightweight result is dated before its origin.
+
+| reading of SHA-3 | hit | of | risk | NGCC KEM and signature / SHA-3 | NGCC hash track / SHA-3 |
+|---|---:|---:|---:|---:|---:|
+| pre-registered: within 78 days of NIST's posting, earlier results at day 0 | 20 | 51 | 0.39 | 1.64 | 0.95 |
+| clock started at the submission deadline for every candidate | 19 | 51 | 0.37 | 1.73 | 1.00 |
+| results after NIST's posting only, all candidates | 10 | 51 | 0.20 | 3.28 | 1.89 |
+| results after NIST's posting only, candidates not already hit | 10 | 41 | 0.24 | 2.64 | 1.52 |
+
+The second row gives every candidate at most 78 days of public exposure (less for those not published before NIST's posting), so it cannot overstate SHA-3's rate; the last two rows discard the results of the first 40 days and so understate it.
+

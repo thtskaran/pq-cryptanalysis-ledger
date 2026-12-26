@@ -282,5 +282,29 @@
    0.3041552112676052,
    7.013220217282732
   ]
+ },
+ "attacker_groups": {
+  "ngcc_events": 54,
+  "ngcc_groups": 17,
+  "ngcc_top3": [
+   12,
+   12,
+   11
+  ],
+  "pooled_events": 49,
+  "pooled_groups": 34,
+  "pooled_top3": [
+   4,
+   3,
+   2
+  ]
+ },
+ "sha3_time_origin": {
+  "events_78d": 20,
+  "dated_before_t0": 10,
+  "days_deadline_to_t0": 40,
+  "within_78d_of_submission_deadline": 19,
+  "after_t0_only": 10,
+  "not_hit_at_t0": 41
  }
 }

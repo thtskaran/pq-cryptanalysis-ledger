@@ -226,6 +226,32 @@ proof predicts, split by the level of the break.
   `analysis/stated_reduction.py` committed (13f4507) before any coding came back.
 - Two blind passes over all 215 specifications started 2026-12-26, five coders each.
 
+- 2026-12-26 07:50: all ten coders stopped at the five-hour usage limit before writing anything; resumed after the
+  reset (pass A first, pass B a few minutes later), same briefs.
+- Before any coder file was opened: `stated_reduction.py` got three environment overrides (input directory, output
+  directory, replicate count) and was dry-run on random synthetic codes in the scratch directory to check that it
+  runs end to end (it does; random codes give a hazard ratio near 1). No real coding was read. The script was
+  added to `run_all.sh` after `outside_baseline.py`.
+
+### Reproduction of v2.5 and the independent number check (2026-12-26)
+- `bash analysis/run_all.sh` through capped.sh (log `run_all8.log`), with the attempt-6 steps: EXIT 0, every
+  data and output file byte-identical to the committed v2.5 state.
+- An independent read-only check of every number in the text changed since v2.3 (258 numbers): 250 match, 3
+  mismatches, 2 rounding, 3 untraceable; plus 7 unsupported claims, 5 inconsistencies and 5 stale version
+  references. All fixed in the text for v2.6. The two that matter:
+  1. **SHA-3 time origin.** 10 of SHA-3's 20 results within 78 days are dated in the 40 days between the
+     submission deadline and NIST's posting (the pre-registered origin) and count as day 0 under the codebook's
+     rule. The paper did not say so. Added, labelled as after the result, to `outside_baseline.py`: clock from the
+     submission deadline 19/51 (0.37; NGCC/SHA-3 1.73, hash track 1.00); results after the posting only 10/51
+     (0.20) or 10/41 (0.24). The pre-registered verdict of attempt 6 (inconclusive) is unchanged; the paper and
+     article now state the choice.
+  2. **Lightweight forgery count.** "NIST's report lists 13 forgeries, agreeing with ours" was a coincidence of
+     totals: only 7 candidates are in both lists. Sentence rewritten.
+  Smaller: "none passed its test" (attempt 5 did pass its test; now "none is established"), "the slow case" (NIST
+  2017 is second-lowest; KpqC is lower), "between 1.6 and 3" (table has 3.1 and KpqC 5.5), "44 cases" (42 + 2),
+  33 against 35 first events by three groups (two assignments of jointly credited events; both now stated),
+  Potvin's unit (67 primitive-and-parameter-set units, clocked from first standardisation; re-read at Zenodo).
+
 ### Reproduction of v2.4 (2026-12-26, about 04:20 IST)
 `bash analysis/run_all.sh`, run through `capped.sh -m 6G`, 37 steps including the five search analyses and the
 proof re-coding check: exit 0. Every data file and output is byte-identical to the commit; the only change is the

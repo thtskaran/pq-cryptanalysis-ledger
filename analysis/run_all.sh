@@ -38,5 +38,6 @@ step $PY analysis/proof_recode_check.py           # blind re-coding of the proof
 step $PY analysis/top_set.py                      # attempt 4: fate of the largest parameter set
 step $PY analysis/competitions_final.py           # attempt 6: merge the two coding passes of three earlier competitions
 step $PY analysis/outside_baseline.py             # attempt 6: NGCC against SHA-3 2008, CAESAR 2014 and NIST lightweight 2019
+run .venv/bin/python analysis/stated_reduction.py
 step $PY analysis/figures.py
 echo "done; build the PDF with: python3 paper/build_pdf.py"

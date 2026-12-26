@@ -39,5 +39,7 @@ step $PY analysis/top_set.py                      # attempt 4: fate of the large
 step $PY analysis/competitions_final.py           # attempt 6: merge the two coding passes of three earlier competitions
 step $PY analysis/outside_baseline.py             # attempt 6: NGCC against SHA-3 2008, CAESAR 2014 and NIST lightweight 2019
 step $PY analysis/stated_reduction.py             # attempt 7: stated full-scheme reduction against core breaks (2,000 bootstrap fits, about 15 min)
+step $PY analysis/competition_range.py          # attempt 8: NGCC against nine human-era competitions, competition as the unit
+step $PY analysis/core_by_family.py             # exploratory (v2.6): core breaks by design family (1,000 bootstrap fits)
 step $PY analysis/figures.py
 echo "done; build the PDF with: python3 paper/build_pdf.py"

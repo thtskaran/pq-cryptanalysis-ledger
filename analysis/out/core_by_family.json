@@ -3,128 +3,403 @@
   "lattice-structured": {
    "n": 68,
    "core": 10,
+   "only_margin": 3,
+   "core_not_margin": 7,
+   "core_run": 1,
    "design": 24,
    "any": 31
   },
   "lattice-unstructured": {
    "n": 19,
    "core": 5,
+   "only_margin": 0,
+   "core_not_margin": 5,
+   "core_run": 3,
    "design": 6,
    "any": 9
   },
   "code": {
    "n": 53,
    "core": 31,
+   "only_margin": 8,
+   "core_not_margin": 23,
+   "core_run": 7,
    "design": 14,
    "any": 40
   },
   "multivariate": {
    "n": 28,
    "core": 21,
+   "only_margin": 0,
+   "core_not_margin": 21,
+   "core_run": 11,
    "design": 8,
    "any": 24
   },
   "isogeny": {
    "n": 8,
    "core": 2,
+   "only_margin": 0,
+   "core_not_margin": 2,
+   "core_run": 2,
    "design": 4,
    "any": 5
   },
   "symmetric": {
    "n": 17,
    "core": 4,
+   "only_margin": 2,
+   "core_not_margin": 2,
+   "core_run": 0,
    "design": 5,
    "any": 9
   },
   "hash": {
    "n": 8,
    "core": 2,
+   "only_margin": 0,
+   "core_not_margin": 2,
+   "core_run": 0,
    "design": 3,
    "any": 4
   },
   "other": {
    "n": 14,
    "core": 10,
+   "only_margin": 1,
+   "core_not_margin": 9,
+   "core_run": 9,
    "design": 4,
    "any": 10
   }
  },
- "first core break": {
+ "only_margin": {
+  "lattice-structured": [
+   "ngcc-compass-kem",
+   "ngcc-rudraksh2",
+   "ngcc-zen"
+  ],
+  "code": [
+   "ngcc-sydo",
+   "ngcc-bike-mlthre",
+   "ngcc-bra",
+   "ngcc-hare",
+   "ngcc-qube",
+   "ngcc-triq-kem",
+   "nist1-bike",
+   "nist1-hqc"
+  ],
+  "symmetric": [
+   "addsig-sdith",
+   "kpqc-aimer"
+  ],
+  "other": [
+   "ngcc-trine"
+  ]
+ },
+ "core": {
+  "code": {
+   "hr": 5.151747138433309,
+   "ci95": [
+    2.5068811287500297,
+    10.58705906473886
+   ],
+   "events": "31/53",
+   "boot95": [
+    2.790031659141188,
+    14.843002826815942
+   ],
+   "replicates": 946
+  },
+  "multivariate": {
+   "hr": 13.559219465188917,
+   "ci95": [
+    5.5215337365633514,
+    33.29734839573566
+   ],
+   "events": "21/28",
+   "boot95": [
+    5.429608838544519,
+    47.774558832849344
+   ],
+   "replicates": 946
+  },
+  "ref": "10/68"
+ },
+ "first core event (as above)": {
+  "code": {
+   "hr": 5.151747138433309,
+   "ci95": [
+    2.5068811287500297,
+    10.58705906473886
+   ],
+   "events": "31/53",
+   "boot95": [
+    2.790031659141188,
+    14.843002826815942
+   ],
+   "replicates": 946
+  },
+  "multivariate": {
+   "hr": 13.559219465188917,
+   "ci95": [
+    5.5215337365633514,
+    33.29734839573566
+   ],
+   "events": "21/28",
+   "boot95": [
+    5.429608838544519,
+    47.774558832849344
+   ],
+   "replicates": 946
+  },
+  "ref": "10/68"
+ },
+ "the same, ridge penalty 0.01": {
   "code": {
    "hr": 4.258478655800788,
-   "wald95": [
+   "ci95": [
     2.226987033434628,
     8.143127997446072
    ],
-   "boot95": [
-    2.497151295684333,
-    8.660905500851019
-   ],
-   "replicates": 1000
+   "events": "31/53"
   },
   "multivariate": {
    "hr": 10.210224589307902,
-   "wald95": [
+   "ci95": [
     4.529188472552713,
     23.0170784006592
    ],
-   "boot95": [
-    4.838999362111548,
-    25.36433192131432
-   ],
-   "replicates": 1000
-  }
+   "events": "21/28"
+  },
+  "ref": "10/68"
  },
- "first design-level severe finding": {
+ "the same, ridge penalty 0.05 (the penalty of Section 4.2)": {
   "code": {
-   "hr": 1.063800842556785,
-   "wald95": [
-    0.5528596578892873,
-    2.0469430468937353
+   "hr": 2.9142183467216474,
+   "ci95": [
+    1.7089747151995502,
+    4.969452442353658
    ],
-   "boot95": [
-    0.49743587179621523,
-    2.66709022833765
-   ],
-   "replicates": 1000
+   "events": "31/53"
   },
   "multivariate": {
-   "hr": 0.5640941711387738,
-   "wald95": [
-    0.24760720716428453,
-    1.2851089334472268
+   "hr": 5.664380273120219,
+   "ci95": [
+    2.893610249878846,
+    11.088294935317183
    ],
-   "boot95": [
-    0.18527714132733142,
-    1.5900841753321249
+   "events": "21/28"
+  },
+  "ref": "10/68"
+ },
+ "core events that are not margin findings": {
+  "code": {
+   "hr": 4.6974262539208445,
+   "ci95": [
+    2.0007693655337775,
+    11.028664168465
    ],
-   "replicates": 1000
-  }
+   "events": "23/53"
+  },
+  "multivariate": {
+   "hr": 15.182512454237129,
+   "ci95": [
+    5.597353427021345,
+    41.18172765548086
+   ],
+   "events": "21/28"
+  },
+  "ref": "7/68"
+ },
+ "core breaks that were run": {
+  "code": {
+   "hr": 9.704440449674934,
+   "ci95": [
+    1.1806503727843614,
+    79.76634456074302
+   ],
+   "events": "7/53"
+  },
+  "multivariate": {
+   "hr": 71.49151805036641,
+   "ci95": [
+    7.8531841490292305,
+    650.8235457305132
+   ],
+   "events": "11/28"
+  },
+  "ref": "1/68"
+ },
+ "core, technique coding C1": {
+  "code": {
+   "hr": 4.277384764223942,
+   "ci95": [
+    1.9632079587269344,
+    9.319451023965584
+   ],
+   "events": "23/53"
+  },
+  "multivariate": {
+   "hr": 11.543366009039865,
+   "ci95": [
+    4.099686596436685,
+    32.50231345353885
+   ],
+   "events": "14/28"
+  },
+  "ref": "9/68"
+ },
+ "core, adjusted for a novel assumption, an own assumption, a prior designer and no full statement": {
+  "code": {
+   "hr": 5.26350646608655,
+   "ci95": [
+    2.497454716451848,
+    11.093094155434743
+   ],
+   "events": "31/53"
+  },
+  "multivariate": {
+   "hr": 9.542926118859551,
+   "ci95": [
+    3.7386448466150792,
+    24.358408633669256
+   ],
+   "events": "21/28"
+  },
+  "ref": "10/68"
+ },
+ "core, three earlier processes, these three families only": {
+  "code": {
+   "hr": 5.517925537793598,
+   "ci95": [
+    2.0222939013219654,
+    15.05592348408476
+   ],
+   "events": "19/32"
+  },
+  "multivariate": {
+   "hr": 16.89263106849621,
+   "ci95": [
+    5.159711856349947,
+    55.305604723863745
+   ],
+   "events": "18/22"
+  },
+  "ref": "5/33"
+ },
+ "core, NGCC alone, these three families only": {
+  "code": {
+   "hr": 5.248957382064662,
+   "ci95": [
+    1.8326815638200038,
+    15.033464701474498
+   ],
+   "events": "12/21"
+  },
+  "multivariate": {
+   "hr": 13.725798183323349,
+   "ci95": [
+    1.9825998804023885,
+    95.02549537685098
+   ],
+   "events": "3/6"
+  },
+  "ref": "5/35"
+ },
+ "core not margin, NGCC alone, these three families only": {
+  "code": {
+   "hr": 5.112940363158662,
+   "ci95": [
+    1.0300750496089042,
+    25.378887846223062
+   ],
+   "events": "6/21"
+  },
+  "multivariate": {
+   "hr": 27.522253948167656,
+   "ci95": [
+    2.17328049494826,
+    348.5396680953804
+   ],
+   "events": "3/6"
+  },
+  "ref": "2/35"
+ },
+ "first design-level severe finding (coding S)": {
+  "code": {
+   "hr": 1.0740615809670866,
+   "ci95": [
+    0.5473878642109785,
+    2.107478727852989
+   ],
+   "events": "14/53"
+  },
+  "multivariate": {
+   "hr": 0.5346046458366118,
+   "ci95": [
+    0.2286568092340068,
+    1.24991741250793
+   ],
+   "events": "8/28"
+  },
+  "ref": "24/68"
+ },
+ "design-level, technique coding C1": {
+  "code": {
+   "hr": 1.6341683890650833,
+   "ci95": [
+    0.9021416903104317,
+    2.960185026922583
+   ],
+   "events": "22/53"
+  },
+  "multivariate": {
+   "hr": 1.0460697382278188,
+   "ci95": [
+    0.4876468713694074,
+    2.24396373991515
+   ],
+   "events": "12/28"
+  },
+  "ref": "24/68"
+ },
+ "design-level with margin findings counted as design-level": {
+  "code": {
+   "hr": 2.205421418102256,
+   "ci95": [
+    1.2601847643389261,
+    3.859659130203565
+   ],
+   "events": "27/53"
+  },
+  "multivariate": {
+   "hr": 0.8469435174623022,
+   "ci95": [
+    0.39627800094511173,
+    1.810126527489907
+   ],
+   "events": "11/28"
+  },
+  "ref": "26/68"
  },
  "first severe event of any kind": {
   "code": {
-   "hr": 2.3741786784067385,
-   "wald95": [
-    1.4802678064260457,
-    3.8079085233978422
+   "hr": 2.477088028422767,
+   "ci95": [
+    1.5256793202204069,
+    4.021792141528772
    ],
-   "boot95": [
-    1.500186217095865,
-    4.0779439882817945
-   ],
-   "replicates": 1000
+   "events": "40/53"
   },
   "multivariate": {
-   "hr": 2.7182128283905445,
-   "wald95": [
-    1.4849374921961502,
-    4.975752191090161
+   "hr": 2.8360766653278158,
+   "ci95": [
+    1.526626727564687,
+    5.268695160635543
    ],
-   "boot95": [
-    1.4567098296375118,
-    5.908697807883734
-   ],
-   "replicates": 1000
-  }
+   "events": "24/28"
+  },
+  "ref": "31/68"
  }
 }

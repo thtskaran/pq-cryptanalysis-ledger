@@ -341,6 +341,29 @@ proof predicts, split by the level of the break.
   candidates severely hit within 78 days), and the statement "NIST 2017 was a low baseline" has to be corrected
   to "NIST 2017 was a middling one" (fifth of nine).
 
+### Exploratory, not an attempt: severe results aimed at the hardness problem, by family (2026-12-27)
+- First seen in a cross-tabulation while checking attempt 7's review, so it cannot meet test 1 and is not
+  offered as a breakthrough. Because it is large, it was written up as a claim and given to a fresh reviewer
+  with the data and loaders only (`ADVERSARY_FAMILY_report.md`).
+- The reviewer's verdict, quoted: "**Verdict: WEAKENED.** The direction survives everything I tried; the wording
+  and the precision do not."
+  - Could not break: the ratios stay well above 1 for the first 78 and 365 days, with eliminated candidates kept
+    at risk, with one broken candidate per attacker, without the four largest attacker groups, with design
+    lineages collapsed, under stricter definitions of a real break; lattices are not less watched (events per
+    candidate-year 4.65 structured lattice, 4.28 code-based, 2.50 multivariate).
+  - Did establish: "had its mathematics broken" over-reads the core label (margin findings, among them BIKE, HQC
+    and, in its reading, Classic McEliece); the ledger is stricter about small shortfalls for non-lattice
+    candidates than for lattice ones (counting them alike: 2.3 and 5.2); the ridge penalty I had called small
+    moves the estimates (5.2 and 13.6 without it, 2.9 and 5.7 at 0.05); my subset figures had folded families
+    without events into the reference; "design-level findings strike all families alike" is not supported
+    (code-based 1.1 to 2.2 depending on the coding).
+- `analysis/core_by_family.py` was rewritten to carry those checks (no penalty as the main model; margin
+  findings by rule; subsets restricted to the three families; adjusted model; design-level under three
+  codings) and the paper's paragraph (Section 4.2) uses the reviewer's narrowed wording. What stands: results
+  aimed at the hardness problem or trapdoor were recorded for 10 of 68 structured-lattice, 31 of 53 code-based
+  and 21 of 28 multivariate candidates; ratios about 3 to 5 and 6 to 15; run core breaks 1 of 68, 7 of 53, 11
+  of 28.
+
 ### Reproduction of v2.6 (2026-12-26 22:25 to 2026-12-27 about 00:30)
 - `bash analysis/run_all.sh` through capped.sh, pinned to the two low-power cores with a guard that pauses only
   this job above 93 °C (log `run_all11.log`): **EXIT 0**, 42 steps, with `stated_reduction.py` (attempt 7),

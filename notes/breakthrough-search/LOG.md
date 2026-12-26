@@ -307,7 +307,7 @@ proof predicts, split by the level of the break.
   includes the one-wayness of the submission's own trapdoor). The paper's novelty-standardised results should be
   re-checked against it; logged as a robustness task, not an attempt.
 
-### Attempt 8: with competitions as the unit, is NGCC out of the human-era range? (coding in progress)
+### Attempt 8: with competitions as the unit, is NGCC out of the human-era range? INCONCLUSIVE (not a result), as expected
 - Started 2026-12-26 evening after Karan's instruction "go as further with it as possible". I had set this
   question aside (see below) because the test is unlikely to pass; I run it after all because the three extra
   baselines are worth having in the paper whatever the test says, and the pre-registration states the expected
@@ -318,6 +318,28 @@ proof predicts, split by the level of the break.
 - Two independent passes over AES 1998 (15), eSTREAM 2005 (34) and PHC 2014 (24) started, three coders each.
 - Also written, not yet run: `analysis/core_by_family.py`, an exploratory table (not an attempt) of core breaks
   by design family.
+
+- 2026-12-26 22:20: all six coder files in and committed before the outcome was computed. The passes agree on
+  "severe within 78 days" for all 73 candidates (kappa 1.00); they differ on the later record of two candidates,
+  which does not touch the 78-day code, so no third reading was needed. Time origins confirmed by both coders
+  from the organisers' own pages: AES 20 August 1998, eSTREAM 13 June 2005 (the day its website went up), PHC
+  1 April 2014. Close calls both coders decided the same way, as not severe: DEAL and FROG (AES; counting them
+  would make AES 4 of 15), SSS, Hermes8 and DICING (eSTREAM), POMELO's reference-code bug (PHC).
+- **Result (`analysis/out/competition_range.md`).** 78-day risk: AES 2 of 15 (0.13), eSTREAM 6 of 34 (0.18),
+  PHC 0 of 24. Nine human-era competitions: mean 0.21, standard deviation 0.12, range 0.00 to 0.39; NIST 2017 is
+  fifth from the lowest. NGCC as a whole 67 of 119 (0.56).
+  - Primary: T = 1.50 on 8 degrees of freedom, two-sided p = 0.17 (needed below 0.00625). **Verdict:
+    inconclusive.** My recorded expectation was T between 1.8 and 2.8 and p between 0.02 and 0.12; it came out
+    weaker, because PHC's zero stretches the spread on the logit scale (without PHC: T = 2.12, p = 0.07).
+  - Secondary: raw scale T = 2.17 (p = 0.06); NGCC's 84 key-encapsulation and signature candidates T = 1.75 (logit)
+    and 2.57 (raw, p = 0.03); symmetric competitions against NGCC's hash track T = 0.75. Pooled over candidates:
+    NGCC's 84 against all 368 human-era candidates (89 hit, 0.24) 2.66 (Katz 95% 2.09 to 3.38; attacker-cluster
+    95% 1.50 to 3.64, 99.17% 1.09 to 4.07); all 119 against 368: 2.33 (cluster 95% 1.33 to 3.25, 99.17% 1.03 to
+    3.67). These pooled intervals now exclude 1 at the level attempt 6 was held to, but they are a secondary of
+    an eighth attempt and are not claimed as a test passed.
+- What it adds to the paper: the base rate now rests on nine competitions over 25 years (89 of 368 first-round
+  candidates severely hit within 78 days), and the statement "NIST 2017 was a low baseline" has to be corrected
+  to "NIST 2017 was a middling one" (fifth of nine).
 
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the

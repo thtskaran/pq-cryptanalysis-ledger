@@ -554,6 +554,42 @@ proof predicts, split by the level of the break.
   stored; "five units are merged schemes" in attempt 7 against six in Section 3 (SMAUG-T is not flagged in
   `proof_statement/units.csv`); Appendix C's start month for the estimator history.
 
+### After attempt 9: routes examined and set aside before any test (2026-12-27, about 06:00)
+Worked through on paper, without computing any statistic that a test would use. Recorded so they are not tried
+again and so the reasons can be checked.
+- **A tenth test at the level of competitions.** A tenth attempt must meet 0.005. With NGCC as the only AI-era
+  competition the logit-scale statistic is 1.48 on 8 degrees of freedom (attempt 8). Adding AI-era cohorts would
+  not rescue it soon: with two AI-era cohorts both at NGCC's rate the two-sample t is about 2.1 (p about 0.07),
+  and an assumption-free rank test needs the AI-era cohorts to be the top k of 9 + k, which has probability
+  1/55 for k = 2, 1/220 for k = 3 (0.0045, the first that passes). **Three independent AI-era competitions, all
+  above every human-era one, are the least that this route needs; one exists.**
+- **How many unbroken candidates carry an undetected flaw (capture and recapture between reviewers).** A new
+  kind of estimate, and the one that would bear most directly on how a selection process reads "no attack so
+  far". Not sound on this record, for three reasons seen before touching the data. (1) With attacker groups as
+  the sampling units, the usual lower bound f1^2 / (2 f2) is a lower bound only when groups are alike: for one
+  candidate with detection odds o_j by group j, P(2) = q[(sum o)^2 - sum o^2] / 2, so unequal groups make the
+  expression an overestimate of q = P(0), while unequal candidates make it an underestimate; NGCC has a few
+  sweepers and many one-off attackers, so the sign of the bias is unknown. (2) A two-list estimate is a lower
+  bound when the lists are blind to each other. One blind list exists (MechCrypto's autonomous sweep of all 119
+  candidates); its rows are its authors' own severity gate, unconfirmed, and its overlap with the public record
+  is reported by its own authors, so the count is neither clean nor new. (3) Every other list is a reviewer who
+  could read the public tracker and had reason not to repeat what was posted, which pushes overlap down and the
+  estimate up: the direction a reviewer would attack first. No design removes all three.
+- **Attention as the explanation of survival** (did the unbroken candidates simply get less review). Partly
+  seen during the census (the unbroken NGCC candidates carry about as many non-severe rows as the cohort
+  average), and review that finds nothing leaves no row, so the ledger cannot measure it.
+- **Leading indicators among non-severe findings, within-family contagion, venue of first report, selection
+  outcomes against early record.** Each is either already in the paper as description (Sections 4.1 and 5), was
+  seen while building the tables, or is true by construction (committees drop broken candidates).
+- **Fresh candidate-level data outside the ledger** (the Chinese 2019 competition, proposals outside
+  competitions, deployed-library advisories). No sampling frame, thin public cryptanalysis, or denominators
+  (deployment, attention) that grow with the numerator.
+
+**Where this leaves the search after nine attempts.** Nothing I can start on my own has both a real chance of
+passing at the tenth-attempt level and of surviving the adversarial review that has cut down every passing
+result so far. What remains needs Karan (list below) or time: NGCC's second year, and at least two more AI-era
+competitions.
+
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the
 test could not come out as a result. Recorded so they are not tried again.
@@ -640,8 +676,12 @@ paper.
   different model (Opus 5.6); its cryptanalysis safeguards refused the task outright, and I did not look for a
   way around that. A human reader, or your decision on how else to get an independent coding of the 132 first
   events (`data/ledger/known_technique/`), is needed before that result can be called independently checked.
-- Whether to keep searching after nine attempts. My assessment (section "After attempt 7" above): the questions
-  this ledger can answer at the required confidence are used up. The two things that could still give a
-  decision-changing result are yours to start (eight attempts now, same assessment): the AI replay experiment, now with a published design to follow
-  (CryptanalysisBench: security games, two-hour budgets, a post-cut-off control), and a human second coder.
-- If you want the two extra human-era baselines (eSTREAM 2005, PHC 2014) coded for description only, say so.
+- Whether to keep searching after nine attempts. My assessment (sections "After attempt 7" and "After attempt
+  9" above): the questions this ledger can answer at the required confidence are used up, and the routes that
+  looked new (a competition-level test, an estimate of undetected flaws from reviewer overlap) fail on arithmetic
+  or on assumptions before any data are touched. The things that could still give a decision-changing result
+  are yours to start: the AI replay experiment, now with a published design to follow (CryptanalysisBench:
+  security games, two-hour budgets, a post-cut-off control), though the refusal of the Opus coder suggests
+  parts of it would meet the same safeguards; a human second coder; or waiting for NGCC's second year.
+- v2.7 is complete on main (ledger correction, determinism fix, text synchronised and independently checked,
+  PDF rebuilt). Nothing has been made public.

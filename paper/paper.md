@@ -717,7 +717,7 @@ The pre-registration, the review triage (`notes/review-2026-12-07/TRIAGE.md`) an
 
 1. **Attempt 10** (Appendix J; `data/ledger/attack_record/`; `analysis/attack_record.py`): whether a design team's prior attack record predicts a first severe result, on the 131 candidates of the three earlier processes. Inconclusive: hazard ratio 0.33 with a 99.5% attacker-cluster interval of 0.07–1.43; 118 of 131 teams have such a record.
 2. **Attempt 11** (Appendix J; Section 4.4; `data/ledger/replay_benchmark/`; `analysis/replay_score.py`): the risk score of Section 4.4 against the ten candidates an independent AI replay beat. Inconclusive: area under the curve 0.55, p = 0.32. One sentence added to Section 4.4 to say so.
-3. **Reproduction.** `analysis/run_all.sh` has 46 steps.
+3. **Reproduction.** `analysis/run_all.sh` runs 46 steps (32 lines in the script; the survival script runs eight times and the Monte Carlo six).
 
 ## Appendix J: The Pre-Registered Search After v2.3
 

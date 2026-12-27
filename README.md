@@ -12,7 +12,7 @@ Research artifact for the paper and article by Karan Prasad (Obvix Labs Private 
 | `data/adoption/` | Published PQ adoption time series used for migration-curve fits. |
 | `data/targets/` | India measurement target lists (RBI/NPCI/Sahamati/government entities + Certificate Transparency enumeration). Raw per-host scan output (`data/scans/`) is **not** released; sector aggregates are in `analysis/out/india_summary.md` and `india_ci.md`. See `SCAN-POLICY.md`. |
 | `scanner/pqscan.py` | TLS/HTTP3/SMTP post-quantum probe (OpenSSL 3.5 + curl/ngtcp2). |
-| `analysis/` | `ledger_merge.py` → `survival.py` (Kaplan–Meier, Cox, cohort windows, sensitivity variants) → `late_life.py` → `migration_fit.py`, `quantum_fit.py` → `mosca_mc.py` (hazard-aware Mosca Monte Carlo) → `diversity.py` (common-mode ρ, Section 8) → `predict_breaks.py` (break prediction, Section 9) → `figures.py`. Outputs in `analysis/out/`, figures in `paper/figures/`. |
+| `analysis/` | `ledger_merge.py` → `survival.py` (Kaplan–Meier, Cox, cohort windows, sensitivity variants) → `late_life.py` → `migration_fit.py`, `quantum_fit.py` → `mosca_mc.py` (hazard-aware Mosca Monte Carlo) → `diversity.py`, `diversity_robust.py` (common-mode ρ, Section 5) → `predict_breaks.py` (break prediction, Section 4.4) → `figures.py`. Outputs in `analysis/out/`, figures in `paper/figures/`. |
 | `data/ledger/ngcc_costs/` | v2.2: attack costs of the 119 severe NGCC tracker findings, coded twice (codebook, both coders' sheets, agreed values). |
 | `notes/recall-audit-2026-12-25/` | v2.2: recall audit of the ledger (protocol written before searching, seeded sample of 39 candidates, searcher reports, adjudication with the passages read). v2.3: census of the other 49 no-event candidates (`CENSUS_PROTOCOL.md`, `CENSUS_RESULTS.md`), applied by `analysis/census_apply.py`. |
 | `data/ledger/competitions/` | v2.5: first severe result against every first-round candidate of SHA-3 2008, CAESAR 2014 and NIST lightweight 2019, coded twice and adjudicated (an outside baseline for the 78-day comparison). |
@@ -21,20 +21,20 @@ Research artifact for the paper and article by Karan Prasad (Obvix Labs Private 
 | `data/ledger/known_technique/` | v2.7: for each of the 132 candidates with a severe result, whether the first one used a technique or pitfall already published when the candidate was released, coded by two independent readers (kappa 0.93) with a third reading of four disagreements. The coding is by one model family and has no independent or human check; the claim built on it did not survive adversarial review (Appendix J, attempt 9). |
 | `notes/breakthrough-search/` | Pre-registrations and the log of every further analysis attempted after v2.3, failures included. |
 | `notes/` | Running notes: landscape, study design, key results (`03-key-results-running.md`), adversarial review (`04-review-critique.md`), source summaries. |
-| `experiments/PREREGISTRATION.md` | Pre-registration of the common-mode (Section 8) and prediction (Section 9) experiments, with change log. |
+| `experiments/PREREGISTRATION.md` | Pre-registration of the common-mode (Section 5) and prediction (Section 4.4) experiments, with change log. |
 | `paper/` | `paper.md` (source, v2.7), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
 | `article/` | `article.md`, the companion long-form article. |
 
 ## Reproduce
 ```bash
 uv venv .venv && uv pip install --python .venv/bin/python lifelines statsmodels numpy scipy pandas matplotlib tabulate scikit-learn
-bash analysis/run_all.sh        # every ledger-dependent output, in order; about 30 minutes
+bash analysis/run_all.sh        # every ledger-dependent output, in order; about 45 minutes (42 on four laptop efficiency cores, 27 Dec 2026)
 .venv/bin/python analysis/migration_fit.py && .venv/bin/python analysis/quantum_fit.py   # do not depend on the ledger
 .venv/bin/python analysis/india_ci.py                                                    # needs the unreleased per-host scan data
 python3 paper/build_pdf.py   # system python with reportlab + Pillow
 ```
 
-`analysis/run_all.sh` lists each step with a one-line description: tracker update, cost coding and audit corrections; ledger merge; eight survival variants; late life; 78-day ratios; the Monte Carlo scenarios; robustness; common mode; prediction; and the four v2.2 analyses (`standardized_contrast.py`, `strong_definition_sensitivity.py`, `extended_window.py`, `maturity_standardised_cohorts.py`).
+`analysis/run_all.sh` lists each step with a one-line description: tracker update, cost coding and audit corrections; ledger merge; eight survival variants; late life; 78-day ratios; the Monte Carlo scenarios; robustness; common mode; prediction; the four v2.2 analyses (`standardized_contrast.py`, `strong_definition_sensitivity.py`, `extended_window.py`, `maturity_standardised_cohorts.py`); and the pre-registered analyses of Appendix J with their follow-ups (`level_of_excess.py`, `second_strike.py`, `top_set.py`, `proof_by_level.py`, `proof_recode_check.py`, `outside_baseline.py`, `stated_reduction.py`, `competition_range.py`, `core_by_family.py`, `known_technique.py`).
 
 `paper/NUMBERS.md` maps every number in the paper to its output file. `notes/review-2026-12-07/TRIAGE.md` lists every objection from the simulated review of v1 and what was done about it; `data/ledger/CORRECTIONS.md` records data changes. v1 and v2.1 of the paper are kept in `paper/archive/`; what changed in v2.2 to v2.7 is in the paper's Appendix I; the nine pre-registered analyses tried after v2.3, none of which is established, are in Appendix J.
 

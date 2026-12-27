@@ -535,6 +535,25 @@ proof predicts, split by the level of the break.
 - Attempt 4's coding covers the 92 candidates with a strong first event before the correction; GCKSign, the 93rd,
   is not coded (its largest set was put at 2^120.6, which would count as fallen).
 
+### v2.7 text: number synchronisation and independent check (2026-12-27 05:15 to 06:00)
+- An independent pass matched every number in the paper, article, NUMBERS and README to the corrected outputs:
+  151 replacements, nine of them rewordings where the new number made a sentence false (the mean of the nine
+  human-era rates is 22% against NIST 2017's 21%; the established-assumption contrast now spans zero; the
+  prediction model's calibration gate fails on its primary cell; 33 of 54 from three groups under either rule).
+- A second, fresh agent then checked the finished v2.7 text against the outputs (about 2,900 data values): no
+  missed or half-updated number from the correction; ten passages with other faults, seven of them older than
+  v2.7. All fixed: two double roundings (1.11 to 1.10; Akamai 96 to 95 percent), attempt 9's sensitivity figures
+  were lower limits printed as if they were shares, the family range now says it leaves out "breaks that were
+  run" (9.7 and 71 on a single lattice event), the AI stress factor 6 is called what it is (a round figure above
+  5.5), the calibration sentence names the one cell that passes, three stale section references in the README,
+  the article's "never practically broken" (DAGS has a practical break in our ledger). Also reconciled in the
+  text: 39 + 49 = 88 of 89 (HAETAE), 556 against 569 tracker findings, the three abstract figures that moved.
+- Pipeline time measured on the last run: 42 minutes on four efficiency cores (04:29 to 05:11). The comment in
+  `run_all.sh`, the README and Appendix H now say so; only that comment changed in the script after the run.
+- Left as they are, with the reason: six roundings where the output prints a trailing 5 and no further digit is
+  stored; "five units are merged schemes" in attempt 7 against six in Section 3 (SMAUG-T is not flagged in
+  `proof_statement/units.csv`); Appendix C's start month for the estimator history.
+
 ### After attempt 7: questions examined and set aside before any test (2026-12-26 evening)
 Each of these was worked through on paper; none was pre-registered, because the design shows in advance that the
 test could not come out as a result. Recorded so they are not tried again.

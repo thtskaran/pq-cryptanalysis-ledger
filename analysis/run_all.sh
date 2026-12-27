@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Rebuild every ledger-dependent output of the paper, in order (v2.2). From the repository root:
 #     bash analysis/run_all.sh
-# Takes about 30 minutes. The India scan, the quantum-frontier fit and the migration fit do not depend on the
+# Takes about 45 minutes (42 on four laptop efficiency cores, 27 Dec 2026). The India scan, the quantum-frontier fit and the migration fit do not depend on the
 # ledger and are not re-run here (analysis/india_ci.py, quantum_fit.py, migration_fit.py).
 set -euo pipefail
 cd "$(dirname "$0")/.."

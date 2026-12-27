@@ -571,6 +571,21 @@ proof predicts, split by the level of the break.
   on a hard problem with no named scheme recorded separately and used only in a secondary analysis; team size
   and family in the primary model because every earlier passing result was cut down on family.
 
+- **Novelty search** (`NOVELTY_10_attack_record.md`, run while the first coding pass was under way, before any
+  result): no earlier measurement found outside this project. Nearest: Schneier's 1999 remark that the five
+  best-rated AES candidates came from teams with cryptanalysts (an anecdote, no rule, no table); in software,
+  the "Build it, break it, fix it" contests (team size predicts fewer security bugs; builders' attack experience
+  not measured). **Inside the project, something I had not kept in mind when registering:** the family
+  reviewer's report has `has_prior_pq_designer` (design experience, from memory) at a hazard ratio of 0.53
+  (0.32 to 0.87) in an exploratory adjusted model for core events on four processes. That is a different
+  exposure, coded differently, but it is a team-level covariate with a known protective estimate, so attempt 10
+  is not the first look at who designed a candidate. One secondary analysis added to the script now, before any
+  coded exposure has been joined to an outcome: the primary model with `has_prior_pq_designer` as a further
+  covariate. The primary test is unchanged.
+- **Seen while the first pass came in (exposure only, no outcome):** the first two finished chunks have 9 of 10
+  candidates each with an attack record. If that holds, the group without one is small and the test has less
+  power than the dry run suggested. The definition stays as registered.
+
 ### After attempt 9: routes examined and set aside before any test (2026-12-27, about 06:00)
 Worked through on paper, without computing any statistic that a test would use. Recorded so they are not tried
 again and so the reasons can be checked.

@@ -89,6 +89,7 @@ def table(S, a, X, which="all"):
                      "x": int(X.loc[sid, "x"]), "logn": float(X.loc[sid, "logn"]),
                      "f_lattice_unstructured": int(g == "lattice-unstructured"), "f_code": int(g == "code"),
                      "f_multivariate": int(g == "multivariate"), "f_else": int(g not in FAM),
+                     "prior_designer": int(PRIOR.get(sid, "") == "yes"),
                      "start": 0.0, "stop": t if t is not None else s["end_days"], "event": int(t is not None)})
     df = pd.DataFrame(rows)
     df["cg"] = df["competition"] + "|" + df["group"]
@@ -96,6 +97,7 @@ def table(S, a, X, which="all"):
 
 
 PRIMARY = ("x", "type_SIG", "logn") + tuple(FAMCOLS)
+PRIOR = pd.read_csv(os.path.join(LED, "scheme_features.csv"), dtype=str, keep_default_na=False).set_index("scheme_id")["has_prior_pq_designer"].to_dict()
 
 
 def fit(df, covs=PRIMARY, strata="competition"):
@@ -227,6 +229,8 @@ def main():
     add("exposure and type only", T, ("x", "type_SIG"))
     add("strata of process by family", T, ("x", "type_SIG", "logn"), "cg")
     add("NIST 2017 alone", T[T["competition"] == "NIST-PQC"])
+    # added 2026-12-27 after the novelty search and before any coded exposure was joined to an outcome
+    add("with prior design experience (`has_prior_pq_designer`) as a covariate", T, PRIMARY + ("prior_designer",))
     add("attack on a problem also counted as a yes", table(S, a, X((ok["attack_record"] == "yes") | (ok["problem_attack"] == "yes"))))
     for nm, C in (("pass A alone", A), ("pass B alone", B)):
         c = C.reindex(ok.index)["attack_record"]

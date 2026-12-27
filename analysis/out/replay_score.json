@@ -1,0 +1,62 @@
+{
+ "units": 45,
+ "beaten": 10,
+ "primary": {
+  "n1": 10,
+  "n0": 35,
+  "auc": 0.5514285714285714,
+  "p": 0.31895637646898956
+ },
+ "level": 0.004545454545454546,
+ "verdict": "INCONCLUSIVE",
+ "secondary": {
+  "family-only model": {
+   "n1": 10,
+   "n0": 35,
+   "auc": 0.5528571428571428,
+   "p": 0.31142826536940205
+  },
+  "design-level wins alone (3) against the not beaten": {
+   "n1": 3,
+   "n0": 35,
+   "auc": 0.4380952380952381,
+   "p": 0.6397581792318634
+  },
+  "reference-code bugs alone (7) against the not beaten": {
+   "n1": 7,
+   "n0": 35,
+   "auc": 0.6,
+   "p": 0.21314738259539284
+  },
+  "units with no severe result within 365 days in the ledger": {
+   "n1": 5,
+   "n0": 23,
+   "auc": 0.5826086956521739,
+   "p": 0.300050875050875
+  },
+  "fewer designers (minus the count) alone": {
+   "n1": 10,
+   "n0": 35,
+   "auc": 0.4642857142857143,
+   "p": 0.6404259923174564
+  },
+  "no attack record (attempt 10) alone": {
+   "n1": 10,
+   "n0": 35,
+   "auc": 0.5714285714285714,
+   "p": 0.0874468921493935
+  }
+ },
+ "ranks": {
+  "nist1-ramstake": 2,
+  "nist1-himq3": 3,
+  "nist1-ding-key-exchange": 14,
+  "nist1-dags": 19,
+  "nist1-kindi": 20,
+  "nist1-emblem": 25,
+  "nist1-lake": 27,
+  "nist1-locker": 28,
+  "nist1-pqntrusign": 35,
+  "nist1-lima": 39
+ }
+}

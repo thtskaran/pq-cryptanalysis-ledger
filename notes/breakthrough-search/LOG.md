@@ -613,7 +613,7 @@ proof predicts, split by the level of the break.
 - No adversarial review was commissioned: there is no claim to break. Reproduction: the step is in
   `run_all.sh` (45 steps); the run is recorded below.
 
-### Attempt 11: does the submission-time risk score pick out the candidates an independent AI replay beat? REGISTERED (2026-12-27, about 07:45)
+### Attempt 11: does the submission-time risk score pick out the candidates an independent AI replay beat? INCONCLUSIVE (not a result)
 - Found while attempt 10's reproduction was running: the benchmark's public repository tree (saved on 26
   December for v2.6) names its tasks by tier, so the candidates it classes as having no published practical
   attack can be listed without reading any result. 46 second-tier tasks map to NIST 2017 candidates in the
@@ -625,6 +625,16 @@ proof predicts, split by the level of the break.
 - My stated expectation: about one chance in twenty of a yes, because many candidates the benchmark did not
   beat have severe results in the ledger and should score high. Worth doing because it is the only external
   check available for the paper's claim about prediction, and it costs minutes.
+
+- **Result, pre-registered verdict INCONCLUSIVE.** 45 units, 10 beaten. Area under the curve 0.55, one-sided
+  exact Mann-Whitney p = 0.3190 (needed: below 0.004545). Family-only model 0.55; reference-code bugs alone
+  0.60; design-level wins alone 0.44; units with no severe result within a year 0.58; ranks of the beaten 2
+  to 39 of 45. As expected: the score points at candidates the ledger records as broken, most of which the
+  benchmark did not beat.
+- **What it is worth.** Not a result, but a limit that belongs in the paper: Section 4.4's claim about
+  prediction has no outside support. One sentence added to Section 4.4.
+- Reproduction of attempt 10 (`run_all16.log`): EXIT 0, 45 steps, every data and output file byte-identical
+  (only the figure PDFs' embedded dates differ). Attempt 11's step added afterwards (46 steps).
 
 ### After attempt 9: routes examined and set aside before any test (2026-12-27, about 06:00)
 Worked through on paper, without computing any statistic that a test would use. Recorded so they are not tried

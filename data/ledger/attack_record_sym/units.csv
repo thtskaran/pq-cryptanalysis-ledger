@@ -1,0 +1,238 @@
+unit_id,competition,candidate,t0,chunk
+aes:cast-256,AES 1998,CAST-256,1998-08-20,aes1
+aes:crypton,AES 1998,CRYPTON,1998-08-20,aes1
+aes:deal,AES 1998,DEAL,1998-08-20,aes1
+aes:dfc,AES 1998,DFC,1998-08-20,aes1
+aes:e2,AES 1998,E2,1998-08-20,aes1
+aes:frog,AES 1998,FROG,1998-08-20,aes1
+aes:hpc,AES 1998,HPC,1998-08-20,aes1
+aes:loki97,AES 1998,LOKI97,1998-08-20,aes1
+aes:magenta,AES 1998,MAGENTA,1998-08-20,aes1
+aes:mars,AES 1998,MARS,1998-08-20,aes1
+aes:rc6,AES 1998,RC6,1998-08-20,aes1
+aes:rijndael,AES 1998,Rijndael,1998-08-20,aes1
+aes:safer,AES 1998,SAFER+,1998-08-20,aes1
+aes:serpent,AES 1998,Serpent,1998-08-20,aes1
+aes:twofish,AES 1998,Twofish,1998-08-20,aes1
+caesar:acorn,CAESAR 2014,ACORN,2014-03-15,caesar1
+caesar:ae,CAESAR 2014,++AE,2014-03-15,caesar1
+caesar:aegis,CAESAR 2014,AEGIS,2014-03-15,caesar1
+caesar:aes-cmcc,CAESAR 2014,AES-CMCC,2014-03-15,caesar1
+caesar:aes-cobra,CAESAR 2014,AES-COBRA,2014-03-15,caesar1
+caesar:aes-copa,CAESAR 2014,AES-COPA,2014-03-15,caesar1
+caesar:aes-cpfb,CAESAR 2014,AES-CPFB,2014-03-15,caesar1
+caesar:aes-jambu,CAESAR 2014,AES-JAMBU,2014-03-15,caesar1
+caesar:aes-otr,CAESAR 2014,AES-OTR,2014-03-15,caesar1
+caesar:aez,CAESAR 2014,AEZ,2014-03-15,caesar1
+caesar:artemia,CAESAR 2014,Artemia,2014-03-15,caesar1
+caesar:ascon,CAESAR 2014,Ascon,2014-03-15,caesar1
+caesar:avalanche,CAESAR 2014,AVALANCHE,2014-03-15,caesar2
+caesar:calico,CAESAR 2014,Calico,2014-03-15,caesar2
+caesar:cba,CAESAR 2014,CBA,2014-03-15,caesar2
+caesar:cbeam,CAESAR 2014,CBEAM,2014-03-15,caesar2
+caesar:cipher,CAESAR 2014,π-Cipher,2014-03-15,caesar2
+caesar:cloc,CAESAR 2014,CLOC,2014-03-15,caesar2
+caesar:deoxys,CAESAR 2014,Deoxys,2014-03-15,caesar2
+caesar:elmd,CAESAR 2014,ELmD,2014-03-15,caesar2
+caesar:enchilada,CAESAR 2014,Enchilada,2014-03-15,caesar2
+caesar:faser,CAESAR 2014,FASER,2014-03-15,caesar2
+caesar:hkc,CAESAR 2014,HKC,2014-03-15,caesar2
+caesar:hs1-siv,CAESAR 2014,HS1-SIV,2014-03-15,caesar3
+caesar:icepole,CAESAR 2014,ICEPOLE,2014-03-15,caesar3
+caesar:ifeed-aes,CAESAR 2014,iFeed[AES],2014-03-15,caesar3
+caesar:joltik,CAESAR 2014,Joltik,2014-03-15,caesar3
+caesar:julius,CAESAR 2014,Julius,2014-03-15,caesar3
+caesar:ketje,CAESAR 2014,Ketje,2014-03-15,caesar3
+caesar:keyak,CAESAR 2014,Keyak,2014-03-15,caesar3
+caesar:kiasu,CAESAR 2014,KIASU,2014-03-15,caesar3
+caesar:lac,CAESAR 2014,LAC,2014-03-15,caesar3
+caesar:marble,CAESAR 2014,Marble,2014-03-15,caesar3
+caesar:mcmambo,CAESAR 2014,McMambo,2014-03-15,caesar3
+caesar:minalpher,CAESAR 2014,Minalpher,2014-03-15,caesar3
+caesar:morus,CAESAR 2014,MORUS,2014-03-15,caesar4
+caesar:norx,CAESAR 2014,NORX,2014-03-15,caesar4
+caesar:ocb,CAESAR 2014,OCB,2014-03-15,caesar4
+caesar:omd,CAESAR 2014,OMD,2014-03-15,caesar4
+caesar:paeq,CAESAR 2014,PAEQ,2014-03-15,caesar4
+caesar:paes,CAESAR 2014,PAES,2014-03-15,caesar4
+caesar:panda,CAESAR 2014,PANDA,2014-03-15,caesar4
+caesar:poet,CAESAR 2014,POET,2014-03-15,caesar4
+caesar:polawis,CAESAR 2014,POLAWIS,2014-03-15,caesar4
+caesar:pr-st,CAESAR 2014,Prøst,2014-03-15,caesar4
+caesar:primates,CAESAR 2014,PRIMATEs,2014-03-15,caesar4
+caesar:raviyoyla,CAESAR 2014,Raviyoyla,2014-03-15,caesar5
+caesar:sablier,CAESAR 2014,Sablier,2014-03-15,caesar5
+caesar:scream,CAESAR 2014,SCREAM,2014-03-15,caesar5
+caesar:shell,CAESAR 2014,SHELL,2014-03-15,caesar5
+caesar:silc,CAESAR 2014,SILC,2014-03-15,caesar5
+caesar:silver,CAESAR 2014,Silver,2014-03-15,caesar5
+caesar:stribob,CAESAR 2014,STRIBOB,2014-03-15,caesar5
+caesar:tiaoxin,CAESAR 2014,Tiaoxin,2014-03-15,caesar5
+caesar:trivia-ck,CAESAR 2014,TriviA-ck,2014-03-15,caesar5
+caesar:wheesht,CAESAR 2014,Wheesht,2014-03-15,caesar5
+caesar:yaes,CAESAR 2014,YAES,2014-03-15,caesar5
+lwc:ace,NIST LWC 2019,ACE,2019-04-18,lwc1
+lwc:ascon,NIST LWC 2019,ASCON,2019-04-18,lwc1
+lwc:bleep64,NIST LWC 2019,Bleep64,2019-04-18,lwc1
+lwc:cilipadi,NIST LWC 2019,CiliPadi,2019-04-18,lwc1
+lwc:clae,NIST LWC 2019,CLAE,2019-04-18,lwc1
+lwc:clx,NIST LWC 2019,CLX,2019-04-18,lwc1
+lwc:comet,NIST LWC 2019,COMET,2019-04-18,lwc1
+lwc:drygascon,NIST LWC 2019,DryGASCON,2019-04-18,lwc1
+lwc:elephant,NIST LWC 2019,Elephant,2019-04-18,lwc1
+lwc:estate,NIST LWC 2019,ESTATE,2019-04-18,lwc1
+lwc:flexaead,NIST LWC 2019,FlexAEAD,2019-04-18,lwc1
+lwc:forkae,NIST LWC 2019,ForkAE,2019-04-18,lwc1
+lwc:fountain,NIST LWC 2019,Fountain,2019-04-18,lwc2
+lwc:gage-and-ingage,NIST LWC 2019,GAGE and InGAGE,2019-04-18,lwc2
+lwc:gift-cofb,NIST LWC 2019,GIFT-COFB,2019-04-18,lwc2
+lwc:gimli,NIST LWC 2019,Gimli,2019-04-18,lwc2
+lwc:grain-128aead,NIST LWC 2019,Grain-128AEAD,2019-04-18,lwc2
+lwc:hern-heron,NIST LWC 2019,HERN & HERON,2019-04-18,lwc2
+lwc:hyena,NIST LWC 2019,HYENA,2019-04-18,lwc2
+lwc:isap,NIST LWC 2019,ISAP,2019-04-18,lwc2
+lwc:knot,NIST LWC 2019,KNOT,2019-04-18,lwc2
+lwc:laem,NIST LWC 2019,LAEM,2019-04-18,lwc2
+lwc:lilliput-ae,NIST LWC 2019,Lilliput-AE,2019-04-18,lwc2
+lwc:limdolen,NIST LWC 2019,Limdolen,2019-04-18,lwc3
+lwc:lotus-aead-and-locus-aead,NIST LWC 2019,LOTUS-AEAD and LOCUS-AEAD,2019-04-18,lwc3
+lwc:mixfeed,NIST LWC 2019,mixFeed,2019-04-18,lwc3
+lwc:orange,NIST LWC 2019,ORANGE,2019-04-18,lwc3
+lwc:oribatida,NIST LWC 2019,Oribatida,2019-04-18,lwc3
+lwc:photon-beetle,NIST LWC 2019,PHOTON-Beetle,2019-04-18,lwc3
+lwc:pyjamask,NIST LWC 2019,Pyjamask,2019-04-18,lwc3
+lwc:qameleon,NIST LWC 2019,Qameleon,2019-04-18,lwc3
+lwc:quartet,NIST LWC 2019,Quartet,2019-04-18,lwc3
+lwc:remus,NIST LWC 2019,REMUS,2019-04-18,lwc3
+lwc:romulus,NIST LWC 2019,Romulus,2019-04-18,lwc3
+lwc:saeaes,NIST LWC 2019,SAEAES,2019-04-18,lwc4
+lwc:saturnin,NIST LWC 2019,Saturnin,2019-04-18,lwc4
+lwc:shamash-shamashash,NIST LWC 2019,Shamash & Shamashash,2019-04-18,lwc4
+lwc:simple,NIST LWC 2019,SIMPLE,2019-04-18,lwc4
+lwc:siv-rijndael256,NIST LWC 2019,SIV-Rijndael256,2019-04-18,lwc4
+lwc:siv-tem-photon,NIST LWC 2019,SIV-TEM-PHOTON,2019-04-18,lwc4
+lwc:skinny-aead-skinny-hash,NIST LWC 2019,SKINNY-AEAD/SKINNY-HASH,2019-04-18,lwc4
+lwc:sneik,NIST LWC 2019,SNEIK,2019-04-18,lwc4
+lwc:sparkle-schwaemm-and-esch,NIST LWC 2019,SPARKLE (SCHWAEMM and ESCH),2019-04-18,lwc4
+lwc:spix,NIST LWC 2019,SPIX,2019-04-18,lwc4
+lwc:spoc,NIST LWC 2019,SpoC,2019-04-18,lwc4
+lwc:spook,NIST LWC 2019,Spook,2019-04-18,lwc5
+lwc:subterranean-2-0,NIST LWC 2019,Subterranean 2.0,2019-04-18,lwc5
+lwc:sundae-gift,NIST LWC 2019,SUNDAE-GIFT,2019-04-18,lwc5
+lwc:sycon,NIST LWC 2019,Sycon,2019-04-18,lwc5
+lwc:thank-goodness-it-s-friday-tgif,NIST LWC 2019,Thank Goodness It’s Friday (TGIF),2019-04-18,lwc5
+lwc:tinyjambu,NIST LWC 2019,TinyJambu,2019-04-18,lwc5
+lwc:triad,NIST LWC 2019,Triad,2019-04-18,lwc5
+lwc:trifle,NIST LWC 2019,TRIFLE,2019-04-18,lwc5
+lwc:wage,NIST LWC 2019,WAGE,2019-04-18,lwc5
+lwc:xoodyak,NIST LWC 2019,Xoodyak,2019-04-18,lwc5
+lwc:yarar-and-coral,NIST LWC 2019,Yarará and Coral,2019-04-18,lwc5
+phc:antcrypt,PHC 2014,AntCrypt,2014-04-01,phc1
+phc:argon,PHC 2014,Argon,2014-04-01,phc1
+phc:battcrypt,PHC 2014,battcrypt,2014-04-01,phc1
+phc:catena,PHC 2014,Catena,2014-04-01,phc1
+phc:catfish,PHC 2014,Catfish,2014-04-01,phc1
+phc:centrifuge,PHC 2014,Centrifuge,2014-04-01,phc1
+phc:earworm,PHC 2014,EARWORM,2014-04-01,phc1
+phc:gambit,PHC 2014,Gambit,2014-04-01,phc1
+phc:lanarea,PHC 2014,Lanarea,2014-04-01,phc1
+phc:lyra2,PHC 2014,Lyra2,2014-04-01,phc1
+phc:m3lcrypt,PHC 2014,M3lcrypt,2014-04-01,phc1
+phc:makwa,PHC 2014,Makwa,2014-04-01,phc1
+phc:mcs-phs,PHC 2014,MCS_PHS,2014-04-01,phc2
+phc:omega-crypt,PHC 2014,Omega Crypt,2014-04-01,phc2
+phc:parallel,PHC 2014,Parallel,2014-04-01,phc2
+phc:polypasshash,PHC 2014,PolyPassHash,2014-04-01,phc2
+phc:pomelo,PHC 2014,POMELO,2014-04-01,phc2
+phc:pufferfish,PHC 2014,Pufferfish,2014-04-01,phc2
+phc:rig,PHC 2014,RIG,2014-04-01,phc2
+phc:schvrch,PHC 2014,Schvrch,2014-04-01,phc2
+phc:tortuga,PHC 2014,Tortuga,2014-04-01,phc2
+phc:twocats,PHC 2014,TwoCats,2014-04-01,phc2
+phc:yarn,PHC 2014,Yarn,2014-04-01,phc2
+phc:yescrypt,PHC 2014,yescrypt,2014-04-01,phc2
+sha3:abacus,SHA-3 2008,Abacus,2008-12-10,sha31
+sha3:arirang,SHA-3 2008,ARIRANG,2008-12-10,sha31
+sha3:aurora,SHA-3 2008,AURORA,2008-12-10,sha31
+sha3:blake,SHA-3 2008,BLAKE,2008-12-10,sha31
+sha3:blender,SHA-3 2008,Blender,2008-12-10,sha31
+sha3:blue-midnight-wish,SHA-3 2008,Blue Midnight Wish,2008-12-10,sha31
+sha3:boole,SHA-3 2008,BOOLE,2008-12-10,sha31
+sha3:cheetah,SHA-3 2008,Cheetah,2008-12-10,sha31
+sha3:chi,SHA-3 2008,CHI,2008-12-10,sha31
+sha3:crunch,SHA-3 2008,CRUNCH,2008-12-10,sha31
+sha3:cubehash,SHA-3 2008,CubeHash,2008-12-10,sha31
+sha3:dch,SHA-3 2008,DCH,2008-12-10,sha32
+sha3:dynamic-sha,SHA-3 2008,Dynamic SHA,2008-12-10,sha32
+sha3:dynamic-sha2,SHA-3 2008,Dynamic SHA2,2008-12-10,sha32
+sha3:echo,SHA-3 2008,ECHO,2008-12-10,sha32
+sha3:ecoh,SHA-3 2008,ECOH,2008-12-10,sha32
+sha3:edon-r,SHA-3 2008,EDON-R,2008-12-10,sha32
+sha3:enrupt,SHA-3 2008,EnRUPT,2008-12-10,sha32
+sha3:essence,SHA-3 2008,ESSENCE,2008-12-10,sha32
+sha3:fsb,SHA-3 2008,FSB,2008-12-10,sha32
+sha3:fugue,SHA-3 2008,Fugue,2008-12-10,sha32
+sha3:gr-stl,SHA-3 2008,Grøstl,2008-12-10,sha33
+sha3:hamsi,SHA-3 2008,Hamsi,2008-12-10,sha33
+sha3:jh,SHA-3 2008,JH,2008-12-10,sha33
+sha3:keccak,SHA-3 2008,Keccak,2008-12-10,sha33
+sha3:khichidi-1,SHA-3 2008,Khichidi-1,2008-12-10,sha33
+sha3:lane,SHA-3 2008,LANE,2008-12-10,sha33
+sha3:lesamnta,SHA-3 2008,Lesamnta,2008-12-10,sha33
+sha3:luffa,SHA-3 2008,Luffa,2008-12-10,sha33
+sha3:lux,SHA-3 2008,LUX,2008-12-10,sha33
+sha3:mcssha-3,SHA-3 2008,MCSSHA-3,2008-12-10,sha33
+sha3:md6,SHA-3 2008,MD6,2008-12-10,sha34
+sha3:meshhash,SHA-3 2008,MeshHash,2008-12-10,sha34
+sha3:nasha,SHA-3 2008,NaSHA,2008-12-10,sha34
+sha3:sandstorm,SHA-3 2008,SANDstorm,2008-12-10,sha34
+sha3:sarmal,SHA-3 2008,Sarmal,2008-12-10,sha34
+sha3:sg-il,SHA-3 2008,Sgàil,2008-12-10,sha34
+sha3:shabal,SHA-3 2008,Shabal,2008-12-10,sha34
+sha3:shamata,SHA-3 2008,SHAMATA,2008-12-10,sha34
+sha3:shavite-3,SHA-3 2008,SHAvite-3,2008-12-10,sha34
+sha3:simd,SHA-3 2008,SIMD,2008-12-10,sha34
+sha3:skein,SHA-3 2008,Skein,2008-12-10,sha35
+sha3:spectral-hash,SHA-3 2008,Spectral Hash,2008-12-10,sha35
+sha3:streamhash,SHA-3 2008,StreamHash,2008-12-10,sha35
+sha3:swifftx,SHA-3 2008,SWIFFTX,2008-12-10,sha35
+sha3:tangle,SHA-3 2008,Tangle,2008-12-10,sha35
+sha3:tib3,SHA-3 2008,TIB3,2008-12-10,sha35
+sha3:twister,SHA-3 2008,Twister,2008-12-10,sha35
+sha3:vortex,SHA-3 2008,Vortex,2008-12-10,sha35
+sha3:wamm,SHA-3 2008,WaMM,2008-12-10,sha35
+sha3:waterfall,SHA-3 2008,Waterfall,2008-12-10,sha35
+estream:abc,eSTREAM 2005,ABC,2005-06-13,estream1
+estream:achterbahn,eSTREAM 2005,Achterbahn,2005-06-13,estream1
+estream:cryptmt,eSTREAM 2005,CryptMT,2005-06-13,estream1
+estream:decim,eSTREAM 2005,DECIM,2005-06-13,estream1
+estream:dicing,eSTREAM 2005,DICING,2005-06-13,estream1
+estream:dragon,eSTREAM 2005,Dragon,2005-06-13,estream1
+estream:edon80,eSTREAM 2005,Edon80,2005-06-13,estream1
+estream:f-fcsr,eSTREAM 2005,F-FCSR,2005-06-13,estream1
+estream:frogbit,eSTREAM 2005,Frogbit,2005-06-13,estream1
+estream:grain,eSTREAM 2005,Grain,2005-06-13,estream1
+estream:hc-256,eSTREAM 2005,HC-256,2005-06-13,estream1
+estream:hermes8,eSTREAM 2005,Hermes8,2005-06-13,estream1
+estream:lex,eSTREAM 2005,LEX,2005-06-13,estream2
+estream:mag,eSTREAM 2005,MAG,2005-06-13,estream2
+estream:mickey,eSTREAM 2005,MICKEY,2005-06-13,estream2
+estream:mir-1,eSTREAM 2005,Mir-1,2005-06-13,estream2
+estream:mosquito,eSTREAM 2005,MOSQUITO,2005-06-13,estream2
+estream:nls,eSTREAM 2005,NLS,2005-06-13,estream2
+estream:phelix,eSTREAM 2005,Phelix,2005-06-13,estream2
+estream:polar-bear,eSTREAM 2005,Polar Bear,2005-06-13,estream2
+estream:pomaranch,eSTREAM 2005,POMARANCH,2005-06-13,estream2
+estream:py,eSTREAM 2005,Py,2005-06-13,estream2
+estream:rabbit,eSTREAM 2005,Rabbit,2005-06-13,estream2
+estream:salsa20,eSTREAM 2005,Salsa20,2005-06-13,estream3
+estream:sfinks,eSTREAM 2005,SFINKS,2005-06-13,estream3
+estream:sosemanuk,eSTREAM 2005,SOSEMANUK,2005-06-13,estream3
+estream:sss,eSTREAM 2005,SSS,2005-06-13,estream3
+estream:trbdk3-yaea,eSTREAM 2005,TRBDK3 YAEA,2005-06-13,estream3
+estream:trivium,eSTREAM 2005,Trivium,2005-06-13,estream3
+estream:tsc-3,eSTREAM 2005,TSC-3,2005-06-13,estream3
+estream:vest,eSTREAM 2005,VEST,2005-06-13,estream3
+estream:wg,eSTREAM 2005,WG,2005-06-13,estream3
+estream:yamb,eSTREAM 2005,Yamb,2005-06-13,estream3
+estream:zk-crypt,eSTREAM 2005,ZK-Crypt,2005-06-13,estream3

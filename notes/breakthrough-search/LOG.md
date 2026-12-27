@@ -649,6 +649,32 @@ proof predicts, split by the level of the break.
   from at most 11 teams. (5) The coders' independence was described as "good"; the paper now says what
   happened. (6) The earlier exploratory estimate for design experience (0.53) is now quoted beside the result.
 
+### Final reproduction of v2.8 (2026-12-27 07:46 to 08:26)
+- `bash analysis/run_all.sh` through capped.sh (`run_all17.log`), with the steps of attempts 10 and 11: EXIT 0,
+  46 steps executed, every data and output file byte-identical to the committed state (only the figure PDFs'
+  embedded dates differ; reverted).
+- A slip of mine: I started a dry run of the next script while the pipeline was still running; the package
+  temperature passed 93 °C and the guard paused the dry run (exit 147). One heavy job at a time means one.
+
+### Attempt 12: designers' attack records and first severe results in six symmetric competitions. REGISTERED (2026-12-27, about 08:30)
+- Prompted by attempt 10, and said so in the pre-registration: the same question where the exposure should
+  vary. Units: the 237 first-round candidates of AES 1998, eSTREAM 2005, SHA-3 2008, CAESAR 2014, PHC 2014 and
+  NIST lightweight 2019, whose first severe results were coded twice for attempts 6 and 8 (93 dated severe
+  results, all within observation). New coding: the attempt-10 codebook, unchanged, with an addendum that only
+  names the sources for designer lists. Level 0.05/12: a 99.583% attacker-cluster interval.
+- Pre-registration `PREREG_12_attack_record_symmetric.md`, unit list and addendum
+  (`data/ledger/attack_record_sym/`), script `analysis/attack_record_sym.py`; committed before any designer
+  list is collected. The script was run once on random synthetic codes outside the repository (exposure drawn
+  with probability 0.6: hazard ratio 1.15, interval 0.74 to 1.84 on 60 replicates), which shows the test needs
+  a hazard ratio of roughly 0.55 or lower.
+- Stated expectation: a hazard ratio near 0.5; chance of a yes about one in three. This is the first attempt
+  since the seventh that I think has a real chance, because the comparison group should be large and the data
+  are fresh.
+- Correction to what I wrote for attempt 10: I said NGCC submissions do not reliably name their designers. The
+  ICCS notice does list submitters (`kpqc_ngcc_SOURCES.md`, line 97). The reason that stands for leaving NGCC
+  out is the other one: three reviewer groups set most of its first events, so an attacker-clustered interval
+  there is too wide to decide anything (attempt 6).
+
 ### After attempt 9: routes examined and set aside before any test (2026-12-27, about 06:00)
 Worked through on paper, without computing any statistic that a test would use. Recorded so they are not tried
 again and so the reasons can be checked.

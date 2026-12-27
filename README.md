@@ -19,10 +19,11 @@ Research artifact for the paper and article by Karan Prasad (Obvix Labs Private 
 | `data/ledger/proof_statement/` | v2.6: what each of the 215 specifications states about its security (full-scheme statement or not; assumption studied before or the submission's own), coded by two blind readers (kappa 0.92 and 0.88), with the third reading of their six disagreements. |
 | `data/ledger/competitions2/` | v2.6: the same first-severe-result coding for AES 1998, eSTREAM 2005 and the Password Hashing Competition 2014 (two passes that agree on every 78-day code), giving nine human-era baselines in all. |
 | `data/ledger/known_technique/` | v2.7: for each of the 132 candidates with a severe result, whether the first one used a technique or pitfall already published when the candidate was released, coded by two independent readers (kappa 0.93) with a third reading of four disagreements. The coding is by one model family and has no independent or human check; the claim built on it did not survive adversarial review (Appendix J, attempt 9). |
+| `data/ledger/attack_record/` | v2.8: for each of the 131 candidates of NIST 2017, the 2023 signatures and KpqC, whether any designer had published a mathematical attack on somebody else's scheme before the candidate's release, coded by two independent passes (kappa 0.96) with one bibliographic record per yes. Designer names are not stored. |
 | `notes/breakthrough-search/` | Pre-registrations and the log of every further analysis attempted after v2.3, failures included. |
 | `notes/` | Running notes: landscape, study design, key results (`03-key-results-running.md`), adversarial review (`04-review-critique.md`), source summaries. |
 | `experiments/PREREGISTRATION.md` | Pre-registration of the common-mode (Section 5) and prediction (Section 4.4) experiments, with change log. |
-| `paper/` | `paper.md` (source, v2.7), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
+| `paper/` | `paper.md` (source, v2.8), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
 | `article/` | `article.md`, the companion long-form article. |
 
 ## Reproduce
@@ -34,9 +35,9 @@ bash analysis/run_all.sh        # every ledger-dependent output, in order; about
 python3 paper/build_pdf.py   # system python with reportlab + Pillow
 ```
 
-`analysis/run_all.sh` lists each step with a one-line description: tracker update, cost coding and audit corrections; ledger merge; eight survival variants; late life; 78-day ratios; the Monte Carlo scenarios; robustness; common mode; prediction; the four v2.2 analyses (`standardized_contrast.py`, `strong_definition_sensitivity.py`, `extended_window.py`, `maturity_standardised_cohorts.py`); and the pre-registered analyses of Appendix J with their follow-ups (`level_of_excess.py`, `second_strike.py`, `top_set.py`, `proof_by_level.py`, `proof_recode_check.py`, `outside_baseline.py`, `stated_reduction.py`, `competition_range.py`, `core_by_family.py`, `known_technique.py`).
+`analysis/run_all.sh` lists each step with a one-line description: tracker update, cost coding and audit corrections; ledger merge; eight survival variants; late life; 78-day ratios; the Monte Carlo scenarios; robustness; common mode; prediction; the four v2.2 analyses (`standardized_contrast.py`, `strong_definition_sensitivity.py`, `extended_window.py`, `maturity_standardised_cohorts.py`); and the pre-registered analyses of Appendix J with their follow-ups (`level_of_excess.py`, `second_strike.py`, `top_set.py`, `proof_by_level.py`, `proof_recode_check.py`, `outside_baseline.py`, `stated_reduction.py`, `competition_range.py`, `core_by_family.py`, `known_technique.py`, `attack_record.py`).
 
-`paper/NUMBERS.md` maps every number in the paper to its output file. `notes/review-2026-12-07/TRIAGE.md` lists every objection from the simulated review of v1 and what was done about it; `data/ledger/CORRECTIONS.md` records data changes. v1 and v2.1 of the paper are kept in `paper/archive/`; what changed in v2.2 to v2.7 is in the paper's Appendix I; the nine pre-registered analyses tried after v2.3, none of which is established, are in Appendix J.
+`paper/NUMBERS.md` maps every number in the paper to its output file. `notes/review-2026-12-07/TRIAGE.md` lists every objection from the simulated review of v1 and what was done about it; `data/ledger/CORRECTIONS.md` records data changes. v1 and v2.1 of the paper are kept in `paper/archive/`; what changed in v2.2 to v2.8 is in the paper's Appendix I; the ten pre-registered analyses tried after v2.3, none of which is established, are in Appendix J.
 
 ## Not part of the release
 `data/scans/`, `analysis/out/india_hosts.csv`, `analysis/out/india_mx.csv`, `.venv/` and any local working folder under `experiments/` other than `PREREGISTRATION.md` are excluded from the published artifact.

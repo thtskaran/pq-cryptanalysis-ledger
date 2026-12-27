@@ -554,7 +554,7 @@ proof predicts, split by the level of the break.
   stored; "five units are merged schemes" in attempt 7 against six in Section 3 (SMAUG-T is not flagged in
   `proof_statement/units.csv`); Appendix C's start month for the estimator history.
 
-### Attempt 10: do candidates designed by people with a prior attack record get broken less? REGISTERED (2026-12-27, about 06:30)
+### Attempt 10: do candidates designed by people with a prior attack record get broken less? INCONCLUSIVE (not a result)
 - The stop hook asked for the search to continue after I had asked Karan whether to stop. Looking again for a
   covariate the ledger has never used, I found one class: who designed the candidate. The ledger holds no
   designer names; `has_prior_pq_designer` (design experience, from memory) is a different thing and is already
@@ -585,6 +585,33 @@ proof predicts, split by the level of the break.
 - **Seen while the first pass came in (exposure only, no outcome):** the first two finished chunks have 9 of 10
   candidates each with an attack record. If that holds, the group without one is small and the test has less
   power than the dry run suggested. The definition stays as registered.
+
+- **Coding** (2026-12-27, two passes of 13 coders each, run at the same time, each told nothing of outcomes):
+  pass A 118 yes / 13 no, pass B 117 yes / 14 no; agreement 130 of 131, kappa 0.96 (bar 0.6). One
+  disagreement (kpqc-fibs: pass B had not found a Korean-journal paper that Crossref does not index); a third
+  reader read the record at its source and decided yes by the codebook, low confidence. Coder files, third
+  reading and one formatting fix (line-number prefixes on the ids of one file) were committed before the model
+  was run (9e33f36 and the two commits after it).
+- **Result, pre-registered verdict INCONCLUSIVE.** 131 candidates, 118 with an attack record; first severe
+  results 68 of 118 against 10 of 13. Hazard ratio 0.33; model 95% 0.14 to 0.80 (p = 0.014);
+  attacker-cluster bootstrap 95% 0.12 to 0.88, **99.5% 0.07 to 1.43** (5.3% of 2,000 replicates dropped).
+  Secondary: core 0.37, strong 0.35, without team size 0.20, NIST 2017 alone 0.45 (0.14 to 1.49), with prior
+  design experience 0.32, pass B alone 0.56 (0.24 to 1.28).
+- **Why it failed, and what I got wrong in advance.** I expected a hazard ratio near 0.6 and wrote that the
+  test needed 0.5: the estimate is lower than both, and it still fails, because I had assumed about a third of
+  teams would have a record and nine in ten do. Thirteen unexposed teams cannot carry a 99.5% interval. A stricter
+  exposure (an attack in the same family, or a share of designers) would have had variation, but choosing it
+  now, after seeing this result, would be the adjustment the rules forbid; it could only be a new attempt on
+  new coding, and its outcome is now partly foreseeable from this one.
+- **Limits of the measurement, as the coders reported them.** DBLP refused automated access (not worked around),
+  so publication lists came from ePrint author listings, Crossref, Semantic Scholar, OpenAlex and others, each
+  incomplete; a "no" is therefore weaker than a "yes". Several coders saw titles dated after the release date
+  while scanning lists, and some saw other coders' process lines or shared helper files in the session's
+  scratch folder for a few minutes; none reports using any of it, but the two passes were not sealed from each
+  other. One coder stopped its own stalled script with a name pattern that could have matched another coder's
+  process. All coding is by one model family; no human check.
+- No adversarial review was commissioned: there is no claim to break. Reproduction: the step is in
+  `run_all.sh` (45 steps); the run is recorded below.
 
 ### After attempt 9: routes examined and set aside before any test (2026-12-27, about 06:00)
 Worked through on paper, without computing any statistic that a test would use. Recorded so they are not tried

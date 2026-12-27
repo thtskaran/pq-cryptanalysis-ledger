@@ -1,0 +1,2 @@
+scheme_id,attack_record,evidence_id,reason
+kpqc-fibs,yes,10.13089/JKIISC.2022.32.5.765,"Designer 1 is third author, same affiliation as on the specification. Published 2022-10-31 (KoreaScience; DOI handle created 2022-11-04). Title and abstract present improved recovery of the encryption secret for all three published parameter sets; algebraic, not side-channel; no author designed SABER. Misuse model read like a weakened variant: counts, low confidence."

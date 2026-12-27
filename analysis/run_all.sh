@@ -45,5 +45,6 @@ step $PY analysis/core_by_family.py             # exploratory (v2.6): core break
 # analysis/known_technique_units.py wrote data/ledger/known_technique/units.csv once, at registration (commit 449f977);
 # it is not re-run, because the coding of attempt 9 is tied to the first events of the ledger as it stood then.
 step $PY analysis/known_technique.py            # attempt 9: were most first severe results obtained with known techniques?
+step $PY analysis/attack_record.py              # attempt 10: does a design team with a prior attack record get broken less?
 step $PY analysis/figures.py
 echo "done; build the PDF with: python3 paper/build_pdf.py"

@@ -1,0 +1,132 @@
+scheme_id,n_designers,problem_attack,attack_record,evidence_id,decided_by
+kpqc-aimer,11,yes,yes,10.1007/11586821_14,both passes agree
+kpqc-enhanced-pqsigrm,5,no,yes,10.1109/LCOMM.2020.3019054,both passes agree
+kpqc-fibs,3,no,yes,10.13089/JKIISC.2022.32.5.765,third reading
+kpqc-gcksign,5,no,yes,10.1587/transfun.E92.A.1724,both passes agree
+kpqc-haetae,9,yes,yes,10.1007/978-3-662-46800-5_1,both passes agree
+kpqc-ipcc,5,no,yes,10.1007/978-3-540-71677-8_8,both passes agree
+kpqc-layered-rollo-i,2,no,yes,10.1109/LCOMM.2020.3019054,both passes agree
+kpqc-mq-sign,3,no,yes,10.1016/j.ffa.2016.11.013,both passes agree
+kpqc-ncc-sign,3,no,yes,10.1016/j.ffa.2016.11.013,both passes agree
+kpqc-ntru-plus,2,no,yes,10.1145/1368310.1368366,both passes agree
+kpqc-paloma,4,no,yes,10.1587/transfun.E95.A.372,both passes agree
+kpqc-peregrine,4,no,yes,10.1109/LCOMM.2020.3019054,both passes agree
+kpqc-redog,7,no,yes,10.1007/978-3-030-21548-4_12,both passes agree
+kpqc-smaug,7,yes,yes,10.1007/978-3-662-46800-5_1,both passes agree
+kpqc-smaug-t,13,yes,yes,10.1007/978-3-662-46800-5_1,both passes agree
+kpqc-solmae,7,yes,yes,10.1007/978-3-030-03329-3_18,both passes agree
+kpqc-tiger,5,no,yes,10.1587/transinf.2016EDL8042,both passes agree
+addsig-3wise,1,no,no,,both passes agree
+addsig-aimer,12,no,yes,10.1007/11586821_14,both passes agree
+addsig-alteq,7,yes,yes,10.1007/978-3-642-29101-2_24,both passes agree
+addsig-ascon-sign,8,no,yes,10.1007/978-3-030-90402-9_16,both passes agree
+addsig-biscuit,4,yes,yes,10.1007/978-3-540-68164-9_10,both passes agree
+addsig-cross,12,yes,yes,10.1109/ISIT.2019.8849244,both passes agree
+addsig-dme-sign,2,no,no,,both passes agree
+addsig-eaglesign,4,no,yes,journals/csjm/DjimnaibeyeTY15,both passes agree
+addsig-eht,2,yes,yes,ePrint 2014/361,both passes agree
+addsig-emle-sig-2.0,2,no,no,,both passes agree
+addsig-enhanced-pqsigrm,5,no,yes,10.1109/LCOMM.2020.3019054,both passes agree
+addsig-faest,11,no,yes,10.1007/978-3-642-25385-0_19,both passes agree
+addsig-fuleeca,9,yes,yes,10.1007/s10623-018-0500-7,both passes agree
+addsig-haetae,10,yes,yes,10.1007/978-3-662-46800-5_1,both passes agree
+addsig-hawk,10,yes,yes,10.1007/978-3-642-34961-4_27,both passes agree
+addsig-hppc,1,no,no,,both passes agree
+addsig-hufu,8,yes,yes,10.1007/11426639_2,both passes agree
+addsig-kaz-sign,6,yes,yes,10.1007/978-3-319-97916-8_2,both passes agree
+addsig-less,12,yes,yes,10.1007/978-3-642-21702-9_19,both passes agree
+addsig-mayo,5,no,yes,10.1007/978-3-031-15979-4_16,both passes agree
+addsig-meds,8,yes,yes,ePrint 2020/905,both passes agree
+addsig-mira,10,yes,yes,10.1007/978-3-642-55220-5_2,both passes agree
+addsig-mirath,18,yes,yes,10.1007/978-3-642-55220-5_2,both passes agree
+addsig-mirith,8,yes,yes,10.1007/978-3-319-59879-6_17,both passes agree
+addsig-mqom,2,no,yes,ePrint 2013/455,both passes agree
+addsig-perk,12,yes,yes,10.1007/978-3-642-55220-5_2,both passes agree
+addsig-preon,11,yes,yes,10.1007/978-3-319-12087-4_10,both passes agree
+addsig-prov,8,yes,yes,10.1007/3-540-44750-4_20,both passes agree
+addsig-qr-uov,8,yes,yes,10.1007/978-3-030-44223-1_18,both passes agree
+addsig-raccoon,8,yes,yes,10.1007/978-3-642-21702-9_19,both passes agree
+addsig-ryde,11,yes,yes,10.1007/978-3-642-55220-5_2,both passes agree
+addsig-sdith,11,yes,yes,10.1007/3-540-44598-6_2,both passes agree
+addsig-snova,8,yes,yes,10.1007/978-3-030-56877-1_10,both passes agree
+addsig-sphincs-alpha,3,yes,yes,ePrint 2021/1684,both passes agree
+addsig-sqisign,15,yes,yes,ePrint 2021/706,both passes agree
+addsig-squirrels,4,yes,yes,10.1007/978-3-642-03356-8_25,both passes agree
+addsig-tuov,11,yes,yes,10.1007/978-3-030-56877-1_10,both passes agree
+addsig-uov,11,yes,yes,ePrint 2018/318,both passes agree
+addsig-vox,8,yes,yes,ePrint 2013/470,both passes agree
+addsig-wave,12,yes,yes,ePrint 2016/302,both passes agree
+addsig-xifrat1-sign.i,2,no,no,,both passes agree
+nist1-big-quake,9,yes,yes,10.1007/978-3-642-55220-5_2,both passes agree
+nist1-bike,15,yes,yes,10.1007/978-3-642-55220-5_2,both passes agree
+nist1-cfpkm,3,yes,yes,10.1007/11818175_21,both passes agree
+nist1-classic-mceliece,12,yes,yes,10.1007/3-540-49649-1_16,both passes agree
+nist1-compact-lwe,4,no,yes,10.1002/sec.1250,both passes agree
+nist1-dags,13,yes,yes,10.1007/978-3-540-73074-3_18,both passes agree
+nist1-dilithium,7,yes,yes,10.1007/978-3-642-34961-4_27,both passes agree
+nist1-ding-key-exchange,4,yes,yes,10.1007/s10207-006-0003-9,both passes agree
+nist1-dme,3,no,no,,both passes agree
+nist1-drs,4,yes,yes,10.1007/s10623-014-9957-1,both passes agree
+nist1-dualmodems,3,yes,yes,10.1007/11818175_21,both passes agree
+nist1-edon-k,2,no,yes,10.1007/978-3-642-19325-5_2,both passes agree
+nist1-emblem,5,no,yes,10.1587/transfun.E92.A.329,both passes agree
+nist1-falcon,10,yes,yes,10.1007/978-3-540-74143-5_1,both passes agree
+nist1-frodokem,12,yes,yes,10.1007/978-3-642-34961-4_27,both passes agree
+nist1-gemss,6,yes,yes,ePrint 2013/470,both passes agree
+nist1-giophantus,8,yes,yes,10.1587/transfun.E95.A.259,both passes agree
+nist1-gravity-sphincs,2,no,yes,10.1007/978-3-642-02384-2_2,both passes agree
+nist1-guess-again,4,yes,yes,10.1007/11535218_6,both passes agree
+nist1-gui,5,yes,yes,10.1007/11767480_14,both passes agree
+nist1-hila5,1,no,yes,10.1007/3-540-45661-9_18,both passes agree
+nist1-himq3,3,no,yes,10.1016/j.ffa.2016.11.013,both passes agree
+nist1-hk17,2,no,no,,both passes agree
+nist1-hqc,9,yes,yes,10.1007/978-3-642-25405-5_3,both passes agree
+nist1-kcl,4,no,yes,10.1007/978-3-319-59879-6_10,both passes agree
+nist1-kindi,1,no,no,,both passes agree
+nist1-kyber,10,yes,yes,10.1007/978-3-642-34961-4_27,both passes agree
+nist1-lac,6,yes,yes,10.1007/978-3-642-29101-2_24,both passes agree
+nist1-lake,8,yes,yes,10.1007/978-3-642-55220-5_2,both passes agree
+nist1-ledacrypt,5,no,yes,10.1007/978-3-030-01950-1_11,both passes agree
+nist1-ledakem,5,no,yes,10.1109/TAES.2009.5089556,both passes agree
+nist1-ledapkc,5,no,yes,10.1109/TAES.2009.5089556,both passes agree
+nist1-lepton,2,no,yes,10.1109/TPDS.2012.328,both passes agree
+nist1-lima,7,yes,yes,10.1007/978-3-642-25516-8_21,both passes agree
+nist1-lizard,16,yes,yes,10.1007/978-3-662-46800-5_1,both passes agree
+nist1-locker,8,yes,yes,10.1007/978-3-642-55220-5_2,both passes agree
+nist1-lotus,4,yes,yes,10.1007/3-540-48519-8_20,both passes agree
+nist1-luov,4,yes,yes,10.1007/11799313_3,both passes agree
+nist1-mcnie,5,no,yes,10.1109/LCOMM.2017.2654238,both passes agree
+nist1-mersenne-756839,4,yes,yes,10.1007/BFb0055720,both passes agree
+nist1-mqdss,5,yes,yes,ePrint 2015/151,both passes agree
+nist1-newhope,8,yes,yes,10.1007/978-3-642-34961-4_27,both passes agree
+nist1-ntru,9,yes,yes,10.1007/978-3-642-29101-2_24,both passes agree
+nist1-ntru-hrss-kem,4,yes,yes,ePrint 2009/292,both passes agree
+nist1-ntru-prime,4,yes,yes,10.1007/978-3-540-88403-3_3,both passes agree
+nist1-ntruencrypt,4,yes,yes,10.1007/978-3-642-29101-2_24,both passes agree
+nist1-nts-kem,5,yes,yes,10.1007/978-3-642-54631-0_26,both passes agree
+nist1-odd-manhattan,1,yes,yes,10.1007/978-3-642-29101-2_24,both passes agree
+nist1-ouroboros-r,9,yes,yes,10.1007/978-3-642-25405-5_3,both passes agree
+nist1-picnic,8,no,yes,10.1007/978-3-540-85174-5_10,both passes agree
+nist1-pqntrusign,4,yes,yes,10.1007/978-3-642-29101-2_24,both passes agree
+nist1-pqrsa-enc,5,yes,yes,10.1007/978-3-540-88403-3_3,both passes agree
+nist1-pqrsa-sig,5,yes,yes,10.1007/978-3-540-88403-3_3,both passes agree
+nist1-pqsigrm,4,no,yes,10.1109/LCOMM.2017.2654238,both passes agree
+nist1-qc-mdpc-kem,5,no,no,,both passes agree
+nist1-qtesla,12,yes,yes,ePrint 2008/451,both passes agree
+nist1-racoss,6,yes,yes,10.1007/s11432-010-4012-y,both passes agree
+nist1-rainbow,5,yes,yes,ePrint 2007/367,both passes agree
+nist1-ramstake,1,no,no,,both passes agree
+nist1-ranksign,5,yes,yes,10.1007/978-3-642-25405-5_3,both passes agree
+nist1-rlce-kem,1,no,yes,ePrint 2015/519,both passes agree
+nist1-rollo,13,yes,yes,10.1007/978-3-642-25405-5_3,both passes agree
+nist1-round2,7,yes,yes,10.1007/978-3-642-29101-2_24,both passes agree
+nist1-round5,7,yes,yes,ePrint 2007/295,both passes agree
+nist1-rqc,8,yes,yes,10.1007/978-3-642-25405-5_3,both passes agree
+nist1-rvb,2,no,no,,both passes agree
+nist1-saber,4,yes,yes,ePrint 2010/132,both passes agree
+nist1-sike,14,yes,yes,ePrint 2009/221,both passes agree
+nist1-sphincsplus,15,yes,yes,10.1007/978-3-540-85174-5_10,both passes agree
+nist1-srtpi,2,no,no,,both passes agree
+nist1-three-bears,1,no,yes,ePrint 2017/743,both passes agree
+nist1-titanium,3,no,yes,10.1007/978-3-540-71039-4_13,both passes agree
+nist1-walnutdsa,4,yes,no,,both passes agree

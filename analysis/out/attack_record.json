@@ -1,0 +1,167 @@
+{
+ "units": 131,
+ "both_coded": 131,
+ "agreement": 0.9923664122,
+ "kappa": 0.9587141506,
+ "left_out_unobtainable": 0,
+ "primary": {
+  "n": 131,
+  "exposed": 118,
+  "events_exposed": 68,
+  "events_other": 10,
+  "hr": 0.3300784495048598,
+  "ci95": [
+   0.13676190343509267,
+   0.7966530158688592
+  ],
+  "p": 0.013675789360084819,
+  "failed_share": 0.053,
+  "boot_ci95": [
+   0.12461341346092514,
+   0.8807350506359619
+  ],
+  "boot_ci_adj": [
+   0.065859545799223,
+   1.431035700516529
+  ]
+ },
+ "verdict": "INCONCLUSIVE",
+ "decided_by": {
+  "both passes agree": 130,
+  "third reading": 1
+ },
+ "secondary": {
+  "first core event": {
+   "n": 131,
+   "exposed": 118,
+   "events_exposed": 51,
+   "events_other": 10,
+   "hr": 0.3650086308906944,
+   "ci95": [
+    0.13885474050430097,
+    0.9595012755115292
+   ],
+   "p": 0.040973184249926985
+  },
+  "first strong event": {
+   "n": 131,
+   "exposed": 118,
+   "events_exposed": 49,
+   "events_other": 10,
+   "hr": 0.3470377137544391,
+   "ci95": [
+    0.13685995255630068,
+    0.8799884299124249
+   ],
+   "p": 0.02579651875915751
+  },
+  "without the team-size term": {
+   "n": 131,
+   "exposed": 118,
+   "events_exposed": 68,
+   "events_other": 10,
+   "hr": 0.19616147736922648,
+   "ci95": [
+    0.09063181595340702,
+    0.424567518579341
+   ],
+   "p": 3.5564898827979046e-05
+  },
+  "without the family terms": {
+   "n": 131,
+   "exposed": 118,
+   "events_exposed": 68,
+   "events_other": 10,
+   "hr": 0.29502870011295657,
+   "ci95": [
+    0.1250158845860245,
+    0.696246994360517
+   ],
+   "p": 0.005329662571161359
+  },
+  "exposure and type only": {
+   "n": 131,
+   "exposed": 118,
+   "events_exposed": 68,
+   "events_other": 10,
+   "hr": 0.18926486514150823,
+   "ci95": [
+    0.09009385968731987,
+    0.39759856333555316
+   ],
+   "p": 1.1064708597679061e-05
+  },
+  "strata of process by family": {
+   "n": 131,
+   "exposed": 118,
+   "events_exposed": 68,
+   "events_other": 10,
+   "hr": 0.322114677725497,
+   "ci95": [
+    0.12351197428020184,
+    0.8400632101533213
+   ],
+   "p": 0.020541550791800457
+  },
+  "NIST 2017 alone": {
+   "n": 73,
+   "exposed": 65,
+   "events_exposed": 34,
+   "events_other": 5,
+   "hr": 0.454158806554866,
+   "ci95": [
+    0.13836370878874574,
+    1.4907104137130291
+   ],
+   "p": 0.19305754761912602
+  },
+  "with prior design experience (`has_prior_pq_designer`) as a covariate": {
+   "n": 131,
+   "exposed": 118,
+   "events_exposed": 68,
+   "events_other": 10,
+   "hr": 0.324163887382276,
+   "ci95": [
+    0.13642512898502424,
+    0.7702556461890834
+   ],
+   "p": 0.010738262061039252
+  },
+  "attack on a problem also counted as a yes": {
+   "n": 131,
+   "exposed": 119,
+   "events_exposed": 69,
+   "events_other": 9,
+   "hr": 0.36339802276972355,
+   "ci95": [
+    0.14356731670753126,
+    0.9198341654735196
+   ],
+   "p": 0.03265356945238392
+  },
+  "pass A alone": {
+   "n": 131,
+   "exposed": 118,
+   "events_exposed": 68,
+   "events_other": 10,
+   "hr": 0.3300784495048598,
+   "ci95": [
+    0.13676190343509267,
+    0.7966530158688592
+   ],
+   "p": 0.013675789360084819
+  },
+  "pass B alone": {
+   "n": 131,
+   "exposed": 117,
+   "events_exposed": 68,
+   "events_other": 10,
+   "hr": 0.5571758443207546,
+   "ci95": [
+    0.2423968690058352,
+    1.2807299152328262
+   ],
+   "p": 0.16841963376267555
+  }
+ }
+}

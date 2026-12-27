@@ -554,6 +554,23 @@ proof predicts, split by the level of the break.
   stored; "five units are merged schemes" in attempt 7 against six in Section 3 (SMAUG-T is not flagged in
   `proof_statement/units.csv`); Appendix C's start month for the estimator history.
 
+### Attempt 10: do candidates designed by people with a prior attack record get broken less? REGISTERED (2026-12-27, about 06:30)
+- The stop hook asked for the search to continue after I had asked Karan whether to stop. Looking again for a
+  covariate the ledger has never used, I found one class: who designed the candidate. The ledger holds no
+  designer names; `has_prior_pq_designer` (design experience, from memory) is a different thing and is already
+  in two models.
+- Pre-registration `PREREG_10_attack_record.md`, codebook and outcome-free unit list
+  (`data/ledger/attack_record/`), analysis script `analysis/attack_record.py`, committed before any designer
+  list or bibliography is collected. Level 0.05/10: a 99.5% attacker-cluster interval. 131 candidates (NIST 2017,
+  2023 signatures, KpqC); NGCC left out, decided in advance, for measurement reasons.
+- The script was run once on random synthetic codes outside the repository to check that it runs end to end
+  (exposure drawn at random with probability 0.35: hazard ratio 1.09, 99.5% interval 0.58 to 2.07 on 40
+  replicates). That shows the test needs a hazard ratio of about 0.5 or lower to pass. My stated expectation is
+  about 0.6, so the likeliest outcome is inconclusive; chance of a yes about one in five.
+- Choices made and not asked about: mathematical attacks only; attacks on one's own scheme excluded; attacks
+  on a hard problem with no named scheme recorded separately and used only in a secondary analysis; team size
+  and family in the primary model because every earlier passing result was cut down on family.
+
 ### After attempt 9: routes examined and set aside before any test (2026-12-27, about 06:00)
 Worked through on paper, without computing any statistic that a test would use. Recorded so they are not tried
 again and so the reasons can be checked.

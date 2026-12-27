@@ -1,0 +1,132 @@
+scheme_id,name,competition,type,t0,chunk
+kpqc-aimer,AIMer,KpqC,SIG,2022-12-01,kpqc1
+kpqc-enhanced-pqsigrm,Enhanced pqsigRM,KpqC,SIG,2022-12-01,kpqc1
+kpqc-fibs,FIBS,KpqC,SIG,2022-12-01,kpqc1
+kpqc-gcksign,GCKSign,KpqC,SIG,2022-12-01,kpqc1
+kpqc-haetae,HAETAE,KpqC,SIG,2022-12-01,kpqc1
+kpqc-ipcc,IPCC,KpqC,KEM,2022-12-01,kpqc1
+kpqc-layered-rollo-i,Layered ROLLO-I,KpqC,KEM,2022-12-01,kpqc1
+kpqc-mq-sign,MQ-Sign,KpqC,SIG,2022-12-01,kpqc1
+kpqc-ncc-sign,NCC-Sign,KpqC,SIG,2022-12-01,kpqc1
+kpqc-ntru-plus,NTRU+,KpqC,KEM,2022-12-01,kpqc2
+kpqc-paloma,PALOMA,KpqC,KEM,2022-12-01,kpqc2
+kpqc-peregrine,Peregrine,KpqC,SIG,2022-12-01,kpqc2
+kpqc-redog,REDOG,KpqC,KEM,2022-12-01,kpqc2
+kpqc-smaug,SMAUG,KpqC,KEM,2022-12-01,kpqc2
+kpqc-smaug-t,SMAUG-T,KpqC,KEM,2023-12-07,kpqc2
+kpqc-solmae,SOLMAE,KpqC,SIG,2022-12-01,kpqc2
+kpqc-tiger,TiGER,KpqC,KEM,2022-12-01,kpqc2
+addsig-3wise,3WISE,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-aimer,AIMer,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-alteq,ALTEQ,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-ascon-sign,Ascon-Sign,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-biscuit,Biscuit,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-cross,CROSS,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-dme-sign,DME-Sign,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-eaglesign,EagleSign,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-eht,EHTv3 and EHTv4,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-emle-sig-2.0,eMLE-Sig 2.0,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-enhanced-pqsigrm,Enhanced pqsigRM,NIST-ADDSIG,SIG,2023-07-17,addsig1
+addsig-faest,FAEST,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-fuleeca,FuLeeca,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-haetae,HAETAE,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-hawk,HAWK,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-hppc,HPPC,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-hufu,HuFu,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-kaz-sign,KAZ-SIGN,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-less,LESS,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-mayo,MAYO,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-meds,MEDS,NIST-ADDSIG,SIG,2023-07-17,addsig2
+addsig-mira,MIRA,NIST-ADDSIG,SIG,2023-07-17,addsig3
+addsig-mirath,Mirath (MIRA + MiRitH merger),NIST-ADDSIG,SIG,2024-07-03,addsig3
+addsig-mirith,MiRitH,NIST-ADDSIG,SIG,2023-07-17,addsig3
+addsig-mqom,MQOM,NIST-ADDSIG,SIG,2023-07-17,addsig3
+addsig-perk,PERK,NIST-ADDSIG,SIG,2023-07-17,addsig3
+addsig-preon,Preon,NIST-ADDSIG,SIG,2023-07-17,addsig3
+addsig-prov,PROV,NIST-ADDSIG,SIG,2023-07-17,addsig3
+addsig-qr-uov,QR-UOV,NIST-ADDSIG,SIG,2023-07-17,addsig3
+addsig-raccoon,Raccoon,NIST-ADDSIG,SIG,2023-07-17,addsig3
+addsig-ryde,RYDE,NIST-ADDSIG,SIG,2023-07-17,addsig3
+addsig-sdith,SDitH,NIST-ADDSIG,SIG,2023-07-17,addsig4
+addsig-snova,SNOVA,NIST-ADDSIG,SIG,2023-07-17,addsig4
+addsig-sphincs-alpha,SPHINCS-alpha,NIST-ADDSIG,SIG,2023-07-17,addsig4
+addsig-sqisign,SQIsign,NIST-ADDSIG,SIG,2023-07-17,addsig4
+addsig-squirrels,SQUIRRELS,NIST-ADDSIG,SIG,2023-07-17,addsig4
+addsig-tuov,TUOV,NIST-ADDSIG,SIG,2023-07-17,addsig4
+addsig-uov,UOV,NIST-ADDSIG,SIG,2023-07-17,addsig4
+addsig-vox,VOX,NIST-ADDSIG,SIG,2023-07-17,addsig4
+addsig-wave,Wave,NIST-ADDSIG,SIG,2023-07-17,addsig4
+addsig-xifrat1-sign.i,Xifrat1-Sign.I,NIST-ADDSIG,SIG,2023-07-17,addsig4
+nist1-big-quake,BIG QUAKE,NIST-PQC,KEM,2017-12-21,pqc1
+nist1-bike,BIKE,NIST-PQC,KEM,2017-12-21,pqc1
+nist1-cfpkm,CFPKM,NIST-PQC,KEM,2017-12-21,pqc1
+nist1-classic-mceliece,Classic McEliece,NIST-PQC,KEM,2017-12-21,pqc1
+nist1-compact-lwe,Compact LWE,NIST-PQC,KEM,2017-12-21,pqc1
+nist1-dags,DAGS,NIST-PQC,KEM,2017-12-21,pqc1
+nist1-dilithium,CRYSTALS-DILITHIUM,NIST-PQC,SIG,2017-12-21,pqc1
+nist1-ding-key-exchange,Ding Key Exchange,NIST-PQC,KEM,2017-12-21,pqc1
+nist1-dme,DME,NIST-PQC,KEM,2017-12-21,pqc1
+nist1-drs,DRS,NIST-PQC,SIG,2017-12-21,pqc1
+nist1-dualmodems,DualModeMS,NIST-PQC,SIG,2017-12-21,pqc1
+nist1-edon-k,Edon-K,NIST-PQC,KEM,2017-12-21,pqc2
+nist1-emblem,EMBLEM and R.EMBLEM,NIST-PQC,KEM,2017-12-21,pqc2
+nist1-falcon,FALCON,NIST-PQC,SIG,2017-12-21,pqc2
+nist1-frodokem,FrodoKEM,NIST-PQC,KEM,2017-12-21,pqc2
+nist1-gemss,GeMSS,NIST-PQC,SIG,2017-12-21,pqc2
+nist1-giophantus,Giophantus,NIST-PQC,KEM,2017-12-21,pqc2
+nist1-gravity-sphincs,Gravity-SPHINCS,NIST-PQC,SIG,2017-12-21,pqc2
+nist1-guess-again,Guess Again,NIST-PQC,KEM,2017-12-21,pqc2
+nist1-gui,Gui,NIST-PQC,SIG,2017-12-21,pqc2
+nist1-hila5,HILA5,NIST-PQC,KEM,2017-12-21,pqc2
+nist1-himq3,HiMQ-3,NIST-PQC,SIG,2017-12-21,pqc3
+nist1-hk17,HK17,NIST-PQC,KEM,2017-12-21,pqc3
+nist1-hqc,HQC,NIST-PQC,KEM,2017-12-21,pqc3
+nist1-kcl,KCL (pka OKCN/AKCN/CNKE),NIST-PQC,KEM,2017-12-21,pqc3
+nist1-kindi,KINDI,NIST-PQC,KEM,2017-12-21,pqc3
+nist1-kyber,CRYSTALS-KYBER,NIST-PQC,KEM,2017-12-21,pqc3
+nist1-lac,LAC,NIST-PQC,KEM,2017-12-21,pqc3
+nist1-lake,LAKE,NIST-PQC,KEM,2017-12-21,pqc3
+nist1-ledacrypt,LEDAcrypt (merged LEDAkem + LEDApkc),NIST-PQC,KEM,2018-11-15,pqc3
+nist1-ledakem,LEDAkem,NIST-PQC,KEM,2017-12-21,pqc3
+nist1-ledapkc,LEDApkc,NIST-PQC,KEM,2017-12-21,pqc3
+nist1-lepton,Lepton,NIST-PQC,KEM,2017-12-21,pqc4
+nist1-lima,LIMA,NIST-PQC,KEM,2017-12-21,pqc4
+nist1-lizard,Lizard,NIST-PQC,KEM,2017-12-21,pqc4
+nist1-locker,LOCKER,NIST-PQC,KEM,2017-12-21,pqc4
+nist1-lotus,LOTUS,NIST-PQC,KEM,2017-12-21,pqc4
+nist1-luov,LUOV,NIST-PQC,SIG,2017-12-21,pqc4
+nist1-mcnie,McNie,NIST-PQC,KEM,2017-12-21,pqc4
+nist1-mersenne-756839,Mersenne-756839,NIST-PQC,KEM,2017-12-21,pqc4
+nist1-mqdss,MQDSS,NIST-PQC,SIG,2017-12-21,pqc4
+nist1-newhope,NewHope,NIST-PQC,KEM,2017-12-21,pqc4
+nist1-ntru,NTRU (merged NTRU-HRSS-KEM + NTRUEncrypt),NIST-PQC,KEM,2018-11-30,pqc5
+nist1-ntru-hrss-kem,NTRU-HRSS-KEM,NIST-PQC,KEM,2017-12-21,pqc5
+nist1-ntru-prime,NTRU Prime,NIST-PQC,KEM,2017-12-21,pqc5
+nist1-ntruencrypt,NTRUEncrypt,NIST-PQC,KEM,2017-12-21,pqc5
+nist1-nts-kem,NTS-KEM,NIST-PQC,KEM,2017-12-21,pqc5
+nist1-odd-manhattan,Odd Manhattan,NIST-PQC,KEM,2017-12-21,pqc5
+nist1-ouroboros-r,Ouroboros-R,NIST-PQC,KEM,2017-12-21,pqc5
+nist1-picnic,Picnic,NIST-PQC,SIG,2017-12-21,pqc5
+nist1-pqntrusign,pqNTRUSign,NIST-PQC,SIG,2017-12-21,pqc5
+nist1-pqrsa-enc,Post-quantum RSA-Encryption,NIST-PQC,KEM,2017-12-21,pqc5
+nist1-pqrsa-sig,Post-quantum RSA-Signature,NIST-PQC,SIG,2017-12-21,pqc5
+nist1-pqsigrm,pqsigRM,NIST-PQC,SIG,2017-12-21,pqc6
+nist1-qc-mdpc-kem,QC-MDPC KEM,NIST-PQC,KEM,2017-12-21,pqc6
+nist1-qtesla,qTESLA,NIST-PQC,SIG,2017-12-21,pqc6
+nist1-racoss,RaCoSS,NIST-PQC,SIG,2017-12-21,pqc6
+nist1-rainbow,Rainbow,NIST-PQC,SIG,2017-12-21,pqc6
+nist1-ramstake,Ramstake,NIST-PQC,KEM,2017-12-21,pqc6
+nist1-ranksign,RankSign,NIST-PQC,SIG,2017-12-21,pqc6
+nist1-rlce-kem,RLCE-KEM,NIST-PQC,KEM,2017-12-21,pqc6
+nist1-rollo,ROLLO (merged LAKE + LOCKER + Ouroboros-R),NIST-PQC,KEM,2018-11-30,pqc6
+nist1-round2,Round2,NIST-PQC,KEM,2017-12-21,pqc6
+nist1-round5,Round5 (merged Round2 + HILA5),NIST-PQC,KEM,2018-08-04,pqc7
+nist1-rqc,RQC,NIST-PQC,KEM,2017-12-21,pqc7
+nist1-rvb,RVB,NIST-PQC,KEM,2017-12-21,pqc7
+nist1-saber,SABER,NIST-PQC,KEM,2017-12-21,pqc7
+nist1-sike,SIKE,NIST-PQC,KEM,2017-12-21,pqc7
+nist1-sphincsplus,SPHINCS+,NIST-PQC,SIG,2017-12-21,pqc7
+nist1-srtpi,SRTPI,NIST-PQC,KEM,2017-12-21,pqc7
+nist1-three-bears,Three Bears,NIST-PQC,KEM,2017-12-21,pqc7
+nist1-titanium,Titanium,NIST-PQC,KEM,2017-12-21,pqc7
+nist1-walnutdsa,WalnutDSA,NIST-PQC,SIG,2017-12-21,pqc7

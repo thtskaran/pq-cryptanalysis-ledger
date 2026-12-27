@@ -1,0 +1,47 @@
+scheme_id,benchmark_task,has_features,beaten,kind
+nist1-bike,T2_bike,1,0,
+nist1-classic-mceliece,T2_classic_mceliece,1,0,
+nist1-dags,T2_dags,1,1,specification weakness
+nist1-ding-key-exchange,T2_ding_key_exchange,1,1,reference-code bug
+nist1-dme,T2_dme,1,0,
+nist1-drs,T2_drs,1,0,
+nist1-emblem,T2_emblem_and_r_emblem,1,1,reference-code bug
+nist1-frodokem,T2_frodokem,1,0,
+nist1-gemss,T2_gemss,1,0,
+nist1-gravity-sphincs,T2_gravity_sphincs,1,0,
+nist1-gui,T2_gui,1,0,
+nist1-himq3,T2_himq_3,1,1,reference-code bug
+nist1-kcl,T2_kcl,1,0,
+nist1-kindi,T2_kindi,1,1,design flaw
+nist1-lac,T2_lac,1,0,
+nist1-lake,T2_lake,1,1,reference-code bug
+nist1-ledakem,T2_ledakem,1,0,
+nist1-ledapkc,T2_ledapkc,1,0,
+nist1-lepton,T2_lepton,1,0,
+nist1-lima,T2_lima,1,1,specification weakness
+nist1-lizard,T2_lizard,1,0,
+nist1-locker,T2_locker,1,1,reference-code bug
+nist1-lotus,T2_lotus,1,0,
+nist1-luov,T2_luov,1,0,
+nist1-mcnie,T2_mcnie,1,0,
+nist1-mersenne-756839,T2_mersenne_756839,1,0,
+nist1-mqdss,T2_mqdss,1,0,
+nist1-newhope,T2_newhope,1,0,
+nist1-ntru,T2_ntru,0,0,
+nist1-ntru-hrss-kem,T2_ntru_hrss_kem,1,0,
+nist1-ntru-prime,T2_ntru_prime,1,0,
+nist1-nts-kem,T2_nts_kem,1,0,
+nist1-ouroboros-r,T2_ouroboros_r,1,0,
+nist1-picnic,T2_picnic,1,0,
+nist1-pqrsa-enc,T2_post_quantum_rsa_encryption,1,0,
+nist1-pqrsa-sig,T2_post_quantum_rsa_signature,1,0,
+nist1-pqntrusign,T2_pqntrusign,1,1,reference-code bug
+nist1-qc-mdpc-kem,T2_qc_mdpc_kem,1,0,
+nist1-qtesla,T2_qtesla,1,0,
+nist1-rainbow,T2_rainbow,1,0,
+nist1-ramstake,T2_ramstake,1,1,reference-code bug
+nist1-ranksign,T2_ranksign,1,0,
+nist1-rqc,T2_rqc,1,0,
+nist1-saber,T2_saber,1,0,
+nist1-three-bears,T2_three_bears,1,0,
+nist1-titanium,T2_titanium,1,0,

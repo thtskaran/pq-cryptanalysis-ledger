@@ -613,6 +613,19 @@ proof predicts, split by the level of the break.
 - No adversarial review was commissioned: there is no claim to break. Reproduction: the step is in
   `run_all.sh` (45 steps); the run is recorded below.
 
+### Attempt 11: does the submission-time risk score pick out the candidates an independent AI replay beat? REGISTERED (2026-12-27, about 07:45)
+- Found while attempt 10's reproduction was running: the benchmark's public repository tree (saved on 26
+  December for v2.6) names its tasks by tier, so the candidates it classes as having no published practical
+  attack can be listed without reading any result. 46 second-tier tasks map to NIST 2017 candidates in the
+  ledger; 45 have coded features (the 46th is the merged NTRU unit). The ten beaten are those already quoted in
+  Section 4.3.
+- Pre-registration `PREREG_11_replay_score.md`, unit list `data/ledger/replay_benchmark/units.csv` (names and
+  the benchmark's reported outcome only), script `analysis/replay_score.py`; committed before the script is
+  run. No new coding. One-sided exact Mann-Whitney at 0.05/11.
+- My stated expectation: about one chance in twenty of a yes, because many candidates the benchmark did not
+  beat have severe results in the ledger and should score high. Worth doing because it is the only external
+  check available for the paper's claim about prediction, and it costs minutes.
+
 ### After attempt 9: routes examined and set aside before any test (2026-12-27, about 06:00)
 Worked through on paper, without computing any statistic that a test would use. Recorded so they are not tried
 again and so the reasons can be checked.

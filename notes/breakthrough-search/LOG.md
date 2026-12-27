@@ -636,6 +636,19 @@ proof predicts, split by the level of the break.
 - Reproduction of attempt 10 (`run_all16.log`): EXIT 0, 45 steps, every data and output file byte-identical
   (only the figure PDFs' embedded dates differ). Attempt 11's step added afterwards (46 steps).
 
+### Independent check of the v2.8 additions (2026-12-27, about 08:00)
+- A fresh agent recomputed attempt 10 with its own Cox model and attempt 11 by calling the script's functions
+  read-only. Every number matched. Commit order confirmed clean for both attempts (pre-registration, units and
+  script before coder files, before the third reading, before any output).
+- Nineteen corrections, all applied. The ones that matter: (1) attempt 11's text stated a null as shown ("does
+  not discriminate"); with ten events the area's rough 95% range is 0.34 to 0.76, so the text now says "is not
+  shown to". (2) "Surviving" and "nobody had practically broken" were wrong for the benchmark's class: the
+  ledger holds a practical break for five of the 45 (DAGS, RankSign, DME, qTESLA, Rainbow), and Section 4.3's
+  older sentence named only DAGS; corrected there too. (3) My after-the-fact explanation of the null is not
+  borne out by the secondary analyses and is now labelled as one reading. (4) Attempt 10's 13 candidates come
+  from at most 11 teams. (5) The coders' independence was described as "good"; the paper now says what
+  happened. (6) The earlier exploratory estimate for design experience (0.53) is now quoted beside the result.
+
 ### After attempt 9: routes examined and set aside before any test (2026-12-27, about 06:00)
 Worked through on paper, without computing any statistic that a test would use. Recorded so they are not tried
 again and so the reasons can be checked.

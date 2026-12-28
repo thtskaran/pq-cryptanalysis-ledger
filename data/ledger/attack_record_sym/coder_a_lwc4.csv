@@ -1,0 +1,12 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+lwc:saeaes,6,yes,10.1007/3-540-48285-7_33,Linear Cryptanalysis Method for DES Cipher,1994,DES (block cipher),no,,1,high,"Designer 2; EUROCRYPT 1993 paper, proceedings dated 1994; full-round key recovery."
+lwc:saturnin,7,yes,10.1007/978-3-540-71039-4_26,MD4 is Not One-Way,2008,MD4 (hash function),yes,10.1109/18.651067,2,high,"Designer 3; FSE 2008 preimage attack on full MD4. Problem work: designer 1, decoding algorithm, 1998."
+lwc:shamash-shamashash,2,no,,,,,no,,2,medium,Only own designs and an e-voting paper found; designer 2 has a common name and no consolidated list.
+lwc:simple,2,no,,,,,no,,2,medium,"Close: designer 1 has a forgery via an implementation bug (ePrint 2013/157), fault/side-channel work and a TLS attack; none qualifies."
+lwc:siv-rijndael256,4,yes,10.1007/978-3-642-17373-8_4,"Advanced Meet-in-the-Middle Preimage Attacks: First Results on Full Tiger, and Improved Results on MD4 and SHA-2",2010,"Tiger (hash function; also MD4, SHA-2)",no,,1,high,"Designer 2; ASIACRYPT 2010, preimage attack on full Tiger."
+lwc:siv-tem-photon,4,yes,10.1007/978-3-642-17373-8_4,"Advanced Meet-in-the-Middle Preimage Attacks: First Results on Full Tiger, and Improved Results on MD4 and SHA-2",2010,"Tiger (hash function; also MD4, SHA-2)",no,,1,high,"Designer 2; ASIACRYPT 2010, preimage attack on full Tiger."
+lwc:skinny-aead-skinny-hash,9,yes,10.1007/978-3-642-01001-9_8,Finding Preimages in Full MD5 Faster Than Exhaustive Search,2009,MD5 (hash function),no,,1,high,"Designer 7; EUROCRYPT 2009, full MD5."
+lwc:sneik,1,yes,10.1007/978-3-642-21702-9_19,Cryptanalysis of Hummingbird-1,2011,Hummingbird-1 (lightweight cipher),no,,1,high,Sole designer; FSE 2011 key recovery.
+lwc:sparkle-schwaemm-and-esch,8,yes,10.1007/978-3-642-10366-7_1,Related-Key Cryptanalysis of the Full AES-192 and AES-256,2009,AES-192 and AES-256 (block cipher),no,,1,high,"Designer 2; ASIACRYPT 2009, full rounds, related-key model."
+lwc:spix,5,yes,10.1007/3-540-45311-3_20,Cryptanalysis of Imai and Matsumoto Scheme B Asymmetric Cryptosystem,2001,Imai-Matsumoto Scheme B (public-key cryptosystem),no,,1,high,Designer 2; INDOCRYPT 2001.
+lwc:spoc,7,yes,10.1007/3-540-45311-3_20,Cryptanalysis of Imai and Matsumoto Scheme B Asymmetric Cryptosystem,2001,Imai-Matsumoto Scheme B (public-key cryptosystem),no,,1,high,Designer 2; INDOCRYPT 2001. Designer 6 also has a 2014 forgery paper on two AE schemes.

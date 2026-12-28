@@ -1,0 +1,11 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+sha3:gr-stl,7,yes,10.1007/978-3-540-85174-5_10,Cryptanalysis of the GOST Hash Function,2008,GOST R 34.11-94 hash function,no,,7,high,CRYPTO 2008 (August); designers 4 and 5 are authors; full collision and preimage attack. Several other qualifying works.
+sha3:hamsi,1,yes,10.1007/978-3-540-68164-9_19,Analysis of Grain's Initialization Algorithm,2008,Grain v1 / Grain-128 stream cipher,no,,1,medium,AFRICACRYPT June 2008. Titled analysis; content is slide and related-key chosen-IV key recovery on Grain. Close call.
+sha3:jh,1,yes,10.1007/11799313_3,Cryptanalysis of the Stream Cipher DECIM,2006,DECIM stream cipher,no,,1,high,FSE 2006 key recovery; many other attack papers by the designer before t0.
+sha3:keccak,4,yes,10.1007/3-540-57332-1_41,Collisions for Schnorr's hash function FFT-Hash presented at Crypto '91,1993,FFT-Hash,no,,4,high,"ASIACRYPT 1991, printed 1993; designer 2. Panama collision paper excluded as own scheme."
+sha3:khichidi-1,2,no,,,,,no,,2,medium,Designers taken as NIST submitter plus specification author. Neither list shows an attack paper; designer 1 has no cryptography papers.
+sha3:lane,8,yes,10.1007/978-3-540-78967-3_1,A Practical Attack on KeeLoq,2008,KeeLoq block cipher,no,,7,high,"EUROCRYPT April 2008; designers 1, 4 and 7 are authors; key recovery on the full cipher."
+sha3:lesamnta,3,yes,10.1007/11941378_6,Update on Tiger,2006,Tiger hash function (19 and 22 of 24 rounds),no,,3,medium,"Reduced-round collisions, designer 3. Designer 2: ePrint 2008/128, marginal key recovery on DECIM v2; unverified 1997 factoring-method paper. Close call."
+sha3:luffa,3,yes,10.1007/978-3-540-25937-4_30,A MAC Forgery Attack on SOBER-128,2004,SOBER-128,no,,3,high,"FSE 2004, designer 3. Designers 1 and 3 also have a SNOW 2.0 distinguishing attack (2004)."
+sha3:lux,3,yes,10.1007/3-540-44706-7_1,Real Time Cryptanalysis of A5/1 on a PC,2001,A5/1 stream cipher,no,,3,high,"FSE 2000, printed 2001; designer 2. Many other attack papers before t0."
+sha3:mcssha-3,1,no,,,,,no,,1,low,"No cryptography publications found for the designer in ePrint, Crossref, zbMATH, OpenAlex or Semantic Scholar; only namesakes. Close to unobtainable."

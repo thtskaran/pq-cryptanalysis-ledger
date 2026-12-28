@@ -1,0 +1,13 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+estream:abc,4,no,,,,,no,,4,medium,"Designers 2 and 3 have no indexed work before t0; designer 4 common name, identified by co-authors; hardware arithmetic papers only."
+estream:achterbahn,3,no,,,,,no,,3,high,"Sequences, patents, side-channel and physics-simulation PRNG statistics only; none is a mathematical attack on a named scheme."
+estream:cryptmt,4,no,,,,,no,,4,medium,"Close: designer 1 papers on statistical defects of non-cryptographic generator classes (e.g. 10.1145/232807.232815); no named cryptographic scheme, not counted."
+estream:decim,13,yes,10.1007/3-540-38424-3_2,A statistical attack of the FEAL-8 cryptosystem,1991,FEAL-8,yes,10.1007/3-540-45539-6_27,2,high,"Designer 6, CRYPTO '90; several further attack papers by designers 4 and 6. Problem work: designer 4, polynomial system solving."
+estream:dicing,1,no,,,,,no,,1,medium,"Common name; record found is combinatorial search papers 1991-2000, nothing cryptographic before t0."
+estream:dragon,7,yes,10.1007/3-540-48892-8_23,Cryptanalysis of ORYX,1999,ORYX,yes,10.1016/S0020-0190(97)00148-8,1,high,"Designers 1, 4, 5 co-authors, SAC 1998. Problem field borderline: generic fast correlation attack on filter generators."
+estream:edon80,4,yes,10.1007/3-540-45473-X_12,Cryptanalysis of SBLH,2002,SBLH stream cipher,no,,4,high,"Designer 3 co-author; FSE April 2001, LNCS 2002; SBLH is a company's product cipher, not the authors'."
+estream:f-fcsr,3,no,,,,,no,,3,medium,"Close: designer 2 1995 papers on composites passing primality tests in software (10.2307/2153340); not a cryptographic scheme, not counted."
+estream:frogbit,1,no,,,,,no,,1,low,"Close: designer's 1996 note on a possible key-generation flaw in PGP (10.1016/0167-4048(96)87621-8); abstract unobtainable; judged design critique, not attack."
+estream:grain,3,yes,10.1109/TIT.2002.806129,Another attack on A5/1,2003,A5/1,yes,10.1007/3-540-45664-3_15,2,high,"Designer 2 co-author, January 2003; further attack papers by designers 2 and 3. Problem work: designer 3, multivariate quadratic systems."
+estream:hc-256,1,yes,ePrint 2002/005,"Cryptanalysis of Stream Cipher COS (2,128) Mode I",2002,"COS (2,128) Mode I",no,,1,high,January 2002 report; COS designed by others; several further attack papers before t0.
+estream:hermes8,1,no,,,,,no,,1,medium,"Common name; profile identified through the candidate's own report: circuits, signal processing, transponder hardware and patents only."

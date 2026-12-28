@@ -1,0 +1,11 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+sha3:skein,8,yes,10.1007/BFb0052260,Cryptanalysis of the cellular message encryption algorithm,1997,CMEA (Cellular Message Encryption Algorithm),no,,1,high,Designer 3 co-authored a full break of CMEA; stopped at first qualifying work.
+sha3:spectral-hash,8,yes,IJNS-2005-12-10-2 (Int. J. Network Security 4(2):235-239),Vulnerabilities in the Adachi-Aoki-Komano-Ohta micropayment scheme,2007,micropayment scheme named in the title (2003 countermeasure to PayWord),no,,3,low,"Close: designer 8 impersonation/replay attack on a named protocol-level scheme, counted as a scheme; designer 8's other attack papers are side-channel."
+sha3:streamhash,1,no,,,,,no,,1,medium,"Sole designer has no indexed publications before t0 (ePrint, OpenAlex, zbMATH)."
+sha3:swifftx,6,yes,10.1007/3-540-46035-7_1,Cryptanalysis of a Pseudorandom Generator Based on Braid Groups,2002,braid-group pseudorandom generator and synthesizer of CRYPTO 2001 (decisional Ko-Lee assumption),yes,10.1007/11538462_32,5,high,Designer 4 co-authored the attack; designer 3 has a 2005 LPN/subset-sum algorithm paper; designer 2 has no indexed record.
+sha3:tangle,3,no,,,,,no,,3,high,"All three lists show designs, coding theory and applications only; no attack paper before t0."
+sha3:tib3,2,no,,,,,no,,2,medium,Designer 1: combinatorics and dynamics only; designer 2: no indexed publications before t0.
+sha3:twister,3,yes,ePrint 2008/263,Slide Attacks on a Class of Hash Functions,2008,Grindahl-256 and Grindahl-512,no,,3,high,"Designer 3 co-authored; received 2008-06-18. Second work: ePrint 2008/438, reduced-round AES-192."
+sha3:vortex,2,no,,,,,no,,2,medium,"Designer 2's attack-type papers before t0 are fault or side-channel, excluded by condition 3; nothing mathematical found."
+sha3:wamm,1,no,,,,,no,,1,medium,Sole designer: no cryptographic publications indexed; only a possible same-name number-theory preprint.
+sha3:waterfall,1,no,,,,,no,,1,medium,Sole designer: only same-name operations-research papers indexed (identity unconfirmed); no attack either way.

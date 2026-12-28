@@ -1,0 +1,13 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+caesar:acorn,1,yes,10.1007/978-3-540-72540-4_16,"Differential Cryptanalysis of the Stream Ciphers Py, Py6 and Pypy",2007,"Py, Py6, Pypy stream ciphers",no,,1,high,Key-recovery attack on eSTREAM stream ciphers by the sole designer; attacked ciphers designed by others.
+caesar:ae,1,no,,,,,no,,1,medium,"Sparse record (network-security papers, thesis, own mode designs); no attack paper found in three sources."
+caesar:aegis,2,yes,10.1007/978-3-540-72540-4_16,"Differential Cryptanalysis of the Stream Ciphers Py, Py6 and Pypy",2007,"Py, Py6, Pypy stream ciphers",no,,2,high,Both designers are authors of the evidence work; attacked ciphers designed by others.
+caesar:aes-cmcc,1,no,,,,,no,,1,medium,Only attack-type works are timing/side-channel (excluded by condition 3); rest are protocols and designs.
+caesar:aes-cobra,7,yes,10.1007/978-3-642-25385-0_19,Biclique Cryptanalysis of the Full AES,2011,AES,no,,7,high,Designer 2 co-author; full-round key recovery faster than exhaustive search; AES designed by others.
+caesar:aes-copa,6,yes,10.1007/978-3-642-25385-0_19,Biclique Cryptanalysis of the Full AES,2011,AES,no,,6,high,Designer 2 co-author; full-round key recovery faster than exhaustive search; AES designed by others.
+caesar:aes-cpfb,2,no,,,,,no,,2,low,"Close: designer 1 has no clean author record; found works are designs, mathematics, course notes. No attack found."
+caesar:aes-jambu,2,yes,10.1007/978-3-540-72540-4_16,"Differential Cryptanalysis of the Stream Ciphers Py, Py6 and Pypy",2007,"Py, Py6, Pypy stream ciphers",no,,2,high,Designer 1 co-author of the evidence work; designer 2 has no listed work before t0.
+caesar:aes-otr,1,yes,10.1109/TIT.2005.859285,Shorter bit sequence is enough to break stream cipher LILI-128,2005,LILI-128 stream cipher,no,,1,high,Designer is fifth author; also a 2012 attack-plus-proof paper on EAX-prime (ePrint 2012/018).
+caesar:aez,3,no,,,,,no,,3,medium,"Close: lists are proofs, definitions, designs; nearest are a critique of CCM and security analyses, not attacks."
+caesar:artemia,3,yes,ePrint 2008/043,Cryptanalysis of CRUSH hash structure,2008,CRUSH hash function,no,,3,high,"Designer 3 first author; CRUSH designed by others. Backup: full-round KLEIN biclique, ePrint 2013/097 (designer 2)."
+caesar:ascon,4,yes,10.1007/978-3-540-85174-5_10,Cryptanalysis of the GOST Hash Function,2008,GOST R 34.11-94 hash function,no,,4,high,"Designer 3 first author; collision and preimage attacks on the full hash; a national standard, not theirs."

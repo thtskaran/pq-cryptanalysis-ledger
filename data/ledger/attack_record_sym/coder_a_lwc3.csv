@@ -1,0 +1,12 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+lwc:limdolen,1,no,,,,,no,,1,medium,"Single designer; near-empty record (two IETF drafts, no attack paper) in Crossref, ePrint, Semantic Scholar, zbMATH, arXiv."
+lwc:lotus-aead-and-locus-aead,6,yes,10.1007/978-3-642-01001-9_8,Finding Preimages in Full MD5 Faster Than Exhaustive Search,2009,MD5,yes,ePrint 2016/312,6,high,"Designer 6: preimage attack on full MD5. Problem work is generalized-birthday algorithm, marginal."
+lwc:mixfeed,2,yes,10.1007/978-3-662-45611-8_25,XLS is Not a Strong Pseudorandom Permutation,2014,XLS,no,,2,high,"Designer 2, sole author: distinguisher against XLS's SPRP claim."
+lwc:orange,2,yes,10.1007/978-3-662-45611-8_25,XLS is Not a Strong Pseudorandom Permutation,2014,XLS,no,,2,high,"Designer 2, sole author: distinguisher against XLS's SPRP claim."
+lwc:oribatida,4,yes,10.1007/978-3-662-45611-8_25,XLS is Not a Strong Pseudorandom Permutation,2014,XLS,no,,4,high,"Designer 4, sole author: distinguisher against XLS's SPRP claim."
+lwc:photon-beetle,7,yes,10.1007/978-3-540-76900-2_34,Cryptanalysis of Grindahl,2007,Grindahl,no,,7,high,"Designer 6, sole author: collision attack on Grindahl-256."
+lwc:pyjamask,7,yes,10.1007/978-3-642-01001-9_8,Finding Preimages in Full MD5 Faster Than Exhaustive Search,2009,MD5,yes,ePrint 2016/312,7,high,"Designer 6: preimage attack on full MD5. Problem work is generalized-birthday algorithm, marginal."
+lwc:qameleon,6,yes,10.1007/978-3-642-14623-7_21,A Practical-Time Related-Key Attack on the KASUMI Cryptosystem Used in GSM and 3G Telephony,2010,KASUMI,yes,ePrint 2012/217,6,high,"Designer 4: related-key attack on full KASUMI. Problem work is knapsack dissection, marginal."
+lwc:quartet,1,yes,10.1007/978-3-662-47989-6_31,"Fast Correlation Attacks over Extension Fields, Large-Unit Linear Approximation and Cryptanalysis of SNOW 2.0",2015,SNOW 2.0,yes,ePrint 2016/275,1,medium,Organiser and spec name one submitter. Common name: identity rests on spec citing this paper and matching subject. Paper mixes tools and attack.
+lwc:remus,4,yes,10.1007/978-3-540-76900-2_34,Cryptanalysis of Grindahl,2007,Grindahl,no,,4,high,"Designer 4, sole author: collision attack on Grindahl-256."
+lwc:romulus,4,yes,10.1007/978-3-540-76900-2_34,Cryptanalysis of Grindahl,2007,Grindahl,no,,4,high,"Designer 4, sole author: collision attack on Grindahl-256."

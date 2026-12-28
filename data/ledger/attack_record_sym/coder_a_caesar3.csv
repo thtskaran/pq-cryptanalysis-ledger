@@ -1,0 +1,13 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+caesar:hs1-siv,1,no,,,,,no,,1,high,"ePrint, zbMATH and Semantic Scholar lists: designs, proofs and performance papers only."
+caesar:icepole,8,yes,10.1007/978-3-540-74619-5_2,Cryptanalysis of FORK-256,2007,FORK-256,no,,2,high,Designers 4 and 5 are co-authors; attacked hash designed by others.
+caesar:ifeed-aes,4,yes,10.1007/978-3-642-38033-4_25,Cryptanalysis of the OKH Authenticated Encryption Scheme,2013,OKH,no,,3,high,"Designers 1, 2 and 4 are the authors; identity confirmed by affiliation on the specification."
+caesar:joltik,3,yes,10.1007/978-3-540-76900-2_34,Cryptanalysis of Grindahl,2007,Grindahl,no,,1,high,Designer 3 is sole author.
+caesar:julius,1,no,,,,,no,,1,medium,"Two pre-t0 works attack Bitcoin mining (ePrint 2013/868, arXiv 1402.1718): protocol, not a cryptographic scheme. Close."
+caesar:ketje,5,yes,10.1007/3-540-57332-1_41,Collisions for Schnorr's hash function FFT-Hash presented at Crypto '91,1993,FFT-Hash,no,,1,high,"Designer 2 is first author; Asiacrypt 1991, printed 1993."
+caesar:keyak,5,yes,10.1007/3-540-57332-1_41,Collisions for Schnorr's hash function FFT-Hash presented at Crypto '91,1993,FFT-Hash,no,,1,high,"Designer 2 is first author; Asiacrypt 1991, printed 1993."
+caesar:kiasu,3,yes,10.1007/978-3-540-76900-2_34,Cryptanalysis of Grindahl,2007,Grindahl,no,,1,high,Designer 3 is sole author.
+caesar:lac,5,yes,10.1007/978-3-642-38033-4_25,Cryptanalysis of the OKH Authenticated Encryption Scheme,2013,OKH,no,,1,high,Designer 2 is co-author; identity confirmed by affiliation on the specification.
+caesar:marble,1,yes,10.1007/978-3-642-17373-8_4,"Advanced Meet-in-the-Middle Preimage Attacks: First Results on Full Tiger, and Improved Results on MD4 and SHA-2",2010,"Tiger (also MD4, SHA-2)",no,,1,high,Sole designer is first author; identity confirmed by affiliation and co-authors.
+caesar:mcmambo,1,no,,,,,no,,1,low,Pre-t0 list post reviewing a key-exchange draft sketches an offline attack; seen only via search summary (archive bot check); judged a review. Close.
+caesar:minalpher,8,yes,10.1007/978-3-642-01001-9_8,Finding Preimages in Full MD5 Faster Than Exhaustive Search,2009,MD5,yes,ePrint 2010/006,2,high,Designers 1 and 3 are the authors; designer 3 co-authored the RSA-768 factoring record.

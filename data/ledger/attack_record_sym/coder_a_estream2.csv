@@ -1,0 +1,12 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+estream:lex,1,yes,10.1007/3-540-44706-7_1,Real Time Cryptanalysis of A5/1 on a PC,2001,A5/1,no,,1,high,"Sole designer is co-author; FSE 2000, proceedings printed 2001; full attack."
+estream:mag,1,no,,,,,no,,1,medium,"Sole designer; Semantic Scholar, zbMATH, Crossref and ePrint show no works dated before t0."
+estream:mickey,2,yes,10.1007/978-3-540-39887-5_10,Cryptanalysis of Sober-t32,2003,SOBER-t32,no,,1,high,Designer 1 is co-author; FSE 2003; includes distinguishers on the full cipher.
+estream:mir-1,1,yes,10.1109/isit.2003.1228178,A linear distinguishing attack on Scream,2003,Scream,no,,1,high,Sole designer is co-author; ISIT 2003.
+estream:mosquito,2,yes,10.1007/3-540-57332-1_41,Collisions for Schnorr's hash function FFT-Hash presented at Crypto '91,1993,FFT-Hash,no,,1,high,"Designer 1 is co-author; ASIACRYPT 1991, printed 1993."
+estream:nls,4,yes,10.1007/3-540-36492-7_4,Guess-and-Determine Attacks on SNOW,2003,SNOW,no,,2,high,"Designers 1 and 2 are the authors; SAC 2002, online February 2003."
+estream:phelix,4,yes,10.1007/3-540-68697-5_19,"Key-Schedule Cryptanalysis of IDEA, G-DES, GOST, SAFER, and Triple-DES",1996,"IDEA, G-DES, GOST, SAFER, Triple-DES",no,,1,high,Designer 2 is co-author; CRYPTO 1996; related-key attacks.
+estream:polar-bear,2,yes,10.1007/3-540-39799-X_29,On Using RSA with Low Exponent in a Public Key Network,1985,RSA with low public exponent,no,,2,medium,Close: designer 1 message recovery on low-exponent RSA sent to several recipients; could be read as generic. Designer 2 none.
+estream:pomaranch,2,no,,,,,no,,2,medium,"Organiser page names two; neither list has an attack. Paper adds a third author: only generic correlation attacks, no named scheme."
+estream:py,2,yes,10.1007/3-540-48071-4_34,Differential Cryptanalysis of the Full 16-round DES,1993,DES,no,,1,high,"Designer 1 is co-author; CRYPTO 1992, printed 1993."
+estream:rabbit,4,yes,10.1007/3-540-47719-5_4,Improved Cryptanalysis of the Self-Shrinking Generator,2001,Self-shrinking generator,no,,1,high,Designer 4 is first author; ACISP 2001.

@@ -1,0 +1,13 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+phc:antcrypt,2,yes,ePrint 2011/282,An Experimentally Verified Attack on Full Grain-128 Using Dedicated Reconfigurable Hardware,2011,Grain-128,no,,2,high,Designer 2 co-author. Mathematical dynamic cube key recovery; hardware only runs it. Designer 1 has no qualifying work.
+phc:argon,2,yes,ePrint 2009/317,Related-key Cryptanalysis of the Full AES-192 and AES-256,2009,"AES-192, AES-256",yes,10.1007/3-540-44448-3_1,2,high,"Both designers co-authors. problem_attack is a generic stream-cipher tradeoff, outside the listed problem families: borderline."
+phc:battcrypt,1,no,,,,,no,,1,medium,"No indexed publications found (ePrint, zbMATH, Crossref, Semantic Scholar, arXiv); personal site unreachable; informal web write-ups not a codebook type."
+phc:catena,3,yes,ePrint 2009/113,Attacks on AURORA-512 and the Double-Mix Merkle-Damgaard Transform,2009,AURORA-512,yes,ePrint 2009/305,3,high,"Designer 2 co-author; several further records. problem_attack is generic 3-collision search, outside the listed families: borderline."
+phc:catfish,4,yes,ePrint 2011/247,An Ultra-Efficient Key Recovery Attack on the Lightweight Stream Cipher A2U2,2011,A2U2,no,,4,high,"Designers 2, 3 and 4 co-authors; full key recovery. Designer 1 list mixes namesakes."
+phc:centrifuge,1,no,,,,,no,,1,high,"About 32 works before t0, all designs or implementations; common name resolved by affiliation and co-authors."
+phc:earworm,1,no,,,,,no,,1,medium,"Common name, no affiliation on spec; no cryptographic record under this name in ePrint, arXiv, Crossref, Semantic Scholar."
+phc:gambit,1,no,,,,,no,,1,medium,"No publications before t0 found in ePrint, zbMATH, Crossref, Semantic Scholar, arXiv."
+phc:lanarea,1,no,,,,,no,,1,medium,"No publications found in ePrint, zbMATH, Crossref, Semantic Scholar, arXiv."
+phc:lyra2,5,yes,10.1007/3-540-45473-X_14,Improved Square Attacks against Reduced-Round Hierocrypt,2002,Hierocrypt-3 and Hierocrypt-L1 (reduced-round),no,,5,medium,"Designer 5; reduced-round, FSE April 2001. Designer 1 also has 10.1002/dac.1373 (2011), full attack on a 3PAKE scheme."
+phc:m3lcrypt,1,no,,,,,no,,1,high,"Six works before t0: own cipher and password-scheme designs, one combinatorics paper."
+phc:makwa,1,yes,10.1007/3-540-44499-8_25,Software-Hardware Trade-Offs: Application to A5/1 Cryptanalysis,2000,A5/1,no,,1,low,Close: key-recovery cryptanalysis of A5/1 presented as application of a hardware-software method; abstract not retrievable. Otherwise no.

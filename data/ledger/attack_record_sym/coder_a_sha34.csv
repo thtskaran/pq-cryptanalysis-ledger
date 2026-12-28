@@ -1,0 +1,11 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+sha3:md6,15,yes,10.1007/11535218_2,Finding Collisions in the Full SHA-1,2005,SHA-1,yes,10.1007/978-3-540-45146-4_1,2,high,"Designer 15 co-authored a full collision attack on SHA-1. Problem work (designer 14) is a factoring device, a loose fit."
+sha3:meshhash,1,no,,,,,no,,1,medium,"Single designer; four pre-t0 works found (e-cash, automata, identity-based crypto, random oracles), none an attack."
+sha3:nasha,2,no,,,,,no,,2,medium,Both lists are quasigroup designs and algebra; a reply defending their own stream cipher does not count.
+sha3:sandstorm,8,no,,,,,yes,10.1007/BF01840433,8,medium,"Close: designer 2 co-wrote an algebraic representation of Rijndael, judged not an attack. Designers 5 and 6 have no findable lists."
+sha3:sarmal,3,yes,hdl:11511/17378,On the security of Tiger hash function,2008,"Tiger (reduced-round, encryption mode)",no,,3,low,"Close: only record is designer 2 MSc thesis dated January 2008, reduced-round related-key distinguishers, partly expository."
+sha3:sg-il,1,no,,,,,no,,1,low,"Close to unobtainable: common name, no cryptographic work under it in ePrint, Crossref or Semantic Scholar before t0; identity unconfirmed."
+sha3:shabal,14,yes,10.1007/978-3-540-74619-5_5,Cryptanalysis of Achterbahn-128/80,2007,Achterbahn-128/80,yes,10.1109/18.651067,2,high,"Designer 9 sole author of a key-recovery attack on a stream cipher. Problem work: designer 2, decoding algorithm."
+sha3:shamata,4,yes,ePrint 2007/043,Reflection Attacks on Product Ciphers,2007,"GOST, DEAL",no,,4,high,Designer 2 sole author; designers 2 and 4 also have a 2007 weak-key attack paper on Blowfish.
+sha3:shavite-3,2,yes,10.1007/3-540-48071-4_34,Differential Cryptanalysis of the Full 16-round DES,1993,DES,no,,2,high,"Designer 1 co-authored; presented 1992, proceedings 1993. Designer 2 also has pre-t0 attack papers."
+sha3:simd,3,yes,10.1007/978-3-540-74143-5_2,Full Key-Recovery Attacks on HMAC/NMAC-MD4 and NMAC-MD5,2007,"HMAC/NMAC-MD4, NMAC-MD5",yes,10.1007/11832072_24,3,high,"Designers 1 and 3 co-authored. Problem work: designer 3, an LPN solving algorithm (2006)."

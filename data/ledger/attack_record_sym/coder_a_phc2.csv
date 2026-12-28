@@ -1,0 +1,13 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+phc:mcs-phs,1,no,,,,,no,,1,medium,"No record for this designer in ePrint, Crossref, Semantic Scholar, zbMATH; same-name authors work in other fields. Unindexed work possible."
+phc:omega-crypt,1,no,,,,,no,,1,high,Papers are spam and botnet measurement plus a study of an implementation key-generation flaw; no cryptanalysis.
+phc:parallel,1,no,,,,,no,,1,medium,"No indexed papers; personal site has cracking tools and a product-security article, not a qualifying publication type."
+phc:polypasshash,2,no,,,,,no,,2,high,"Designer 1's 2008 attack paper targets software package managers, not a cryptographic scheme; designer 2 has nothing before t0."
+phc:pomelo,1,yes,ePrint 2003/250,Breaking the Stream Cipher Whitenoise,2003,Whitenoise stream cipher,no,,1,high,"Sole-author full break, received 2003-12-01; several other attack papers before t0."
+phc:pufferfish,1,no,,,,,no,,1,medium,"No indexed publications found in ePrint, Crossref or Semantic Scholar; known only for password-cracking talks."
+phc:rig,4,yes,ePrint 2006/412,"Preimage Attacks on CellHash, SubHash and Strengthened Versions of CellHash and SubHash",2006,CellHash and SubHash hash functions,yes,ePrint 2008/269,4,high,"Designer 1 sole author, received 2006-11-14. Problem attack (designer 4) borderline: complexity statement not confirmed."
+phc:schvrch,1,no,,,,,no,,1,high,Two arXiv notes before t0 and an earlier cipher design; none is an attack.
+phc:tortuga,1,no,,,,,no,,1,low,Close: name looks like a handle; no records under it anywhere searched. Could be coded unobtainable.
+phc:twocats,1,no,,,,,no,,1,medium,"Close: January 2014 competition-list post raised a concern on a third-party scheme, but it restated a tradeoff that paper already covered."
+phc:yarn,1,no,,,,,no,,1,high,Two 2013 bioinformatics complexity papers; no cryptanalysis.
+phc:yescrypt,1,no,,,,,no,,1,medium,"Pre-t0 writings are protocol analyses issued as security advisories, and talks; protocol attacks do not count."

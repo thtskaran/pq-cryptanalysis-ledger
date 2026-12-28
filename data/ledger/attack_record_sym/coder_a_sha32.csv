@@ -1,0 +1,11 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+sha3:dch,1,no,,,,,no,,1,medium,"Common name; list fixed via 2005 co-authored paper; pre-t0 works are coding/protocol theory, no attack."
+sha3:dynamic-sha,1,no,,,,,no,,1,medium,Only the two design reports before t0 on ePrint; other indexed works belong to namesakes in other fields.
+sha3:dynamic-sha2,1,no,,,,,no,,1,medium,Same single designer as Dynamic SHA; only design reports before t0; namesakes in other fields excluded.
+sha3:echo,7,yes,10.1007/3-540-46035-7_19,Cryptanalysis of SFLASH,2002,SFLASH signature scheme,no,,1,high,Designer 3 is an author; stopped after first qualifying work.
+sha3:ecoh,4,yes,10.1007/3-540-48184-2_40,The Rao-Nam Scheme is Insecure Against a Chosen-Plaintext Attack,1987,Rao-Nam private-key cryptosystem,yes,10.1007/3-540-45537-X_17,4,medium,"Designer 4, identity over a 16-year gap matched by index profiles; rare name. Back-up: 10.1007/3-540-36288-6_16 (arguable)."
+sha3:edon-r,7,yes,ePrint 2006/105,Tunnels in Hash Functions: MD5 Collisions Within a Minute,2006,MD5,no,,1,high,Designer 7 is sole author; collision attack on a hash function designed by another person.
+sha3:enrupt,3,yes,ePrint 2008/166,Algebraic Attacks on the Crypto-1 Stream Cipher in MiFare Classic and Oyster Cards,2008,Crypto-1 stream cipher,no,,1,high,"Designers 1 and 2 are authors; posted April 2008, before t0; proprietary cipher of a manufacturer."
+sha3:essence,1,no,,,,,no,,1,high,Home page snapshot of December 2008 lists one number-theory paper; no cryptanalysis in any index.
+sha3:fsb,5,yes,10.1007/3-540-49649-1_16,Cryptanalysis of the Original McEliece Cryptosystem,1998,McEliece cryptosystem (original parameters),yes,10.1109/18.850662,1,high,"Designer 5 is an author; Crossref date 2000 is the online date, conference held 1998."
+sha3:fugue,3,yes,10.1007/3-540-45708-9_33,Cryptanalysis of Stream Ciphers with Linear Masking,2002,SNOW stream cipher,yes,10.1007/BFb0054124,1,high,"Designers 1 and 3 are authors; paper also attacks their own cipher, SNOW part qualifies. Problem evidence is a loose fit."

@@ -1,0 +1,12 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+caesar:raviyoyla,1,no,,,,,no,,1,medium,"Designer's indexed works before t0 are two arXiv notes, neither an attack; nothing in ePrint, Crossref or zbMATH."
+caesar:sablier,5,yes,10.1007/978-3-642-40041-4_10,Real Time Cryptanalysis of Bluetooth Encryption with Condition Masking,2013,E0 (Bluetooth stream cipher),no,,1,high,"Key recovery on the E0 cipher itself, not the protocol; co-authored by designers 1 and 3, CRYPTO 2013."
+caesar:scream,7,yes,10.1007/978-3-540-71039-4_26,MD4 is Not One-Way,2008,MD4,no,,1,high,"Designer 2, preimage attack on full MD4. Submissions page lists 8 people; v1 title page names 7, used here."
+caesar:shell,1,yes,ePrint 2013/713,Cryptanalysis of Zorro,2013,Zorro,no,,1,high,Received 2013-11-03; full-cipher key recovery; identity confirmed by co-authors at the designer's institution.
+caesar:silc,5,yes,10.1007/978-3-642-17373-8_4,"Advanced Meet-in-the-Middle Preimage Attacks: First Results on Full Tiger, and Improved Results on MD4 and SHA-2",2010,Tiger,no,,1,high,"Designer 3; preimage attack on full Tiger, Asiacrypt 2010."
+caesar:silver,2,no,,,,,no,,2,medium,Designer 1: mathematics papers and own hash design only; designer 2: no indexed cryptanalysis found. Mailing-list posts could not be searched.
+caesar:stribob,1,yes,10.1007/978-3-642-21702-9_19,Cryptanalysis of Hummingbird-1,2011,Hummingbird-1,no,,1,high,"Submissions page lists 2 people; round-1 title page names 1, used here. Evidence is by that designer."
+caesar:tiaoxin,1,yes,10.1007/978-3-642-03356-8_14,Distinguisher and Related-Key Attack on the Full AES-256,2009,AES-256,no,,1,high,"Related-key key recovery on full AES-256, CRYPTO 2009."
+caesar:trivia-ck,2,no,,,,,no,,2,low,"Close: designer 2 has generic birthday-bound attack papers (NMAC/HMAC distinguisher 2006, sponge multicollisions 2013); designer 1's LEX analysis sits inside a design paper."
+caesar:wheesht,1,no,,,,,no,,1,medium,"No publications found under this name in ePrint, Crossref, zbMATH or Semantic Scholar; only homonyms in other fields."
+caesar:yaes,2,yes,10.1007/3-540-48285-7_26,Collisions for the compression function of MD5,1994,MD5,yes,10.1007/11535218_5,2,high,"Designer 1, Eurocrypt 1993 (print 1994); also 10.1007/3-540-46766-1_14 on MD4 rounds. Designer 2: discrete-log algorithm on algebraic tori."

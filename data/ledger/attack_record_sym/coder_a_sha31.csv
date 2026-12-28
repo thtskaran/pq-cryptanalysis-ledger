@@ -1,0 +1,12 @@
+unit_id,n_designers,attack_record,evidence_id,evidence_title,evidence_year,attacked_scheme,problem_attack,problem_evidence_id,checked,confidence,comment
+sha3:abacus,1,no,,,,,no,,1,medium,"Single designer; only record found is the submission itself (ePrint, Crossref, OpenAlex, Semantic Scholar). Close to unobtainable."
+sha3:arirang,12,yes,10.1007/978-3-540-74462-7_3,Related-Key Rectangle Attack on the Full SHACAL-1,2007,SHACAL-1,no,,2,high,Designer 5 is co-author; affiliation matches. Other designers also have pre-t0 attack papers.
+sha3:aurora,6,yes,10.1007/3-540-48519-8_20,Interpolation Attacks of the Block Cipher: SNAKE,1999,SNAKE,no,,2,high,"Designer 4. Count is five specification authors plus the principal submitter named by NIST, who is not an author."
+sha3:blake,4,yes,10.1007/11799313_1,Cryptanalysis of Achterbahn,2006,Achterbahn,yes,ePrint 2002/143,2,high,"Designer 3. Problem evidence (isomorphism of polynomials, one secret) is best effort."
+sha3:blender,1,no,,,,,no,,1,medium,"Single designer, common name; no ePrint entries; namesakes' lists (health, photonics, networking) hold no cryptanalysis."
+sha3:blue-midnight-wish,6,yes,ePrint 2006/105,Tunnels in Hash Functions: MD5 Collisions Within a Minute,2006,MD5,no,,2,high,"Designer 2, sole author."
+sha3:boole,1,yes,10.1007/3-540-36492-7_4,Guess-and-Determine Attacks on SNOW,2003,SNOW,no,,1,high,"Sole designer is co-author; SAC 2002 paper, online February 2003."
+sha3:cheetah,3,yes,10.1007/3-540-44706-7_1,Real Time Cryptanalysis of A5/1 on a PC,2001,A5/1,no,,3,high,Designer 2 is co-author; FSE 2000 paper.
+sha3:chi,2,yes,10.1007/3-540-36492-7_4,Guess-and-Determine Attacks on SNOW,2003,SNOW,no,,2,high,"Designer 1 is co-author; SAC 2002 paper, online February 2003."
+sha3:crunch,8,yes,10.1007/3-540-44750-4_20,Cryptanalysis of the Matsumoto and Imai Public Key Scheme of Eurocrypt'88,1995,Matsumoto-Imai public key scheme (C*),yes,10.1007/3-540-45539-6_27,2,high,"Designer 6, sole author. Problem evidence: overdefined polynomial systems (XL), 2000."
+sha3:cubehash,1,yes,ePrint 2008/318,Attacking and defending the McEliece cryptosystem,2008,McEliece cryptosystem (original parameters),yes,ePrint 2008/016,1,medium,Close: paper both breaks original parameters and proposes new ones; public August 2008. Only named-scheme mathematical attack found before t0.

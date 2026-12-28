@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render paper/paper.md to paper/two-clocks.pdf with reportlab (no LaTeX, no pandoc), two-column layout in the style
+"""Render paper/paper.md to paper/preprint.pdf with reportlab (no LaTeX, no pandoc), two-column layout in the style
 of security-venue papers (title block full width, body in two columns).
 
 Markdown handled: '# ' title, '## '/'### '/'#### ' headings, paragraphs, '- ' bullets, '1. ' lists, pipe tables,
@@ -19,9 +19,9 @@ from PIL import Image as PILImage
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "paper", "paper.md")
-OUT = os.path.join(ROOT, "paper", "two-clocks.pdf")
+OUT = os.path.join(ROOT, "paper", "preprint.pdf")
 PAPER = os.path.join(ROOT, "paper")
-SHORT = "Two Clocks: an empirical hazard model for post-quantum migration"
+SHORT = "How fast do new cryptosystems break? Base rates from ten open competitions"
 PAGE_W, PAGE_H = letter
 M = 0.75 * inch
 GUT = 0.25 * inch
@@ -128,7 +128,8 @@ def build():
         if md[i].strip():
             fm.append(md[i].strip())
         i += 1
-    head = [Paragraph("Preprint — not yet peer reviewed", S["pre"]), Spacer(1, 4), Paragraph(inline(title), S["title"])]
+    head = [Paragraph("Preprint — not yet peer reviewed", S["pre"]), Spacer(1, 4),
+            Paragraph(inline(title).replace("? ", "?<br/>", 1), S["title"])]   # a question title breaks after the question
     head += [Paragraph(inline(l), S["author"]) for l in fm]
     story = head + [NextPageTemplate("later"), FrameBreak()]
     in_abs = in_refs = False

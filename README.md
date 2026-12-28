@@ -24,7 +24,7 @@ Research artifact for the paper and article by Karan Prasad (Obvix Labs Private 
 | `notes/breakthrough-search/` | Pre-registrations and the log of every further analysis attempted after v2.3, failures included. |
 | `notes/` | Running notes: landscape, study design, key results (`03-key-results-running.md`), adversarial review (`04-review-critique.md`), source summaries. |
 | `experiments/PREREGISTRATION.md` | Pre-registration of the common-mode (Section 5) and prediction (Section 4.4) experiments, with change log. |
-| `paper/` | `paper.md` (source, v2.8), `two-clocks.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`; `archive/` holds v1 and superseded drafts. |
+| `paper/` | `paper.md`: the preprint *How Fast Do New Cryptosystems Break? Base Rates from Ten Open Competitions, 1998–2026* (source), `preprint.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`. `CHANGELOG.md` is the version history of the drafts. `archive/` holds the earlier drafts, the last being *Two Clocks* v2.8, from which the preprint was restructured; `companion/migration-and-diversity.md` holds the sections of v2.8 that are not in the preprint (common mode between families, the India scan, the migration model). |
 | `article/` | `article.md`, the companion long-form article. |
 
 ## Reproduce
@@ -38,7 +38,7 @@ python3 paper/build_pdf.py   # system python with reportlab + Pillow
 
 `analysis/run_all.sh` lists each step with a one-line description: tracker update, cost coding and audit corrections; ledger merge; eight survival variants; late life; 78-day ratios; the Monte Carlo scenarios; robustness; common mode; prediction; the four v2.2 analyses (`standardized_contrast.py`, `strong_definition_sensitivity.py`, `extended_window.py`, `maturity_standardised_cohorts.py`); and the pre-registered analyses of Appendix J with their follow-ups (`level_of_excess.py`, `second_strike.py`, `top_set.py`, `proof_by_level.py`, `proof_recode_check.py`, `outside_baseline.py`, `stated_reduction.py`, `competition_range.py`, `core_by_family.py`, `known_technique.py`, `attack_record.py`, `replay_score.py`).
 
-`paper/NUMBERS.md` maps every number in the paper to its output file. `notes/review-2026-12-07/TRIAGE.md` lists every objection from the simulated review of v1 and what was done about it; `data/ledger/CORRECTIONS.md` records data changes. v1 and v2.1 of the paper are kept in `paper/archive/`; what changed in v2.2 to v2.8 is in the paper's Appendix I; the eleven pre-registered analyses tried after v2.3, none of which is established, are in Appendix J.
+`paper/NUMBERS.md` maps every number in the paper to its output file. `notes/review-2026-12-07/TRIAGE.md` lists every objection from the simulated review of v1 and what was done about it; `data/ledger/CORRECTIONS.md` records data changes. Earlier drafts of the paper (*Two Clocks*, v1 to v2.8) are kept in `paper/archive/`, and what changed between them is in `paper/CHANGELOG.md`; the eleven pre-registered follow-up questions, none of which is established, are in Appendix D of the preprint.
 
 ## Not part of the release
 `data/scans/`, `analysis/out/india_hosts.csv`, `analysis/out/india_mx.csv`, `.venv/` and any local working folder under `experiments/` other than `PREREGISTRATION.md` are excluded from the published artifact.

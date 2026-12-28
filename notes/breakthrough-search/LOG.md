@@ -788,6 +788,17 @@ paper.
   India and migration-model sections moved to `paper/companion/`, *Two Clocks* v2.8 archived. No number
   changed (checked mechanically: the only new number is 237 = 164 + 73). An independent referee-style check of
   the new text was started and had not reported when this entry was written.
+- The referee-style check reported later the same day: 86 points, 79 with an exact replacement, all applied
+  (two paragraph breaks by hand). Every number it checked in the new text was right except one description:
+  "164 of 165 candidates" was agreement on coding rows (SCREAM and iSCREAM were coded separately and count as
+  one candidate). What it added that matters: a limitations paragraph for the six symmetric competitions, with
+  the pre-registered sensitivity that had been left in an output file (with the weaker results that the
+  codebook sets aside counted as events in SHA-3, CAESAR and the lightweight process, NGCC's ratio to them
+  falls from 2.15 to 1.18); the fourth event definition and the definition of an attacker group, which the
+  restructuring had dropped; the twelfth registered question, which the paper now names as unfinished; the
+  repository address in the availability statement; and softer wording in the Discussion where it had stated
+  as shown what the results leave unestablished. The abstract is 298 words. The first page carries no date,
+  as Karan asked for no versioning there.
 - Karan then asked for the repository to be made public. I did not flip the working repository: it and its
   history hold the raw per-host India scan, which the paper and `SCAN-POLICY.md` say is not released, and the
   harness of the AI-replay experiment that was withdrawn. I asked; Karan chose a clean public copy. It is

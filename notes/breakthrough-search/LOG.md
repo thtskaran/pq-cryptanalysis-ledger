@@ -781,6 +781,28 @@ date in the title line of `data/ledger/VALIDATION.md`. The adversarial reviewer'
 the repo (`ADVERSARY_05_report.md`). Still not done for v2.4: an independent check of the new numbers in the
 paper.
 
+## Restructure and public release (2026-12-28)
+- On Karan's instruction the paper was restructured into a standard preprint, *How Fast Do New Cryptosystems
+  Break? Base Rates from Ten Open Competitions, 1998-2026* (`paper/paper.md`, `paper/preprint.pdf`, 19 pages):
+  no version line, the usual section order, version history moved to `paper/CHANGELOG.md`, the common-mode,
+  India and migration-model sections moved to `paper/companion/`, *Two Clocks* v2.8 archived. No number
+  changed (checked mechanically: the only new number is 237 = 164 + 73). An independent referee-style check of
+  the new text was started and had not reported when this entry was written.
+- Karan then asked for the repository to be made public. I did not flip the working repository: it and its
+  history hold the raw per-host India scan, which the paper and `SCAN-POLICY.md` say is not released, and the
+  harness of the AI-replay experiment that was withdrawn. I asked; Karan chose a clean public copy. It is
+  https://github.com/thtskaran/pq-cryptanalysis-ledger : the same 97 commits with the same dates, filtered to
+  leave out `data/scans/`, `analysis/out/india_hosts.csv`, `analysis/out/india_mx.csv`,
+  `experiments/ai_replay/`, two third-party paper texts in `notes/sources/` and `article/`, with commit
+  author addresses replaced by a GitHub no-reply address and one personal address in a coder file redacted.
+  Verified before the push: no withheld path and no personal address in any commit; after it: the README and
+  the PDF load without a login and the per-host file returns 404. The working repository stays private.
+- To update the public copy: in `~/.cache/two-clocks-scratch/public-copy`, add the working repository as a
+  remote, cherry-pick the new commits (none may touch a withheld path), remove the remote, run `git gc
+  --prune=now`, check `git log --all --format=%ae` shows only the no-reply address, then push.
+- Not decided, and Karan's to decide: a licence for the public repository (it has none, so all rights are
+  reserved by default), posting the preprint to a preprint server, and the obvix.io article.
+
 ## Waiting for me (Karan)
 
 - Making anything public: posting the preprint, the obvix.io articles.

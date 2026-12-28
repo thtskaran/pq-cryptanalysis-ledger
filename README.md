@@ -25,7 +25,7 @@ Research artifact for the paper and article by Karan Prasad (Obvix Labs Private 
 | `notes/` | Running notes: landscape, study design, key results (`03-key-results-running.md`), adversarial review (`04-review-critique.md`), source summaries. |
 | `experiments/PREREGISTRATION.md` | Pre-registration of the common-mode (Section 5) and prediction (Section 4.4) experiments, with change log. |
 | `paper/` | `paper.md`: the preprint *How Fast Do New Cryptosystems Break? Base Rates from Ten Open Competitions, 1998–2026* (source), `preprint.pdf` (built by `build_pdf.py`, two-column), figures, `NUMBERS.md`. `CHANGELOG.md` is the version history of the drafts. `archive/` holds the earlier drafts, the last being *Two Clocks* v2.8, from which the preprint was restructured; `companion/migration-and-diversity.md` holds the sections of v2.8 that are not in the preprint (common mode between families, the India scan, the migration model). |
-| `article/` | `article.md`, the companion long-form article. |
+| `article/` | `article.md`, a companion long-form article (working repository only; not in the public copy). |
 
 ## Reproduce
 ```bash
@@ -42,6 +42,8 @@ python3 paper/build_pdf.py   # system python with reportlab + Pillow
 
 ## Not part of the release
 `data/scans/`, `analysis/out/india_hosts.csv`, `analysis/out/india_mx.csv`, `.venv/` and any local working folder under `experiments/` other than `PREREGISTRATION.md` are excluded from the published artifact.
+
+The public repository is a filtered copy of the working repository: the same commits with the same dates (so the order of pre-registrations and results can be checked), without `data/scans/`, the two per-host files named above, `experiments/ai_replay/` (an experiment that was designed and not run), two third-party paper texts under `notes/sources/`, and `article/`. Commit author addresses are replaced by a GitHub no-reply address.
 
 ## Licence
 Data: CC BY 4.0. Code: MIT. The ledger records public attacks; it contains no vulnerability details beyond what the cited sources publish.
